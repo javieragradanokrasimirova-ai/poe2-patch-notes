@@ -1,0 +1,1951 @@
+{
+  "chunkId": "chunk_02",
+  "sections": [
+    {
+      "id": "s08",
+      "title_en": "Unique Items"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Energy Shield Recharge Rate",
+      "es": "Velocidad de recarga del escudo de energía",
+      "slug": "kw_Energy_Shield_Recharge_Rate",
+      "category": "keyword"
+    },
+    {
+      "en": "The Watcher in the Dark",
+      "es": "The Watcher in the Dark",
+      "slug": "The_Watcher_in_the_Dark",
+      "category": "unique"
+    },
+    {
+      "en": "Hand of Weeping Black",
+      "es": "Hand of Weeping Black",
+      "slug": "Hand_of_Weeping_Black",
+      "category": "unique"
+    },
+    {
+      "en": "Pledge of Absolution",
+      "es": "Promesa de absolución",
+      "slug": "Pledge_of_Absolution",
+      "category": "unique"
+    },
+    {
+      "en": "The Hallowed Monarch",
+      "es": "The Hallowed Monarch",
+      "slug": "The_Hallowed_Monarch",
+      "category": "unique"
+    },
+    {
+      "en": "Ancestral Commander",
+      "es": "Ancestral Commander",
+      "slug": "Ancestral_Commander",
+      "category": "unique"
+    },
+    {
+      "en": "Belmund's Bandolier",
+      "es": "Belmund's Bandolier",
+      "slug": "Belmunds_Bandolier",
+      "category": "unique"
+    },
+    {
+      "en": "Blessing of Lunaris",
+      "es": "Blessing of Lunaris",
+      "slug": "Blessing_of_Lunaris",
+      "category": "skill"
+    },
+    {
+      "en": "The Celestial Brace",
+      "es": "The Celestial Brace",
+      "slug": "The_Celestial_Brace",
+      "category": "unique"
+    },
+    {
+      "en": "Blue Flame Bracers",
+      "es": "Blue Flame Bracers",
+      "slug": "Blue_Flame_Bracers",
+      "category": "unique"
+    },
+    {
+      "en": "Conqueror's Demand",
+      "es": "Conqueror's Demand",
+      "slug": "Conquerors_Demand",
+      "category": "unique"
+    },
+    {
+      "en": "Daresso's Defiance",
+      "es": "Daresso's Defiance",
+      "slug": "Daressos_Defiance",
+      "category": "unique"
+    },
+    {
+      "en": "Edge of Confluence",
+      "es": "Edge of Confluence",
+      "slug": "Edge_of_Confluence",
+      "category": "unique"
+    },
+    {
+      "en": "Solerai's Radiance",
+      "es": "Solerai's Radiance",
+      "slug": "Solerais_Radiance",
+      "category": "unique"
+    },
+    {
+      "en": "Aerisvane's Wings",
+      "es": "Alas de Aerisvane",
+      "slug": "Aerisvanes_Wings",
+      "category": "unique"
+    },
+    {
+      "en": "Decimating Strike",
+      "es": "Golpe aniquilador",
+      "slug": "kw_Decimating_Strike",
+      "category": "keyword"
+    },
+    {
+      "en": "Extra Fire Damage",
+      "es": "Daño de fuego extra",
+      "slug": "kw_Extra_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Hand of the Lords",
+      "es": "Hand of the Lords",
+      "slug": "Hand_of_the_Lords",
+      "category": "unique"
+    },
+    {
+      "en": "Reins of the Lord",
+      "es": "Reins of the Lord",
+      "slug": "Reins_of_the_Lord",
+      "category": "unique"
+    },
+    {
+      "en": "Seven-League Step",
+      "es": "Seven-League Step",
+      "slug": "Seven-League_Step",
+      "category": "unique"
+    },
+    {
+      "en": "The Flame of Hope",
+      "es": "The Flame of Hope",
+      "slug": "The_Flame_of_Hope",
+      "category": "unique"
+    },
+    {
+      "en": "The Honoured Dead",
+      "es": "The Honoured Dead",
+      "slug": "The_Honoured_Dead",
+      "category": "unique"
+    },
+    {
+      "en": "The Sands of Time",
+      "es": "The Sands of Time",
+      "slug": "The_Sands_of_Time",
+      "category": "unique"
+    },
+    {
+      "en": "Domhan's Despair",
+      "es": "Domhan's Despair",
+      "slug": "Domhans_Despair",
+      "category": "unique"
+    },
+    {
+      "en": "Everlasting Gaze",
+      "es": "Everlasting Gaze",
+      "slug": "Everlasting_Gaze",
+      "category": "unique"
+    },
+    {
+      "en": "Forgotten Warden",
+      "es": "Guardián olvidado",
+      "slug": "Forgotten_Warden",
+      "category": "unique"
+    },
+    {
+      "en": "Hinekora's Sight",
+      "es": "Visión de Hinekora",
+      "slug": "Hinekoras_Sight",
+      "category": "unique"
+    },
+    {
+      "en": "The Thaumic Draw",
+      "es": "The Thaumic Draw",
+      "slug": "The_Thaumic_Draw",
+      "category": "unique"
+    },
+    {
+      "en": "Apron of Emiran",
+      "es": "Apron of Emiran",
+      "slug": "Apron_of_Emiran",
+      "category": "unique"
+    },
+    {
+      "en": "Corrupted Blood",
+      "es": "Sangre corrupta",
+      "slug": "kw_Corrupted_Blood",
+      "category": "keyword"
+    },
+    {
+      "en": "Cradle of Blood",
+      "es": "Cradle of Blood",
+      "slug": "Cradle_of_Blood",
+      "category": "unique"
+    },
+    {
+      "en": "Hinekora's Will",
+      "es": "Hinekora's Will",
+      "slug": "Hinekoras_Will",
+      "category": "unique"
+    },
+    {
+      "en": "Molten Fissures",
+      "es": "Fisuras fundidas",
+      "slug": "kw_Molten_Fissures",
+      "category": "keyword"
+    },
+    {
+      "en": "Oro's Sacrifice",
+      "es": "Oro's Sacrifice",
+      "slug": "Oros_Sacrifice",
+      "category": "unique"
+    },
+    {
+      "en": "Physical Damage",
+      "es": "Daño físico",
+      "slug": "kw_Physical_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Belmund's Bane",
+      "es": "Belmund's Bane",
+      "slug": "Belmunds_Bane",
+      "category": "unique"
+    },
+    {
+      "en": "Culling Strike",
+      "es": "Golpe de gracia",
+      "slug": "kw_Culling_Strike",
+      "category": "keyword"
+    },
+    {
+      "en": "Graveturn Bell",
+      "es": "Graveturn Bell",
+      "slug": "Graveturn_Bell",
+      "category": "unique"
+    },
+    {
+      "en": "Ignited Ground",
+      "es": "Suelo quemado",
+      "slug": "kw_Ignited_Ground",
+      "category": "keyword"
+    },
+    {
+      "en": "Increased Life",
+      "es": "Vida aumentada",
+      "slug": "kw_Increased_Life",
+      "category": "keyword"
+    },
+    {
+      "en": "Lunar Blessing",
+      "es": "Bendición lunar",
+      "slug": "Lunar_Blessing",
+      "category": "skill"
+    },
+    {
+      "en": "Reach of Night",
+      "es": "Reach of Night",
+      "slug": "Reach_of_Night",
+      "category": "unique"
+    },
+    {
+      "en": "Reaper's Touch",
+      "es": "Reaper's Touch",
+      "slug": "kw_Reapers_Touch",
+      "category": "keyword"
+    },
+    {
+      "en": "Shattered Moon",
+      "es": "Shattered Moon",
+      "slug": "Shattered_Moon",
+      "category": "unique"
+    },
+    {
+      "en": "Threaded Shoes",
+      "es": "Zapatos con hilos",
+      "slug": "Threaded_Shoes",
+      "category": "base"
+    },
+    {
+      "en": "Vile Communion",
+      "es": "Vile Communion",
+      "slug": "Vile_Communion",
+      "category": "unique"
+    },
+    {
+      "en": "Birth of Fury",
+      "es": "Nacimiento de la furia",
+      "slug": "Birth_of_Fury",
+      "category": "unique"
+    },
+    {
+      "en": "Critical Hits",
+      "es": "Impactos críticos",
+      "slug": "kw_Critical_Hits",
+      "category": "keyword"
+    },
+    {
+      "en": "Energy Shield",
+      "es": "Escudo de energía",
+      "slug": "kw_Energy_Shield",
+      "category": "keyword"
+    },
+    {
+      "en": "Screamcatcher",
+      "es": "Screamcatcher",
+      "slug": "Screamcatcher",
+      "category": "unique"
+    },
+    {
+      "en": "Spirit Vessel",
+      "es": "Recipiente de espíritu",
+      "slug": "Spirit_Vessel",
+      "category": "skill"
+    },
+    {
+      "en": "The Leviathan",
+      "es": "The Leviathan",
+      "slug": "The_Leviathan",
+      "category": "unique"
+    },
+    {
+      "en": "Torchoak Step",
+      "es": "Torchoak Step",
+      "slug": "Torchoak_Step",
+      "category": "unique"
+    },
+    {
+      "en": "Werewolf Pack",
+      "es": "Werewolf Pack",
+      "slug": "Werewolf_Pack",
+      "category": "skill"
+    },
+    {
+      "en": "Winter's Bite",
+      "es": "Mordisco de invierno",
+      "slug": "Winters_Bite",
+      "category": "unique"
+    },
+    {
+      "en": "Zealot's Oath",
+      "es": "Juramento del fanático",
+      "slug": "kw_Zealots_Oath",
+      "category": "keyword"
+    },
+    {
+      "en": "Aegis Aurora",
+      "es": "Aegis Aurora",
+      "slug": "Aegis_Aurora",
+      "category": "unique"
+    },
+    {
+      "en": "Alpha's Howl",
+      "es": "Alpha's Howl",
+      "slug": "Alphas_Howl",
+      "category": "unique"
+    },
+    {
+      "en": "Armour Break",
+      "es": "Rotura de armadura",
+      "slug": "kw_Armour_Break",
+      "category": "keyword"
+    },
+    {
+      "en": "Beetle Swarm",
+      "es": "Beetle Swarm",
+      "slug": "Beetle_Swarm",
+      "category": "skill"
+    },
+    {
+      "en": "Bloodbarrier",
+      "es": "Barrera de sangre",
+      "slug": "Bloodbarrier",
+      "category": "unique"
+    },
+    {
+      "en": "Death's Hand",
+      "es": "Death's Hand",
+      "slug": "Deaths_Hand",
+      "category": "unique"
+    },
+    {
+      "en": "Earthshatter",
+      "es": "Foco sísmico",
+      "slug": "Earthshatter",
+      "category": "skill"
+    },
+    {
+      "en": "Ervig's Ruin",
+      "es": "Ervig's Ruin",
+      "slug": "Ervigs_Ruin",
+      "category": "unique"
+    },
+    {
+      "en": "Flammability",
+      "es": "Inflamabilidad",
+      "slug": "kw_Flammability",
+      "category": "keyword"
+    },
+    {
+      "en": "Infernoclasp",
+      "es": "Hebilla infernal",
+      "slug": "Infernoclasp",
+      "category": "unique"
+    },
+    {
+      "en": "Intelligence",
+      "es": "Inteligencia",
+      "slug": "kw_Intelligence",
+      "category": "keyword"
+    },
+    {
+      "en": "Iter Exilium",
+      "es": "Iter Exilium",
+      "slug": "Iter_Exilium",
+      "category": "unique"
+    },
+    {
+      "en": "Kaom's Roots",
+      "es": "Kaom's Roots",
+      "slug": "Kaoms_Roots",
+      "category": "unique"
+    },
+    {
+      "en": "Molten Tenet",
+      "es": "Molten Tenet",
+      "slug": "Molten_Tenet",
+      "category": "unique"
+    },
+    {
+      "en": "Siegebreaker",
+      "es": "Siegebreaker",
+      "slug": "Siegebreaker",
+      "category": "unique"
+    },
+    {
+      "en": "Sorrowshroud",
+      "es": "Sorrowshroud",
+      "slug": "Sorrowshroud",
+      "category": "unique"
+    },
+    {
+      "en": "Stalwart Ode",
+      "es": "Stalwart Ode",
+      "slug": "Stalwart_Ode",
+      "category": "unique"
+    },
+    {
+      "en": "Storm Skills",
+      "es": "Habilidades de tormenta",
+      "slug": "kw_Storm_Skills",
+      "category": "keyword"
+    },
+    {
+      "en": "The Wanderer",
+      "es": "The Wanderer",
+      "slug": "The_Wanderer",
+      "category": "unique"
+    },
+    {
+      "en": "Zalatl's Ire",
+      "es": "Zalatl's Ire",
+      "slug": "Zalatls_Ire",
+      "category": "unique"
+    },
+    {
+      "en": "Benevolence",
+      "es": "Benevolence",
+      "slug": "Benevolence",
+      "category": "unique"
+    },
+    {
+      "en": "Blood Magic",
+      "es": "Magia de sangre",
+      "slug": "kw_Blood_Magic",
+      "category": "keyword"
+    },
+    {
+      "en": "Blood Price",
+      "es": "Precio de la sangre",
+      "slug": "Blood_Price",
+      "category": "unique"
+    },
+    {
+      "en": "Blue Tongue",
+      "es": "Blue Tongue",
+      "slug": "Blue_Tongue",
+      "category": "unique"
+    },
+    {
+      "en": "Candlemaker",
+      "es": "Fabricante de velas",
+      "slug": "Candlemaker",
+      "category": "unique"
+    },
+    {
+      "en": "Channelling",
+      "es": "Canalización",
+      "slug": "kw_Channelling",
+      "category": "keyword"
+    },
+    {
+      "en": "Cold Damage",
+      "es": "Daño de hielo",
+      "slug": "kw_Cold_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Fire Damage",
+      "es": "Daño de fuego",
+      "slug": "kw_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Flamewalker",
+      "es": "Caminante del fuego",
+      "slug": "Flamewalker",
+      "category": "passive"
+    },
+    {
+      "en": "Future-Past",
+      "es": "Pasado futuro",
+      "slug": "Future-Past",
+      "category": "skill"
+    },
+    {
+      "en": "Gatecrasher",
+      "es": "Intruso",
+      "slug": "Gatecrasher",
+      "category": "unique"
+    },
+    {
+      "en": "Life Flasks",
+      "es": "Frascos de vida",
+      "slug": "Life_Flasks",
+      "category": "passive"
+    },
+    {
+      "en": "Mana Flasks",
+      "es": "Frascos de maná",
+      "slug": "Mana_Flasks",
+      "category": "base"
+    },
+    {
+      "en": "Nightwalker",
+      "es": "Nightwalker",
+      "slug": "Nightwalker",
+      "category": "unique"
+    },
+    {
+      "en": "Resistances",
+      "es": "Resistencias",
+      "slug": "kw_Resistances",
+      "category": "keyword"
+    },
+    {
+      "en": "Shiversting",
+      "es": "Shiversting",
+      "slug": "Shiversting",
+      "category": "unique"
+    },
+    {
+      "en": "Skill Speed",
+      "es": "Velocidad de habilidades",
+      "slug": "kw_Skill_Speed",
+      "category": "keyword"
+    },
+    {
+      "en": "Beetlebite",
+      "es": "Beetlebite",
+      "slug": "Beetlebite",
+      "category": "unique"
+    },
+    {
+      "en": "Companions",
+      "es": "Compañeros",
+      "slug": "kw_Companions",
+      "category": "keyword"
+    },
+    {
+      "en": "Divine Orb",
+      "es": "Orbe divino",
+      "slug": "Divine_Orb",
+      "category": "currency"
+    },
+    {
+      "en": "Duskblight",
+      "es": "Duskblight",
+      "slug": "Duskblight",
+      "category": "unique"
+    },
+    {
+      "en": "Fellflight",
+      "es": "Fellflight",
+      "slug": "Fellflight",
+      "category": "unique"
+    },
+    {
+      "en": "Frostflame",
+      "es": "Frostflame",
+      "slug": "Frostflame",
+      "category": "skill"
+    },
+    {
+      "en": "Guillotine",
+      "es": "Guillotine",
+      "slug": "Guillotine",
+      "category": "skill"
+    },
+    {
+      "en": "Idle Hands",
+      "es": "Manos ociosas",
+      "slug": "Idle_Hands",
+      "category": "unique"
+    },
+    {
+      "en": "Incinerate",
+      "es": "Incinerar",
+      "slug": "Incinerate",
+      "category": "skill"
+    },
+    {
+      "en": "Kingsguard",
+      "es": "Guardia de reyes",
+      "slug": "Kingsguard",
+      "category": "unique"
+    },
+    {
+      "en": "Sable Edge",
+      "es": "Sable Edge",
+      "slug": "Sable_Edge",
+      "category": "unique"
+    },
+    {
+      "en": "Windripper",
+      "es": "Windripper",
+      "slug": "Windripper",
+      "category": "unique"
+    },
+    {
+      "en": "Ashcaller",
+      "es": "Ashcaller",
+      "slug": "Ashcaller",
+      "category": "unique"
+    },
+    {
+      "en": "Briskwrap",
+      "es": "Peto brioso",
+      "slug": "Briskwrap",
+      "category": "unique"
+    },
+    {
+      "en": "Deathblow",
+      "es": "Deathblow",
+      "slug": "Deathblow",
+      "category": "unique"
+    },
+    {
+      "en": "Dexterity",
+      "es": "Destreza",
+      "slug": "kw_Dexterity",
+      "category": "keyword"
+    },
+    {
+      "en": "Dreadroar",
+      "es": "Dreadroar",
+      "slug": "Dreadroar",
+      "category": "unique"
+    },
+    {
+      "en": "Dustbloom",
+      "es": "Eclosión de polvo",
+      "slug": "Dustbloom",
+      "category": "unique"
+    },
+    {
+      "en": "Gloomform",
+      "es": "Forma melancólica",
+      "slug": "Gloomform",
+      "category": "unique"
+    },
+    {
+      "en": "Greentusk",
+      "es": "Greentusk",
+      "slug": "Greentusk",
+      "category": "unique"
+    },
+    {
+      "en": "Igniferis",
+      "es": "Igniferis",
+      "slug": "Igniferis",
+      "category": "unique"
+    },
+    {
+      "en": "Lifesprig",
+      "es": "Ramito de vida",
+      "slug": "Lifesprig",
+      "category": "unique"
+    },
+    {
+      "en": "Nighthowl",
+      "es": "Aullido nocturno",
+      "slug": "Nighthowl",
+      "category": "unique"
+    },
+    {
+      "en": "Sacrifice",
+      "es": "Sacrificio",
+      "slug": "kw_Sacrifice",
+      "category": "keyword"
+    },
+    {
+      "en": "Spinehail",
+      "es": "Spinehail",
+      "slug": "Spinehail",
+      "category": "unique"
+    },
+    {
+      "en": "The River",
+      "es": "The River",
+      "slug": "The_River",
+      "category": "unique"
+    },
+    {
+      "en": "Accuracy",
+      "es": "Precisión",
+      "slug": "kw_Accuracy",
+      "category": "keyword"
+    },
+    {
+      "en": "Bonemeld",
+      "es": "Bonemeld",
+      "slug": "Bonemeld",
+      "category": "unique"
+    },
+    {
+      "en": "Byrnabas",
+      "es": "Byrnabas",
+      "slug": "Byrnabas",
+      "category": "unique"
+    },
+    {
+      "en": "Exposure",
+      "es": "Exposición",
+      "slug": "kw_Exposure",
+      "category": "keyword"
+    },
+    {
+      "en": "Hiltless",
+      "es": "Hiltless",
+      "slug": "Hiltless",
+      "category": "unique"
+    },
+    {
+      "en": "Infusion",
+      "es": "Infusion",
+      "slug": "Infusion",
+      "category": "support"
+    },
+    {
+      "en": "Keelhaul",
+      "es": "Keelhaul",
+      "slug": "Keelhaul",
+      "category": "unique"
+    },
+    {
+      "en": "Oaksworn",
+      "es": "Juramento del roble",
+      "slug": "Oaksworn",
+      "category": "unique"
+    },
+    {
+      "en": "Presence",
+      "es": "Presencia",
+      "slug": "kw_Presence",
+      "category": "keyword"
+    },
+    {
+      "en": "Strength",
+      "es": "Fuerza",
+      "slug": "kw_Strength",
+      "category": "keyword"
+    },
+    {
+      "en": "Abyssus",
+      "es": "Abyssus",
+      "slug": "Abyssus",
+      "category": "unique"
+    },
+    {
+      "en": "Ashrend",
+      "es": "Desgarro de cenizas",
+      "slug": "Ashrend",
+      "category": "unique"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Deflect",
+      "es": "Desviar",
+      "slug": "kw_Deflect",
+      "category": "keyword"
+    },
+    {
+      "en": "Despair",
+      "es": "Desesperación",
+      "slug": "kw_Despair",
+      "category": "keyword"
+    },
+    {
+      "en": "Elysium",
+      "es": "Elysium",
+      "slug": "Elysium",
+      "category": "unique"
+    },
+    {
+      "en": "Evasion",
+      "es": "Evasion",
+      "slug": "kw_Evasion",
+      "category": "keyword"
+    },
+    {
+      "en": "Fidelio",
+      "es": "Fidelio",
+      "slug": "Fidelio",
+      "category": "unique"
+    },
+    {
+      "en": "Icetomb",
+      "es": "Tumba de hielo",
+      "slug": "Icetomb",
+      "category": "unique"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Minions",
+      "es": "Esbirros",
+      "slug": "kw_Minions",
+      "category": "keyword"
+    },
+    {
+      "en": "Parried",
+      "es": "Parado",
+      "slug": "kw_Parried",
+      "category": "keyword"
+    },
+    {
+      "en": "Penance",
+      "es": "Penitencia",
+      "slug": "Penance",
+      "category": "skill"
+    },
+    {
+      "en": "Redbeak",
+      "es": "Pico rojo",
+      "slug": "Redbeak",
+      "category": "unique"
+    },
+    {
+      "en": "Requiem",
+      "es": "Requiem",
+      "slug": "Requiem",
+      "category": "skill"
+    },
+    {
+      "en": "Riptide",
+      "es": "Riptide",
+      "slug": "Riptide",
+      "category": "unique"
+    },
+    {
+      "en": "Shatter",
+      "es": "Hacerse añicos",
+      "slug": "kw_Shatter",
+      "category": "keyword"
+    },
+    {
+      "en": "Tornado",
+      "es": "Tornado",
+      "slug": "Tornado",
+      "category": "skill"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Geyser",
+      "es": "Geyser",
+      "slug": "Geyser",
+      "category": "skill"
+    },
+    {
+      "en": "Ignite",
+      "es": "Quemadura",
+      "slug": "kw_Ignite",
+      "category": "keyword"
+    },
+    {
+      "en": "Makoto",
+      "es": "Makoto",
+      "slug": "Makoto",
+      "category": "unique"
+    },
+    {
+      "en": "Recoup",
+      "es": "Recobro",
+      "slug": "kw_Recoup",
+      "category": "keyword"
+    },
+    {
+      "en": "Shadow",
+      "es": "Sombra",
+      "slug": "Shadow",
+      "category": "character"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Thorns",
+      "es": "Espinas",
+      "slug": "kw_Thorns",
+      "category": "keyword"
+    },
+    {
+      "en": "Agnar",
+      "es": "Agnar",
+      "slug": "Agnar",
+      "category": "unique"
+    },
+    {
+      "en": "Blind",
+      "es": "Ceguera",
+      "slug": "kw_Blind",
+      "category": "keyword"
+    },
+    {
+      "en": "Boots",
+      "es": "Botas",
+      "slug": "Boots",
+      "category": "base"
+    },
+    {
+      "en": "Leech",
+      "es": "Absorción",
+      "slug": "kw_Leech",
+      "category": "keyword"
+    },
+    {
+      "en": "Limit",
+      "es": "Límite",
+      "slug": "kw_Limit",
+      "category": "keyword"
+    },
+    {
+      "en": "Power",
+      "es": "Energía",
+      "slug": "kw_Power",
+      "category": "keyword"
+    },
+    {
+      "en": "Pack",
+      "es": "Grupo",
+      "slug": "kw_Pack",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s08_p01",
+      "kind": "paragraph",
+      "tag": null,
+      "text_en": "Making unique items better has been a significant focus of 1.0. Not only did we add a significant number of new unique items, but we also went back and completely redid a huge number of existing unique items as well."
+    },
+    {
+      "id": "s08_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Abyssus."
+    },
+    {
+      "id": "s08_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Aegis Aurora."
+    },
+    {
+      "id": "s08_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Agnar."
+    },
+    {
+      "id": "s08_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Ancestral Commander."
+    },
+    {
+      "id": "s08_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Ashcaller."
+    },
+    {
+      "id": "s08_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Belmund's Bandolier."
+    },
+    {
+      "id": "s08_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Belmund's Bane."
+    },
+    {
+      "id": "s08_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Benevolence."
+    },
+    {
+      "id": "s08_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Blue Tongue."
+    },
+    {
+      "id": "s08_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Bonemeld."
+    },
+    {
+      "id": "s08_b011",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Conqueror's Demand."
+    },
+    {
+      "id": "s08_b012",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Cradle of Blood."
+    },
+    {
+      "id": "s08_b013",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Daresso's Defiance."
+    },
+    {
+      "id": "s08_b014",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Death's Hand."
+    },
+    {
+      "id": "s08_b015",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Domhan's Despair."
+    },
+    {
+      "id": "s08_b016",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Dreadroar."
+    },
+    {
+      "id": "s08_b017",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Duskblight."
+    },
+    {
+      "id": "s08_b018",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Edge of Confluence."
+    },
+    {
+      "id": "s08_b019",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Elysium."
+    },
+    {
+      "id": "s08_b020",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Ervig's Ruin."
+    },
+    {
+      "id": "s08_b021",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Fellflight."
+    },
+    {
+      "id": "s08_b022",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Fidelio."
+    },
+    {
+      "id": "s08_b023",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Gatecrasher."
+    },
+    {
+      "id": "s08_b024",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Graveturn Bell."
+    },
+    {
+      "id": "s08_b025",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Greentusk."
+    },
+    {
+      "id": "s08_b026",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Hand of the Lords."
+    },
+    {
+      "id": "s08_b027",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Hand of Weeping Black."
+    },
+    {
+      "id": "s08_b028",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Hiltless."
+    },
+    {
+      "id": "s08_b029",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Hinekora's Will."
+    },
+    {
+      "id": "s08_b030",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Iter Exilium."
+    },
+    {
+      "id": "s08_b031",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Kaom's Roots."
+    },
+    {
+      "id": "s08_b032",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Makoto."
+    },
+    {
+      "id": "s08_b033",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Nighthowl."
+    },
+    {
+      "id": "s08_b034",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Nightwalker."
+    },
+    {
+      "id": "s08_b035",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Oro's Sacrifice."
+    },
+    {
+      "id": "s08_b036",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Penance."
+    },
+    {
+      "id": "s08_b037",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Reach of Night."
+    },
+    {
+      "id": "s08_b038",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Redbeak."
+    },
+    {
+      "id": "s08_b039",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Reins of the Lord."
+    },
+    {
+      "id": "s08_b040",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Requiem."
+    },
+    {
+      "id": "s08_b041",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Riptide."
+    },
+    {
+      "id": "s08_b042",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Sable Edge."
+    },
+    {
+      "id": "s08_b043",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Screamcatcher."
+    },
+    {
+      "id": "s08_b044",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Seven-League Step."
+    },
+    {
+      "id": "s08_b045",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Shattered Moon."
+    },
+    {
+      "id": "s08_b046",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Shiversting."
+    },
+    {
+      "id": "s08_b047",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Siegebreaker."
+    },
+    {
+      "id": "s08_b048",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Solerai's Radiance."
+    },
+    {
+      "id": "s08_b049",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Sorrowshroud."
+    },
+    {
+      "id": "s08_b050",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Spinehail."
+    },
+    {
+      "id": "s08_b051",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Stalwart Ode."
+    },
+    {
+      "id": "s08_b052",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: The Celestial Brace."
+    },
+    {
+      "id": "s08_b053",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: The Flame of Hope."
+    },
+    {
+      "id": "s08_b054",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: The Hallowed Monarch."
+    },
+    {
+      "id": "s08_b055",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: The Honoured Dead."
+    },
+    {
+      "id": "s08_b056",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: The Leviathan."
+    },
+    {
+      "id": "s08_b057",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: The River."
+    },
+    {
+      "id": "s08_b058",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: The Sands of Time."
+    },
+    {
+      "id": "s08_b059",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: The Thaumic Draw."
+    },
+    {
+      "id": "s08_b060",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: The Wanderer."
+    },
+    {
+      "id": "s08_b061",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: The Watcher in the Dark."
+    },
+    {
+      "id": "s08_b062",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Torchoak Step."
+    },
+    {
+      "id": "s08_b063",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Vile Communion."
+    },
+    {
+      "id": "s08_b064",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Windripper."
+    },
+    {
+      "id": "s08_b065",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Winter's Bite."
+    },
+    {
+      "id": "s08_b066",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Unique item: Zalatl's Ire."
+    },
+    {
+      "id": "s08_b067",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Aerisvane's Wings."
+    },
+    {
+      "id": "s08_b067_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Has been renamed to Pledge of Absolution."
+    },
+    {
+      "id": "s08_b067_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer has Decimating Strike or +20-30 to Intelligence."
+    },
+    {
+      "id": "s08_b067_c03",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants 80-120% increased Armour and Evasion (previously 50-70%), and 8-14% increased Attack Speed (previously 5-10%). Existing items can be updated to the new values with a Divine Orb."
+    },
+    {
+      "id": "s08_b067_c04",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants Gain Deflection Rating Equal to 100% of Missing Armour, 80-100% increased Armour Break Duration, and Break your Armour equal to 1% of Physical Damage you deal with Hits."
+    },
+    {
+      "id": "s08_b067_c05",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It also now grants You have Divine Strikes while your Armour is Fully Broken, and Hits against you Break Armour equal to 40-60% of Physical Damage."
+    },
+    {
+      "id": "s08_b068",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Alpha's Howl."
+    },
+    {
+      "id": "s08_b068_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants the Werewolf Pack Skill. Activating this Skill summons a Pack of Werewolf Companions, which explode dealing Cold Damage on death. These Werewolves can be Buffed by Lunar Blessing."
+    },
+    {
+      "id": "s08_b068_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "It also now has the unique modifier Packleader, and +60 to Spirit (previously +100). Existing items can receive the new, worse Spirit value with a Divine Orb, but will not receive the other changes."
+    },
+    {
+      "id": "s08_b069",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Apron of Emiran."
+    },
+    {
+      "id": "s08_b069_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants 100-150% Increased Evasion and Energy Shield (previously 30-50%), existing items can be buffed with a Divine Orb."
+    },
+    {
+      "id": "s08_b069_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "In addition it now grants +50-60 Life, and the Guillotine Skill, allowing you to drop the Executioner's Guillotine from the sky on your unsuspecting foes, inflicting massive bleeds and culling enemies. Killing enemies with this skill allows you to gain the Executioner buff, making your culling strikes much more effective. Existing items will not be affected by these changes."
+    },
+    {
+      "id": "s08_b070",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Ashrend."
+    },
+    {
+      "id": "s08_b070_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants the Oaksworn Flame Skill, which creates Volcanic Oaksworn roots around you. Standing over them grants a powerful Fire damage boost. Existing Items are not affected by these changes."
+    },
+    {
+      "id": "s08_b071",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Beetlebite."
+    },
+    {
+      "id": "s08_b071_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "No longer drops from the King in the Mists, instead now dropping in Act 2."
+    },
+    {
+      "id": "s08_b071_c02",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Is now found on the Threaded Shoes base item type, and has a level requirement of 16 (previously 52)."
+    },
+    {
+      "id": "s08_b071_c03",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now grants 15-20% Movement Speed (previously 20-30%). Existing Items can be updated with a Divine Orb, if you want to move slower."
+    },
+    {
+      "id": "s08_b071_c04",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer grants 100% increased Thorns damage."
+    },
+    {
+      "id": "s08_b071_c05",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It now grants 50% chance to knockback bleeding enemies, and 5-7 to 10-14 Physical Damage to Attacks."
+    },
+    {
+      "id": "s08_b071_c06",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It also now grants the Beetle Swarm Skill, which passively spawns beetles around you and even more from nearby corpses. The beetles run towards your enemies exploding and breaking significant amounts of Armour."
+    },
+    {
+      "id": "s08_b072",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Birth of Fury."
+    },
+    {
+      "id": "s08_b072_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer no longer grant Drop Ignited Ground while moving."
+    },
+    {
+      "id": "s08_b072_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants the Flamewalker Skill. while active, stride forth with the glorious aid of Ngamahu leaving a trail of Ignited Ground with every step. Ignites inflicted by this skill are able to Spread."
+    },
+    {
+      "id": "s08_b072_c03",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "These Boots also now grant +40-60 to Armour, +25% of Armour applies to Fire Damage, and Flammability cannot be inflicted on you. These changes do not affect existing versions of this Unique."
+    },
+    {
+      "id": "s08_b073",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Bloodbarrier"
+    },
+    {
+      "id": "s08_b073_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "No longer has Inflict Corrupted Blood for 5 Seconds on Block, Dealing 50% of Your Maximum Life as Physical Damage Per Second. Now has Inflict Corrupted Blood Equal to 200% of Your Maximum Life when you Block. Existing items are affected by this change."
+    },
+    {
+      "id": "s08_b073_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now has Deal Physical Damage Equal to 5% of Target's Corrupted Blood when Inflicting Parried. Existing items will not receive this change."
+    },
+    {
+      "id": "s08_b074",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Blood Price."
+    },
+    {
+      "id": "s08_b074_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now provides 80-100% increased Armour, +180-220 to Maximum Life, and Enemies in your Presence have at least 10% of Life Reserved."
+    },
+    {
+      "id": "s08_b074_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It also now grants Attacks gain added Physical Damage equal to 25-33% of their Life Cost, and Blood Magic. Existing versions of this Unique are unaffected by these changes."
+    },
+    {
+      "id": "s08_b075",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Blue Flame Bracers."
+    },
+    {
+      "id": "s08_b075_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grant 120-160% increased Armour and Energy Shield, and Your Cold Damage also contributes to Flammability and Ignite magnitudes."
+    },
+    {
+      "id": "s08_b075_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer provides +20 Maximum Energy Shield."
+    },
+    {
+      "id": "s08_b075_c03",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants the Frostflame Skill, which causes enemies you ignite to be inflicted with Volatile Ice, dealing Cold Damage to them over the duration of the ignite."
+    },
+    {
+      "id": "s08_b075_c04",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "They also now have 20-30% Fire Resistance (previously 10-15%) and 20-30% Cold Resistance (previously 10-15%). Existing items can be updated to the new Resistance values with a Divine Orb."
+    },
+    {
+      "id": "s08_b076",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Briskwrap."
+    },
+    {
+      "id": "s08_b076_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It now grants 60-100% Increased Evasion Rating, +20-30 to Dexterity, +20-30% to Cold Resistance, and Gain Deflection Rating equal to 20-30% of Evasion Rating."
+    },
+    {
+      "id": "s08_b076_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "In addition, it now has Every 3 seconds, Consume a Corpse in your Presence, Gain +1-3 Life Flask Charges when you Consume a Corpse, Gain +1-3 Mana Flask Charges when you Consume a Corpse, and 25% Chance to gain a Frenzy Charge when you Consume a Corpse. Existing Items are not affected by these changes."
+    },
+    {
+      "id": "s08_b077",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Byrnabas."
+    },
+    {
+      "id": "s08_b077_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants the Storm Caster Skill, which creates a Lightning Tornado or Cold Tornado periodically sweeping through enemies."
+    },
+    {
+      "id": "s08_b077_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now has Cold and Lightning variants, and grants +1 to Limit of Storm Skills."
+    },
+    {
+      "id": "s08_b077_c03",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "The Cold variant grants 30-40% to Cold Resistance, while the Lightning variant grants 30-40% to Lightning Resistance."
+    },
+    {
+      "id": "s08_b078",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Candlemaker."
+    },
+    {
+      "id": "s08_b078_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants 30-50% increased Fire Damage (previously 20-40%). Existing items can receive the new values with a Divine Orb."
+    },
+    {
+      "id": "s08_b078_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "They also now grant the Candlemaker's Incinerate Skill. This Skill conjures a torrent of Fire from your hand, Igniting enemies in front of you. The flames grow stronger the longer you Channel. Consumes a Fire Infusion if possible to gain massively increased Range and apply Exposure."
+    },
+    {
+      "id": "s08_b079",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Deathblow."
+    },
+    {
+      "id": "s08_b079_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now have Gain 1 Reaper's Touch per Power of Slain Rare or Unique Enemies. You can have up to 100 Reaper's Touch, and you lose 1 Reaper's Touch if able when Hitting a Normal or Magic Target to give that Hit Culling Strike and infinite Culling Strike threshold. All Reaper's Touch is lost of you go 10 seconds without gaining any."
+    },
+    {
+      "id": "s08_b080",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Dustbloom."
+    },
+    {
+      "id": "s08_b080_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants the Fragile Regrowth Buff, which builds up to 10 stacks. WHen Hit, lose all stacks of Fragile Regrowth to recover 10% of your maximum Life and Mana per stack over 4 seconds."
+    },
+    {
+      "id": "s08_b080_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants 100-150% Increased Evasion Rating, 20-30% to Cold Resistance, 10-50% Increased Recoup Speed, and 10-50% Increased Life and Mana Regeneration Rate."
+    },
+    {
+      "id": "s08_b080_c03",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Also now grants 10-50% Increased Flask Recovery Rate, and 10-50% Increased Energy Shield Recharge Rate."
+    },
+    {
+      "id": "s08_b080_c04",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Existing items are unaffected by these changes."
+    },
+    {
+      "id": "s08_b081",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Everlasting Gaze."
+    },
+    {
+      "id": "s08_b081_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants Regenerate 4-6 Life Per Second, and Zealot's Oath."
+    },
+    {
+      "id": "s08_b081_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants the Blessing of Lunaris Skill, which costs Energy Shield to grant you a cold damage buff, and hitting enemies with Cold Skills calls down the aid of Lunaris sending Moonbeams at your foes."
+    },
+    {
+      "id": "s08_b081_c03",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Existing Items will not be affected by these changes."
+    },
+    {
+      "id": "s08_b082",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Forgotten Warden."
+    },
+    {
+      "id": "s08_b082_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has 150-200% Increased Evasion and Energy Shield (previously 200-300%). Existing items can be updated using a Divine Orb."
+    },
+    {
+      "id": "s08_b082_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Spirit Vessel Minions can now trigger Slam and Warcry effects as if they were a player (notably for Molten Fissures and Earthshatter)."
+    },
+    {
+      "id": "s08_b083",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Gloomform."
+    },
+    {
+      "id": "s08_b083_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer has Creates a Smoke Cloud when Stationary."
+    },
+    {
+      "id": "s08_b083_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now provides 100-150% increased Evasion and Energy Shield (previously 100-150% increased Evasion Rating), this change affects existing versions of this Unique."
+    },
+    {
+      "id": "s08_b083_c03",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants Enemies in your Presence are Blinded."
+    },
+    {
+      "id": "s08_b083_c04",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "It also now grants Double Evasion Rating while Sprinting, and now grants the Shadow Illusion Skill. While active, this Skill creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit. The same explosion is also Triggered if you are Hit while Sprinting."
+    },
+    {
+      "id": "s08_b084",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Hinekora's Sight."
+    },
+    {
+      "id": "s08_b084_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants +500-1000 Accuracy rating and +500-1000 Evasion Rating (both previously 300-600). Existing items can be upgraded with a Divine Orb."
+    },
+    {
+      "id": "s08_b084_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "No longer grants the Future-Past Skill, and now has Inevitable Attack Critical Hits. Existing Items will not have these changes."
+    },
+    {
+      "id": "s08_b085",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Icetomb."
+    },
+    {
+      "id": "s08_b085_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer grants Thorns Damage equal to 10-18% of your Maximum Mana."
+    },
+    {
+      "id": "s08_b085_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants 120-160% Increased Armour And Energy Shield, and +60-100 Maximum Mana."
+    },
+    {
+      "id": "s08_b085_c03",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Also now grants the Arctic Tomb Skill, which lets you shield yourself with a frozen barrier, for up to 10 Maximum stages. Each stage grants you 10% more Armour, and upon being hit the barrier is destroyed to deal an icy blast around you. Existing items are not affected by these changes."
+    },
+    {
+      "id": "s08_b085_c04",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "In addition it now grants +75% to Cold Resistance (previously 30-40%), existing items can receive this new value with a Divine Orb."
+    },
+    {
+      "id": "s08_b086",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique Item: Idle Hands."
+    },
+    {
+      "id": "s08_b086_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants the Idle Hands Skill. While active, your hands take on a mind of their own, periodically creating Puppets of yourself to cast one of your Spells from your first valid Weapon Set. For each different Spell your Puppets cast, gain a stacking Buff that increases your Skill Speed. Puppets can only cast damaging, non-Channelling, non-Buff Spells you could cast that have no cooldown."
+    },
+    {
+      "id": "s08_b086_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants 12% increased Skill Speed when on Full Mana. It no longer grants 25% increased Attack Speed while on Full Mana."
+    },
+    {
+      "id": "s08_b087",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Igniferis."
+    },
+    {
+      "id": "s08_b087_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration (previously 1 life for every 0.2). This change affects existing versions of this Unique."
+    },
+    {
+      "id": "s08_b087_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants the Warmth Skill which is a free Persistent Aura that grants Life Regeneration, Life Recoup, Mana Recoup and Recoup Speed to you and nearby allies."
+    },
+    {
+      "id": "s08_b088",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Infernoclasp."
+    },
+    {
+      "id": "s08_b088_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Has been renamed to Molten Tenet, and can once again be obtained."
+    },
+    {
+      "id": "s08_b088_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants +10-20 Strength, 25-50% to Fire Resistance, and Gain 10% of Physical Damage as Extra Fire Damage."
+    },
+    {
+      "id": "s08_b088_c03",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It also now grants 25-50% of Armour also Applies to Fire Damage, Enemies in your Presence gain 10% of their Physical Damage as Extra Fire Damage, and 10% of Fire Damage prevented Recouped as Life."
+    },
+    {
+      "id": "s08_b088_c04",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Existing versions of this Unique are not affected by these changes."
+    },
+    {
+      "id": "s08_b089",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Keelhaul."
+    },
+    {
+      "id": "s08_b089_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants Life Flasks gain 1-2 Charges Per Second (previously 0.25 charges per second), Mana Flasks gain charges 1-2 per second (previously 0.25 charges per second), 50% reduced Life Flask Recovery Rate, and 50% reduced Mana Flask Recovery Rate."
+    },
+    {
+      "id": "s08_b089_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "It now has Trigger Geyser Skill on nearby enemy when using a Flask, this skill creates a geyser of water that hits enemies with freezing Cold Damage."
+    },
+    {
+      "id": "s08_b090",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Kingsguard"
+    },
+    {
+      "id": "s08_b090_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Has been renamed to The Biting Gale."
+    },
+    {
+      "id": "s08_b090_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It now provides 70-100% increased Armour, +60-80 to Maximum Life, 10-15% to All Elemental Resistances, Deflect all Hits you take while you have Endurance Charges, -10% to Amount of Damage Prevented by Deflection, and Lose 1 Endurance Charge when you take Damage from a deflected Hit."
+    },
+    {
+      "id": "s08_b091",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique Item: Lifesprig"
+    },
+    {
+      "id": "s08_b091_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer has Leeches 1% of maximum Life when you Cast a Spell."
+    },
+    {
+      "id": "s08_b091_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants (5-10) Life Regeneration per second if you've used a spell recently."
+    },
+    {
+      "id": "s08_b091_c03",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants After spending 200 Mana your next plant skill will be Overgrown."
+    }
+  ]
+}

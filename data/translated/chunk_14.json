@@ -1,0 +1,374 @@
+{
+  "chunkId": "chunk_14",
+  "sections": [],
+  "items": [
+    {
+      "id": "s44_b078",
+      "text_es": "La {{Alloy_Crossbow|Ballesta de aleación}} ahora tiene 1.65 ataques por segundo (antes 1.7)."
+    },
+    {
+      "id": "s44_b079",
+      "text_es": "La {{Blackfire_Crossbow|Ballesta de fuego negro}} ahora tiene 1.5 ataques por segundo (antes 1.6)."
+    },
+    {
+      "id": "s44_b080",
+      "text_es": "La {{Bleak_Crossbow|Ballesta lóbrega}} ahora tiene 1.55 ataques por segundo (antes 1.6) y un tiempo de recarga de 1.00 segundos (antes 0.8)."
+    },
+    {
+      "id": "s44_b081",
+      "text_es": "La {{Bombard_Crossbow|Ballesta de bombardeo}} ahora tiene 1.55 ataques por segundo (antes 1.65)."
+    },
+    {
+      "id": "s44_b082",
+      "text_es": "La {{Cannonade_Crossbow|Ballesta de cañoneo}} ahora tiene 1.55 ataques por segundo (antes 1.65)."
+    },
+    {
+      "id": "s44_b083",
+      "text_es": "La {{Construct_Crossbow|Ballesta de construcción}} ahora tiene 1.55 ataques por segundo (antes 1.6)."
+    },
+    {
+      "id": "s44_b084",
+      "text_es": "La {{Dyad_Crossbow|Ballesta de díada}} ahora tiene 1.55 ataques por segundo (antes 1.6) y un tiempo de recarga de 0.8 segundos (antes 1.1)."
+    },
+    {
+      "id": "s44_b085",
+      "text_es": "La {{Desolate_Crossbow|Ballesta desolada}} ahora tiene 1.55 ataques por segundo (antes 1.6) y un tiempo de recarga de 1.00 segundos (antes 0.8)."
+    },
+    {
+      "id": "s44_b086",
+      "text_es": "La {{Elegant_Crossbow|Ballesta elegante}} ahora tiene 1.55 ataques por segundo (antes 1.65) y un 8.5% de probabilidad de impacto crítico (antes 5%)."
+    },
+    {
+      "id": "s44_b087",
+      "text_es": "La {{Engraved_Crossbow|Ballesta grabada}} ahora tiene un tiempo de recarga de 0.6 segundos (antes 0.8)."
+    },
+    {
+      "id": "s44_b088",
+      "text_es": "La {{Gemini_Crossbow|Ballesta geminiana}} ahora tiene 1.55 ataques por segundo (antes 1.6) y un tiempo de recarga de 1.1 segundos (antes 0.8)."
+    },
+    {
+      "id": "s44_b089",
+      "text_es": "La {{Painted_Crossbow|Ballesta pintada}} ahora tiene un tiempo de recarga de 0.6 segundos (antes 0.8)."
+    },
+    {
+      "id": "s44_b090",
+      "text_es": "La {{Piercing_Crossbow|Ballesta perforante}} ahora tiene 1.55 ataques por segundo (antes 1.65) y un 8.5% de probabilidad de impacto crítico (antes 5%)."
+    },
+    {
+      "id": "s44_b091",
+      "text_es": "La {{Robust_Crossbow|Ballesta robusta}} ahora tiene 1.45 ataques por segundo (antes 1.55)."
+    },
+    {
+      "id": "s44_b092",
+      "text_es": "La Ballesta de bombardeo forjada con runas ahora tiene 1.6 ataques por segundo (antes 1.65) y un tiempo de recarga de 0.65 segundos (antes 0.6)."
+    },
+    {
+      "id": "s44_b093",
+      "text_es": "La {{Runeforged_Dyad_Crossbow|Ballesta de díada forjada con runas}} ahora tiene 1.55 ataques por segundo (antes 1.6) y un tiempo de recarga de 0.8 segundos (antes 1.1)."
+    },
+    {
+      "id": "s44_b094",
+      "text_es": "La Ballesta maciza forjada con runas ahora tiene un 5% de probabilidad de impacto crítico (antes 7%)."
+    },
+    {
+      "id": "s44_b095",
+      "text_es": "La {{Runemastered_Dyad_Crossbow|Ballesta de díada perfeccionada con runas}} ahora tiene 1.55 ataques por segundo (antes 1.6), un tiempo de recarga de 0.5 segundos (antes 0.75) y un 10% de probabilidad de impacto crítico (antes 7%)."
+    },
+    {
+      "id": "s44_b096",
+      "text_es": "La {{Siege_Crossbow|Ballesta de asedio}} ahora tiene 1.55 ataques por segundo (antes 1.65)."
+    },
+    {
+      "id": "s44_b097",
+      "text_es": "La {{Stout_Crossbow|Ballesta gruesa}} ahora tiene 1.45 ataques por segundo (antes 1.55)."
+    },
+    {
+      "id": "s44_b098",
+      "text_es": "La {{Sturdy_Crossbow|Ballesta maciza}} ahora tiene 1.45 ataques por segundo (antes 1.55)."
+    },
+    {
+      "id": "s44_b099",
+      "text_es": "La {{Twin_Crossbow|Ballesta melliza}} ahora tiene 1.55 ataques por segundo (antes 1.6) y un tiempo de recarga de 0.8 segundos (antes 1.1)."
+    },
+    {
+      "id": "s44_b100",
+      "text_es": "La {{Varnished_Crossbow|Ballesta barnizada}} ahora tiene un tiempo de recarga de 0.6 segundos (antes 0.8)."
+    },
+    {
+      "id": "s44_b101",
+      "text_es": "El tipo de objeto base {{Tense_Crossbow|Ballesta tensa}} ahora requiere nivel 5 (antes 4)."
+    },
+    {
+      "id": "s44_b102",
+      "text_es": "Los tipos de objeto base {{Conqueror_Plate|Peto de conquistador}}, {{Corvus_Mantle|Manto de corvus}} y {{Enlightened_Robe|Túnica iluminada}} ahora requieren nivel 67 (antes 68)."
+    },
+    {
+      "id": "s44_b103",
+      "text_es": "Los siguientes tipos de objeto base ahora requieren nivel 61 (antes 65): {{Blacksteel_Tower_Shield|Escudo torre de acero negro}}, {{Death_Mask|Máscara de muerte}}, {{Dueling_Wand|Varita de duelo}}, {{Engraved_Bracers|Brazales grabados}}, {{Exquisite_Vest|Jubón exquisito}}, {{Giant_Maul|Garrote gigante}}, {{Havoc_Raiment|Atuendo caótico}}, {{Heavy_Bow|Arco pesado}}, {{Helix_Spear|Lanza en hélice}}, {{Heroic_Armour|Armadura heroica}}, {{Magus_Tiara|Tiara de magus}}, {{Ornate_Gauntlets|Guanteletes ornamentados}}, {{Revered_Vestments|Vestimenta reverenciada}}, {{Torment_Club|Porra de tormento}}, {{Utility_Wraps|Vendajes utilitarios}} y {{Wyrm_Quarterstaff|Bastón de guiverno}}."
+    },
+    {
+      "id": "s44_b104",
+      "text_es": "El tipo de objeto base {{Sanctified_Staff|Báculo santificado}} ahora requiere nivel 58 (antes 56)."
+    },
+    {
+      "id": "s44_b105",
+      "text_es": "El tipo de objeto base {{Execratus_Hammer|Martillo execratus}} ahora requiere nivel 57 (antes 55)."
+    },
+    {
+      "id": "s44_b106",
+      "text_es": "El tipo de objeto base {{Paralysing_Staff|Báculo paralizante}} ahora requiere nivel 54 (antes 52)."
+    },
+    {
+      "id": "s44_b107",
+      "text_es": "Los tipos de objeto base {{Stratified_Targe|Targe estratificado}} y {{Voltfang_Talisman|Talismán colmilloléctrico}} ahora requieren nivel 45 (antes 46)."
+    },
+    {
+      "id": "s44_b108",
+      "text_es": "Se han añadido 18 nuevos modificadores de sufijo que pueden salir en las armas."
+    },
+    {
+      "id": "s44_b109",
+      "text_es": "La {{Spiked_Club|Porra con pinchos}} y la {{Runeforged_Spiked_Club|Porra con pinchos forjada con runas}} ahora tienen un modificador implícito que otorga un alcance de {{kw_Strike|Golpe}} {{kw_Melee|Cuerpo a cuerpo}} aumentado un 25% con esta arma. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b110",
+      "text_es": "La {{Plated_Mace|Maza cromada}}, la {{Marching_Mace|Maza de procesión}}, la {{Runeforged_Marching_Mace|Maza de procesión perfeccionada con runas}} y la {{Crown_Mace|Maza coronada}} ahora tienen un modificador implícito que otorga un 20-25% de probabilidad de que los {{kw_Slams|Embates}} con el efecto {{kw_Empowered|Potenciado}} provoquen una réplica. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b111",
+      "text_es": "La {{Brigand_Mace|Maza de bandido}} ahora tiene un modificador implícito que hace que los impactos rompan 15-25 de {{kw_Armour|Armadura}}. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b112",
+      "text_es": "La {{Marauding_Mace|Maza merodeador}} ahora tiene un modificador implícito que hace que los impactos rompan 150-250 de {{kw_Armour|Armadura}}. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b113",
+      "text_es": "El {{Morning_Star|Lucero del alba}} ahora tiene un modificador implícito que otorga un 15-20% de probabilidad de {{Sunder|Fisurar}} la {{kw_Armour|Armadura}} completamente rota al impactar. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b114",
+      "text_es": "El modificador implícito del {{Construct_Hammer|Martillo de construcción}} y del {{Fortified_Hammer|Martillo fortificado}} ahora otorga un 25% de probabilidad de que las habilidades de embate creen {{kw_Jagged_Ground|Suelo irregular}} (antes un 40% de probabilidad de aplicar {{kw_Daze|Desorientación}} al impactar). Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b115",
+      "text_es": "El modificador implícito de la {{Jade_Club|Porra de jade}} y de la {{Akoyan_Club|Porra akoyana}} ahora hace que generes 1 de {{kw_Glory|Gloria}} cuando matas a un enemigo (antes siempre impactabas). Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b116",
+      "text_es": "Los modificadores de probabilidad de impacto crítico de las {{kw_Martial_Weapons|Armas marciales}} ahora otorgan probabilidad de impacto crítico local aumentada, con valores de 57-66% en el Grado 1 (antes sumaban un porcentaje a la probabilidad de impacto crítico, con valores de +4.41-5% en el Grado 1). Los modificadores de Grados inferiores se han ajustado en consonancia. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b117",
+      "text_es": "El modificador «de la Destrucción» ahora otorga probabilidad de impacto crítico aumentada un 35-40% (antes 35-38%). Los objetos existentes podrían mejorar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s44_b118",
+      "text_es": "Los modificadores de {{kw_Critical_Damage_Bonus|Bonificación de daño crítico}} ya no pueden salir en los {{Gloves|Guantes}}."
+    },
+    {
+      "id": "s44_b119",
+      "text_es": "Los modificadores de probabilidad de impacto crítico ahora pueden salir en los {{Gloves|Guantes}}."
+    },
+    {
+      "id": "s44_b120",
+      "text_es": "Los modificadores de vida de valor {{kw_Maximum|Máximo}} de las piezas de {{kw_Armour|Armadura}} ahora tienen valores de +225-250 en el Grado 1 para las {{Body_Armours|Armaduras corporales}} (antes +200-214). Los Grados inferiores se han ajustado en consonancia."
+    },
+    {
+      "id": "s44_b121",
+      "text_es": "La mayoría de los modificadores de {{kw_Jewels|Joyas}} ahora tienen un intervalo de valores posibles más estrecho."
+    },
+    {
+      "id": "s44_b122",
+      "text_es": "Los modificadores de {{kw_Critical_Damage_Bonus|Bonificación de daño crítico}} específicos de un tipo de arma o de habilidad ya no se pueden obtener en las {{kw_Jewels|Joyas}}."
+    },
+    {
+      "id": "s44_b123",
+      "text_es": "Los modificadores de {{kw_Critical_Damage_Bonus|Bonificación de daño crítico}} aumentada y de efecto aumentado de los {{kw_Ailments|Estados alterados}} infligidos con impactos críticos ahora pueden salir en todos los tipos de {{kw_Jewels|Joyas}}."
+    },
+    {
+      "id": "s44_b124",
+      "text_es": "Se han añadido 16 nuevos modificadores de {{kw_Jewels|Joyas}} relacionados con el {{Duelist|Duelista}}, la {{Shadow|Sombra}} y el {{Warrior|Guerrero}}."
+    },
+    {
+      "id": "s44_b125",
+      "text_es": "Se han añadido 14 nuevos modificadores de joyas perdidas en el tiempo relacionados con el {{Duelist|Duelista}}, la {{Shadow|Sombra}} y el {{Warrior|Guerrero}}."
+    },
+    {
+      "id": "s44_b126",
+      "text_es": "La probabilidad de aplicar {{kw_Poison|Veneno}} ya no se puede obtener mediante modificadores implícitos de {{kw_Corruption|Corrupción}} ni en las {{kw_Jewels|Joyas}}."
+    },
+    {
+      "id": "s44_b127",
+      "text_es": "El radio de efecto de todas las {{kw_Jewels|Joyas}} que modifican pasivas dentro de un radio se ha reducido un 30%. Esto incluye los objetos únicos y afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b128",
+      "text_es": "El modificador de la joya única {{Against_the_Darkness|Contra la oscuridad}} ahora hace que las habilidades pasivas notables dentro del radio también otorguen +6-8 de {{kw_Spirit|Espíritu}} (antes +8-12)."
+    },
+    {
+      "id": "s44_b129",
+      "text_es": "La {{Ancient_Liquid_Despair|Desesperación líquida antigua}} ahora otorga magnitud aumentada de los {{kw_Ailments|Estados alterados}} en las esmeraldas (antes probabilidad de impacto crítico con ataques)."
+    },
+    {
+      "id": "s44_b130",
+      "text_es": "La {{Ancient_Liquid_Despair|Desesperación líquida antigua}} ahora otorga duración aumentada de los efectos de las habilidades cuando se aplica a los zafiros (antes probabilidad de impacto crítico con hechizos)."
+    },
+    {
+      "id": "s44_b131",
+      "text_es": "El {{Concentrated_Liquid_Fear|Miedo líquido concentrado}} ahora otorga {{kw_Hit_Damage|Daño de impactos}} críticos en todas las {{kw_Jewels|Joyas}} (antes velocidad de los gritos de guerra, {{kw_Hit_Damage|Daño de impactos}} críticos con ataques y {{kw_Hit_Damage|Daño de impactos}} críticos con hechizos)."
+    },
+    {
+      "id": "s44_b132",
+      "text_es": "El {{Ancient_Concentrated_Liquid_Fear|Miedo líquido concentrado antiguo}} ahora otorga {{kw_Hit_Damage|Daño de impactos}} críticos en todas las {{kw_Jewels|Joyas}} (antes velocidad de los gritos de guerra, {{kw_Hit_Damage|Daño de impactos}} críticos con ataques y {{kw_Hit_Damage|Daño de impactos}} críticos con hechizos)."
+    },
+    {
+      "id": "s44_b133",
+      "text_es": "La {{Ancient_Potent_Liquid_Melancholy|Melancolía líquida potente antigua}} ahora amplía el radio de cualquier joya perdida en el tiempo a grande y hace que las habilidades pasivas pequeñas dentro del radio tengan un efecto reducido un 25% (antes el efecto no se reducía)."
+    },
+    {
+      "id": "s44_b134",
+      "text_es": "Los modificadores de {{kw_Jewels|Joyas}} de +1 modificador de prefijo permitido y +1 modificador de sufijo permitido que otorgan el {{Ancient_Potent_Liquid_Contempt|Desprecio líquido potente antiguo}} y el Desprecio líquido antiguo ahora se consideran {{kw_Fractured_Modifiers|Modificadores fracturados}}."
+    },
+    {
+      "id": "s44_b135",
+      "text_es": "El modificador de disparo de virotes de las joyas perdidas en el tiempo ahora otorga daño aumentado un 1-2% con ataques de ballesta (antes 2-3%)."
+    },
+    {
+      "id": "s44_b136",
+      "text_es": "El modificador perforante de las joyas perdidas en el tiempo ahora otorga daño aumentado un 1-2% con ataques de arco (antes 2-3%)."
+    },
+    {
+      "id": "s44_b137",
+      "text_es": "El modificador de las joyas perdidas en el tiempo que hace que las habilidades pasivas notables dentro del radio también regeneren un porcentaje del valor {{kw_Maximum|Máximo}} de la vida por segundo ahora tiene valores de 0.1-0.15% (antes 0.03-0.07%)."
+    },
+    {
+      "id": "s44_b138",
+      "text_es": "Los modificadores de probabilidad de infligir {{kw_Bleeding|Sangrado}} al impactar ya no pueden salir en las {{kw_Jewels|Joyas}} ni en las joyas de radio, ni obtenerse como resultado de la {{kw_Corruption|Corrupción}} de mazas o de la profanación."
+    },
+    {
+      "id": "s44_b139",
+      "text_es": "Los modificadores de probabilidad de aplicar {{kw_Blind|Ceguera}}, aplicar {{kw_Daze|Desorientación}} o infligir {{kw_Incision|Incision}} al impactar ya no pueden salir en las {{kw_Jewels|Joyas}}."
+    },
+    {
+      "id": "s44_b140",
+      "text_es": "En las {{kw_Jewels|Joyas}} ya no puede salir velocidad de ataque para tipos de arma concretos. Ahora solo puede salir velocidad de ataque aumentada para todos los tipos de arma."
+    },
+    {
+      "id": "s44_b141",
+      "text_es": "Los modificadores de probabilidad de impacto crítico ya no pueden salir en las {{kw_Jewels|Joyas}}."
+    },
+    {
+      "id": "s44_b142",
+      "text_es": "El modificador de prefijo profanado de varita que otorgaba magnitud aumentada un 27-38% del {{kw_Bleeding|Sangrado}} que infliges se ha sustituido por un modificador que otorga daño degenerativo aumentado un 74-89%."
+    },
+    {
+      "id": "s44_b143",
+      "text_es": "El {{Serrated_Quiver|Carcaj de flechas serradas}} ha sustituido su modificador implícito de un 20-30% de probabilidad de que los ataques causen {{kw_Bleeding|Sangrado}} por uno que otorga a los ataques un 15-20% de probabilidad de {{kw_Maim|Lisiar}} al impactar. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b144",
+      "text_es": "El modificador profanado de probabilidad de infligir {{kw_Incision|Incision}} al impactar con ataques ya no puede salir."
+    },
+    {
+      "id": "s44_b145",
+      "text_es": "Se ha añadido un nuevo conjunto de modificadores de prefijo que pueden salir en los {{Belts|Cinturones}}. En el Grado más alto, otorgan a tus frascos +0.56-0.62 {{kw_Charges|Cargas}} de frasco por segundo."
+    },
+    {
+      "id": "s44_b146",
+      "text_es": "El modificador implícito del {{Fine_Belt|Cinturón delgado}} ahora hace que los frascos ganen 0.25-0.33 {{kw_Charges|Cargas}} de frasco por segundo (antes 0.17). Los objetos existentes se pueden actualizar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s44_b147",
+      "text_es": "Los modificadores implícitos de los {{Belts|Cinturones}} ahora otorgan +1-2 espacios para viales (antes +1-3)."
+    },
+    {
+      "id": "s44_b148",
+      "text_es": "Los modificadores de daño de hechizos aumentado de los {{Amulets|Amuletos}} ahora tienen valores de 39-45% en el Grado 1 (antes 27-30%). Los Grados inferiores se han ajustado en consonancia."
+    },
+    {
+      "id": "s44_b149",
+      "text_es": "Los modificadores de {{kw_Fire_Damage|Daño de fuego}} aumentado de los {{Rings|Anillos}} ahora tienen valores de 35-40% en el Grado 1 (antes 27-30%). Los Grados inferiores se han ajustado en consonancia."
+    },
+    {
+      "id": "s44_b150",
+      "text_es": "Los modificadores de {{kw_Cold_Damage|Daño de hielo}} aumentado de los {{Rings|Anillos}} ahora tienen valores de 35-40% en el Grado 1 (antes 27-30%). Los Grados inferiores se han ajustado en consonancia."
+    },
+    {
+      "id": "s44_b151",
+      "text_es": "Los modificadores de {{kw_Lightning_Damage|Daño de rayo}} aumentado de los {{Rings|Anillos}} ahora tienen valores de 35-40% en el Grado 1 (antes 27-30%). Los Grados inferiores se han ajustado en consonancia."
+    },
+    {
+      "id": "s44_b152",
+      "text_es": "Los modificadores de {{kw_Chaos_Damage|Daño de caos}} aumentado de los {{Rings|Anillos}} ahora tienen valores de 35-40% en el Grado 1 (antes 27-30%). Los Grados inferiores se han ajustado en consonancia."
+    },
+    {
+      "id": "s44_b153",
+      "text_es": "Los modificadores de velocidad de lanzamiento de hechizos aumentada de la {{kw_Jewellery|Joyería}} ahora tienen valores de 21-24% en el Grado 1 (antes 25-28%). Los Grados inferiores se han ajustado en consonancia."
+    },
+    {
+      "id": "s44_b154",
+      "text_es": "Los modificadores de velocidad de lanzamiento de hechizos aumentada de las {{kw_Wands|Varitas}} y los {{kw_Foci|Focos}} ahora tienen valores de 28-30% en el Grado 1 (antes 33-35%). Los Grados inferiores se han ajustado en consonancia."
+    },
+    {
+      "id": "s44_b155",
+      "text_es": "Los modificadores de velocidad de lanzamiento de hechizos aumentada de los {{kw_Staves|Báculos}} ahora tienen valores de 43-48% en el Grado 1 (antes 50-52%). Los Grados inferiores se han ajustado en consonancia."
+    },
+    {
+      "id": "s44_b156",
+      "text_es": "El modificador de incineración, que agrega {{kw_Fire_Damage|Daño de fuego}} a los ataques, ya no puede salir en los {{kw_Quivers|Carcajes}}."
+    },
+    {
+      "id": "s44_b157",
+      "text_es": "El modificador de sepultura, que agrega {{kw_Cold_Damage|Daño de hielo}} a los ataques, ya no puede salir en los {{kw_Quivers|Carcajes}}."
+    },
+    {
+      "id": "s44_b158",
+      "text_es": "El modificador de electrocución, que agrega {{kw_Lightning_Damage|Daño de rayo}} a los ataques, ya no puede salir en los {{kw_Quivers|Carcajes}}."
+    },
+    {
+      "id": "s44_b159",
+      "text_es": "Los modificadores de velocidad de {{kw_Projectile|Proyectil}} aumentada de los {{kw_Quivers|Carcajes}} ahora tienen valores de 36-40% en el Grado 1 (antes 42-46%). Los Grados inferiores se han ajustado en consonancia."
+    },
+    {
+      "id": "s44_b160",
+      "text_es": "Los modificadores de daño aumentado con habilidades de arco de los {{kw_Quivers|Carcajes}} ahora tienen valores de 41-45% en el Grado 1 (antes 51-58%). Los Grados inferiores se han ajustado en consonancia."
+    },
+    {
+      "id": "s44_b161",
+      "text_es": "El modificador implícito del {{Toxic_Quiver|Carcaj de flechas tóxicas}} ahora otorga magnitud aumentada un 15-25% del {{kw_Poison|Veneno}} que infliges (antes un 20-30% de probabilidad de aplicar {{kw_Poison|Veneno}} al impactar con ataques)."
+    },
+    {
+      "id": "s44_b162",
+      "text_es": "El modificador «de Amanamu» de los {{Gloves|Guantes}}, que otorgaba probabilidad de aplicar {{kw_Daze|Desorientación}} al impactar, ya no puede salir."
+    },
+    {
+      "id": "s44_b163",
+      "text_es": "Los {{Amulets|Amuletos}} de lamento, de presagio, de ausencia y de corona ya no se generan siempre con {{kw_Rarity|Rareza}} normal cuando se crean en el Árbol del Génesis."
+    },
+    {
+      "id": "s44_b164",
+      "text_es": "Los modificadores de objeto que son a la vez fabricados y fracturados ahora se distinguen mejor visualmente."
+    },
+    {
+      "id": "s44_b165",
+      "text_es": "El modificador implícito del {{Rawhide_Belt|Cinturón de cuero crudo}} ahora otorga recuperación de vida de los frascos aumentada un 30-40% (antes 20-30%). Los objetos existentes se pueden mejorar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s44_b166",
+      "text_es": "El modificador implícito del {{Linen_Belt|Cinturón de lino}} ahora otorga recuperación de maná de los frascos aumentada un 30-40% (antes 20-30%). Los objetos existentes se pueden mejorar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s44_b167",
+      "text_es": "Los modificadores de alma disponibles en las {{Body_Armours|Armaduras corporales}} con {{Medveds_Tending|Cuidado de Medved}} engarzado ahora otorgan vida, maná o {{kw_Spirit|Espíritu}} con un valor aumentado en un 1–15% (antes 1–20%)."
+    },
+    {
+      "id": "s44_b168",
+      "text_es": "El tipo de objeto base de lanza {{Sword_Spear|Lanza espada}} pasa a llamarse Lanza con hoja. Probablemente evitaremos añadir un tipo de objeto base de espada llamado Espada lanza."
+    },
+    {
+      "id": "s44_b169",
+      "text_es": "El límite absoluto de calidad de los objetos ahora es del 50% (antes 40%). Para los gemitas que estén preocupados: este límite solo se aplica a la calidad del propio objeto. La calidad que le otorguen otras fuentes queda fuera de ese límite."
+    }
+  ]
+}

@@ -1,0 +1,655 @@
+{
+  "chunkId": "chunk_02",
+  "sections": [
+    {
+      "id": "s08",
+      "title_es": "Objetos únicos"
+    }
+  ],
+  "items": [
+    {
+      "id": "s08_p01",
+      "text_es": "Mejorar los objetos únicos ha sido uno de los principales objetivos de la versión 1.0. Además de añadir una cantidad considerable de nuevos objetos únicos, hemos revisado y rediseñado por completo una gran cantidad de los ya existentes."
+    },
+    {
+      "id": "s08_b001",
+      "text_es": "Nuevo objeto único: {{Abyssus|Abyssus}}."
+    },
+    {
+      "id": "s08_b002",
+      "text_es": "Nuevo objeto único: {{Aegis_Aurora|Aegis Aurora}}."
+    },
+    {
+      "id": "s08_b003",
+      "text_es": "Nuevo objeto único: {{Agnar|Agnar}}."
+    },
+    {
+      "id": "s08_b004",
+      "text_es": "Nuevo objeto único: {{Ancestral_Commander|Ancestral Commander}}."
+    },
+    {
+      "id": "s08_b005",
+      "text_es": "Nuevo objeto único: {{Ashcaller|Ashcaller}}."
+    },
+    {
+      "id": "s08_b006",
+      "text_es": "Nuevo objeto único: {{Belmunds_Bandolier|Belmund's Bandolier}}."
+    },
+    {
+      "id": "s08_b007",
+      "text_es": "Nuevo objeto único: {{Belmunds_Bane|Belmund's Bane}}."
+    },
+    {
+      "id": "s08_b008",
+      "text_es": "Nuevo objeto único: {{Benevolence|Benevolence}}."
+    },
+    {
+      "id": "s08_b009",
+      "text_es": "Nuevo objeto único: {{Blue_Tongue|Blue Tongue}}."
+    },
+    {
+      "id": "s08_b010",
+      "text_es": "Nuevo objeto único: {{Bonemeld|Bonemeld}}."
+    },
+    {
+      "id": "s08_b011",
+      "text_es": "Nuevo objeto único: {{Conquerors_Demand|Conqueror's Demand}}."
+    },
+    {
+      "id": "s08_b012",
+      "text_es": "Nuevo objeto único: {{Cradle_of_Blood|Cradle of Blood}}."
+    },
+    {
+      "id": "s08_b013",
+      "text_es": "Nuevo objeto único: {{Daressos_Defiance|Daresso's Defiance}}."
+    },
+    {
+      "id": "s08_b014",
+      "text_es": "Nuevo objeto único: {{Deaths_Hand|Death's Hand}}."
+    },
+    {
+      "id": "s08_b015",
+      "text_es": "Nuevo objeto único: {{Domhans_Despair|Domhan's Despair}}."
+    },
+    {
+      "id": "s08_b016",
+      "text_es": "Nuevo objeto único: {{Dreadroar|Dreadroar}}."
+    },
+    {
+      "id": "s08_b017",
+      "text_es": "Nuevo objeto único: {{Duskblight|Duskblight}}."
+    },
+    {
+      "id": "s08_b018",
+      "text_es": "Nuevo objeto único: {{Edge_of_Confluence|Edge of Confluence}}."
+    },
+    {
+      "id": "s08_b019",
+      "text_es": "Nuevo objeto único: {{Elysium|Elysium}}."
+    },
+    {
+      "id": "s08_b020",
+      "text_es": "Nuevo objeto único: {{Ervigs_Ruin|Ervig's Ruin}}."
+    },
+    {
+      "id": "s08_b021",
+      "text_es": "Nuevo objeto único: {{Fellflight|Fellflight}}."
+    },
+    {
+      "id": "s08_b022",
+      "text_es": "Nuevo objeto único: {{Fidelio|Fidelio}}."
+    },
+    {
+      "id": "s08_b023",
+      "text_es": "Nuevo objeto único: {{Gatecrasher|Intruso}}."
+    },
+    {
+      "id": "s08_b024",
+      "text_es": "Nuevo objeto único: {{Graveturn_Bell|Graveturn Bell}}."
+    },
+    {
+      "id": "s08_b025",
+      "text_es": "Nuevo objeto único: {{Greentusk|Greentusk}}."
+    },
+    {
+      "id": "s08_b026",
+      "text_es": "Nuevo objeto único: {{Hand_of_the_Lords|Hand of the Lords}}."
+    },
+    {
+      "id": "s08_b027",
+      "text_es": "Nuevo objeto único: {{Hand_of_Weeping_Black|Hand of Weeping Black}}."
+    },
+    {
+      "id": "s08_b028",
+      "text_es": "Nuevo objeto único: {{Hiltless|Hiltless}}."
+    },
+    {
+      "id": "s08_b029",
+      "text_es": "Nuevo objeto único: {{Hinekoras_Will|Hinekora's Will}}."
+    },
+    {
+      "id": "s08_b030",
+      "text_es": "Nuevo objeto único: {{Iter_Exilium|Iter Exilium}}."
+    },
+    {
+      "id": "s08_b031",
+      "text_es": "Nuevo objeto único: {{Kaoms_Roots|Kaom's Roots}}."
+    },
+    {
+      "id": "s08_b032",
+      "text_es": "Nuevo objeto único: {{Makoto|Makoto}}."
+    },
+    {
+      "id": "s08_b033",
+      "text_es": "Nuevo objeto único: {{Nighthowl|Aullido nocturno}}."
+    },
+    {
+      "id": "s08_b034",
+      "text_es": "Nuevo objeto único: {{Nightwalker|Nightwalker}}."
+    },
+    {
+      "id": "s08_b035",
+      "text_es": "Nuevo objeto único: {{Oros_Sacrifice|Oro's Sacrifice}}."
+    },
+    {
+      "id": "s08_b036",
+      "text_es": "Nuevo objeto único: {{Penance|Penitencia}}."
+    },
+    {
+      "id": "s08_b037",
+      "text_es": "Nuevo objeto único: {{Reach_of_Night|Reach of Night}}."
+    },
+    {
+      "id": "s08_b038",
+      "text_es": "Nuevo objeto único: {{Redbeak|Pico rojo}}."
+    },
+    {
+      "id": "s08_b039",
+      "text_es": "Nuevo objeto único: {{Reins_of_the_Lord|Reins of the Lord}}."
+    },
+    {
+      "id": "s08_b040",
+      "text_es": "Nuevo objeto único: {{Requiem|Requiem}}."
+    },
+    {
+      "id": "s08_b041",
+      "text_es": "Nuevo objeto único: {{Riptide|Riptide}}."
+    },
+    {
+      "id": "s08_b042",
+      "text_es": "Nuevo objeto único: {{Sable_Edge|Sable Edge}}."
+    },
+    {
+      "id": "s08_b043",
+      "text_es": "Nuevo objeto único: {{Screamcatcher|Screamcatcher}}."
+    },
+    {
+      "id": "s08_b044",
+      "text_es": "Nuevo objeto único: {{Seven-League_Step|Seven-League Step}}."
+    },
+    {
+      "id": "s08_b045",
+      "text_es": "Nuevo objeto único: {{Shattered_Moon|Shattered Moon}}."
+    },
+    {
+      "id": "s08_b046",
+      "text_es": "Nuevo objeto único: {{Shiversting|Shiversting}}."
+    },
+    {
+      "id": "s08_b047",
+      "text_es": "Nuevo objeto único: {{Siegebreaker|Siegebreaker}}."
+    },
+    {
+      "id": "s08_b048",
+      "text_es": "Nuevo objeto único: {{Solerais_Radiance|Solerai's Radiance}}."
+    },
+    {
+      "id": "s08_b049",
+      "text_es": "Nuevo objeto único: {{Sorrowshroud|Sorrowshroud}}."
+    },
+    {
+      "id": "s08_b050",
+      "text_es": "Nuevo objeto único: {{Spinehail|Spinehail}}."
+    },
+    {
+      "id": "s08_b051",
+      "text_es": "Nuevo objeto único: {{Stalwart_Ode|Stalwart Ode}}."
+    },
+    {
+      "id": "s08_b052",
+      "text_es": "Nuevo objeto único: {{The_Celestial_Brace|The Celestial Brace}}."
+    },
+    {
+      "id": "s08_b053",
+      "text_es": "Nuevo objeto único: {{The_Flame_of_Hope|The Flame of Hope}}."
+    },
+    {
+      "id": "s08_b054",
+      "text_es": "Nuevo objeto único: {{The_Hallowed_Monarch|The Hallowed Monarch}}."
+    },
+    {
+      "id": "s08_b055",
+      "text_es": "Nuevo objeto único: {{The_Honoured_Dead|The Honoured Dead}}."
+    },
+    {
+      "id": "s08_b056",
+      "text_es": "Nuevo objeto único: {{The_Leviathan|The Leviathan}}."
+    },
+    {
+      "id": "s08_b057",
+      "text_es": "Nuevo objeto único: {{The_River|The River}}."
+    },
+    {
+      "id": "s08_b058",
+      "text_es": "Nuevo objeto único: {{The_Sands_of_Time|The Sands of Time}}."
+    },
+    {
+      "id": "s08_b059",
+      "text_es": "Nuevo objeto único: {{The_Thaumic_Draw|The Thaumic Draw}}."
+    },
+    {
+      "id": "s08_b060",
+      "text_es": "Nuevo objeto único: {{The_Wanderer|The Wanderer}}."
+    },
+    {
+      "id": "s08_b061",
+      "text_es": "Nuevo objeto único: {{The_Watcher_in_the_Dark|The Watcher in the Dark}}."
+    },
+    {
+      "id": "s08_b062",
+      "text_es": "Nuevo objeto único: {{Torchoak_Step|Torchoak Step}}."
+    },
+    {
+      "id": "s08_b063",
+      "text_es": "Nuevo objeto único: {{Vile_Communion|Vile Communion}}."
+    },
+    {
+      "id": "s08_b064",
+      "text_es": "Nuevo objeto único: {{Windripper|Windripper}}."
+    },
+    {
+      "id": "s08_b065",
+      "text_es": "Nuevo objeto único: {{Winters_Bite|Mordisco de invierno}}."
+    },
+    {
+      "id": "s08_b066",
+      "text_es": "Nuevo objeto único: {{Zalatls_Ire|Zalatl's Ire}}."
+    },
+    {
+      "id": "s08_b067",
+      "text_es": "Objeto único rediseñado: {{Aerisvanes_Wings|Alas de Aerisvane}}."
+    },
+    {
+      "id": "s08_b067_c01",
+      "text_es": "Ahora se llama {{Pledge_of_Absolution|Promesa de absolución}}."
+    },
+    {
+      "id": "s08_b067_c02",
+      "text_es": "Ya no tiene {{kw_Decimating_Strike|Golpe aniquilador}} ni +20-30 de {{kw_Intelligence|Inteligencia}}."
+    },
+    {
+      "id": "s08_b067_c03",
+      "text_es": "Ahora otorga un aumento del 80-120% de {{kw_Armour|Armadura}} y {{kw_Evasion|Evasion}} (antes 50-70%), y velocidad de ataque aumentada un 8-14% (antes 5-10%). Los objetos existentes pueden actualizarse a los nuevos valores con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b067_c04",
+      "text_es": "Ahora otorga una puntuación de desvío igual al 100% de la {{kw_Armour|Armadura}} que falta, duración de {{kw_Armour_Break|Rotura de armadura}} aumentada un 80-100%, y rompe tu {{kw_Armour|Armadura}} por un valor igual al 1% del {{kw_Physical_Damage|Daño físico}} que infliges con impactos."
+    },
+    {
+      "id": "s08_b067_c05",
+      "text_es": "Ahora también otorga golpes divinos mientras tu {{kw_Armour|Armadura}} está completamente rota, y los impactos que recibes rompen {{kw_Armour|Armadura}} por un valor igual al 40-60% del {{kw_Physical_Damage|Daño físico}}."
+    },
+    {
+      "id": "s08_b068",
+      "text_es": "Objeto único rediseñado: {{Alphas_Howl|Alpha's Howl}}."
+    },
+    {
+      "id": "s08_b068_c01",
+      "text_es": "Ahora otorga la habilidad {{Werewolf_Pack|Werewolf Pack}}. Activar esta habilidad invoca un {{kw_Pack|Grupo}} de {{kw_Companions|Compañeros}} hombres lobo, que explotan al morir e infligen {{kw_Cold_Damage|Daño de hielo}}. Estos hombres lobo pueden recibir la bonificación de {{Lunar_Blessing|Bendición lunar}}."
+    },
+    {
+      "id": "s08_b068_c02",
+      "text_es": "Ahora también tiene el modificador único Líder de la manada y +60 de {{kw_Spirit|Espíritu}} (antes +100). Los objetos existentes pueden recibir el nuevo valor de {{kw_Spirit|Espíritu}}, que es peor, con un {{Divine_Orb|Orbe divino}}, pero no recibirán los demás cambios."
+    },
+    {
+      "id": "s08_b069",
+      "text_es": "Objeto único rediseñado: {{Apron_of_Emiran|Apron of Emiran}}."
+    },
+    {
+      "id": "s08_b069_c01",
+      "text_es": "Ahora otorga un aumento del 100-150% de {{kw_Evasion|Evasion}} y {{kw_Energy_Shield|Escudo de energía}} (antes 30-50%); los objetos existentes pueden mejorarse con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b069_c02",
+      "text_es": "Además, ahora otorga +50-60 de vida y la habilidad {{Guillotine|Guillotine}}, que te permite dejar caer la guillotina del Verdugo desde el cielo sobre tus enemigos desprevenidos, infligir sangrados masivos y darles el golpe de gracia. Matar enemigos con esta habilidad te permite obtener la bonificación Verdugo, que hace que tus golpes de gracia sean mucho más eficaces. Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b070",
+      "text_es": "Objeto único rediseñado: {{Ashrend|Desgarro de cenizas}}."
+    },
+    {
+      "id": "s08_b070_c01",
+      "text_es": "Ahora otorga la habilidad Llama del juramento del roble, que crea raíces volcánicas de {{Oaksworn|Juramento del roble}} a tu alrededor. Estar sobre ellas otorga una potente bonificación al {{kw_Fire_Damage|Daño de fuego}}. Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b071",
+      "text_es": "Objeto único rediseñado: {{Beetlebite|Beetlebite}}."
+    },
+    {
+      "id": "s08_b071_c01",
+      "text_es": "Ya no lo suelta el Rey de la Niebla; ahora se obtiene en el acto 2."
+    },
+    {
+      "id": "s08_b071_c02",
+      "text_es": "Ahora utiliza el tipo de objeto base {{Threaded_Shoes|Zapatos con hilos}} y requiere nivel 16 (antes 52)."
+    },
+    {
+      "id": "s08_b071_c03",
+      "text_es": "Ahora otorga un 15-20% de velocidad de movimiento (antes 20-30%). Los objetos existentes pueden actualizarse con un {{Divine_Orb|Orbe divino}}, si quieres moverte más despacio."
+    },
+    {
+      "id": "s08_b071_c04",
+      "text_es": "Ya no otorga daño de {{kw_Thorns|Espinas}} aumentado un 100%."
+    },
+    {
+      "id": "s08_b071_c05",
+      "text_es": "Ahora otorga un 50% de probabilidad de empujar a los enemigos que sangran y añade de 5-7 a 10-14 de {{kw_Physical_Damage|Daño físico}} a los ataques."
+    },
+    {
+      "id": "s08_b071_c06",
+      "text_es": "Ahora también otorga la habilidad {{Beetle_Swarm|Beetle Swarm}}, que genera escarabajos a tu alrededor de forma pasiva y aún más a partir de los cadáveres cercanos. Los escarabajos corren hacia tus enemigos, explotan y rompen cantidades considerables de {{kw_Armour|Armadura}}."
+    },
+    {
+      "id": "s08_b072",
+      "text_es": "Objeto único rediseñado: {{Birth_of_Fury|Nacimiento de la furia}}."
+    },
+    {
+      "id": "s08_b072_c01",
+      "text_es": "Ya no otorga la capacidad de dejar {{kw_Ignited_Ground|Suelo quemado}} al moverte."
+    },
+    {
+      "id": "s08_b072_c02",
+      "text_es": "Ahora otorga la habilidad {{Flamewalker|Caminante del fuego}}. Mientras está activa, avanzas con la gloriosa ayuda de Ngamahu y dejas un rastro de {{kw_Ignited_Ground|Suelo quemado}} con cada paso. Las quemaduras que inflige esta habilidad pueden propagarse."
+    },
+    {
+      "id": "s08_b072_c03",
+      "text_es": "Estas {{Boots|Botas}} ahora también otorgan +40-60 de {{kw_Armour|Armadura}}, +25% de la {{kw_Armour|Armadura}} se aplica al {{kw_Fire_Damage|Daño de fuego}} y no puedes recibir {{kw_Flammability|Inflamabilidad}}. Estos cambios no afectan a las versiones existentes de este objeto único."
+    },
+    {
+      "id": "s08_b073",
+      "text_es": "Objeto único rediseñado: {{Bloodbarrier|Barrera de sangre}}"
+    },
+    {
+      "id": "s08_b073_c01",
+      "text_es": "Ya no tiene «Infliges {{kw_Corrupted_Blood|Sangre corrupta}} durante 5 segundos al bloquear, que inflige un 50% de tu vida {{kw_Maximum|Máximo}} como {{kw_Physical_Damage|Daño físico}} por segundo». Ahora tiene «Infliges {{kw_Corrupted_Blood|Sangre corrupta}} igual al 200% de tu vida {{kw_Maximum|Máximo}} cuando bloqueas». Este cambio afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b073_c02",
+      "text_es": "Ahora tiene «Infliges {{kw_Physical_Damage|Daño físico}} igual al 5% de la {{kw_Corrupted_Blood|Sangre corrupta}} del objetivo al infligir {{kw_Parried|Parado}}». Los objetos existentes no recibirán este cambio."
+    },
+    {
+      "id": "s08_b074",
+      "text_es": "Objeto único rediseñado: {{Blood_Price|Precio de la sangre}}."
+    },
+    {
+      "id": "s08_b074_c01",
+      "text_es": "Ahora otorga {{kw_Armour|Armadura}} aumentada un 80-100%, +180-220 de vida {{kw_Maximum|Máximo}} y los enemigos en tu {{kw_Presence|Presencia}} tienen al menos un 10% de vida reservada."
+    },
+    {
+      "id": "s08_b074_c02",
+      "text_es": "Ahora también otorga {{kw_Physical_Damage|Daño físico}} añadido a los ataques igual al 25-33% de su coste de vida y {{kw_Blood_Magic|Magia de sangre}}. Estos cambios no afectan a las versiones existentes de este objeto único."
+    },
+    {
+      "id": "s08_b075",
+      "text_es": "Objeto único rediseñado: {{Blue_Flame_Bracers|Blue Flame Bracers}}."
+    },
+    {
+      "id": "s08_b075_c01",
+      "text_es": "Ahora otorga un aumento del 120-160% de {{kw_Armour|Armadura}} y {{kw_Energy_Shield|Escudo de energía}}, y tu {{kw_Cold_Damage|Daño de hielo}} también contribuye a las magnitudes de {{kw_Flammability|Inflamabilidad}} y de {{kw_Ignite|Quemadura}}."
+    },
+    {
+      "id": "s08_b075_c02",
+      "text_es": "Ya no otorga +20 de {{kw_Energy_Shield|Escudo de energía}} {{kw_Maximum|Máximo}}."
+    },
+    {
+      "id": "s08_b075_c03",
+      "text_es": "Ahora otorga la habilidad {{Frostflame|Frostflame}}, que inflige Hielo volátil a los enemigos que quemas y les inflige {{kw_Cold_Damage|Daño de hielo}} durante la duración de la quemadura."
+    },
+    {
+      "id": "s08_b075_c04",
+      "text_es": "Ahora también tiene un 20-30% de resistencia al fuego (antes 10-15%) y un 20-30% de resistencia al hielo (antes 10-15%). Los objetos existentes pueden actualizarse a los nuevos valores de resistencia con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b076",
+      "text_es": "Objeto único rediseñado: {{Briskwrap|Peto brioso}}."
+    },
+    {
+      "id": "s08_b076_c01",
+      "text_es": "Ahora otorga {{kw_Evasion|Evasion}} aumentada un 60-100%, +20-30 de {{kw_Dexterity|Destreza}}, +20-30% de resistencia al hielo y una puntuación de desvío igual al 20-30% de la {{kw_Evasion|Evasion}}."
+    },
+    {
+      "id": "s08_b076_c02",
+      "text_es": "Además, ahora consume un cadáver en tu {{kw_Presence|Presencia}} cada 3 segundos, otorga +1-3 {{kw_Charges|Cargas}} de frasco de vida al consumir un cadáver, +1-3 {{kw_Charges|Cargas}} de frasco de maná al consumir un cadáver y un 25% de probabilidad de obtener una carga de frenesí al consumir un cadáver. Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b077",
+      "text_es": "Objeto único rediseñado: {{Byrnabas|Byrnabas}}."
+    },
+    {
+      "id": "s08_b077_c01",
+      "text_es": "Ahora otorga la habilidad Lanzador de tormentas, que crea un {{Tornado|Tornado}} de rayo o de hielo que atraviesa periódicamente a los enemigos."
+    },
+    {
+      "id": "s08_b077_c02",
+      "text_es": "Ahora tiene variantes de hielo y de rayo y otorga +1 al {{kw_Limit|Límite}} de {{kw_Storm_Skills|Habilidades de tormenta}}."
+    },
+    {
+      "id": "s08_b077_c03",
+      "text_es": "La variante de hielo otorga un 30-40% de resistencia al hielo, mientras que la variante de rayo otorga un 30-40% de resistencia al rayo."
+    },
+    {
+      "id": "s08_b078",
+      "text_es": "Objeto único rediseñado: {{Candlemaker|Fabricante de velas}}."
+    },
+    {
+      "id": "s08_b078_c01",
+      "text_es": "Ahora otorga {{kw_Fire_Damage|Daño de fuego}} aumentado un 30-50% (antes 20-40%). Los objetos existentes pueden recibir los nuevos valores con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b078_c02",
+      "text_es": "Ahora también otorga la habilidad {{Incinerate|Incinerar}} de {{Candlemaker|Fabricante de velas}}. Esta habilidad conjura un torrente de fuego de tu mano que quema a los enemigos frente a ti. Las llamas se vuelven más potentes cuanto más tiempo canalizas. Consume una {{Infusion|Infusion}} de fuego si es posible para obtener un alcance enormemente aumentado y aplicar {{kw_Exposure|Exposición}}."
+    },
+    {
+      "id": "s08_b079",
+      "text_es": "Objeto único rediseñado: {{Deathblow|Deathblow}}."
+    },
+    {
+      "id": "s08_b079_c01",
+      "text_es": "Ahora otorga 1 {{kw_Reapers_Touch|Reaper's Touch}} por cada punto de {{kw_Power|Energía}} de los enemigos raros o únicos que matas. Puedes tener hasta 100 {{kw_Reapers_Touch|Reaper's Touch}} y, si es posible, pierdes 1 {{kw_Reapers_Touch|Reaper's Touch}} al golpear a un objetivo normal o mágico para otorgar a ese impacto {{kw_Culling_Strike|Golpe de gracia}} y un umbral de {{kw_Culling_Strike|Golpe de gracia}} infinito. Pierdes todas las acumulaciones de {{kw_Reapers_Touch|Reaper's Touch}} si pasas 10 segundos sin obtener ninguna."
+    },
+    {
+      "id": "s08_b080",
+      "text_es": "Objeto único rediseñado: {{Dustbloom|Eclosión de polvo}}."
+    },
+    {
+      "id": "s08_b080_c01",
+      "text_es": "Ahora otorga la bonificación Rebrote frágil, que acumula hasta 10 acumulaciones. Cuando recibes un impacto, pierdes todas las acumulaciones de Rebrote frágil para recuperar un 10% de tu vida y maná {{kw_Maximum|Máximo}} por acumulación durante 4 segundos."
+    },
+    {
+      "id": "s08_b080_c02",
+      "text_es": "Ahora otorga {{kw_Evasion|Evasion}} aumentada un 100-150%, un 20-30% de resistencia al hielo, velocidad de {{kw_Recoup|Recobro}} aumentada un 10-50% y velocidad de regeneración de vida y maná aumentada un 10-50%."
+    },
+    {
+      "id": "s08_b080_c03",
+      "text_es": "Ahora también otorga velocidad de recuperación de los frascos aumentada un 10-50% y {{kw_Energy_Shield_Recharge_Rate|Velocidad de recarga del escudo de energía}} aumentada un 10-50%."
+    },
+    {
+      "id": "s08_b080_c04",
+      "text_es": "Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b081",
+      "text_es": "Objeto único rediseñado: {{Everlasting_Gaze|Everlasting Gaze}}."
+    },
+    {
+      "id": "s08_b081_c01",
+      "text_es": "Ahora otorga regeneración de 4-6 de vida por segundo y {{kw_Zealots_Oath|Juramento del fanático}}."
+    },
+    {
+      "id": "s08_b081_c02",
+      "text_es": "Ahora otorga la habilidad {{Blessing_of_Lunaris|Blessing of Lunaris}}, que consume {{kw_Energy_Shield|Escudo de energía}} para otorgarte una bonificación al {{kw_Cold_Damage|Daño de hielo}}, y golpear a los enemigos con habilidades de hielo invoca la ayuda de Lunaris, que envía rayos de luna contra tus enemigos."
+    },
+    {
+      "id": "s08_b081_c03",
+      "text_es": "Estos cambios no afectarán a los objetos existentes."
+    },
+    {
+      "id": "s08_b082",
+      "text_es": "Objeto único rediseñado: {{Forgotten_Warden|Guardián olvidado}}."
+    },
+    {
+      "id": "s08_b082_c01",
+      "text_es": "Ahora tiene un aumento del 150-200% de {{kw_Evasion|Evasion}} y {{kw_Energy_Shield|Escudo de energía}} (antes 200-300%). Los objetos existentes pueden actualizarse con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b082_c02",
+      "text_es": "Los {{kw_Minions|Esbirros}} de {{Spirit_Vessel|Recipiente de espíritu}} ahora pueden activar efectos de embate y grito de guerra como si fueran un jugador (especialmente para {{kw_Molten_Fissures|Fisuras fundidas}} y {{Earthshatter|Foco sísmico}})."
+    },
+    {
+      "id": "s08_b083",
+      "text_es": "Objeto único rediseñado: {{Gloomform|Forma melancólica}}."
+    },
+    {
+      "id": "s08_b083_c01",
+      "text_es": "Ya no crea una nube de humo mientras permaneces inmóvil."
+    },
+    {
+      "id": "s08_b083_c02",
+      "text_es": "Ahora otorga un aumento del 100-150% de {{kw_Evasion|Evasion}} y {{kw_Energy_Shield|Escudo de energía}} (antes {{kw_Evasion|Evasion}} aumentada un 100-150%); este cambio afecta a las versiones existentes de este objeto único."
+    },
+    {
+      "id": "s08_b083_c03",
+      "text_es": "Ahora ciega a los enemigos en tu {{kw_Presence|Presencia}}."
+    },
+    {
+      "id": "s08_b083_c04",
+      "text_es": "Ahora también otorga el doble de {{kw_Evasion|Evasion}} mientras esprintas y la habilidad Ilusión de {{Shadow|Sombra}}. Mientras está activa, esta habilidad crea una {{Shadow|Sombra}} de corta duración cada vez que ruedas para esquivar. Las {{Shadow|Sombra}} creadas de este modo tienen 1 de vida y activan una explosión si un impacto enemigo las destruye. La misma explosión también se activa si recibes un impacto mientras esprintas."
+    },
+    {
+      "id": "s08_b084",
+      "text_es": "Objeto único rediseñado: {{Hinekoras_Sight|Visión de Hinekora}}."
+    },
+    {
+      "id": "s08_b084_c01",
+      "text_es": "Ahora otorga +500-1000 de {{kw_Accuracy|Precisión}} y +500-1000 de {{kw_Evasion|Evasion}} (antes 300-600 en ambos casos). Los objetos existentes pueden mejorarse con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b084_c02",
+      "text_es": "Ya no otorga la habilidad {{Future-Past|Pasado futuro}} y ahora tiene {{kw_Critical_Hits|Impactos críticos}} de ataque inevitables. Los objetos existentes no recibirán estos cambios."
+    },
+    {
+      "id": "s08_b085",
+      "text_es": "Objeto único rediseñado: {{Icetomb|Tumba de hielo}}."
+    },
+    {
+      "id": "s08_b085_c01",
+      "text_es": "Ya no otorga daño de {{kw_Thorns|Espinas}} igual al 10-18% de tu maná {{kw_Maximum|Máximo}}."
+    },
+    {
+      "id": "s08_b085_c02",
+      "text_es": "Ahora otorga un aumento del 120-160% de {{kw_Armour|Armadura}} y {{kw_Energy_Shield|Escudo de energía}}, y +60-100 de maná {{kw_Maximum|Máximo}}."
+    },
+    {
+      "id": "s08_b085_c03",
+      "text_es": "Ahora también otorga la habilidad Tumba ártica, que te permite protegerte con una barrera congelada de hasta 10 fases como {{kw_Maximum|Máximo}}. Cada fase te otorga un 10% más de {{kw_Armour|Armadura}} y, al recibir un impacto, la barrera se destruye para infligir una explosión helada a tu alrededor. Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b085_c04",
+      "text_es": "Además, ahora otorga +75% de resistencia al hielo (antes 30-40%); los objetos existentes pueden recibir este nuevo valor con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b086",
+      "text_es": "Objeto único rediseñado: {{Idle_Hands|Manos ociosas}}."
+    },
+    {
+      "id": "s08_b086_c01",
+      "text_es": "Ahora otorga la habilidad {{Idle_Hands|Manos ociosas}}. Mientras está activa, tus manos adquieren voluntad propia y crean periódicamente marionetas de ti mismo para lanzar uno de tus hechizos del primer conjunto de armas válido. Por cada hechizo diferente que lancen tus marionetas, obtienes una bonificación acumulable que aumenta tu {{kw_Skill_Speed|Velocidad de habilidades}}. Las marionetas solo pueden lanzar hechizos que tú podrías lanzar, que inflijan daño, no sean de {{kw_Channelling|Canalización}} ni de bonificación y no tengan tiempo de recarga."
+    },
+    {
+      "id": "s08_b086_c02",
+      "text_es": "Ahora otorga {{kw_Skill_Speed|Velocidad de habilidades}} aumentada un 12% mientras tienes el maná lleno. Ya no otorga velocidad de ataque aumentada un 25% mientras tienes el maná lleno."
+    },
+    {
+      "id": "s08_b087",
+      "text_es": "Objeto único rediseñado: {{Igniferis|Igniferis}}."
+    },
+    {
+      "id": "s08_b087_c01",
+      "text_es": "Ahora otorga «Cada 4 segundos, recuperas 4 de vida por cada 0.5 de recuperación de vida por segundo procedente de la regeneración» (antes 1 de vida por cada 0.2). Este cambio afecta a las versiones existentes de este objeto único."
+    },
+    {
+      "id": "s08_b087_c02",
+      "text_es": "Ahora otorga la habilidad Calidez, un aura persistente gratuita que otorga regeneración de vida, {{kw_Recoup|Recobro}} de vida, {{kw_Recoup|Recobro}} de maná y velocidad de {{kw_Recoup|Recobro}} a ti y a los aliados cercanos."
+    },
+    {
+      "id": "s08_b088",
+      "text_es": "Objeto único rediseñado: {{Infernoclasp|Hebilla infernal}}."
+    },
+    {
+      "id": "s08_b088_c01",
+      "text_es": "Ahora se llama {{Molten_Tenet|Molten Tenet}} y vuelve a {{kw_Power|Energía}} obtenerse."
+    },
+    {
+      "id": "s08_b088_c02",
+      "text_es": "Ahora otorga +10-20 de {{kw_Strength|Fuerza}}, un 25-50% de resistencia al fuego y un 10% del {{kw_Physical_Damage|Daño físico}} como {{kw_Extra_Fire_Damage|Daño de fuego extra}}."
+    },
+    {
+      "id": "s08_b088_c03",
+      "text_es": "Ahora también aplica un 25-50% de la {{kw_Armour|Armadura}} al {{kw_Fire_Damage|Daño de fuego}}, hace que los enemigos en tu {{kw_Presence|Presencia}} obtengan un 10% de su {{kw_Physical_Damage|Daño físico}} como {{kw_Extra_Fire_Damage|Daño de fuego extra}} y otorga un 10% del {{kw_Fire_Damage|Daño de fuego}} evitado como {{kw_Recoup|Recobro}} de vida."
+    },
+    {
+      "id": "s08_b088_c04",
+      "text_es": "Estos cambios no afectan a las versiones existentes de este objeto único."
+    },
+    {
+      "id": "s08_b089",
+      "text_es": "Objeto único rediseñado: {{Keelhaul|Keelhaul}}."
+    },
+    {
+      "id": "s08_b089_c01",
+      "text_es": "Ahora hace que los {{Life_Flasks|Frascos de vida}} obtengan 1-2 {{kw_Charges|Cargas}} por segundo (antes 0.25 {{kw_Charges|Cargas}} por segundo) y que los {{Mana_Flasks|Frascos de maná}} obtengan 1-2 {{kw_Charges|Cargas}} por segundo (antes 0.25 {{kw_Charges|Cargas}} por segundo), y otorga velocidad de recuperación de los frascos de vida reducida un 50% y velocidad de recuperación de los frascos de maná reducida un 50%."
+    },
+    {
+      "id": "s08_b089_c02",
+      "text_es": "Ahora activa la habilidad {{Geyser|Geyser}} sobre un enemigo cercano al usar un frasco. Esta habilidad crea un géiser de agua que golpea a los enemigos con {{kw_Cold_Damage|Daño de hielo}} que congela."
+    },
+    {
+      "id": "s08_b090",
+      "text_es": "Objeto único rediseñado: {{Kingsguard|Guardia de reyes}}"
+    },
+    {
+      "id": "s08_b090_c01",
+      "text_es": "Ahora se llama Vendaval mordiente."
+    },
+    {
+      "id": "s08_b090_c02",
+      "text_es": "Ahora otorga {{kw_Armour|Armadura}} aumentada un 70-100%, +60-80 de vida {{kw_Maximum|Máximo}}, un 10-15% a todas las {{kw_Resistances|Resistencias}} elementales, {{kw_Deflect|Desviar}} todos los impactos que recibes mientras tienes {{kw_Charges|Cargas}} de aguante, otorga -10% a la cantidad de daño evitado mediante desvío y hace que pierdas 1 carga de aguante al recibir daño de un impacto desviado."
+    },
+    {
+      "id": "s08_b091",
+      "text_es": "Objeto único rediseñado: {{Lifesprig|Ramito de vida}}"
+    },
+    {
+      "id": "s08_b091_c01",
+      "text_es": "Ya no absorbe un 1% de la vida {{kw_Maximum|Máximo}} cuando lanzas un hechizo."
+    },
+    {
+      "id": "s08_b091_c02",
+      "text_es": "Ahora otorga (5-10) de regeneración de vida por segundo si has usado un hechizo recientemente."
+    },
+    {
+      "id": "s08_b091_c03",
+      "text_es": "Ahora hace que, tras gastar 200 de maná, tu siguiente habilidad de planta tenga crecimiento exuberante."
+    }
+  ]
+}

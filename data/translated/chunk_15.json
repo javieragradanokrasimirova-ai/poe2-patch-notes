@@ -1,0 +1,411 @@
+{
+  "chunkId": "chunk_15",
+  "sections": [
+    {
+      "id": "s45",
+      "title_es": "Cambios en el final del juego"
+    },
+    {
+      "id": "s46",
+      "title_es": "Cambios en las ligas"
+    },
+    {
+      "id": "s47",
+      "title_es": "Cambios en los monstruos"
+    },
+    {
+      "id": "s48",
+      "title_es": "Cambios en las misiones"
+    },
+    {
+      "id": "s49",
+      "title_es": "Cambios en la interfaz de usuario"
+    },
+    {
+      "id": "s50",
+      "title_es": "Cambios en las microtransacciones"
+    },
+    {
+      "id": "s51",
+      "title_es": "Cambios y mejoras generales"
+    }
+  ],
+  "items": [
+    {
+      "id": "s45_b001",
+      "text_es": "El árbol principal del Atlas se ha rediseñado por completo y sus bonificaciones existentes se han combinado en un número considerablemente menor de nodos. Además, algunos nodos que aumentaban la dificultad se han convertido en nodos con varias opciones para que estos aumentos de dificultad sean opcionales. Se necesitan 75 puntos para asignar por completo el nuevo árbol. Nuestra intención era reducir el tiempo necesario para completarlo, de modo que la mayoría de los jugadores lo completen aproximadamente al mismo tiempo que matan al {{kw_Pinnacle_Boss|Jefe final}} de la fortaleza."
+    },
+    {
+      "id": "s45_b002",
+      "text_es": "Ahora los puntos del árbol principal del Atlas solo se obtienen de mapas con iconos en la fortaleza o de objetivos de misiones. Hay muchos más puntos disponibles de los necesarios, por lo que la gran mayoría de estos mapas son opcionales. Se han eliminado las mecánicas anteriores que completaban mapas de la fortaleza por ti para otorgarte puntos, lo que te permite completar el árbol rápidamente y mantener disponibles las bonificaciones de estos mapas para completarlos más adelante."
+    },
+    {
+      "id": "s45_b003",
+      "text_es": "Derrotar a los jefes finales de las ligas ahora otorga 3 puntos de pasivas del Atlas para su árbol de pasivas del Atlas correspondiente (antes 6). Este cambio no afecta a {{kw_Expedition|Expedición}}."
+    },
+    {
+      "id": "s45_b004",
+      "text_es": "La probabilidad de aparición de los siguientes fragmentos de jefe ya no escala con el modificador de {{Tablet|Tablilla}} que aumenta las {{kw_Waystones|Piedras guía}} encontradas en el área, pero sigue escalando con la probabilidad de encontrar {{kw_Waystones|Piedras guía}} de las propias {{kw_Waystones|Piedras guía}}: {{Ancient_Crisis_Fragment|Fragmento de crisis antiguo}}, {{Faded_Crisis_Fragment|Fragmento de crisis descolorido}}, {{Weathered_Crisis_Fragment|Fragmento de crisis desgastado}}, {{Origin_Cradle|Cuna del origen}} y {{Origin_Spark|Chispa del origen}}."
+    },
+    {
+      "id": "s45_b005",
+      "text_es": "Ahora se puede fracasar en los siguientes mapas, lo que significa que no se pueden repetir al morir: {{The_Jade_Isles|The Jade Isles}}, {{Sacred_Reservoir|Sacred Reservoir}}, {{Derelict_Mansion|Derelict Mansion}}, {{Sealed_Vault|Cámara sellada}}, {{The_Patriarch_Halls|Los salones del patriarca}} y {{The_Matriarch_Halls|Los salones de la matriarca}}."
+    },
+    {
+      "id": "s45_b006",
+      "text_es": "Los {{kw_Ancient_Modifiers|Modificadores antiguos}} ya no aparecen en los biomas de ciudad."
+    },
+    {
+      "id": "s45_b007",
+      "text_es": "La {{kw_Immured_Fury|Furia encarcelada}} ahora tiene un icono en el minimapa antes de aparecer."
+    },
+    {
+      "id": "s45_b008",
+      "text_es": "La opción de maestro del Atlas «Represar el río» de Doryani ahora también permite que los espíritus azmeri influyan en monstruos raros."
+    },
+    {
+      "id": "s45_b009",
+      "text_es": "La opción de maestro del Atlas «{{kw_Corruption|Corrupción}} arcaica» de Doryani ahora también otorga un 13% de probabilidad de corromper las esencias una vez más al corromperlas. Se ha actualizado la descripción de la fuente de {{kw_Corruption|Corrupción}} de {{kw_Essence|Esencia}} para aclarar que se corrompe la esencia, en lugar del monstruo de esencia, y así diferenciar la bonificación de monstruo corrupto de {{kw_Corruption|Corrupción}} arcaica."
+    },
+    {
+      "id": "s45_b010",
+      "text_es": "Se ha actualizado la opción de maestro del Atlas «La cabeza de la serpiente» de Doryani para indicar que los jugadores no pueden revivir durante los encuentros con jefes finales, en lugar de indicar que los jefes finales tienen una sola resurrección. Este cambio solo afecta a la descripción."
+    },
+    {
+      "id": "s45_b011",
+      "text_es": "La opción de maestro del Atlas «Conocimiento oriental» de Jado se ha sustituido por «Secretos de los azmeri». Otorga los siguientes efectos: los jugadores que maten monstruos poseídos quedan poseídos por un {{kw_Spirit|Espíritu}} no liberado durante 0.5 segundos por cada 10 de potenciación del {{kw_Azmeri_Spirit|Espíritu azmeri}}; la potenciación máxima de los espíritus azmeri está reducida un 50%; y los jugadores solo pueden estar poseídos por un {{kw_Azmeri_Spirit|Espíritu azmeri}} de esta forma."
+    },
+    {
+      "id": "s45_b012",
+      "text_es": "La {{kw_Strongbox|Caja fuerte}} de la opción de maestro del Atlas «{{kw_Relics|Reliquias}} robadas» de Jado ahora es una {{kw_Ornate_Strongbox|Caja fuerte ornamentada}}, lo que impide que la habilidad pasiva del Atlas {{Intriguing_Designs|Diseños intrigantes}} la desactive."
+    },
+    {
+      "id": "s45_b013",
+      "text_es": "Se ha actualizado la descripción de la opción de maestro del Atlas «Coser la carne» de Doryani para aclarar que las resurrecciones no pueden superar las 6. No hay ningún cambio en su funcionamiento."
+    },
+    {
+      "id": "s45_b014",
+      "text_es": "El modificador antiguo «Linaje azmeri» ahora hace que los exiliados renegados estén poseídos por un {{kw_Spirit|Espíritu}} aleatorio adicional y 2 espíritus azmeri adicionales."
+    },
+    {
+      "id": "s45_b015",
+      "text_es": "Se han rediseñado las pasivas del Atlas que liberan espíritus para mejorar su claridad. Ahora otorgan una bonificación por cada punto de potenciación, que hará aparecer al {{kw_Spirit|Espíritu}} si se libera. La probabilidad de liberación sigue repartiéndose entre los espíritus que poseen al monstruo."
+    },
+    {
+      "id": "s45_b016",
+      "text_es": "La opción de la habilidad pasiva del Atlas {{Sacred_Sap|Savia sagrada}} que otorga «Cuando un monstruo está poseído por un {{kw_Spirit|Espíritu}} sagrado, también está poseído por otro {{kw_Spirit|Espíritu}} aleatorio» ahora también otorga «Los monstruos poseídos por espíritus sagrados tienen la probabilidad de liberar espíritus al morir reducida un 20%»."
+    },
+    {
+      "id": "s45_b017",
+      "text_es": "Se han añadido 2259 opciones más de objetos únicos con acabado brillante que se pueden obtener en el Relicario del Crepúsculo."
+    },
+    {
+      "id": "s45_b018",
+      "text_es": "Se han añadido 48 nuevas opciones de recompensa de objetos únicos a la baliza precursora corrupta."
+    },
+    {
+      "id": "s45_b019",
+      "text_es": "Se han añadido {{kw_Swords|Espadas}}, {{kw_Daggers|Dagas}} y {{kw_Traps|Trampas}} como opciones de recompensa de la baliza precursora corrupta. Además, todos los tipos de armas tienen acceso al modificador garantizado «de la anulación»."
+    },
+    {
+      "id": "s46_b001",
+      "text_es": "Tras derrotar a {{The_Aberration|La aberración}} en {{Ruins_of_Kingsmarch|Las ruinas de Marca del rey}}, ahora aparece un botón de viaje rápido que te permite volver rápidamente al barco."
+    },
+    {
+      "id": "s46_b002",
+      "text_es": "Se ha eliminado la colisión de los objetos de excavador durmiente en las grandes expediciones para que ya no bloqueen el acceso a otras partes del área en {{Sloughed_Gully|Hondonada pantanosa}}."
+    },
+    {
+      "id": "s46_b003",
+      "text_es": "Los objetos de {{Simulacrum_Splinter|Fragmento de Simulacro}} que caen ya no se retienen hasta el final de los encuentros de {{kw_Delirium|Delirio}}."
+    },
+    {
+      "id": "s46_b004",
+      "text_es": "Los {{kw_Omens|Augurios}} del vacío de Amanamu ahora solo tienen una probabilidad de aparecer, en lugar de tener una probabilidad del 100%. Todos los {{kw_Omens|Augurios}} abisales ahora escalan con los modificadores de cantidad, pero tienen una probabilidad base de aparición menor."
+    },
+    {
+      "id": "s46_b005",
+      "text_es": "Los botones de interacción para continuar el combate contra el jefe del {{kw_Abyss|Abismo}}, en lugar de terminarlo, ahora son mucho más visibles."
+    },
+    {
+      "id": "s46_b006",
+      "text_es": "Ahora pueden encontrarse exiliados renegados cerca de un {{kw_Abyss|Abismo}} sin que se conviertan en engendros de liche."
+    },
+    {
+      "id": "s46_b007",
+      "text_es": "Ya no se pueden obtener los siguientes {{kw_Omens|Augurios}} de {{kw_Ritual|Ritual}}: {{Omen_of_Chaotic_Rarity|Augurio de rareza caótica}}, {{Omen_of_Chaotic_Quantity|Augurio de cantidad caótica}}, {{Omen_of_Chaotic_Monsters|Augurio de monstruos caóticos}} y {{Omen_of_Chaotic_Effectiveness|Augurio de efectividad caótica}}."
+    },
+    {
+      "id": "s46_b008",
+      "text_es": "Los amuletos Lamento, Presagio y Ausencia ahora tienen distintas probabilidades de aparición según el tipo: Lamento es el más común, Presagio es más raro y Ausencia es el más raro."
+    },
+    {
+      "id": "s46_b009",
+      "text_es": "Las runas del {{kw_Summoning_Circle|Círculo de invocación}} ahora solo generan un punto de control si se ha activado el punto de control del {{kw_Summoning_Circle|Círculo de invocación}}."
+    },
+    {
+      "id": "s46_b010",
+      "text_es": "Si no has conocido a Aoife cuando recoges tu primera Audiencia con el Rey, la misión ahora te indicará que viajes a {{Caer_Tarth|Caer Tarth}}."
+    },
+    {
+      "id": "s47_b001",
+      "text_es": "{{Rattlecage%2C_the_Earthbreaker|Rompesuelos, el Terremoto}}, en la Prueba de las sekhemas, ahora deja caer una gema de {{kw_Spirit|Espíritu}} sin tallar la primera vez que lo derrotas."
+    },
+    {
+      "id": "s47_b002",
+      "text_es": "{{Mighty_Silverfist|Puñoplateado poderoso}} ahora tiene una probabilidad base de impacto crítico del 15% cuando lo domesticas como bestia (antes 25%), y ya no tiene daño de impacto crítico adicional."
+    },
+    {
+      "id": "s47_b003",
+      "text_es": "{{Zekoa%2C_the_Headcrusher|Zekoa, el Aplastacráneos}} ahora tiene una probabilidad base de impacto crítico del 15% cuando lo domesticas como bestia (antes 25%), y ya no tiene daño de impacto crítico adicional."
+    },
+    {
+      "id": "s47_b004",
+      "text_es": "El sargento quadrilla ahora tiene una probabilidad base de impacto crítico del 15% cuando lo domesticas como bestia (antes 25%), y ya no tiene daño de impacto crítico adicional."
+    },
+    {
+      "id": "s47_b005",
+      "text_es": "La habilidad {{Spark|Chispa}} que usan los fanáticos potenciados (y algunos otros monstruos) ahora puede golpear a enemigos voladores cuando el monstruo se invoca como espectro."
+    },
+    {
+      "id": "s48_b001",
+      "text_es": "Como se han eliminado los interludios, los personajes de las ligas de acceso anticipado que estaban en ellos se han trasladado de vuelta a la ciudad del acto 4, Marca del Rey, donde podrán seguir jugando los nuevos actos 5 y 6."
+    },
+    {
+      "id": "s48_b002",
+      "text_es": "Todos los personajes de acceso anticipado que ya tenían acceso a la ciudad del final del juego siguen pudiendo viajar allí y participar en el contenido del final del juego. Estos personajes pueden volver a Marca del Rey para jugar los actos 5 y 6 si lo desean."
+    },
+    {
+      "id": "s48_b003",
+      "text_es": "Se han desactivado las siguientes misiones debido a la eliminación de los interludios: {{Recruit_the_Ezomytes|Reclutar a los ezomitas}}, {{Recruit_the_Maraketh|Reclutar a los maraketh}}, {{Recruit_the_Vaal|Reclutar a los vaal}}, {{Clearing_the_Way|Despejar el camino}}, {{Howling_Winds|Vientos huracanados}} y {{Siege_of_Oriath|Asedio de Oriath}}."
+    },
+    {
+      "id": "s48_b004",
+      "text_es": "La misión {{Finding_the_Forge|En busca de la forja}} del acto 1 ahora la inicia Renly después de curar al Encapuchado en el Claro, en lugar de después de liberarlo del Árbol de las Almas."
+    },
+    {
+      "id": "s49_b001",
+      "text_es": "Se ha añadido la posibilidad de alternar entre la interfaz de ratón y teclado y la de mando durante la partida."
+    },
+    {
+      "id": "s49_b002",
+      "text_es": "Se ha añadido la interacción con el ratón en varias interfaces para mando, incluidos los paneles de pasivas, inventario, personaje, habilidades, mercado e intercambio de {{Currency|Objetos monetarios}}."
+    },
+    {
+      "id": "s49_b003",
+      "text_es": "Se ha añadido la posibilidad de jugar en cooperativo local con dos cuentas de Path of Exile, en lugar de que ambos jugadores usen una sola cuenta."
+    },
+    {
+      "id": "s49_b004",
+      "text_es": "Se ha añadido la nueva interfaz del resumen de muerte."
+    },
+    {
+      "id": "s49_b005",
+      "text_es": "Mientras el juego está en pausa, ahora puedes abrir y examinar el inventario, la pantalla de personaje y la de habilidades, y pasar el cursor sobre cualquiera de los efectos beneficiosos o perjudiciales que os afecten a ti o a los jefes contra los que combates."
+    },
+    {
+      "id": "s49_b006",
+      "text_es": "Ahora puedes minimizar el menú de pausa pulsando el botón con una flecha de la esquina superior derecha."
+    },
+    {
+      "id": "s49_b007",
+      "text_es": "Se ha añadido la opción de mostrar los nombres de los objetos en inglés al jugar en otros idiomas."
+    },
+    {
+      "id": "s49_b008",
+      "text_es": "Al pasar el cursor sobre el icono de una habilidad utilizable en el menú de habilidades, ahora se muestra la misma ventana informativa que al pasar el cursor sobre ella en la barra de habilidades. Pasar el cursor sobre la gema conserva su funcionamiento actual."
+    },
+    {
+      "id": "s49_b009",
+      "text_es": "Ahora se pueden seleccionar las habilidades otorgadas por las {{kw_Support_Gems|Gemas de asistencia}} en el panel de información de habilidades para consultar su daño y otras estadísticas."
+    },
+    {
+      "id": "s49_b010",
+      "text_es": "Ya no se puede interactuar con las palabras clave de las etiquetas de las cajas fuertes en el mundo hasta que mantengas pulsada la tecla de descripción avanzada (Alt por defecto)."
+    },
+    {
+      "id": "s49_b011",
+      "text_es": "Se ha añadido la posibilidad de descartar la notificación de pasivas del Atlas en la interfaz de juego con un clic derecho."
+    },
+    {
+      "id": "s49_b012",
+      "text_es": "Aplicar objetos de {{Currency|Objetos monetarios}} repetidamente ya no consume una unidad de cada pila del inventario de forma sucesiva. Ahora se consumen las pilas por completo antes de pasar a la siguiente, en el orden inverso al que se añadieron al inventario."
+    },
+    {
+      "id": "s49_b013",
+      "text_es": "Se ha mejorado la búsqueda rápida del mercado del juego desactivando filtros que generalmente no resultan útiles."
+    },
+    {
+      "id": "s49_b014",
+      "text_es": "El campo de texto de búsqueda de objetos ahora recibe el foco automáticamente al abrir el panel del mercado del juego. Pulsar Intro dentro del panel del mercado del juego ahora también realiza una búsqueda."
+    },
+    {
+      "id": "s49_b015",
+      "text_es": "Ahora se pueden activar y desactivar los filtros de búsqueda en la interfaz del mercado."
+    },
+    {
+      "id": "s49_b016",
+      "text_es": "Los jugadores que usen un idioma distinto del inglés ahora también pueden buscar en los árboles de habilidades pasivas del personaje y del Atlas mediante términos en inglés."
+    },
+    {
+      "id": "s49_b017",
+      "text_es": "Los efectos de rotación de cámara, las notificaciones de efectos del panel de habilidades, la visualización de efectos beneficiosos de frascos y los efectos en pantalla de {{kw_Runic_Ward|Barrera rúnica}} ahora están activados por defecto, y se ha eliminado la opción de activarlos y desactivarlos."
+    },
+    {
+      "id": "s49_b018",
+      "text_es": "Los monstruos de {{kw_Essence|Esencia}} afectados por más de 5 esencias ahora muestran «...y X esencias más» para cualquier {{kw_Essence|Esencia}} adicional a partir de 5, para reducir la saturación de información en pantalla."
+    },
+    {
+      "id": "s49_b019",
+      "text_es": "Se ha añadido una nueva opción para dividir el orbe de vida en la interfaz de ratón y teclado y mostrar la vida y el {{kw_Energy_Shield|Escudo de energía}} por separado."
+    },
+    {
+      "id": "s49_b020",
+      "text_es": "Se ha añadido una nueva opción de controles para cambiar la tecla asignada a fijar ventanas emergentes."
+    },
+    {
+      "id": "s49_b021",
+      "text_es": "Las opciones del menú de opciones específicas de ratón y teclado ahora se ocultan al usar un mando, y viceversa."
+    },
+    {
+      "id": "s49_b022",
+      "text_es": "Las ventanas informativas de las {{kw_Waystones|Piedras guía}} ahora muestran el nivel de monstruo que tendrá el área."
+    },
+    {
+      "id": "s49_b023",
+      "text_es": "Los espejismos y otras copias fantasmales de los jugadores ya no tienen iconos en el minimapa."
+    },
+    {
+      "id": "s49_b024",
+      "text_es": "Las ventanas informativas de las {{kw_Support_Gems|Gemas de asistencia}} ahora indican si pueden asistir a los efectos de las habilidades de asistencia equipadas."
+    },
+    {
+      "id": "s49_b025",
+      "text_es": "Se ha modificado la opción de apuntado «Lanzar sobre uno mismo» para mando, de modo que la habilidad use la dirección hacia la que mira el jugador en lugar de la dirección en la que camina."
+    },
+    {
+      "id": "s49_b026",
+      "text_es": "Se han realizado más ajustes en las opciones de apuntado de las habilidades al usar un mando."
+    },
+    {
+      "id": "s49_b027",
+      "text_es": "Se ha actualizado la interfaz para mando del panel de desafíos."
+    },
+    {
+      "id": "s49_b028",
+      "text_es": "Se ha añadido una opción para desactivar la vista previa del personaje en los menús a pantalla completa al usar un mando."
+    },
+    {
+      "id": "s49_b029",
+      "text_es": "Se ha añadido un nuevo modo Horda para mostrar los esbirros en la interfaz de juego al usar un mando."
+    },
+    {
+      "id": "s49_b030",
+      "text_es": "Se ha añadido un nuevo modo compacto para mostrar el grupo en la interfaz de juego al usar un mando."
+    },
+    {
+      "id": "s49_b031",
+      "text_es": "Se han añadido versiones de la interfaz del mercado divididas en paneles para los jugadores de cooperativo local."
+    },
+    {
+      "id": "s49_b032",
+      "text_es": "Se han actualizado los efectos visuales de los modificadores de {{kw_Breach|Fisura}} profanados."
+    },
+    {
+      "id": "s49_b033",
+      "text_es": "Se han ajustado la fuente del texto y la saturación de color del cuadro de chat."
+    },
+    {
+      "id": "s50_b001",
+      "text_es": "Ahora puedes marcar los efectos de portal como favoritos haciendo clic en el icono de favorito de la esquina superior derecha si usas teclado y ratón, o manteniendo pulsado el botón de selección si usas un mando. Se han añadido nuevas versiones de las opciones de variación aleatoria que solo seleccionan entre los favoritos."
+    },
+    {
+      "id": "s50_b002",
+      "text_es": "Se han habilitado todas las {{Microtransactions|Microtransacciones}} de efectos de huellas restantes para su uso en Path of Exile 2."
+    },
+    {
+      "id": "s50_b003",
+      "text_es": "Se ha habilitado la microtransacción de {{kw_Hideout|Guarida}} de ExileCon 2023 para su uso en Path of Exile 2."
+    },
+    {
+      "id": "s50_b004",
+      "text_es": "Las {{Microtransactions|Microtransacciones}} de Esquirlas de estallido eléctrico han pasado a llamarse {{Galvanic_Shards|Esquirlas galvánicas}} y ahora se aplican a las {{Skill_Gems|Gemas de habilidad}} de {{Galvanic_Shards|Esquirlas galvánicas}}, para reflejar los cambios realizados en la gema de habilidad."
+    },
+    {
+      "id": "s50_b005",
+      "text_es": "Las {{Microtransactions|Microtransacciones}} de Saetas galvánicas han pasado a llamarse {{Shockburst_Rounds|Saetas de estallido eléctrico}} y se aplican a las {{Skill_Gems|Gemas de habilidad}} de {{Shockburst_Rounds|Saetas de estallido eléctrico}}, para reflejar los cambios realizados en la gema de habilidad."
+    },
+    {
+      "id": "s50_b006",
+      "text_es": "Las {{Microtransactions|Microtransacciones}} del Talismán del vencedor (creadas con el comando de chat /convertracereward en Path of Exile 1) ahora se pueden usar en Path of Exile 2."
+    },
+    {
+      "id": "s51_b001",
+      "text_es": "Ahora puedes invocar a Una en la Maraña Lúgubre inmediatamente después de liberar al Encapuchado del Árbol de las Almas, sin tener que volver antes al Claro."
+    },
+    {
+      "id": "s51_b002",
+      "text_es": "Al abrir el menú de tallado de gemas para habilidades, ahora se selecciona por defecto el tipo de arma marcial que tienes equipado. El funcionamiento para las armas que no son {{kw_Martial_Weapons|Armas marciales}} y para el combate sin armas no ha cambiado."
+    },
+    {
+      "id": "s51_b003",
+      "text_es": "Las {{kw_Support_Gems|Gemas de asistencia}} ahora intentarán mejorarse en su ubicación actual si se fabrica una gema de asistencia de grado superior mientras está seleccionada una pestaña de habilidad."
+    },
+    {
+      "id": "s51_b004",
+      "text_es": "Se ha rediseñado la ventana informativa que aparece al pasar el cursor sobre una gema de asistencia para indicar a cuáles de tus habilidades puede asistir. Ahora es más fácil de leer y ofrece información más clara cuando una sola gema otorga varias habilidades."
+    },
+    {
+      "id": "s51_b005",
+      "text_es": "Algunas {{Skill_Gems|Gemas de habilidad}} ahora muestran recomendaciones adicionales de {{kw_Support_Gems|Gemas de asistencia}} en función de otras {{Skill_Gems|Gemas de habilidad}} que tengas equipadas."
+    },
+    {
+      "id": "s51_b006",
+      "text_es": "Ahora puedes iniciar sesión directamente en la ciudad manteniendo pulsada Mayús al seleccionar un personaje, si no puedes iniciar sesión en tu {{kw_Hideout|Guarida}}."
+    },
+    {
+      "id": "s51_b007",
+      "text_es": "El banco de reforja ha pasado a llamarse banco del maestro de la forja."
+    },
+    {
+      "id": "s51_b008",
+      "text_es": "Se han actualizado los modos de reescalado gráfico disponibles:"
+    },
+    {
+      "id": "s51_b008_c01",
+      "text_es": "Se ha actualizado AMD FSR a la versión 4.1, aunque las GPU que no sean de AMD usarán la 3.1.6."
+    },
+    {
+      "id": "s51_b008_c02",
+      "text_es": "Se ha actualizado NVidia DLSS a la versión 4.5."
+    },
+    {
+      "id": "s51_b008_c03",
+      "text_es": "Se ha actualizado Intel XeSS a la versión 3.0."
+    },
+    {
+      "id": "s51_b009",
+      "text_es": "Se ha añadido compatibilidad con Intel XeLL como alternativa a NVidia Reflex."
+    },
+    {
+      "id": "s51_b010",
+      "text_es": "Se han actualizado las ilustraciones de las pantallas de carga de varias áreas."
+    },
+    {
+      "id": "s51_b011",
+      "text_es": "Se han actualizado los efectos visuales del modificador de monstruo raro «Succionador de maná»."
+    },
+    {
+      "id": "s51_b012",
+      "text_es": "Se ha actualizado el icono de indicador de misión del minimapa para que coincida con el nuevo aspecto de los indicadores de misión de los PNJ y de los objetos importantes."
+    },
+    {
+      "id": "s51_b013",
+      "text_es": "Se ha mejorado el aviso sonoro que indica que se ha agotado el {{kw_Energy_Shield|Escudo de energía}}."
+    },
+    {
+      "id": "s51_b014",
+      "text_es": "Se ha eliminado la expresión {{kw_Close_Range|Corta distancia}} y ahora se especifican 2 metros. No hay ningún cambio en su funcionamiento."
+    }
+  ]
+}

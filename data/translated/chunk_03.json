@@ -1,0 +1,534 @@
+{
+  "chunkId": "chunk_03",
+  "sections": [],
+  "items": [
+    {
+      "id": "s08_b092",
+      "text_es": "Objeto único rediseñado: {{Ligurium_Talisman|Talismán Ligurium}}."
+    },
+    {
+      "id": "s08_b092_c01",
+      "text_es": "Ahora tiene la habilidad Autosacrificio, que te permite sacrificar tu vida para regenerar una cantidad mayor como {{kw_Energy_Shield|Escudo de energía}}. Esto no afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b093",
+      "text_es": "Objeto único rediseñado: {{Nebuloch|Nebuloch}}."
+    },
+    {
+      "id": "s08_b093_c01",
+      "text_es": "Ya no tiene «Los ataques consumen una carga de aguante si pueden infligir un impacto crítico»."
+    },
+    {
+      "id": "s08_b093_c02",
+      "text_es": "Ahora consume una carga de aguante para ganar un 150% del daño como {{kw_Chaos_Damage|Daño de caos}} extra y también tiene la probabilidad de impacto crítico aumentada un 40-75%. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b094",
+      "text_es": "Objeto único rediseñado: {{Nightscale|Escama nocturna}}."
+    },
+    {
+      "id": "s08_b094_c01",
+      "text_es": "Ahora otorga la habilidad Escamas de sirena, un beneficio persistente que, mientras está activo, drena maná y reduce el daño físico y de hielo recibido."
+    },
+    {
+      "id": "s08_b094_c02",
+      "text_es": "Ya no tiene «No puedes regenerar maná si no has infligido un impacto crítico {{kw_Recently|Recientemente}}»."
+    },
+    {
+      "id": "s08_b094_c03",
+      "text_es": "Ahora otorga la velocidad de regeneración de maná aumentada un 100% si has infligido un impacto crítico {{kw_Recently|Recientemente}} (antes 150%) y la probabilidad de impacto crítico aumentada un 30-40% (antes 30-50%). Puedes usar un {{Divine_Orb|Orbe divino}} para actualizar los valores de los objetos existentes, si de verdad quieres hacerlo."
+    },
+    {
+      "id": "s08_b095",
+      "text_es": "Objeto único rediseñado: {{Pragmatism|Pragmatismo}}."
+    },
+    {
+      "id": "s08_b095_c01",
+      "text_es": "Ahora se encuentra en el tipo de objeto base Coraza de placas maji."
+    },
+    {
+      "id": "s08_b095_c02",
+      "text_es": "Ahora tiene la {{kw_Armour|Armadura}} y la {{kw_Evasion|Evasion}} aumentadas un 200-260% (antes 200-300%)."
+    },
+    {
+      "id": "s08_b095_c03",
+      "text_es": "Ahora tiene +17% a la resistencia al caos (antes -17% a la resistencia al caos)."
+    },
+    {
+      "id": "s08_b095_c04",
+      "text_es": "Ahora también tiene +1-3 espacios para viales."
+    },
+    {
+      "id": "s08_b095_c05",
+      "text_es": "Ya no tiene «Los {{kw_Charms|Viales}} no consumen {{kw_Charges|Cargas}}». Ahora tiene «No puedes usar {{kw_Charms|Viales}}» y «Otorga bonificaciones de {{kw_Empowerment|Potenciación}} del Bosque Salvaje según tus {{kw_Charms|Viales}}». Las bonificaciones de {{kw_Empowerment|Potenciación}} del Bosque Salvaje son beneficios vinculados a cada vial equipado, que también incluyen bonificaciones únicas para los viales únicos."
+    },
+    {
+      "id": "s08_b096",
+      "text_es": "Objeto único rediseñado: {{Oberns_Bastion|Bastión de Obern}}."
+    },
+    {
+      "id": "s08_b096_c01",
+      "text_es": "Ahora también otorga la habilidad {{Bastion_of_Light|Bastión de luz}}. Mientras permaneces inmóvil, empieza a cargarse un {{Bastion_of_Light|Bastión de luz}}. Cuando se carga por completo, se coloca {{kw_Consecrated_Ground|Suelo consagrado}} a tus pies y se otorga el beneficio de {{Bastion_of_Light|Bastión de luz}}, que proporciona regeneración de vida, velocidad de movimiento, inmunidad a los estados alterados elementales e inmunidad al {{kw_Light_Stun|Aturdimiento leve}}."
+    },
+    {
+      "id": "s08_b097",
+      "text_es": "Objeto único rediseñado: {{Pandemonius|Pandemonius}}."
+    },
+    {
+      "id": "s08_b097_c01",
+      "text_es": "Ahora otorga la habilidad {{Heart_of_Ice|Corazón de hielo}}, que escarcha a los enemigos en tu {{kw_Presence|Presencia}}."
+    },
+    {
+      "id": "s08_b097_c02",
+      "text_es": "Ahora otorga «Los impactos contra enemigos con {{kw_Frozen|Congelado}} tratan los valores de las {{kw_Resistances|Resistencias}} elementales de los monstruos como invertidos», «Aplicas {{kw_Blind|Ceguera}} a los enemigos escarchados al impactar» y 50-100% a la resistencia al hielo."
+    },
+    {
+      "id": "s08_b097_c03",
+      "text_es": "Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b098",
+      "text_es": "Objeto único rediseñado: {{Powertread|Pisadas de poder}}."
+    },
+    {
+      "id": "s08_b098_c01",
+      "text_es": "Ahora otorga un 20% de probabilidad de que los {{kw_Remnants|Remanentes}} sean remanentes de cargas de poder en su lugar."
+    },
+    {
+      "id": "s08_b098_c02",
+      "text_es": "Ahora otorga la habilidad {{Leylines|Líneas ley}} de poder, que te permite ver poderosas líneas ley en el suelo que te otorgan cargas de poder mientras permaneces sobre ellas."
+    },
+    {
+      "id": "s08_b098_c03",
+      "text_es": "Ya no otorga la {{kw_Critical_Damage_Bonus|Bonificación de daño crítico}} aumentada un 12% por cada carga de poder."
+    },
+    {
+      "id": "s08_b098_c04",
+      "text_es": "Estos cambios no afectarán a los objetos existentes."
+    },
+    {
+      "id": "s08_b099",
+      "text_es": "Objeto único rediseñado: {{Quatls_Molt|Muda de Quatl}}."
+    },
+    {
+      "id": "s08_b099_c01",
+      "text_es": "Ahora otorga la habilidad Portador de serpientes. Mientras está activa, esta habilidad almacena toxinas mientras esprintas. Cuando terminas de esprintar, esta habilidad se activa para liberar las toxinas almacenadas, infligir daño y aplicar {{kw_Poison|Veneno}} necrótico a los enemigos que te rodean."
+    },
+    {
+      "id": "s08_b099_c02",
+      "text_es": "Ahora también otorga +17-31% a la resistencia al caos (antes +17-23%). Las versiones existentes de este objeto único pueden intentar obtener mejores valores de resistencia al caos con un {{Divine_Orb|Orbe divino}}, pero no pueden recibir la nueva habilidad."
+    },
+    {
+      "id": "s08_b100",
+      "text_es": "Objeto único rediseñado: {{Radiant_Grief|Radiant Grief}}."
+    },
+    {
+      "id": "s08_b100_c01",
+      "text_es": "Ahora otorga +25-35% a la resistencia al fuego (antes 15-25%). Los objetos existentes se pueden mejorar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b100_c02",
+      "text_es": "Ahora otorga «Los aumentos y las reducciones del {{kw_Light_Radius|Radio de iluminación}} también se aplican a la magnitud de la {{kw_Ignite|Quemadura}}» y +30-50 a la vida máxima."
+    },
+    {
+      "id": "s08_b100_c03",
+      "text_es": "Ya no tiene «Los enemigos en tu {{kw_Presence|Presencia}} reciben {{kw_Ignite|Quemadura}} como si se les hubieran infligido 200 de {{kw_Fire_Damage|Daño de fuego}} base»."
+    },
+    {
+      "id": "s08_b100_c04",
+      "text_es": "Ahora otorga la habilidad Resplandor, que aplica {{kw_Ignite|Quemadura}} a los enemigos en un área. Los aumentos del {{kw_Light_Radius|Radio de iluminación}} también se aplican al área de efecto de la habilidad Resplandor. El objetivo de convertir esto en una habilidad es permitir que la {{kw_Ignite|Quemadura}} mejore al aumentar su nivel y que se puedan engarzar asistencias."
+    },
+    {
+      "id": "s08_b100_c05",
+      "text_es": "La mejora de {{Verisium|Verisium}} de maestría rúnica de {{Radiant_Grief|Radiant Grief}} ya no otorga la magnitud de la {{kw_Ignite|Quemadura}} aumentada un 30-50%. Este cambio no afectará a los objetos existentes."
+    },
+    {
+      "id": "s08_b101",
+      "text_es": "Objeto único rediseñado: {{Rondel_of_Fragility|Rondel de fragilidad}}."
+    },
+    {
+      "id": "s08_b101_c01",
+      "text_es": "Ahora otorga la {{kw_Skill_Speed|Velocidad de habilidades}} aumentada un 10% (antes 15-30%), la probabilidad de impacto crítico aumentada un 12-15% (antes 20-30%), el daño aumentado un 20-30% (antes 30-50%) y -10% a todas las {{kw_Resistances|Resistencias}} elementales (antes -30%)."
+    },
+    {
+      "id": "s08_b101_c02",
+      "text_es": "Ahora otorga la habilidad Potenciar medallón, que otorga un beneficio acumulable que aumenta el efecto de los modificadores de este amuleto."
+    },
+    {
+      "id": "s08_b101_c03",
+      "text_es": "Los objetos existentes se pueden actualizar a los nuevos valores con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b102",
+      "text_es": "Objeto único rediseñado: {{Serpents_Egg|Huevo de serpiente}}."
+    },
+    {
+      "id": "s08_b102_c01",
+      "text_es": "Ahora está incubando un nuevo modificador cuando cae. Tras matar a 1000 monstruos mientras llevas equipado el amuleto, eclosionará. Por desgracia, los objetos existentes seguirán sin poder eclosionar."
+    },
+    {
+      "id": "s08_b103",
+      "text_es": "Objeto único rediseñado: {{Surefooted_Sigil|Sello firme}}."
+    },
+    {
+      "id": "s08_b103_c01",
+      "text_es": "Ahora otorga +10-15 de {{kw_Dexterity|Destreza}} (antes +5-15). Los objetos existentes se pueden actualizar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b103_c02",
+      "text_es": "Ahora otorga «Las habilidades con las que saltas por el aire otorgan Agilidad al aterrizar». Agilidad es un beneficio que te otorga temporalmente las ventajas de esprintar."
+    },
+    {
+      "id": "s08_b104",
+      "text_es": "Objeto único rediseñado: {{Stone_of_Lazhwar|Piedra de Lazhwar}}."
+    },
+    {
+      "id": "s08_b104_c01",
+      "text_es": "Ahora otorga la {{kw_Efficiency|Eficiencia}} del coste de maná aumentada un 20-30%, +5% de probabilidad de bloquear por cada 10% de tu maná máximo que tengas y «Pierdes un 5% del maná máximo cuando bloqueas»."
+    },
+    {
+      "id": "s08_b104_c02",
+      "text_es": "Ya no tiene +15-25% de probabilidad de bloquear mientras sostienes un foco."
+    },
+    {
+      "id": "s08_b104_c03",
+      "text_es": "Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b105",
+      "text_es": "Objeto único rediseñado: {{Trampletoe|Aplastadedos}}."
+    },
+    {
+      "id": "s08_b105_c01",
+      "text_es": "«Infliges un 30% del daño {{kw_Overkill|Excesivo}} a los enemigos que se encuentren a menos de 2 metros del enemigo que has matado» ya no escala con tus modificadores de daño (puesto que ya escala con el impacto original)."
+    },
+    {
+      "id": "s08_b105_c02",
+      "text_es": "Ahora inflige daño proporcional al daño infligido por el impacto {{kw_Overkill|Excesivo}} (en lugar de infligir siempre daño físico). Esto afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b105_c03",
+      "text_es": "Ahora proporciona la velocidad de movimiento aumentada un 20% (antes 15%). Las versiones existentes de este objeto único se pueden actualizar al nuevo valor con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b106",
+      "text_es": "Objeto único rediseñado: {{The_Dancing_Mirage|El espejismo bailarín}}."
+    },
+    {
+      "id": "s08_b106_c01",
+      "text_es": "Se ha cambiado su nombre a Voto de Noama."
+    },
+    {
+      "id": "s08_b106_c02",
+      "text_es": "Ahora otorga la habilidad Espejismos bailarines, que te permite volver sobre tus pasos teletransportándote a tu ubicación anterior y ganando 10 acumulaciones de {{kw_Tailwind|Viento a favor}}. Este cambio no afectará a los objetos existentes."
+    },
+    {
+      "id": "s08_b107",
+      "text_es": "Objeto único rediseñado: {{The_Infinite_Pursuit|La persecución infinita}}."
+    },
+    {
+      "id": "s08_b107_c01",
+      "text_es": "Ahora otorga la habilidad Campo de lanzas óseas, que golpea el suelo con el pie para hacer que un campo de lanzas de hueso brote del suelo frente a ti. Las lanzas permanecen durante un tiempo o explotan cuando los enemigos las tocan, les infligen daño, los mutilan y los empalan."
+    },
+    {
+      "id": "s08_b107_c02",
+      "text_es": "Ahora otorga la probabilidad de impacto crítico de los peligros aumentada un 10-20%, la bonificación de daño de los impactos críticos de los peligros aumentada un 50% y un 15% de velocidad de movimiento (antes 10%). Las versiones existentes de este objeto único se pueden actualizar al nuevo valor de velocidad de movimiento con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b107_c03",
+      "text_es": "Las {{Boots|Botas}} ya no otorgan una probabilidad aumentada de sufrir estados alterados al recibir un impacto ni la velocidad de movimiento aumentada un 25% mientras te afecta un estado alterado."
+    },
+    {
+      "id": "s08_b108",
+      "text_es": "Objeto único rediseñado: {{Thunderstep|Thunderstep}}."
+    },
+    {
+      "id": "s08_b108_c01",
+      "text_es": "Se puede volver a obtener."
+    },
+    {
+      "id": "s08_b108_c02",
+      "text_es": "Ahora tienen la evasión aumentada un 80-100%, la velocidad de movimiento aumentada un 15-25%, +10-15 de {{kw_Dexterity|Destreza}} y +30-50% de resistencia al rayo."
+    },
+    {
+      "id": "s08_b108_c03",
+      "text_es": "Ahora otorga la habilidad {{Thunderous_Impact|Thunderous Impact}}, y las habilidades con las que saltas por el aire activan {{Thunderous_Impact|Thunderous Impact}} al aterrizar. {{Thunderous_Impact|Thunderous Impact}} golpea el suelo con una fuerza atronadora, inflige daño de ataque que no se basa en el arma que tengas equipada y deja {{kw_Shocked_Ground|Suelo electrificado}} en el área. Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b109",
+      "text_es": "Objeto único rediseñado: {{Tidebreaker|Destructor de mareas}}."
+    },
+    {
+      "id": "s08_b109_c01",
+      "text_es": "Ahora tiene el {{kw_Physical_Damage|Daño físico}} aumentado un 140-180% (antes 120-150%). Los objetos existentes se pueden actualizar a los nuevos valores con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b109_c02",
+      "text_es": "Ahora también otorga la habilidad Caída del ancla, que, tras aplicar un aturdimiento intenso a un enemigo raro o único, hace que recibas la ayuda del Rey del Mar para enviar una enorme ancla que cae del cielo sobre tu objetivo. Tras un breve intervalo, golpea el suelo para infligir un daño inmenso y aplastar a tus enemigos."
+    },
+    {
+      "id": "s08_b110",
+      "text_es": "Objeto único rediseñado: {{Titanrot_Cataphract|Catafracto de titán}}."
+    },
+    {
+      "id": "s08_b110_c01",
+      "text_es": "Ahora otorga «No puedes sufrir {{kw_Light_Stun|Aturdimiento leve}}» y la habilidad Protección pétrea, que acumula piedra cuando evitas daño. Tras acumular suficiente, forma con ella tu propia armadura y te otorga guardia durante un tiempo. Estos cambios no afectarán a los objetos existentes."
+    },
+    {
+      "id": "s08_b111",
+      "text_es": "Objeto único rediseñado: {{Umbilicus_Immortalis|Umbilicus Immortalis}}."
+    },
+    {
+      "id": "s08_b111_c01",
+      "text_es": "Ya no tiene la duración del efecto de los frascos reducida un 30-40%, las {{kw_Charges|Cargas}} de frasco ganadas aumentadas un 20-30% ni «Los {{kw_Minions|Esbirros}} no pueden morir mientras les afecta un frasco de vida»."
+    },
+    {
+      "id": "s08_b111_c02",
+      "text_es": "Ahora tiene «Los {{kw_Minions|Esbirros}} tienen la vida máxima aumentada un 20-30%», «Los {{kw_Minions|Esbirros}} no muertos no pueden morir» y «Los {{kw_Minions|Esbirros}} no muertos infligen un 5% menos de daño por cada 5% de vida máxima que les falte»."
+    },
+    {
+      "id": "s08_b111_c03",
+      "text_es": "Ahora también tiene +20-30 de {{kw_Intelligence|Inteligencia}}, «Tu frasco de vida también se aplica a tus {{kw_Minions|Esbirros}}» y «Los {{Life_Flasks|Frascos de vida}} ganan 0.5 {{kw_Charges|Cargas}} por segundo»."
+    },
+    {
+      "id": "s08_b111_c04",
+      "text_es": "Ahora se encuentra en el tipo de objeto base {{Rawhide_Belt|Cinturón de cuero crudo}}."
+    },
+    {
+      "id": "s08_b111_c05",
+      "text_es": "Estos cambios no afectarán a los objetos existentes."
+    },
+    {
+      "id": "s08_b112",
+      "text_es": "Objeto único rediseñado: {{Windscream|Grito de viento}}."
+    },
+    {
+      "id": "s08_b112_c01",
+      "text_es": "Ahora otorga un 15-20% de velocidad de movimiento (antes 10-20%). Los objetos existentes se pueden actualizar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b112_c02",
+      "text_es": "Ahora otorga {{kw_Whispers_of_Doom|Susurros de condenación}}."
+    },
+    {
+      "id": "s08_b113",
+      "text_es": "Objeto único rediseñado: {{Xophs_Blood|Xoph's Blood}}."
+    },
+    {
+      "id": "s08_b113_c01",
+      "text_es": "Ahora otorga {{kw_Avatar_of_Fire|Avatar de fuego}} y «Recibes un 10-20% del daño que no es de fuego como {{kw_Fire_Damage|Daño de fuego}}». Los objetos existentes no recibirán estos cambios."
+    },
+    {
+      "id": "s08_b114",
+      "text_es": "Objeto único rediseñado: {{Zerphis_Serape|Sarape de Zerphi}}."
+    },
+    {
+      "id": "s08_b114_c01",
+      "text_es": "Ahora se encuentra en el tipo de objeto base Chaqueta del tormento, con un requisito de nivel de 65."
+    },
+    {
+      "id": "s08_b114_c02",
+      "text_es": "Ahora otorga la {{kw_Evasion|Evasion}} y el {{kw_Energy_Shield|Escudo de energía}} aumentados un 210-270%, «La regeneración de vida puede aplicar {{kw_Overflow|Rebosamiento}} a la vida máxima» y entre -50 y 0% menos de velocidad de regeneración de vida."
+    },
+    {
+      "id": "s08_b114_c03",
+      "text_es": "Ahora también otorga «Pierdes un 1% de vida por segundo mientras tienes un alma», la velocidad de regeneración de vida aumentada un 2-4% por cada alma y {{kw_Soul_Eater|Devorador de almas}}."
+    },
+    {
+      "id": "s08_b114_c04",
+      "text_es": "Estos cambios no afectarán a los objetos existentes."
+    },
+    {
+      "id": "s08_b115",
+      "text_es": "Objeto único reequilibrado: {{Adonias_Ego|Ego de Adonia}}."
+    },
+    {
+      "id": "s08_b115_c01",
+      "text_es": "La habilidad {{Pinnacle_of_Power|Pináculo de poder}} ahora tiene una duración base de 12 segundos (antes 5 segundos por cada carga de poder consumida)."
+    },
+    {
+      "id": "s08_b116",
+      "text_es": "Objeto único reequilibrado: {{Ab_Aeterno|Ab Aeterno}}."
+    },
+    {
+      "id": "s08_b116_c01",
+      "text_es": "Ahora otorga un 30% de velocidad de movimiento (antes 15-30%). Las versiones existentes de este objeto único se pueden actualizar al nuevo valor con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b117",
+      "text_es": "Objeto único reequilibrado: {{Arakaalis_Gift|Regalo de Arakaali}}."
+    },
+    {
+      "id": "s08_b117_c01",
+      "text_es": "Ahora otorga «Recuperas una cantidad de vida equivalente al 40-60% de la cantidad de recuperación del frasco de maná al usarlo» (antes 15-20%). Las versiones existentes de este objeto único se pueden actualizar usando un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b118",
+      "text_es": "Objeto único reequilibrado: {{Atziris_Acuity|Agudeza de Atziri}}."
+    },
+    {
+      "id": "s08_b118_c01",
+      "text_es": "Ya no puede tener el modificador mutado de probabilidad de aplicar sangrado al impactar. Se ha sustituido por un modificador mutado que proporciona la magnitud del {{kw_Bleeding|Sangrado}} que aplicas aumentada un 30-50%."
+    },
+    {
+      "id": "s08_b119",
+      "text_es": "Objeto único reequilibrado: {{Atziris_Contempt|Desprecio de Atziri}}."
+    },
+    {
+      "id": "s08_b119_c01",
+      "text_es": "{{Shattering_Spite|Rencor fragmentador}}, otorgada por la lanza única {{Atziris_Contempt|Desprecio de Atziri}}: Ahora tiene 0.45 segundos de tiempo de ataque añadido (antes 0.35 segundos de tiempo de ataque total)."
+    },
+    {
+      "id": "s08_b120",
+      "text_es": "Objeto único reequilibrado: {{Atziris_Rule|Dictamen de Atziri}}."
+    },
+    {
+      "id": "s08_b120_c01",
+      "text_es": "La habilidad {{Mirror_of_Refraction|Espejo de refracción}} ya no puede crear proyectiles adicionales al hacer añicos los espejos."
+    },
+    {
+      "id": "s08_b121",
+      "text_es": "Objeto único reequilibrado: {{Blackflame|Llama negra}}."
+    },
+    {
+      "id": "s08_b121_c01",
+      "text_es": "Ahora tiene «El {{kw_Withered|Marchitamiento}} que aplicas también aumenta el daño de impactos de fuego recibido» (antes todo el {{kw_Fire_Damage|Daño de fuego}} recibido)."
+    },
+    {
+      "id": "s08_b122",
+      "text_es": "Objeto único reequilibrado: {{Bristleboar|Cuero de jabalí}}."
+    },
+    {
+      "id": "s08_b122_c01",
+      "text_es": "Ya no otorga 3-5 de vida regenerada por segundo."
+    },
+    {
+      "id": "s08_b122_c02",
+      "text_es": "Ahora otorga +15-20 a la furia máxima y «La {{kw_Rage|Furia}} otorga 1 de vida regenerada por segundo»."
+    },
+    {
+      "id": "s08_b122_c03",
+      "text_es": "Ahora también tiene «Ganas 30 de {{kw_Rage|Furia}} cuando un enemigo te inflige un impacto crítico» (antes +10). Las versiones existentes de este objeto único se pueden actualizar a los nuevos valores con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b123",
+      "text_es": "Objeto único reequilibrado: {{Cadiros_Gambit|Gambito de Cadiro}}."
+    },
+    {
+      "id": "s08_b123_c01",
+      "text_es": "Ahora tiene «Las {{kw_Crescendo_Arrows|Flechas in crescendo}} se encadenan 6 veces más» (antes «Las {{kw_Crescendo_Arrows|Flechas in crescendo}} se encadenan 6 veces más e infligen daño aumentado un 60% por cada vez que se hayan encadenado»)."
+    },
+    {
+      "id": "s08_b123_c02",
+      "text_es": "Ahora tiene «La probabilidad de impacto crítico con {{kw_Diamond_Arrows|Flechas de diamante}} es de tipo {{kw_Lucky|Afortunado}}, con la {{kw_Critical_Damage_Bonus|Bonificación de daño crítico}} aumentada un 60%» (antes «Todos los impactos con {{kw_Diamond_Arrows|Flechas de diamante}} son {{kw_Critical_Hits|Impactos críticos}}, con la {{kw_Critical_Damage_Bonus|Bonificación de daño crítico}} aumentada un 60%»)."
+    },
+    {
+      "id": "s08_b124",
+      "text_es": "Objeto único reequilibrado: {{Carnage_Heart|Corazón de la matanza}}."
+    },
+    {
+      "id": "s08_b124_c01",
+      "text_es": "Ahora otorga un 25% del daño físico de los ataques absorbido como vida y ya no otorga la cantidad de vida absorbida aumentada un 100-200%. Estos cambios no afectarán a los objetos existentes."
+    },
+    {
+      "id": "s08_b124_c02",
+      "text_es": "Ahora otorga «Ganas un 50% de daño mientras absorbes» (antes 25-50%). Puedes usar un {{Divine_Orb|Orbe divino}} en los objetos existentes para obtener el nuevo valor."
+    },
+    {
+      "id": "s08_b125",
+      "text_es": "Objeto único reequilibrado: {{Corona_of_the_Red_Sun|Corona del sol rojo}}."
+    },
+    {
+      "id": "s08_b125_c01",
+      "text_es": "Ya no otorga {{kw_Accuracy|Precisión}}."
+    },
+    {
+      "id": "s08_b125_c02",
+      "text_es": "Ahora otorga la {{kw_Armour|Armadura}} aumentada un 40-60%, «Absorbes un 5-15% del daño físico de los ataques como vida contra enemigos con {{kw_Ignite|Quemadura}}» y «La {{kw_Life_Leech|Absorción de vida}} recupera en función del {{kw_Fire_Damage|Daño de fuego}} además del {{kw_Physical_Damage|Daño físico}}». Estos cambios no afectarán a los objetos existentes."
+    },
+    {
+      "id": "s08_b126",
+      "text_es": "Objeto único reequilibrado: {{Cowards_Legacy|El legado del cobarde}}."
+    },
+    {
+      "id": "s08_b126_c01",
+      "text_es": "Ahora otorga la velocidad de movimiento aumentada un 5%, «Est»s maldito con {{kw_Despair|Desesperación}}« y »Se considera que tienes {{kw_Low_Life|Vida baja}}« (antes mientras tenías un 75% de la vida máxima o menos). Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b127",
+      "text_es": "Objeto único reequilibrado: {{Decree_of_Loyalty|Decreto de lealtad}}."
+    },
+    {
+      "id": "s08_b127_c01",
+      "text_es": "Ahora tiene la {{kw_Armour|Armadura}} y el {{kw_Energy_Shield|Escudo de energía}} aumentados un 100-200% (antes 200-300%)."
+    },
+    {
+      "id": "s08_b128",
+      "text_es": "Objeto único reequilibrado: {{Doedres_Tenure|Ocupación de Doedre}}."
+    },
+    {
+      "id": "s08_b128_c01",
+      "text_es": "Ahora tiene «Los hechizos tienen +0.1 segundos al tiempo de lanzamiento total» (antes la velocidad de lanzamiento de hechizos reducida un 15-25%). Las versiones existentes de estos {{Gloves|Guantes}} no se verán afectadas."
+    },
+    {
+      "id": "s08_b129",
+      "text_es": "Objeto único reequilibrado: {{Doryanis_Prototype|Prototipo de Doryani}}."
+    },
+    {
+      "id": "s08_b129_c01",
+      "text_es": "Ahora también proporciona entre -20 y -40% de resistencia al rayo. Este cambio no afectará a los objetos existentes."
+    },
+    {
+      "id": "s08_b129_c02",
+      "text_es": "Ya no puede obtener el modificador cultivado que otorga resistencia al rayo."
+    },
+    {
+      "id": "s08_b130",
+      "text_es": "Objeto único reequilibrado: {{Edyrns_Tusks|Edyrn's Tusks}}."
+    },
+    {
+      "id": "s08_b130_c01",
+      "text_es": "Ahora otorga «No puedes sufrir aturdimiento intenso mientras esprintas» y «Est»s {{kw_Possessed|Poseído}} por el espíritu del jabalí«."
+    },
+    {
+      "id": "s08_b130_c02",
+      "text_es": "Ya no tiene la potencia de ralentización de los {{kw_Debuffs|Efectos nocivos}} que te afectan reducida un 50%."
+    },
+    {
+      "id": "s08_b130_c03",
+      "text_es": "Ya no otorga un 50% de probabilidad de aplicar {{kw_Bleeding|Sangrado}} al impactar."
+    },
+    {
+      "id": "s08_b130_c04",
+      "text_es": "Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b131",
+      "text_es": "Objeto único reequilibrado: {{Empires_Grasp|Agarre del imperio}}."
+    },
+    {
+      "id": "s08_b131_c01",
+      "text_es": "Ya no otorga el {{kw_Physical_Damage|Daño físico}} global aumentado un 10-20%."
+    },
+    {
+      "id": "s08_b131_c02",
+      "text_es": "Ahora otorga {{kw_Sundered_Armour|Armadura fisurada}} al empujar a enemigos con la armadura totalmente rota. Los objetos existentes no recibirán estos cambios."
+    },
+    {
+      "id": "s08_b132",
+      "text_es": "Objeto único reequilibrado: {{Enfolding_Dawn|Amanecer envolvente}}."
+    },
+    {
+      "id": "s08_b132_c01",
+      "text_es": "Ahora otorga +10-20% a todas las {{kw_Resistances|Resistencias}} elementales (antes +5-15%). Los objetos existentes se pueden mejorar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b133",
+      "text_es": "Objeto único reequilibrado: {{Ezomyte_Peak|Ezomyte Peak}}."
+    },
+    {
+      "id": "s08_b133_c01",
+      "text_es": "Ahora otorga +100-160 al umbral de aturdimiento y el área de efecto aumentada un 15-25% (antes 10-20%). Puedes usar un {{Divine_Orb|Orbe divino}} en los objetos existentes para recibir los nuevos valores de área de efecto."
+    }
+  ]
+}

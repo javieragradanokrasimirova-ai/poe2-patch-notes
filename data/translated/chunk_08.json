@@ -1,0 +1,299 @@
+{
+  "chunkId": "chunk_08",
+  "sections": [
+    {
+      "id": "s30",
+      "title_es": "Cambios en el árbol de habilidades pasivas"
+    },
+    {
+      "id": "s31",
+      "title_es": "Cambios en las habilidades"
+    }
+  ],
+  "items": [
+    {
+      "id": "s30_b001",
+      "text_es": "Debido a la gran cantidad de incorporaciones, eliminaciones y modificaciones en el árbol de habilidades pasivas, los personajes existentes pueden reiniciar gratis su árbol de pasivas."
+    },
+    {
+      "id": "s30_b002",
+      "text_es": "¡Los datos del árbol de habilidades pasivas y el JSON con todos los cambios estarán disponibles poco antes del lanzamiento!"
+    },
+    {
+      "id": "s30_b003",
+      "text_es": "Los engarces de {{kw_Jewels|Joyas}} ya no aparecen en las rutas principales de atributos del árbol de habilidades pasivas. Ahora hay 63 engarces de {{kw_Jewels|Joyas}} repartidos por el árbol de habilidades pasivas, situados detrás de las pasivas notables y conectando distintas partes del árbol. El objetivo es recompensar a los jugadores por invertir en los aspectos clave de sus configuraciones y mejorar la conectividad del árbol. Los personajes existentes a los que les falten {{kw_Jewels|Joyas}} engarzadas pueden recuperarlas en su inventario principal con el comando de chat /reclaimjewels."
+    },
+    {
+      "id": "s30_b004",
+      "text_es": "Se han añadido 140 habilidades pasivas nuevas de temática de {{Duelist|Duelista}} a la sección del {{Duelist|Duelista}} y del {{Mercenary|Mercenario}} del árbol de habilidades pasivas."
+    },
+    {
+      "id": "s30_b005",
+      "text_es": "Se han añadido 166 habilidades pasivas nuevas de temática de {{Shadow|Sombra}} a la sección de la {{Shadow|Sombra}} y del {{Monk|Monje}} del árbol de habilidades pasivas."
+    },
+    {
+      "id": "s30_b006",
+      "text_es": "Se han añadido 31 habilidades pasivas nuevas de temática de {{Huntress|Cazadora}} a la sección de la {{Huntress|Cazadora}} y de la {{Ranger|Exploradora}} del árbol de habilidades pasivas."
+    },
+    {
+      "id": "s30_b007",
+      "text_es": "Se han añadido 22 habilidades pasivas nuevas relacionadas con las fisuras a la sección del {{Warrior|Guerrero}} del árbol de habilidades pasivas."
+    },
+    {
+      "id": "s30_b008",
+      "text_es": "Se han añadido al árbol de habilidades pasivas 20 habilidades pasivas nuevas que interactúan con las habilidades de fragmentos."
+    },
+    {
+      "id": "s30_b009",
+      "text_es": "Se han añadido 37 habilidades pasivas nuevas de {{kw_Totems|Totems}} a la sección del {{Warrior|Guerrero}} y del {{Druid|Druida}} del árbol de habilidades pasivas."
+    },
+    {
+      "id": "s30_b010",
+      "text_es": "Se han añadido 23 habilidades pasivas nuevas de hechizos físicos y de inmovilización a la sección de la {{Witch|Bruja}} y de la {{Sorceress|Hechicera}} del árbol de habilidades pasivas."
+    },
+    {
+      "id": "s30_b011",
+      "text_es": "Se han añadido 23 habilidades pasivas nuevas de frascos de maná a la sección de la {{Witch|Bruja}} y de la {{Sorceress|Hechicera}} del árbol de habilidades pasivas."
+    },
+    {
+      "id": "s30_b012",
+      "text_es": "Se han añadido 35 habilidades pasivas nuevas de frascos a la sección de la {{Huntress|Cazadora}} y de la {{Ranger|Exploradora}} del árbol de habilidades pasivas."
+    },
+    {
+      "id": "s30_b013",
+      "text_es": "Se han añadido 12 habilidades pasivas nuevas de {{Decay|Decaimiento}} a la sección de la {{Witch|Bruja}} y de la {{Sorceress|Hechicera}} del árbol de habilidades pasivas."
+    },
+    {
+      "id": "s30_b014",
+      "text_es": "Se han añadido 5 habilidades pasivas nuevas de velocidad de {{kw_Recoup|Recobro}} a la sección del {{Druid|Druida}} del árbol de habilidades pasivas. Las {{kw_Small_Passives|Pasivas pequeñas}} que otorgan {{kw_Recoup|Recobro}} ahora tienen valores del 4% (antes 3%)."
+    },
+    {
+      "id": "s30_b015",
+      "text_es": "Se han añadido 8 habilidades pasivas nuevas relacionadas con la velocidad de {{kw_Ignite|Quemadura}} y el {{kw_Fire_Damage|Daño de fuego}} a la sección del {{Mercenary|Mercenario}} del árbol de habilidades pasivas."
+    },
+    {
+      "id": "s30_b016",
+      "text_es": "Se ha añadido una habilidad pasiva clave al sureste del punto de inicio del {{Duelist|Duelista}}/{{Mercenary|Mercenario}}: Auxilio de emergencia. Tus {{kw_Companions|Compañeros}} usan tus {{Life_Flasks|Frascos de vida}} al alcanzar {{kw_Low_Life|Vida baja}}."
+    },
+    {
+      "id": "s30_b017",
+      "text_es": "Se ha añadido una habilidad pasiva clave al sureste del punto de inicio del {{Duelist|Duelista}}/{{Mercenary|Mercenario}}: Ingenio trarthano. Puedes usar {{kw_Grenade_Skills|Habilidades de granadas}} con cualquier arma marcial en la mano principal y las {{kw_Grenade_Skills|Habilidades de granadas}} requieren consumir 10 {{kw_Charges|Cargas}} del frasco de maná."
+    },
+    {
+      "id": "s30_b018",
+      "text_es": "Se ha añadido una habilidad pasiva clave al este del punto de inicio de la {{Ranger|Exploradora}}/{{Huntress|Cazadora}}: Arquería arcana. Puedes equiparte una varita mientras empuñas un arco y las bonificaciones que obtienes de la varita con estado {{kw_Equipped|Equipado}} se ven reducidas un 50%."
+    },
+    {
+      "id": "s30_b019",
+      "text_es": "Se ha añadido una habilidad pasiva clave al noreste del punto de inicio de la {{Witch|Bruja}}/{{Sorceress|Hechicera}}: Desintegración marchitante. El {{kw_Withered|Marchitamiento}} que infliges también hace que el objetivo reciba {{kw_Hit_Damage|Daño de impactos}} de caos aumentado. No infliges daño degenerativo."
+    },
+    {
+      "id": "s30_b020",
+      "text_es": "Se ha añadido una habilidad pasiva clave al noroeste del punto de inicio de la {{Witch|Bruja}}/{{Sorceress|Hechicera}}: Voluntad indomable. Los modificadores que añaden un porcentaje de tu {{kw_Energy_Shield|Escudo de energía}} {{kw_Maximum|Máximo}} a tu umbral de {{kw_Stun|Aturdimiento}} o de estados alterados añaden, en su lugar, un porcentaje de tu maná {{kw_Maximum|Máximo}} a dicho umbral."
+    },
+    {
+      "id": "s30_b021",
+      "text_es": "Se ha añadido una habilidad pasiva clave al noreste del punto de inicio de la {{Shadow|Sombra}}/{{Monk|Monje}}: Abraza la noche. No tienes {{kw_Spirit|Espíritu}}. El {{kw_Maximum|Máximo}} de guardia nocturna base es 100. Obtienes +10 al {{kw_Maximum|Máximo}} de guardia nocturna por nivel. El daño recibido se reserva de la guardia nocturna antes de descontarse de la vida o del {{kw_Energy_Shield|Escudo de energía}}. La {{kw_Reservation|Reserva}} de guardia nocturna dura 5 segundos."
+    },
+    {
+      "id": "s30_b022",
+      "text_es": "Se ha rediseñado la habilidad pasiva clave {{kw_Pain_Attunement|Ajuste al dolor}}. Ahora otorga «Infliges un 20% más de daño durante 8 segundos cuando te golpea un enemigo mientras tienes {{kw_Low_Life|Vida baja}}» y «Los golpes contra ti tienen un 50% más de {{kw_Critical_Damage_Bonus|Bonificación de daño crítico}}»."
+    },
+    {
+      "id": "s30_b023",
+      "text_es": "Se ha rediseñado la habilidad pasiva clave {{kw_Unwavering_Stance|Postura inquebrantable}}. Ahora otorga «No puedes sufrir aturdimientos leves», «Los golpes que recibes mientras esprintas acumulan un 35% de {{kw_Heavy_Stun|Aturdimiento total}} en vez de aturdirte totalmente» y «La bonificación de esprintar se reduce a la mitad»."
+    },
+    {
+      "id": "s30_b024",
+      "text_es": "Se ha rediseñado la habilidad pasiva clave {{kw_Dance_with_Death|Baile con la muerte}} y se ha trasladado a la zona del {{Duelist|Duelista}} del árbol de pasivas. Ahora otorga «Los golpes con {{kw_Parry|Parada}} aturden totalmente a los enemigos a menos que tengas “Has bailado con la muerte”», «Obtienes “Has bailado con la muerte” cuando aturdes totalmente con {{kw_Parry|Parada}}, durante 2 segundos por cada punto de {{kw_Monster_Power|Poder de los monstruos}}», «Los golpes recibidos mientras usas {{kw_Parry|Parada}} te aturden totalmente, salvo si empezaste a usar {{kw_Parry|Parada}} en los últimos 0.5 segundos» y «Usar {{kw_Parry|Parada}} te provoca un 20% de acumulación de {{kw_Heavy_Stun|Aturdimiento total}}»."
+    },
+    {
+      "id": "s30_b025",
+      "text_es": "Se han eliminado del árbol de habilidades pasivas las fuentes de {{kw_Maximum|Máximo}} de {{kw_Charges|Cargas}} de aguante, frenesí y poder, salvo las habilidades pasivas notables que otorgaban +2, que ahora otorgan +1 al {{kw_Maximum|Máximo}} de un tipo de carga."
+    },
+    {
+      "id": "s30_b026",
+      "text_es": "Las habilidades pasivas notables que antes otorgaban +1 al {{kw_Maximum|Máximo}} de un tipo de carga ahora tienen valores más altos en las demás estadísticas con las que estaba combinado."
+    },
+    {
+      "id": "s30_b027",
+      "text_es": "Todas las fuentes de probabilidad de {{kw_Aftershocks|Réplicas}} de embates ahora son sobrepasantes, y se ha aumentado la cantidad disponible de estas estadísticas."
+    },
+    {
+      "id": "s30_b028",
+      "text_es": "Se han eliminado del árbol de habilidades pasivas casi todas las fuentes de probabilidad de golpe crítico aumentada como parte de los cambios destinados a equiparar la progresión de los críticos con otras formas de incrementar el daño y evitar que sea fácil alcanzar un 100% de probabilidad de crítico. En general, los nodos pasivos existentes se han sustituido por daño condicionado a infligir golpes críticos o por {{kw_Critical_Damage_Bonus|Bonificación de daño crítico}}."
+    },
+    {
+      "id": "s30_b029",
+      "text_es": "Se han eliminado las fuentes de {{kw_Bleeding|Sangrado}} y {{kw_Poison|Veneno}} del árbol de habilidades pasivas para que estos estados alterados sean más difíciles de infligir, pero más potentes. Esto incluye las fuentes de {{kw_Incision|Incision}}."
+    },
+    {
+      "id": "s30_b030",
+      "text_es": "Se han eliminado las fuentes de {{kw_Armour_Break|Rotura de armadura}}, {{kw_Blind|Ceguera}}, {{kw_Daze|Desorientación}} y {{kw_Impale|Empalamiento}} del árbol de habilidades pasivas. Estos perjuicios eran tan fáciles de conseguir que parecían un mero trámite en vez de una forma gratificante de mejorar al personaje. Al hacerlos más difíciles de infligir, pueden ser más potentes y ofrecer interacciones más interesantes a las configuraciones que inviertan en ellos."
+    },
+    {
+      "id": "s30_b031",
+      "text_es": "Las habilidades pasivas de frascos que otorgaban bonificaciones adicionales mientras duraban sus efectos ahora las otorgan durante un tiempo fijo. Por lo general, al usar un frasco quieres recuperar ese recurso cuanto antes y volver a tener toda la vida o el maná para seguir luchando. Antes, invertir en la potencia de los frascos podía ser contraproducente porque sus efectos desaparecían cuando se llenaba el recurso. Con una duración fija para las bonificaciones adicionales, podrás aprovecharlas por completo aunque inviertas en frascos."
+    },
+    {
+      "id": "s30_b032",
+      "text_es": "Los valores de las habilidades pasivas de tasa de recuperación de los frascos de maná se han multiplicado por aproximadamente 2.5. La mayoría ahora otorga un 25% (antes 10%)."
+    },
+    {
+      "id": "s30_b033",
+      "text_es": "Los valores de las habilidades pasivas de recuperación de vida de los frascos se han multiplicado por aproximadamente 2. La mayoría ahora otorga un 20% (antes 10%)."
+    },
+    {
+      "id": "s30_b034",
+      "text_es": "Los valores de las habilidades pasivas de frascos que otorgan {{kw_Charges|Cargas}} de frasco por segundo se han multiplicado por aproximadamente 2.5. La mayoría ahora otorga 0.25 {{kw_Charges|Cargas}} por segundo (antes 0.1)."
+    },
+    {
+      "id": "s30_b035",
+      "text_es": "Se han eliminado del árbol de habilidades pasivas las fuentes de {{kw_Maximum|Máximo}} de {{kw_Charges|Cargas}} de aguante, frenesí y poder, salvo las habilidades pasivas notables que otorgaban +2, que ahora otorgan +1 al {{kw_Maximum|Máximo}} de un tipo de carga."
+    },
+    {
+      "id": "s30_b036",
+      "text_es": "La pasiva notable {{Growing_Peril|Peligro creciente}}, que solo se obtiene mediante unción, ahora otorga un 1% de {{kw_Chaos_Damage|Daño de caos}} degenerativo aumentado por cada punto de resistencia al caos hasta su límite (antes 1% de {{kw_Chaos_Damage|Daño de caos}} degenerativo aumentado por cada punto de {{kw_Volatility|Volatilidad}})."
+    },
+    {
+      "id": "s30_b037",
+      "text_es": "Se ha actualizado la descripción de la habilidad pasiva notable Inmunidades cristalinas para aclarar que exige tener más gemas de asistencia de un color que de cualquier otro, sin que deban superar la mitad del total."
+    },
+    {
+      "id": "s31_b001",
+      "text_es": "El Encapuchado ahora puede remodelar tus gemas de habilidad y de asistencia a cambio de oro, convirtiéndolas en gemas en bruto del mismo tipo y nivel. Las gemas que no se pueden crear a partir de una gema en bruto no se pueden remodelar."
+    },
+    {
+      "id": "s31_b002",
+      "text_es": "Se ha sustituido el tiempo total de ataque de todas las habilidades que antes lo tenían por tiempo de ataque agregado. Así, estas habilidades se benefician plenamente de los modificadores globales de velocidad de ataque y se sigue reduciendo el efecto del arma sobre su velocidad de ataque. Como resultado, unas pocas habilidades de desplazamiento ahora tienen un tiempo mínimo de ataque. No se espera que las configuraciones habituales alcancen esos valores. Su único fin es evitar que estas habilidades permitan desplazarse a una velocidad desproporcionada en configuraciones con una velocidad de ataque extremadamente alta. Más abajo se detallan los cambios de cada habilidad afectada."
+    },
+    {
+      "id": "s31_b003",
+      "text_es": "Se ha ajustado el funcionamiento de los tiempos de recarga de las habilidades de los jugadores:"
+    },
+    {
+      "id": "s31_b003_c01",
+      "text_es": "En la mayoría de las habilidades con tiempo de recarga, este empieza cuando comienza su efecto, en vez de empezar al comenzar a usar la habilidad. Así, una interrupción ya no inicia el tiempo de recarga de la habilidad."
+    },
+    {
+      "id": "s31_b003_c02",
+      "text_es": "Eludir el tiempo de recarga de una habilidad ahora también reinicia su tiempo de recarga."
+    },
+    {
+      "id": "s31_b003_c03",
+      "text_es": "Se han mejorado y unificado algunas descripciones de estadísticas relativas a los tiempos de recarga."
+    },
+    {
+      "id": "s31_b004",
+      "text_es": "Se ha rediseñado el movimiento ligado a las animaciones de las habilidades de los jugadores, como dar un paso hacia un enemigo para golpearlo o saltar para ejecutar un embate. Su comportamiento ha cambiado de las siguientes formas:"
+    },
+    {
+      "id": "s31_b004_c01",
+      "text_es": "Ahora el movimiento puede encontrar una ruta alrededor de los obstáculos en casos en los que antes no podía, lo que reduce las ocasiones en las que te quedas atascado con pequeños elementos del terreno o con otros enemigos."
+    },
+    {
+      "id": "s31_b004_c02",
+      "text_es": "La distancia recorrida ahora aumenta con los modificadores de velocidad de movimiento del jugador si el movimiento comienza al empezar a usar la habilidad y se produce en una dirección parecida a la que llevaba el jugador antes de iniciarla. Así se evita la pérdida brusca de impulso que antes sufrían muchas de estas habilidades al usarlas mientras te movías a gran velocidad. El efecto de la velocidad de movimiento sobre la distancia recorrida es mayor al comienzo de la habilidad y disminuye conforme esta avanza, aunque los detalles varían según la habilidad."
+    },
+    {
+      "id": "s31_b004_c03",
+      "text_es": "La distancia recorrida ahora disminuye según la velocidad de uso de la habilidad. Esto reduce los casos en los que, con una velocidad de ataque alta, repetir ciertos ataques que incorporan un desplazamiento considerable podía resultar más rápido que correr. Muchos ataques cuerpo a cuerpo ya se comportaban así y no han recibido más ajustes."
+    },
+    {
+      "id": "s31_b004_c04",
+      "text_es": "Ninguno de los cambios anteriores se aplica a los desplazamientos rápidos, los teletransportes, los saltos largos ni otros casos en los que el movimiento es una parte importante de la habilidad, aunque la mayoría ya puede rodear obstáculos."
+    },
+    {
+      "id": "s31_b005",
+      "text_es": "Todas las habilidades de viento que pueden beneficiarse de las {{kw_Elemental_Ground_Surfaces|Superficies de suelo elemental}} ahora pueden beneficiarse de los tres elementos a la vez."
+    },
+    {
+      "id": "s31_b006",
+      "text_es": "Se han rediseñado los golpes espirituales, como los que crean los golpes con {{kw_Ancestral_Boost|Fortalecimiento ancestral}}, para corregir varios errores y permitir su uso en más situaciones. Entre otros cambios, ahora se crean siempre, aunque no haya un enemigo al que apuntar, y atacan poco después que el jugador en vez de hacerlo exactamente a la vez."
+    },
+    {
+      "id": "s31_b007",
+      "text_es": "Los golpes con {{kw_Ancestral_Boost|Fortalecimiento ancestral}} ahora crean 2 ancestros cuyo comportamiento se ha mejorado considerablemente en todo el juego, lo que a menudo permite que tú y los ancestros golpeéis al mismo objetivo. Los ancestros infligen daño como si fueras tú, pero infligen un 50% menos de daño."
+    },
+    {
+      "id": "s31_b008",
+      "text_es": "Las habilidades de golpe canalizadas ahora pueden recibir {{kw_Ancestral_Boost|Fortalecimiento ancestral}}. El espíritu canalizará la habilidad durante el mismo tiempo que el jugador, hasta el tiempo máximo de mantenimiento de la habilidad si esta es sostenida."
+    },
+    {
+      "id": "s31_b009",
+      "text_es": "Los espíritus ancestrales de {{kw_Ancestral_Boost|Fortalecimiento ancestral}} ya no pueden usar habilidades que tengan una condición de uso, como un requisito de {{kw_Glory|Gloria}}."
+    },
+    {
+      "id": "s31_b010",
+      "text_es": "La generación de energía con habilidades modificada por el porcentaje del umbral de estados alterados del enemigo ahora se ajusta a su descripción. El porcentaje tiene un límite del 100%, por lo que el {{kw_Maximum|Máximo}} de energía base que se puede generar en cada instancia de generación es igual al {{kw_Monster_Power|Poder de los monstruos}} del objetivo. Antes, aumentar el daño más allá de cierto punto respecto al umbral de estados alterados del enemigo generaba más energía."
+    },
+    {
+      "id": "s31_b011",
+      "text_es": "El jugador ahora tiene que pagar el coste de las habilidades que usan los {{kw_Totems|Totems}} cada vez que estos las usan."
+    },
+    {
+      "id": "s31_b012",
+      "text_es": "Los objetos que usan tus habilidades por ti, como los {{kw_Totems|Totems}}, usan los tiempos de recarga de tus habilidades al utilizarlas, en vez de tener sus propios tiempos de recarga independientes. Estos objetos también pueden consumir tus {{kw_Charges|Cargas}} o infusiones para esas habilidades."
+    },
+    {
+      "id": "s31_b013",
+      "text_es": "Las habilidades y asistencias que se activan de forma inherente y tenían un coste de maná de 0 ahora no tienen coste. Antes, esto hacía que las fuentes de costes agregados (maná, coste de vida o {{kw_Rage|Furia}}) se aplicasen a estas {{kw_Triggered_Skills|Habilidades de activación}}. Este cambio afecta a las siguientes habilidades y asistencias: {{Accelerated_Growth|Crecimiento acelerado}}, {{Armour_Explosion|Explosión de armadura}}, {{Battershout|Grito vapuleador}}, Explosión de sangre, Explosión de {{Bone_Shrapnel|Metralla de hueso}}, {{Brambleslam|Embate de matorral}}, {{Burning_Inscription|Inscripción ardiente}}, Sapos de ciénaga explosivos, {{Caltrops|Abrojos}}, Descarga catalizadora, Asistencia de {{Charged_Mark|Señal cargada}}, Grito corrupto, {{Coursing_Current|Flujo de corriente}}, Impacto de rayo, {{Crater|Crater}}, {{Creeping_Chill|Escalofrío}}, Consecuencias oscuras, {{Deadly_Resolve|Resolución letal}}, {{Decompose|Descomposición}}, {{Electromagnetism|Electromagnetismo}}, {{Elemental_Discharge|Descarga elemental}}, {{Elemental_Surge|Sobrecarga elemental}}, Abraza la caída, Chispas con estado {{kw_Empowered|Potenciado}}, {{Fan_the_Flames|Avivar las llamas}}, {{Fiery_Death|Muerte ardiente}}, Recuperación ardiente, {{Flame_Pillar|Pilar de fuego}}, {{Fortifying_Cry|Grito fortificador}}, Fragmentación propia, Fuerza del vendaval, Resurrección sombría, Pira macabra, {{Haemocrystals|Hemocristales}}, Tormenta de granizo, {{kw_Ice_Fragments|Fragmentos de hielo}}, {{Iron_Ward|Barrera de hierro}}, {{Living_Lightning|Living Lightning}}, {{Mana_Flare|Destello de maná}}, Meteoro, {{Molten_Shower|Lluvia fundida}}, {{Plague_Bearer|Portador de plaga}}, Estallido de plaga, {{Poison_Spores|Esporas venenosas}}, {{Decay|Decaimiento}} profano, {{Quill_Burst|Estallido de espinas}}, {{Righteous_Descent|Descenso justiciero}}, {{Shattering_Spite|Rencor fragmentador}}, Piedra correteante, {{Soaring_Midnight|Vuelo de medianoche}}, {{Starborn_Onslaught|Fervor estelar}}, Lluvia de estrellas, {{Static_Shocks|Choques electrostáticos}}, Invocar lobo, Venganza de Tawhoa, Pacto retorcido, {{Valakos_Charge|Carga de Valako}}, {{Volcanic_Eruption|Erupción volcánica}} y Pasos volcánicos."
+    },
+    {
+      "id": "s31_b014",
+      "text_es": "Las {{kw_Aftershocks|Réplicas}} de las {{kw_Molten_Fissures|Fisuras fundidas}} (de habilidades como {{Volcanic_Fissure|Fisura volcánica}} o {{Forge_Hammer|Martillo de la forja}}) ahora pueden golpear al mismo objetivo varias veces si varias fisuras producen {{kw_Aftershocks|Réplicas}} a la vez bajo él. A estos efectos, las ramificaciones de una fisura forman parte de la misma fisura."
+    },
+    {
+      "id": "s31_b015",
+      "text_es": "El tiempo mínimo entre las {{kw_Aftershocks|Réplicas}} de una fisura fundida ahora es de 0.5 segundos (antes 0.2 segundos) y todas las habilidades que crean {{kw_Molten_Fissures|Fisuras fundidas}} ahora infligen un 70% menos de daño con las {{kw_Aftershocks|Réplicas}}."
+    },
+    {
+      "id": "s31_b016",
+      "text_es": "Se ha añadido el tipo no muerto a las habilidades de {{kw_Minions|Esbirros}} que pertenecen a la categoría de monstruos no muertos. Actualmente son las siguientes: {{Raise_Zombie|Levantar zombi}}, Cristal de alma, Invocar esqueleto {{Arsonist|Pirómano}}, Invocar esqueleto bruto, Invocar esqueleto clérigo, Invocar esqueleto mago de escarcha, Invocar esqueleto saqueador, Invocar esqueleto francotirador, Invocar espectro, Invocar esqueleto mago de tormentas, Invocar esqueleto guerrero y {{Unearth|Exhumar}}."
+    },
+    {
+      "id": "s31_b017",
+      "text_es": "Se han estandarizado y unificado los cálculos de daño de los {{kw_Minions|Esbirros}}, lo que corrige varios problemas con los espectros y las bestias domesticadas. Dos de los errores corregidos tienen un impacto considerable en el equilibrio:"
+    },
+    {
+      "id": "s31_b017_c01",
+      "text_es": "Los cálculos que debían establecer el daño físico de ataque base de un espectro o una bestia domesticada se aplicaban a todo su daño. Con la corrección, los espectros y las bestias domesticadas ahora infligen mucho menos daño con hechizos y se benefician mucho menos del daño fijo agregado a los ataques: aproximadamente un 25% menos al nivel 10 de la gema, un 55% menos al nivel 20 y un 70% menos al nivel 30."
+    },
+    {
+      "id": "s31_b017_c02",
+      "text_es": "Los {{kw_Minions|Esbirros}} de mayor poder deberían beneficiarse más del daño de ataque fijo agregado que los más débiles. Por un error independiente, esto no se aplicaba a los espectros ni a las bestias domesticadas. Ya se ha corregido, lo que tiene un efecto menor en la mayoría de los casos, pero compensa en gran medida la corrección anterior para los espectros y las bestias domesticadas de ataque de mayor poder. Por ejemplo, ¡las cuadrilas obtienen un 100% más de daño agregado y el {{Mighty_Silverfist|Puñoplateado poderoso}} obtiene un 363% más!"
+    },
+    {
+      "id": "s31_b018",
+      "text_es": "Al subir el nivel de una habilidad que invoca {{kw_Minions|Esbirros}} ahora se indica expresamente que mejorarán las estadísticas base de esos {{kw_Minions|Esbirros}}."
+    },
+    {
+      "id": "s31_b019",
+      "text_es": "La calidad de las gemas de {{kw_Minions|Esbirros}} persistentes ahora también se aplica a las habilidades que estos {{kw_Minions|Esbirros}} usan cuando se les da la orden, en vez de afectar solo a la habilidad persistente que el jugador usa para invocarlos."
+    },
+    {
+      "id": "s31_b020",
+      "text_es": "{{kw_Parry|Parada}} y {{Raise_Shield|Levantar escudo}} ahora progresan de forma inherente con el nivel de la gema del nivel 1 al 20. Antes estas habilidades solo tenían un nivel. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s31_b021",
+      "text_es": "Las habilidades de mejoras persistentes otorgadas por objetos ya no permiten tener activa una copia adicional de la habilidad. Antes era posible, por ejemplo, si el personaje tenía equipada una gema de mejora persistente que otorgaba la misma habilidad que el objeto."
+    },
+    {
+      "id": "s31_b022",
+      "text_es": "Al usar una habilidad con {{kw_Limit|Límite}} cuando el número de objetos activos de esa habilidad supera su {{kw_Limit|Límite}}, ahora solo se elimina una cantidad de objetos igual a la cantidad de objetos nuevos creados, en vez de eliminar objetos hasta alcanzar el {{kw_Limit|Límite}} de la habilidad. Esto facilita el uso de varias habilidades distintas con diferentes valores para un {{kw_Limit|Límite}} compartido. El {{kw_Limit|Límite}} de {{kw_Totems|Totems}} no se ve afectado, ya que los {{kw_Totems|Totems}} se comportaban así."
+    },
+    {
+      "id": "s31_b023",
+      "text_es": "Las nubes de {{kw_Poison|Veneno}} ya no detonan al entrar en contacto con un enemigo que sufre {{kw_Ignite|Quemadura}}."
+    },
+    {
+      "id": "s31_b024",
+      "text_es": "Al aplicarse, {{kw_Sundered_Armour|Armadura fisurada}} y {{kw_Riven_Armour|Armadura rajada}} ahora reinician en los objetivos la duración de la rotura total de {{kw_Armour|Armadura}} y heredan su duración (antes estos efectos terminaban cuando acababa la rotura total de {{kw_Armour|Armadura}} o al cabo de 6 segundos)."
+    },
+    {
+      "id": "s31_b025",
+      "text_es": "Al aplicarse, {{kw_Broken_Stance|Postura rota}} ahora reinicia en los objetivos la duración de la {{kw_Daze|Desorientación}} existente y hereda su duración (antes duraba 60 segundos o hasta que terminaba el perjuicio de {{kw_Daze|Desorientación}} y no reiniciaba su duración)."
+    }
+  ]
+}

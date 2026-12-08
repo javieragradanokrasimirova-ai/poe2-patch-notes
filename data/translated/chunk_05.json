@@ -1,0 +1,231 @@
+{
+  "chunkId": "chunk_05",
+  "sections": [
+    {
+      "id": "s09",
+      "title_es": "Cambios para los jugadores"
+    }
+  ],
+  "items": [
+    {
+      "id": "s09_b001",
+      "text_es": "Se ha ajustado la experiencia que se obtiene a lo largo de la campaña para reducir los casos en los que los jugadores se quedan por debajo del nivel de los monstruos a los que se enfrentan."
+    },
+    {
+      "id": "s09_b002",
+      "text_es": "Se ha rediseñado la mecánica de la {{kw_Corrupted_Blood|Sangre corrupta}}. Ahora es un efecto nocivo que provoca {{kw_Life_Loss|Pérdida de vida}} adicional al recibir daño. Por defecto, la cantidad de {{kw_Corrupted_Blood|Sangre corrupta}} que se puede infligir a un jugador o monstruo está limitada a la mitad de su vida máxima. Al perder vida por recibir daño, se elimina una cantidad equivalente de {{kw_Corrupted_Blood|Sangre corrupta}} para duplicar la vida perdida. Si el daño provoca una {{kw_Life_Loss|Pérdida de vida}} superior a la cantidad de {{kw_Corrupted_Blood|Sangre corrupta}} que se puede eliminar, el exceso no se duplica. La recuperación de vida sobrante elimina {{kw_Corrupted_Blood|Sangre corrupta}} sin causar daño. Los impactos que infligen {{kw_Corrupted_Blood|Sangre corrupta}} no pueden eliminarla a la vez."
+    },
+    {
+      "id": "s09_b003",
+      "text_es": "Se ha añadido una nueva mecánica a varias habilidades de caos llamada {{Decay|Decaimiento}}. El {{Decay|Decaimiento}} es un efecto nocivo que aplican ciertas habilidades de caos, como {{Contagion|Contagio}}, {{Essence_Drain|Drenar esencia}} y {{Profane_Ritual|Ritual profano}}. Las habilidades que interactúan con el {{Decay|Decaimiento}}, como {{Soul_Extraction|Soul Extraction}}, pueden eliminarlo."
+    },
+    {
+      "id": "s09_b004",
+      "text_es": "Algunos efectos que solo se activaban contra enemigos con la vida llena no funcionaban bien al jugar con amigos (o con amigos en forma de {{kw_Companions|Compañeros}} o {{kw_Minions|Esbirros}}), así que hemos añadido una nueva mecánica llamada golpes iniciales. Un impacto se considera un golpe inicial si la vida del enemigo alcanzado cumple un determinado umbral antes de aplicar el daño del impacto. Ese umbral es del 65% o superior para los enemigos normales, del 80% para los mágicos, del 90% para los raros y del 95% para los únicos. Esta nueva palabra clave aparece en objetos como el {{Totemic_Greatclub|Garrote totémico}} único {{Marohi_Erqi|Marohi Erqi}}, que ahora tiene «Los golpes iniciales infligen {{kw_Heavy_Stun|Aturdimiento total}} a los enemigos» (antes «{{kw_Stuns|Aturde}} del todo a los enemigos que tienen la vida llena»), o en {{kw_Decimating_Strike|Golpe aniquilador}}, que ahora dice «Los golpes iniciales eliminan entre un 5% y un 30% de la vida antes de aplicar el daño del impacto»."
+    },
+    {
+      "id": "s09_b005",
+      "text_es": "El {{kw_Poison|Veneno}} ahora tiene una duración base de 4 segundos (antes 2)."
+    },
+    {
+      "id": "s09_b006",
+      "text_es": "Se ha introducido el {{kw_Poison|Veneno}} necrótico, que no cuenta para el {{kw_Maximum|Máximo}} de venenos que pueden afectar a un objetivo simultáneamente. En todo lo demás, funciona igual que el {{kw_Poison|Veneno}} normal."
+    },
+    {
+      "id": "s09_b007",
+      "text_es": "Las nubes de gas ahora infligen siempre un único {{kw_Poison|Veneno}} necrótico que permanece en el objetivo mientras este siga dentro de la nube. Ya no infligen nuevos venenos repetidamente mientras los objetivos permanecen dentro. Un objetivo solo puede estar afectado por un veneno de las nubes de gas a la vez."
+    },
+    {
+      "id": "s09_b008",
+      "text_es": "La magnitud base del {{kw_Bleeding|Sangrado}} ahora inflige por segundo un {{kw_Physical_Damage|Daño físico}} equivalente al 30% del {{kw_Physical_Damage|Daño físico}} del impacto que lo infligió, calculado antes de la mitigación (antes 15%)."
+    },
+    {
+      "id": "s09_b009",
+      "text_es": "El {{kw_Bleeding|Sangrado}} ahora tiene una duración base de 8 segundos en los monstruos (antes 5 segundos). Los jugadores y los {{kw_Minions|Esbirros}} conservan su duración anterior."
+    },
+    {
+      "id": "s09_b010",
+      "text_es": "La duración base de la {{kw_Ignite|Quemadura}} ahora es de 5 segundos (antes 4 segundos)."
+    },
+    {
+      "id": "s09_b011",
+      "text_es": "Los efectos de {{kw_Ignite|Quemadura}} infligidos por habilidades asistidas por {{Wildfire|Fuego desatado}} y otros efectos similares ahora se propagan cada 0.5 segundos (antes 1 segundo)."
+    },
+    {
+      "id": "s09_b012",
+      "text_es": "El efecto beneficioso {{kw_Arcane_Surge|Sobrecarga arcana}} ahora dura 8 segundos (antes 4)."
+    },
+    {
+      "id": "s09_b013",
+      "text_es": "Ya no se puede obtener el efecto beneficioso de {{kw_Volatility|Volatilidad}}. Se han eliminado todas sus fuentes y las gemas de asistencia relacionadas se borrarán al iniciar sesión."
+    },
+    {
+      "id": "s09_b014",
+      "text_es": "La {{kw_Exposure|Exposición}} ahora aplica -30% a las {{kw_Resistances|Resistencias}} elementales salvo que se indique lo contrario (antes -20%)."
+    },
+    {
+      "id": "s09_b015",
+      "text_es": "En la Prueba de los Sekhemas, el daño infligido a la barrera ahora provoca pérdida de {{kw_Honour|Honor}}."
+    },
+    {
+      "id": "s09_b016",
+      "text_es": "Ahora puedes tener un {{kw_Maximum|Máximo}} de 6 espacios para viales (antes 3)."
+    },
+    {
+      "id": "s09_b017",
+      "text_es": "El efecto nocivo {{kw_Critical_Weakness|Debilidad crítica}} ahora otorga +1% a la probabilidad total de impacto crítico (antes a la probabilidad base de impacto crítico), así que los modificadores porcentuales a la probabilidad de impacto crítico del impacto ya no lo escalan. Ahora dura 8 segundos por defecto (antes 4) y tiene un {{kw_Maximum|Máximo}} de 10 acumulaciones (antes 20)."
+    },
+    {
+      "id": "s09_b018",
+      "text_es": "La {{kw_Armour_Break|Rotura de armadura}} y la rotura total de {{kw_Armour|Armadura}} en los enemigos ahora tienen una duración base de 15 segundos (antes 12)."
+    },
+    {
+      "id": "s09_b019",
+      "text_es": "Con la {{kw_Armour|Armadura}} totalmente rota, el {{kw_Physical_Damage|Daño físico}} recibido ahora está aumentado un 25% (antes 20%)."
+    },
+    {
+      "id": "s09_b020",
+      "text_es": "La {{kw_Sundered_Armour|Armadura fisurada}} ahora hace que el {{kw_Physical_Damage|Daño físico}} recibido esté aumentado un 25% adicional (antes 20%)."
+    },
+    {
+      "id": "s09_b021",
+      "text_es": "Ahora es más fácil aplicar el {{kw_Impale|Empalamiento}} y hay nuevas opciones en el árbol de habilidades pasivas para potenciarlo. Su {{kw_Limit|Límite}} por defecto ahora es de 20 acumulaciones (antes 60)."
+    },
+    {
+      "id": "s09_b022",
+      "text_es": "Extraer el {{kw_Impale|Empalamiento}} de un objetivo envenenado ahora provoca una explosión que inflige {{kw_Physical_Damage|Daño físico}} secundario al objetivo y a todos los demás objetivos en un radio de 1.5 metros. El daño equivale al que tenía almacenado el {{kw_Impale|Empalamiento}} y no puede escalarse."
+    },
+    {
+      "id": "s09_b023",
+      "text_es": "Los impactos que pueden infligir {{kw_Impale|Empalamiento}} ya no pueden extraerlo en ningún caso. Los {{Gloves|Guantes}} únicos {{Dreadfist|Puño del terror}} pierden el modificador «Los {{kw_Critical_Hits|Impactos críticos}} no pueden extraer {{kw_Impale|Empalamiento}}», ya que ahora es una consecuencia automática de su modificador «Los {{kw_Critical_Hits|Impactos críticos}} infligen {{kw_Impale|Empalamiento}}»."
+    },
+    {
+      "id": "s09_b024",
+      "text_es": "Ahora se puede consumir el {{kw_Freeze|Congelamiento}} y la retención de un enemigo varias veces antes de eliminar la inmovilización. Por defecto, se puede consumir el {{kw_Freeze|Congelamiento}} o la retención de los enemigos normales y mágicos una vez, la de los raros dos veces y la de los monstruos únicos tres veces. Los enemigos a los que se les consuma un efecto nocivo de este modo solo se volverán inmunes cuando se haya consumido suficientes veces para eliminarlo por completo. También hay formas de aumentar el número de veces que se pueden consumir estos efectos."
+    },
+    {
+      "id": "s09_b025",
+      "text_es": "Se han introducido varios cambios para resolver problemas con los frascos. El motivo principal es que observamos que incluso los personajes que invertían en los frascos se quedaban a menudo sin cargas en sus frascos de vida y de maná durante los combates contra jefes. En esa situación, no puedes usar tus habilidades y apenas te queda otra opción que reaparecer y volver a intentarlo (o morir). Esto se observaba sobre todo al jugar con configuraciones menos potentes. El objetivo es que invertir en los frascos merezca más la pena al potenciar considerablemente su efecto y facilitar mucho el mantenimiento de sus cargas. Invertir en mantener las cargas de los frascos debería ser una opción tan buena como invertir en absorción de vida o en {{kw_Mana_Leech|Absorción de maná}}. Los detalles de estos cambios se encuentran más abajo, en los apartados de cambios en el árbol de habilidades pasivas, las habilidades, los objetos únicos y los objetos."
+    },
+    {
+      "id": "s09_b026",
+      "text_es": "El efecto nocivo de {{kw_Withered|Marchitamiento}} ahora hace que el daño degenerativo recibido esté aumentado un 5% y puede infligirse hasta 10 veces (antes aumentaba un 5% el {{kw_Chaos_Damage|Daño de caos}} recibido)."
+    },
+    {
+      "id": "s09_b027",
+      "text_es": "El {{kw_Jagged_Ground|Suelo irregular}} ahora tiene una duración base de 4 segundos. Se han actualizado las descripciones de las habilidades activas para indicarlo. Las gemas de asistencia y otras fuentes con la duración base de 4 segundos ahora solo indicarán que crean {{kw_Jagged_Ground|Suelo irregular}} al cumplirse su condición."
+    },
+    {
+      "id": "s09_b028",
+      "text_es": "El {{kw_Jagged_Ground|Suelo irregular}} ahora reduce por defecto un 40% la velocidad de movimiento de los enemigos que están en su área."
+    },
+    {
+      "id": "s09_b029",
+      "text_es": "El efecto beneficioso {{kw_Archon_of_Undeath|Arconte de la no muerte}} ahora otorga un 25% más de daño de los esbirros no muertos (antes daño de esbirros), y una velocidad de recuperación del enfriamiento aumentada un 100% para las habilidades de orden de esbirros no muertos (antes un 200% más de {{kw_Cooldown_Recovery_Rate|Velocidad de recuperación del enfriamiento}} para las habilidades de orden). Las habilidades de {{kw_Temporary_Minion|Esbirro temporal}} tienen un 100% más de {{kw_Limit|Límite}} de {{kw_Minions|Esbirros}} invocados (sin cambios)."
+    },
+    {
+      "id": "s09_b030",
+      "text_es": "El {{kw_Combo|Combo}} ahora decae siempre tras 6 segundos. Antes, cada gema de habilidad o de asistencia fijaba su propio intervalo."
+    },
+    {
+      "id": "s09_b031",
+      "text_es": "Al empuñar dos armas, los ataques que impactan con ambas en un solo uso siempre usarán la velocidad de ataque media de las dos. Antes, esto variaba según la habilidad. Las habilidades que alternan el arma entre usos siguen utilizando la velocidad de ataque del arma empleada en cada uso."
+    },
+    {
+      "id": "s09_b032",
+      "text_es": "Al empuñar dos armas, los ataques activados por un impacto de arma ahora siempre usan el daño de esa arma. Los demás ataques activados ahora siempre alternan entre las dos armas."
+    },
+    {
+      "id": "s09_b033",
+      "text_es": "Han cambiado los efectos beneficiosos de {{kw_Spirit|Espíritu}} que otorga al jugador el Rito de paso o cualquier otra fuente. A continuación se detalla lo que otorga ahora cada efecto beneficioso de {{kw_Spirit|Espíritu}}."
+    },
+    {
+      "id": "s09_b033_c01",
+      "text_es": "{{kw_Spirit_Of_The_Owl|Espíritu del búho}}. Los jugadores poseídos por el {{kw_Spirit_Of_The_Owl|Espíritu del búho}} tienen la {{kw_Energy_Shield_Recharge_Rate|Velocidad de recarga del escudo de energía}} aumentada un 25% y el daño aumentado un 30%, y ganan un 20% del daño como {{kw_Extra_Cold_Damage|Daño de hielo extra}}. También invocan periódicamente un búho espiritual que conjura un tornado de hielo que congela y escarcha."
+    },
+    {
+      "id": "s09_b033_c02",
+      "text_es": "{{kw_Spirit_Of_The_Serpent|Espíritu de la serpiente}}. Los jugadores poseídos por el {{kw_Spirit_Of_The_Serpent|Espíritu de la serpiente}} ganan un 20% del daño como {{kw_Extra_Chaos_Damage|Daño de caos extra}} y tienen la magnitud del {{kw_Poison|Veneno}} que infligen aumentada un 50% y el daño aumentado un 30%. También los acompañan serpientes espirituales que atacan periódicamente a los enemigos con {{kw_Chaos_Damage|Daño de caos}} que envenena."
+    },
+    {
+      "id": "s09_b033_c03",
+      "text_es": "{{kw_Spirit_Of_The_Primate|Espíritu del primate}}. Los jugadores poseídos por el {{kw_Spirit_Of_The_Primate|Espíritu del primate}} tienen el daño de esbirros aumentado un 30%, +23% a la resistencia al caos y +3% a la resistencia máxima al caos. También invocan periódicamente un grupo de primates espirituales."
+    },
+    {
+      "id": "s09_b033_c04",
+      "text_es": "{{kw_Spirit_Of_The_Bear|Espíritu del oso}}. Los jugadores poseídos por el {{kw_Spirit_Of_The_Bear|Espíritu del oso}} tienen la velocidad de regeneración de vida aumentada un 30%, el umbral de {{kw_Stun|Aturdimiento}} aumentado un 60%, la acumulación de {{kw_Stun|Aturdimiento}} aumentada un 60% y el daño recibido reducido un 8%. También invocan periódicamente un oso espiritual que usa ataques de embate e inflige daño de {{kw_Stun|Aturdimiento}} extra."
+    },
+    {
+      "id": "s09_b033_c05",
+      "text_es": "{{kw_Spirit_Of_The_Boar|Espíritu del jabalí}}. Los jugadores poseídos por el {{kw_Spirit_Of_The_Boar|Espíritu del jabalí}} ganan un 20% del daño como {{kw_Physical_Damage|Daño físico}} extra, tienen la magnitud del {{kw_Bleeding|Sangrado}} que infligen aumentada un 50% y el daño recibido reducido un 8%. También invocan periódicamente jabalíes espirituales que explotan, infligen {{kw_Physical_Damage|Daño físico}} y agravan el {{kw_Bleeding|Sangrado}}."
+    },
+    {
+      "id": "s09_b033_c06",
+      "text_es": "{{kw_Spirit_Of_The_Ox|Espíritu del buey}}. Los jugadores poseídos por el {{kw_Spirit_Of_The_Ox|Espíritu del buey}} tienen reducida un 50% la potencia de ralentización de los {{kw_Debuffs|Efectos nocivos}} que les afectan, tienen el {{kw_Elemental_Ailment_Threshold|Umbral de los estados alterados elementales}} y la {{kw_Armour|Armadura}} aumentados un 60% y el daño recibido reducido un 8%. También invocan periódicamente una estampida de bueyes espirituales que arrolla y aplasta a los enemigos."
+    },
+    {
+      "id": "s09_b033_c07",
+      "text_es": "{{kw_Spirit_Of_The_Wolf|Espíritu del lobo}}. Los jugadores poseídos por el {{kw_Spirit_Of_The_Wolf|Espíritu del lobo}} tienen la {{kw_Skill_Speed|Velocidad de habilidades}} aumentada un 10% y la velocidad de movimiento aumentada un 5%, y rompen {{kw_Armour|Armadura}} por un valor equivalente al 10% del {{kw_Hit_Damage|Daño de impactos}} infligido. También invocan periódicamente un lobo espiritual que usa un ataque de arremetida que mutila."
+    },
+    {
+      "id": "s09_b033_c08",
+      "text_es": "{{kw_Spirit_Of_The_Stag|Espíritu del ciervo}}. Los jugadores poseídos por el {{kw_Spirit_Of_The_Stag|Espíritu del ciervo}} tienen +3% a todas las {{kw_Resistances|Resistencias}} elementales máximas, la {{kw_Skill_Speed|Velocidad de habilidades}} aumentada un 10% y la velocidad de movimiento aumentada un 5%, y ganan un 20% del daño como {{kw_Extra_Lightning_Damage|Daño de rayo extra}}. También invocan periódicamente un ciervo espiritual que hace caer rayos que electrocutan."
+    },
+    {
+      "id": "s09_b033_c09",
+      "text_es": "{{kw_Spirit_Of_The_Cat|Espíritu del gato}}. Los jugadores poseídos por el {{kw_Spirit_Of_The_Cat|Espíritu del gato}} tienen el índice de {{kw_Evasion|Evasion}} aumentado un 60%, la probabilidad de impacto crítico aumentada un 30%, la {{kw_Skill_Speed|Velocidad de habilidades}} aumentada un 10% y la velocidad de movimiento aumentada un 5%. También invocan periódicamente una oleada devastadora de gatos espirituales que infligen mucho daño a los enemigos con la vida baja."
+    },
+    {
+      "id": "s09_b034",
+      "text_es": "Si una habilidad canalizada termina o se interrumpe mientras mantienes pulsado su control, ahora solo volverás a usarla cuando lo sueltes y lo pulses de nuevo. Antes se volvía a usar en cuanto era posible. La {{kw_Parry|Parada}} es una excepción a este comportamiento."
+    },
+    {
+      "id": "s09_b035",
+      "text_es": "Cuando tu personaje cambie de dirección inmediatamente después de usar una habilidad, en la mayoría de los casos girará de forma gradual durante el tramo final de la animación. Antes, giraba de golpe al terminar la animación."
+    },
+    {
+      "id": "s09_b036",
+      "text_es": "En la mayoría de las descripciones de habilidades, gemas de asistencia y estadísticas se ha sustituido «enemigo» por «objetivo» para aclarar que también funcionan con objetos creados por el jugador, como los {{kw_Ice_Crystals|Cristales de hielo}} o la {{Tempest_Bell|Campana de tempestad}}. Los efectos que solo funcionan contra enemigos siguen igual."
+    },
+    {
+      "id": "s09_b037",
+      "text_es": "En los pocos casos en los que importa la {{kw_Power|Energía}} de un jugador, ahora tiene 1 de {{kw_Power|Energía}} (antes 5)."
+    },
+    {
+      "id": "s09_b038",
+      "text_es": "Los {{kw_Companions|Compañeros}} ahora tienen su propio temporizador de reaparición y reviven al cabo de 15 segundos. Los demás {{kw_Minions|Esbirros}} siguen reviviendo al cabo de 7.5 segundos."
+    },
+    {
+      "id": "s09_b039",
+      "text_es": "Se han ajustado las habilidades de {{kw_Hazards|Peligros}} existentes."
+    },
+    {
+      "id": "s09_b039_c01",
+      "text_es": "Los {{kw_Hazards|Peligros}} ahora solo pueden activarse mientras están armados."
+    },
+    {
+      "id": "s09_b039_c02",
+      "text_es": "La duración de los {{kw_Hazards|Peligros}} ahora solo se agota mientras están armados."
+    },
+    {
+      "id": "s09_b039_c03",
+      "text_es": "Los {{kw_Hazards|Peligros}} que se activan al agotarse su duración ahora tienen en cuenta el tiempo de armado."
+    },
+    {
+      "id": "s09_b039_c04",
+      "text_es": "Los {{kw_Hazards|Peligros}} que se activan al agotarse su duración ya no la reinician al rearmarse, así que se activarán en cuanto vuelvan a estar armados."
+    },
+    {
+      "id": "s09_b040",
+      "text_es": "Se han aclarado varias descripciones del uso de dos armas para especificar que, por defecto, las habilidades alternan las armas en cada ataque y que las habilidades que impactan con ambas armas realizan dos impactos separados en lugar de un único impacto combinado."
+    },
+    {
+      "id": "s09_b041",
+      "text_es": "Los {{kw_Minions|Esbirros}} de los jugadores ya no se mueven ocasionalmente cuando están inactivos."
+    },
+    {
+      "id": "s09_b042",
+      "text_es": "Al haberse eliminado los interludios, los personajes existentes que tenían una bonificación del monumento de los Siete Pilares en Qimah la han perdido. Habría sido imposible cambiarla, lo que podría haber dejado a algunos personajes con penalizaciones de la Desgracia de Alima que jamás habrían podido quitarse."
+    }
+  ]
+}

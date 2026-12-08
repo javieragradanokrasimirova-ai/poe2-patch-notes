@@ -1,0 +1,1454 @@
+{
+  "chunkId": "chunk_04",
+  "sections": [],
+  "glossary": [
+    {
+      "en": "Elemental Ground Surfaces",
+      "es": "Superficies de suelo elemental",
+      "slug": "kw_Elemental_Ground_Surfaces",
+      "category": "keyword"
+    },
+    {
+      "en": "Guiding Palm of the Heart",
+      "es": "Palma guiadora del corazón",
+      "slug": "Guiding_Palm_of_the_Heart",
+      "category": "unique"
+    },
+    {
+      "en": "Guiding Palm of the Mind",
+      "es": "Palma guiadora de la mente",
+      "slug": "Guiding_Palm_of_the_Mind",
+      "category": "unique"
+    },
+    {
+      "en": "Guiding Palm of the Eye",
+      "es": "Palma guiadora del ojo",
+      "slug": "Guiding_Palm_of_the_Eye",
+      "category": "unique"
+    },
+    {
+      "en": "Immaculate Adherence",
+      "es": "Adherencia inmaculada",
+      "slug": "Immaculate_Adherence",
+      "category": "unique"
+    },
+    {
+      "en": "Runeforged Lace Hood",
+      "es": "Capucha de tela forjada con runas",
+      "slug": "Runeforged_Lace_Hood",
+      "category": "base"
+    },
+    {
+      "en": "Vaal Cultivation Orb",
+      "es": "Orbe de cultivación vaal",
+      "slug": "Vaal_Cultivation_Orb",
+      "category": "currency"
+    },
+    {
+      "en": "Palm of the Dreamer",
+      "es": "Palma del soñador",
+      "slug": "Palm_of_the_Dreamer",
+      "category": "unique"
+    },
+    {
+      "en": "Rite of Restoration",
+      "es": "Rito de restauración",
+      "slug": "Rite_of_Restoration",
+      "category": "skill"
+    },
+    {
+      "en": "Splinter of Lorrata",
+      "es": "Astilla de Lorrata",
+      "slug": "Splinter_of_Lorrata",
+      "category": "unique"
+    },
+    {
+      "en": "Belly of the Beast",
+      "es": "Barriga de la bestia",
+      "slug": "Belly_of_the_Beast",
+      "category": "unique"
+    },
+    {
+      "en": "His Foul Emergence",
+      "es": "Su surgimiento vil",
+      "slug": "His_Foul_Emergence",
+      "category": "skill"
+    },
+    {
+      "en": "Starborn Onslaught",
+      "es": "Fervor estelar",
+      "slug": "Starborn_Onslaught",
+      "category": "skill"
+    },
+    {
+      "en": "The Black Insignia",
+      "es": "La insignia negra",
+      "slug": "The_Black_Insignia",
+      "category": "unique"
+    },
+    {
+      "en": "His Grave Command",
+      "es": "Su severa orden",
+      "slug": "His_Grave_Command",
+      "category": "skill"
+    },
+    {
+      "en": "Keeper of the Arc",
+      "es": "Guardián del arco",
+      "slug": "Keeper_of_the_Arc",
+      "category": "unique"
+    },
+    {
+      "en": "Ligurium Talisman",
+      "es": "Talismán Ligurium",
+      "slug": "Ligurium_Talisman",
+      "category": "unique"
+    },
+    {
+      "en": "Meginord's Girdle",
+      "es": "Faja de Meginord",
+      "slug": "Meginords_Girdle",
+      "category": "unique"
+    },
+    {
+      "en": "Melting Maelstrom",
+      "es": "Vorágine fundida",
+      "slug": "Melting_Maelstrom",
+      "category": "unique"
+    },
+    {
+      "en": "Righteous Descent",
+      "es": "Descenso justiciero",
+      "slug": "Righteous_Descent",
+      "category": "skill"
+    },
+    {
+      "en": "Runeseeker's Call",
+      "es": "Llamada del buscador de runas",
+      "slug": "Runeseekers_Call",
+      "category": "unique"
+    },
+    {
+      "en": "Seed of Cataclysm",
+      "es": "Semilla del cataclismo",
+      "slug": "Seed_of_Cataclysm",
+      "category": "unique"
+    },
+    {
+      "en": "The Knight-errant",
+      "es": "Pisadas del caballero",
+      "slug": "The_Knight-errant",
+      "category": "unique"
+    },
+    {
+      "en": "The Raven's Flock",
+      "es": "La bandada del cuervo",
+      "slug": "The_Ravens_Flock",
+      "category": "unique"
+    },
+    {
+      "en": "The Sands of Time",
+      "es": "The Sands of Time",
+      "slug": "The_Sands_of_Time",
+      "category": "unique"
+    },
+    {
+      "en": "Explosive Rhythm",
+      "es": "Ritmo explosivo",
+      "slug": "kw_Explosive_Rhythm",
+      "category": "keyword"
+    },
+    {
+      "en": "Fury of the King",
+      "es": "Furia del rey",
+      "slug": "Fury_of_the_King",
+      "category": "unique"
+    },
+    {
+      "en": "Olroth's Resolve",
+      "es": "Determinación de Olroth",
+      "slug": "Olroths_Resolve",
+      "category": "unique"
+    },
+    {
+      "en": "Redflare Conduit",
+      "es": "Conducto de fulgor rojo",
+      "slug": "Redflare_Conduit",
+      "category": "unique"
+    },
+    {
+      "en": "Soaring Midnight",
+      "es": "Vuelo de medianoche",
+      "slug": "Soaring_Midnight",
+      "category": "skill"
+    },
+    {
+      "en": "The Stars Answer",
+      "es": "Las estrellas responden",
+      "slug": "The_Stars_Answer",
+      "category": "skill"
+    },
+    {
+      "en": "Twisted Empyrean",
+      "es": "Empíreo retorcido",
+      "slug": "Twisted_Empyrean",
+      "category": "unique"
+    },
+    {
+      "en": "Physical Damage",
+      "es": "Daño físico",
+      "slug": "kw_Physical_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Ryslatha's Coil",
+      "es": "Espiral de Ryslatha",
+      "slug": "Ryslathas_Coil",
+      "category": "unique"
+    },
+    {
+      "en": "The Last Lament",
+      "es": "El último lamento",
+      "slug": "The_Last_Lament",
+      "category": "unique"
+    },
+    {
+      "en": "The Unborn Lich",
+      "es": "El liche nonato",
+      "slug": "The_Unborn_Lich",
+      "category": "unique"
+    },
+    {
+      "en": "Chilled Ground",
+      "es": "Suelo escarchado",
+      "slug": "kw_Chilled_Ground",
+      "category": "keyword"
+    },
+    {
+      "en": "Culling Strike",
+      "es": "Golpe de gracia",
+      "slug": "kw_Culling_Strike",
+      "category": "keyword"
+    },
+    {
+      "en": "Ignited Ground",
+      "es": "Suelo quemado",
+      "slug": "kw_Ignited_Ground",
+      "category": "keyword"
+    },
+    {
+      "en": "Midnight Braid",
+      "es": "Trenza de medianoche",
+      "slug": "Midnight_Braid",
+      "category": "unique"
+    },
+    {
+      "en": "Rathpith Globe",
+      "es": "Orbe de médula",
+      "slug": "Rathpith_Globe",
+      "category": "unique"
+    },
+    {
+      "en": "Shocked Ground",
+      "es": "Suelo electrificado",
+      "slug": "kw_Shocked_Ground",
+      "category": "keyword"
+    },
+    {
+      "en": "Strugglescream",
+      "es": "Grito desgarrador",
+      "slug": "Strugglescream",
+      "category": "unique"
+    },
+    {
+      "en": "The Brass Dome",
+      "es": "Domo de bronce",
+      "slug": "The_Brass_Dome",
+      "category": "unique"
+    },
+    {
+      "en": "Buckled Wraps",
+      "es": "Vendajes con hebillas",
+      "slug": "Buckled_Wraps",
+      "category": "base"
+    },
+    {
+      "en": "Coiling Bolts",
+      "es": "Descargas espiraladas",
+      "slug": "Coiling_Bolts",
+      "category": "skill"
+    },
+    {
+      "en": "Energy Shield",
+      "es": "Escudo de energía",
+      "slug": "kw_Energy_Shield",
+      "category": "keyword"
+    },
+    {
+      "en": "Iron Reflexes",
+      "es": "Reflejos de hierro",
+      "slug": "kw_Iron_Reflexes",
+      "category": "keyword"
+    },
+    {
+      "en": "Knight Armour",
+      "es": "Armadura de caballero",
+      "slug": "Knight_Armour",
+      "category": "base"
+    },
+    {
+      "en": "Radiant Grief",
+      "es": "Radiant Grief",
+      "slug": "Radiant_Grief",
+      "category": "unique"
+    },
+    {
+      "en": "Revered Resin",
+      "es": "Resina respetada",
+      "slug": "Revered_Resin",
+      "category": "unique"
+    },
+    {
+      "en": "Arcane Surge",
+      "es": "Sobrecarga arcana",
+      "slug": "kw_Arcane_Surge",
+      "category": "keyword"
+    },
+    {
+      "en": "Legionstride",
+      "es": "Avance de la legión",
+      "slug": "Legionstride",
+      "category": "unique"
+    },
+    {
+      "en": "Liminal Coil",
+      "es": "Espiral liminal",
+      "slug": "Liminal_Coil",
+      "category": "unique"
+    },
+    {
+      "en": "Molten Crash",
+      "es": "Choque fundido",
+      "slug": "Molten_Crash",
+      "category": "skill"
+    },
+    {
+      "en": "Sacred Flame",
+      "es": "Llama sagrada",
+      "slug": "Sacred_Flame",
+      "category": "unique"
+    },
+    {
+      "en": "Tangletongue",
+      "es": "Lengua enredada",
+      "slug": "Tangletongue",
+      "category": "unique"
+    },
+    {
+      "en": "The Ordained",
+      "es": "Los ordenados",
+      "slug": "The_Ordained",
+      "category": "unique"
+    },
+    {
+      "en": "Venopuncture",
+      "es": "Punción venenosa",
+      "slug": "Venopuncture",
+      "category": "unique"
+    },
+    {
+      "en": "Channelling",
+      "es": "Canalización",
+      "slug": "kw_Channelling",
+      "category": "keyword"
+    },
+    {
+      "en": "Cold Damage",
+      "es": "Daño de hielo",
+      "slug": "kw_Cold_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Life Flasks",
+      "es": "Frascos de vida",
+      "slug": "Life_Flasks",
+      "category": "passive"
+    },
+    {
+      "en": "Mana Flasks",
+      "es": "Frascos de maná",
+      "slug": "Mana_Flasks",
+      "category": "base"
+    },
+    {
+      "en": "Resistances",
+      "es": "Resistencias",
+      "slug": "kw_Resistances",
+      "category": "keyword"
+    },
+    {
+      "en": "The Adorned",
+      "es": "Los adornados",
+      "slug": "The_Adorned",
+      "category": "unique"
+    },
+    {
+      "en": "Treefingers",
+      "es": "Dedos de árbol",
+      "slug": "Treefingers",
+      "category": "unique"
+    },
+    {
+      "en": "Wind Skills",
+      "es": "Habilidades de viento",
+      "slug": "kw_Wind_Skills",
+      "category": "keyword"
+    },
+    {
+      "en": "Ab Aeterno",
+      "es": "Ab Aeterno",
+      "slug": "Ab_Aeterno",
+      "category": "unique"
+    },
+    {
+      "en": "Corruption",
+      "es": "Corrupción",
+      "slug": "kw_Corruption",
+      "category": "keyword"
+    },
+    {
+      "en": "Divine Orb",
+      "es": "Orbe divino",
+      "slug": "Divine_Orb",
+      "category": "currency"
+    },
+    {
+      "en": "Headhunter",
+      "es": "Cazador de cabezas",
+      "slug": "Headhunter",
+      "category": "unique"
+    },
+    {
+      "en": "Linen Belt",
+      "es": "Cinturón de lino",
+      "slug": "Linen_Belt",
+      "category": "base"
+    },
+    {
+      "en": "Mist Raven",
+      "es": "Cuervo brumoso",
+      "slug": "Mist_Raven",
+      "category": "skill"
+    },
+    {
+      "en": "Myris Uxor",
+      "es": "Myris Uxor",
+      "slug": "Myris_Uxor",
+      "category": "unique"
+    },
+    {
+      "en": "Redemption",
+      "es": "Redención",
+      "slug": "Redemption",
+      "category": "unique"
+    },
+    {
+      "en": "Runic Ward",
+      "es": "Barrera rúnica",
+      "slug": "kw_Runic_Ward",
+      "category": "keyword"
+    },
+    {
+      "en": "Sine Aequo",
+      "es": "Sine Aequo",
+      "slug": "Sine_Aequo",
+      "category": "unique"
+    },
+    {
+      "en": "Solus Ipse",
+      "es": "Solus Ipse",
+      "slug": "Solus_Ipse",
+      "category": "unique"
+    },
+    {
+      "en": "The Auspex",
+      "es": "El augur",
+      "slug": "The_Auspex",
+      "category": "unique"
+    },
+    {
+      "en": "The Sentry",
+      "es": "El centinela",
+      "slug": "The_Sentry",
+      "category": "unique"
+    },
+    {
+      "en": "The Taming",
+      "es": "El domador",
+      "slug": "The_Taming",
+      "category": "unique"
+    },
+    {
+      "en": "Dexterity",
+      "es": "Destreza",
+      "slug": "kw_Dexterity",
+      "category": "keyword"
+    },
+    {
+      "en": "Glowswarm",
+      "es": "Enjambre resplandeciente",
+      "slug": "Glowswarm",
+      "category": "unique"
+    },
+    {
+      "en": "Irongrasp",
+      "es": "Restricción de hierro",
+      "slug": "Irongrasp",
+      "category": "unique"
+    },
+    {
+      "en": "Lace Hood",
+      "es": "Capucha de tela",
+      "slug": "Lace_Hood",
+      "category": "base"
+    },
+    {
+      "en": "Nightfall",
+      "es": "Ocaso",
+      "slug": "Nightfall",
+      "category": "unique"
+    },
+    {
+      "en": "Accuracy",
+      "es": "Precisión",
+      "slug": "kw_Accuracy",
+      "category": "keyword"
+    },
+    {
+      "en": "Bleeding",
+      "es": "Sangrado",
+      "slug": "kw_Bleeding",
+      "category": "keyword"
+    },
+    {
+      "en": "Divinity",
+      "es": "Divinidad",
+      "slug": "kw_Divinity",
+      "category": "keyword"
+    },
+    {
+      "en": "Equipped",
+      "es": "Equipado",
+      "slug": "kw_Equipped",
+      "category": "keyword"
+    },
+    {
+      "en": "Foxshade",
+      "es": "Sombra de zorro",
+      "slug": "Foxshade",
+      "category": "unique"
+    },
+    {
+      "en": "Overflow",
+      "es": "Rebosamiento",
+      "slug": "kw_Overflow",
+      "category": "keyword"
+    },
+    {
+      "en": "Strength",
+      "es": "Fuerza",
+      "slug": "kw_Strength",
+      "category": "keyword"
+    },
+    {
+      "en": "Tailwind",
+      "es": "Viento a favor",
+      "slug": "kw_Tailwind",
+      "category": "keyword"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Evasion",
+      "es": "Evasion",
+      "slug": "kw_Evasion",
+      "category": "keyword"
+    },
+    {
+      "en": "Killjoy",
+      "es": "Aguafiestas",
+      "slug": "Killjoy",
+      "category": "unique"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Minions",
+      "es": "Esbirros",
+      "slug": "kw_Minions",
+      "category": "keyword"
+    },
+    {
+      "en": "Requiem",
+      "es": "Requiem",
+      "slug": "Requiem",
+      "category": "skill"
+    },
+    {
+      "en": "Reverie",
+      "es": "Ensoñación",
+      "slug": "Reverie",
+      "category": "unique"
+    },
+    {
+      "en": "Shatter",
+      "es": "Hacerse añicos",
+      "slug": "kw_Shatter",
+      "category": "keyword"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Ignite",
+      "es": "Quemadura",
+      "slug": "kw_Ignite",
+      "category": "keyword"
+    },
+    {
+      "en": "Jewels",
+      "es": "Joyas",
+      "slug": "kw_Jewels",
+      "category": "keyword"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Valour",
+      "es": "Valor",
+      "slug": "kw_Valour",
+      "category": "keyword"
+    },
+    {
+      "en": "Blink",
+      "es": "Parpadeo",
+      "slug": "Blink",
+      "category": "skill"
+    },
+    {
+      "en": "Decay",
+      "es": "Decaimiento",
+      "slug": "Decay",
+      "category": "skill"
+    },
+    {
+      "en": "Glory",
+      "es": "Gloria",
+      "slug": "kw_Glory",
+      "category": "keyword"
+    },
+    {
+      "en": "Guard",
+      "es": "Protección",
+      "slug": "kw_Guard",
+      "category": "keyword"
+    },
+    {
+      "en": "Limit",
+      "es": "Límite",
+      "slug": "kw_Limit",
+      "category": "keyword"
+    },
+    {
+      "en": "Power",
+      "es": "Energía",
+      "slug": "kw_Power",
+      "category": "keyword"
+    },
+    {
+      "en": "Rage",
+      "es": "Furia",
+      "slug": "kw_Rage",
+      "category": "keyword"
+    },
+    {
+      "en": "Stun",
+      "es": "Aturdimiento",
+      "slug": "kw_Stun",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s08_b134",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: Foxshade."
+    },
+    {
+      "id": "s08_b134_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants 20% increased Movement Speed when on Full Life (previously 10%), and +80-120 to Evasion Rating (previously +50-70). A Divine Orb can be used on existing items to update them to the new values."
+    },
+    {
+      "id": "s08_b135",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Fury of the King"
+    },
+    {
+      "id": "s08_b135_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "The Molten Crash skill now has 0.65 seconds Added Attack Time (previously 0.55 seconds Total Attack Time)."
+    },
+    {
+      "id": "s08_b136",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: Glowswarm."
+    },
+    {
+      "id": "s08_b136_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants Mana Flasks gain 0.3-0.5 Charges per second (previously 0.17-0.25). Existing items can be upgraded with a Divine Orb)."
+    },
+    {
+      "id": "s08_b137",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Guiding Palm of the Eye."
+    },
+    {
+      "id": "s08_b137_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has 50% reduced Spirit. Existing items are not affected by this change."
+    },
+    {
+      "id": "s08_b138",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Guiding Palm of the Heart."
+    },
+    {
+      "id": "s08_b138_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has 50% reduced Spirit. Existing items are not affected by this change."
+    },
+    {
+      "id": "s08_b139",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Guiding Palm of the Mind."
+    },
+    {
+      "id": "s08_b139_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has 50% reduced Spirit. Existing items are not affected by this change."
+    },
+    {
+      "id": "s08_b140",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Headhunter."
+    },
+    {
+      "id": "s08_b140_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has +10-20 Strength (previously +20-40), and +10-20 Dexterity (previously 20-40). Existing items can be made worse with a Divine Orb."
+    },
+    {
+      "id": "s08_b140_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Corrupting a Headhunter Unique Belt now has a chance to grant a special Corruption Enchantment that causes a specific stolen Modifier to be replaced with a different specific Modifier instead."
+    },
+    {
+      "id": "s08_b141",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: Irongrasp."
+    },
+    {
+      "id": "s08_b141_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants +100 Strength (previously +20-30). Existing items can be buffed with a Divine Orb."
+    },
+    {
+      "id": "s08_b141_c02",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Is now found on the Knight Armour base item type, with a level requirement of 45. Existing items will be unaffected by this change."
+    },
+    {
+      "id": "s08_b142",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Icefang's Orbit."
+    },
+    {
+      "id": "s08_b142_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "No longer has 10-20% chance to Poison on Hit, and now has 25-35% increased Magnitude of Poison you inflict. Existing items can be updated to the new Poison Magnitude value with a Divine Orb."
+    },
+    {
+      "id": "s08_b143",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Immaculate Adherence."
+    },
+    {
+      "id": "s08_b143_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Divinity Regeneration rate is now 8% of Base Divinity (previously 25%), and now grants 50% reduced maximum Divinity per Corrupted Item Equipped (previously 20%)."
+    },
+    {
+      "id": "s08_b144",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Keeper of the Arc."
+    },
+    {
+      "id": "s08_b144_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "No longer has Take 40% less Damage from Hits or Take 40% less Damage, alternating every 5 seconds."
+    },
+    {
+      "id": "s08_b144_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It now provides Runic Influx, which grants 40% less Damage taken from Hits, scaling down to 10% over 10 seconds, at which point it will then scale back up to 40%. It also grants 10% less Damage taken from Damage over Time, scaling up to 40% over 10 seconds, at which point it will then scale back down."
+    },
+    {
+      "id": "s08_b145",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Killjoy."
+    },
+    {
+      "id": "s08_b145_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Are now found on the Buckled Wraps base type, have a level requirement of 45 (previously 16), and now have Gain 25-35 Life per enemy killed, these changes do not affect existing items."
+    },
+    {
+      "id": "s08_b145_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "They now have 70-100% increased Evasion and Energy Shield (previously 30-60%), now have 60-90 to Maximum Life (previously 30-50). Existing items can be updated to these new values with a Divine Orb."
+    },
+    {
+      "id": "s08_b146",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique Item: Legionstride."
+    },
+    {
+      "id": "s08_b146_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants 20% increased Movement Speed while Sprinting, and 100% increased Block chance while Sprinting. Existing items are not affected by these changes."
+    },
+    {
+      "id": "s08_b147",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: The Last Lament"
+    },
+    {
+      "id": "s08_b147_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Requiem no longer has a mana cost."
+    },
+    {
+      "id": "s08_b148",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Rebalanced Unique item: Ligurium Talisman"
+    },
+    {
+      "id": "s08_b148_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "The Ligurium Talisman Unique Amulet is now a Vaal Unique item."
+    },
+    {
+      "id": "s08_b149",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique Item: Liminal Coil"
+    },
+    {
+      "id": "s08_b149_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "The Coiling Bolts skill Now has a base Critical Hit Chance of 9% (previously 7%)."
+    },
+    {
+      "id": "s08_b150",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: Meginord's Girdle."
+    },
+    {
+      "id": "s08_b150_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Now has a level requirement of 40, this does not affect existing items."
+    },
+    {
+      "id": "s08_b150_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants 30-45% to Cold Resistance (previously +10-15%), existing items can be upgraded with a Divine Orb."
+    },
+    {
+      "id": "s08_b150_c03",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants Gain 10 Glory per second during Life Flasks, and Gain 5-30 Rage when a Life Flask Ends if you have at least 200 Strength. Existing items will not have these modifiers."
+    },
+    {
+      "id": "s08_b151",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Melting Maelstrom."
+    },
+    {
+      "id": "s08_b151_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Can now only have one instance of the Flask Effect active at a time (previously unlimited)."
+    },
+    {
+      "id": "s08_b152",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: Midnight Braid."
+    },
+    {
+      "id": "s08_b152_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Is now found on the Linen Belt base item type, and grants Gain Arcane Surge on using a Mana Flask. Existing Items will not be affected by these changes."
+    },
+    {
+      "id": "s08_b152_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants +10-15% to all Elemental Resistances (previously +5-10), existing Items can be upgraded with a Divine Orb."
+    },
+    {
+      "id": "s08_b153",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Myris Uxor."
+    },
+    {
+      "id": "s08_b153_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants the Executioner Buff, which grants 100% increased Culling Strike Threshold as well as damage against enemies on low life."
+    },
+    {
+      "id": "s08_b153_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It no longer grants 100% increased Culling Strike Threshold. These changes do not affect existing items."
+    },
+    {
+      "id": "s08_b154",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Nightfall"
+    },
+    {
+      "id": "s08_b154_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "The Soaring Midnight skill now has a base cost of 0, meaning it can scale with base costs from other sources. Embrace the Fall is not affected by this change."
+    },
+    {
+      "id": "s08_b154_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Embrace the Fall from the Soaring Midnight skill now has 1.5 seconds Base Attack Time (previously 0.6 seconds Base Attack Time and 0.6 seconds Total Attack Time)."
+    },
+    {
+      "id": "s08_b155",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Olroth's Resolve."
+    },
+    {
+      "id": "s08_b155_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "No longer has Renegerate 2.5-5% of maximum Runic Ward per second during Effect, or Gain Guard equal to Current Runic Ward for 10 seconds when Effect ends."
+    },
+    {
+      "id": "s08_b155_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now has Lose 50% of Current Runic Ward when effect ends to gain 200% of that amount as Guard for 10 seconds."
+    },
+    {
+      "id": "s08_b156",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Palm of the Dreamer."
+    },
+    {
+      "id": "s08_b156_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has 100% reduced Spirit. Existing items are not affected by this change."
+    },
+    {
+      "id": "s08_b157",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: Redemption."
+    },
+    {
+      "id": "s08_b157_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now has Gain 1 Explosive Rhythm every 1-2 times you use a Grenade Skill (previously every 2-3 times you use a Grenade Skill). Existing items can be updated to the new values with a Divine Orb."
+    },
+    {
+      "id": "s08_b158",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Redflare Conduit."
+    },
+    {
+      "id": "s08_b158_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants 80-100% increased Evasion and Energy Shield, and +3 Maximum Power Charges. Existing items are not affected by these changes."
+    },
+    {
+      "id": "s08_b158_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "A Vaal Cultivation Orb can no longer remove the modifier that causes you to lose all power charges on reaching maximum power charges."
+    },
+    {
+      "id": "s08_b159",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: Revered Resin."
+    },
+    {
+      "id": "s08_b159_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants Life Flasks gain 0.3-0.5 Charges per second (previously 0.17-0.25). Existing items can be upgraded with a Divine Orb."
+    },
+    {
+      "id": "s08_b160",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: The Knight-errant."
+    },
+    {
+      "id": "s08_b160_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer grant Iron Reflexes."
+    },
+    {
+      "id": "s08_b160_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It now grants 1 Valour for every metre travelled."
+    },
+    {
+      "id": "s08_b160_c03",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Valour takes the place of Rage and grants 1% more Armour and Evasion up to a maximum of 40%. It also now has Alternating every 5 seconds: 100% increased Armour, 100% increased Evasion Rating, and +30-50 to Stun and Ailment Threshold."
+    },
+    {
+      "id": "s08_b161",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Rathpith Globe."
+    },
+    {
+      "id": "s08_b161_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants Non-Channelling Skills have 1% increased Spell Critical Hit Chance per 100 Maximum Life (previously 3%) and Non-Channelling Skills deal 7% increased Spell Damage per 100 Maximum Life (previously 6%). The descriptions have been updated to clarify it provides increased Spell Critical Hit Chance and increased Spell Damage, this is not a functional change."
+    },
+    {
+      "id": "s08_b161_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "The following modifiers have been added to the Vaal Cultivation Orb pool: Lose 4% of maximum Life per second, 7% increased Damage over Time per 100 maximum Life, 3% increased Decay inflicted per 100 maximum Life. Lose 4% of maximum Life per second, Minions have 2% increased Critical Hit Chance per 100 of your maximum Life, Minions deal 7% increased Damage per 100 of your maximum Life."
+    },
+    {
+      "id": "s08_b161_c03",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "The following modifiers have been removed from the Vaal Cultivation Orb Pool: Non-Channelling Spells have 3% increased Spell Critical Hit Chance per 100 maximum Mana, and Non-Channelling Spells deal 6% increased Damage per 100 maximum Mana."
+    },
+    {
+      "id": "s08_b161_c04",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "The following modifiers now count as one modifier: Non-Channelling Spells cost an additional 7% of your maximum Life, Non-channelling Skills have 1% increased Spell Critical Hit Chance per 100 maximum Life, Non-Channelling Skills deal 7% increased Spell Damage per 100 maximum Life."
+    },
+    {
+      "id": "s08_b162",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Reverie."
+    },
+    {
+      "id": "s08_b162_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has 60-70% less Life Flask Recovery (previously 40-60%). Existing items can be updated using a Divine Orb."
+    },
+    {
+      "id": "s08_b162_c02",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "The Rite of Restoration Skill now lists its Limit, which could previously be increased but was not described."
+    },
+    {
+      "id": "s08_b163",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Runeseeker's Call."
+    },
+    {
+      "id": "s08_b163_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has 100% increased Effect of Socketed Runes (previously 200%)."
+    },
+    {
+      "id": "s08_b163_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "The Stars Answer: Small Stars now have a base Critical Hit Chance of 11% (previously 8), and Large Stars now have a base Critical Hit Chance of 14% (previously 12%). Small Stars now deal 245 to 368 Physical Damage and 245 to 368 Cold Damage at gem level 20 (previously both 240 to 361), but now have less Skill growth per level. The Large Stars now deal 394 to 592 Physical Damage and 394 to 592 Cold Damage at gem level 20 (previously both 601 to 902), but now have less Skill growth per level. The Small Stars now have a base Area of Effect of 1 metre (previously 0.8), and the Large Stars have a base Area of Effect of 1.7 metres (previously 1.4)."
+    },
+    {
+      "id": "s08_b164",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: Ryslatha's Coil."
+    },
+    {
+      "id": "s08_b164_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now has 30% Less Minimum Physical Attack Damage (previously 30-40%). Existing items can be updated using a Divine Orb, if you really felt like it."
+    },
+    {
+      "id": "s08_b165",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Sacred Flame."
+    },
+    {
+      "id": "s08_b165_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has 50% reduced Spirit. Existing items are not affected by this change."
+    },
+    {
+      "id": "s08_b166",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Seed of Cataclysm."
+    },
+    {
+      "id": "s08_b166_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now grants 25-40% increased Critical Hit Chance for Spells (previously 30-50%). A Divine Orb can be used to receive the new values on existing items."
+    },
+    {
+      "id": "s08_b167",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Tangletongue."
+    },
+    {
+      "id": "s08_b167_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now grants +4-6% to Critical Hit Chance (previously +5-8%)."
+    },
+    {
+      "id": "s08_b168",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: The Adorned."
+    },
+    {
+      "id": "s08_b168_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now has 13-127% Increased Effect of Jewel Socket Passive Skills Containing Corrupted Magic Jewels (previously 0-150%)."
+    },
+    {
+      "id": "s08_b168_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has 3-29% Increased Effect of Jewel Socket Passive Skills Containing Corrupted Rare Jewels (previously 0-75%)."
+    },
+    {
+      "id": "s08_b168_c03",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Existing items can be updated with a Divine Orb."
+    },
+    {
+      "id": "s08_b169",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: The Auspex"
+    },
+    {
+      "id": "s08_b169_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "The Mist Raven now far more reliably targets cullable enemies over non-cullable ones."
+    },
+    {
+      "id": "s08_b170",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: The Belly of the Beast."
+    },
+    {
+      "id": "s08_b170_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now also provides Life Recovered from Flasks can Overflow. Existing items will be unaffected by this change."
+    },
+    {
+      "id": "s08_b171",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: The Brass Dome"
+    },
+    {
+      "id": "s08_b171_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has -10 to -5% to all Maximum Elemental Resistances (previously -5 to -1%). Existing versions of this Unique can be updated to the new values with a Divine Orb."
+    },
+    {
+      "id": "s08_b172",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: The Ordained."
+    },
+    {
+      "id": "s08_b172_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now grants +3-7% to base Critical Hit Chance (previously +5-8%)."
+    },
+    {
+      "id": "s08_b172_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has 100-150% Increased Physical Damage (previously 150-250%)."
+    },
+    {
+      "id": "s08_b172_c03",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "The Righteous Descent skill can now correctly use Supports that benefit Skills that leap into the air. Now has 2.5 seconds Added Attack Time (previously 2 seconds Total Attack Time)."
+    },
+    {
+      "id": "s08_b173",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: The Sentry."
+    },
+    {
+      "id": "s08_b173_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "No longer grants Accuracy Rating. It now grants your ignites deal Damage 10% faster per Ignite you have inflicted recently, up to a maximum of 200%. Existing items are unaffected by these changes."
+    },
+    {
+      "id": "s08_b173_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "It also now grants +20-30% Fire Resistance (previously 20%), existing items can receive the new values with a Divine Orb."
+    },
+    {
+      "id": "s08_b174",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: The Taming."
+    },
+    {
+      "id": "s08_b174_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer has Wind Skills which can be boosted by Elemental Ground Surfaces count as being boosted by Ignited, Shocked, and Chilled Ground."
+    },
+    {
+      "id": "s08_b174_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "It now instead has Wind Skills which can be boosted by Elemental Ground Surfaces have a: 25-50% chance to count as being boosted by Ignited Ground, 25-50% chance to count as being boosted by Shocked Ground, and 25-50% chance to count as being boosted by Chilled Ground."
+    },
+    {
+      "id": "s08_b175",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: The Unborn Lich."
+    },
+    {
+      "id": "s08_b175_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "The Prefix Desecrated Modifier no longer grants 20-30% chance to inflict Bleeding on Hit now, instead now providing 40-50% increased Pin Buildup."
+    },
+    {
+      "id": "s08_b175_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "The His Foul Emergence Skill no longer has +1 second to Total Cast Time. It now has 2.4 seconds Base Cast Time (previously 1 second)."
+    },
+    {
+      "id": "s08_b175_c03",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "The His Grave Command Skill now causes the bound Undead Minion to gain more Damage per Undead Minion you control. Monsters bound to the created Soul Crystals now count as Undead Minions."
+    },
+    {
+      "id": "s08_b176",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Rebalanced Unique item: Treefingers"
+    },
+    {
+      "id": "s08_b176_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants \"Ignore Strength requirements of main hand Weapon\". Existing items will not be affected by this change."
+    },
+    {
+      "id": "s08_b177",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Twisted Empyrean"
+    },
+    {
+      "id": "s08_b177_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "The Starborn Onslaught skill now has 1.5 seconds Added Attack Time (previously 1.2 seconds Total Attack Time)."
+    },
+    {
+      "id": "s08_b178",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Venopuncture."
+    },
+    {
+      "id": "s08_b178_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer has 10-20% chance to inflict bleeding on Hit."
+    },
+    {
+      "id": "s08_b178_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It instead now has Bleeding Enemies you Kill with Hits Shatter. Existing items are not affected by this change."
+    },
+    {
+      "id": "s08_p02",
+      "kind": "paragraph",
+      "tag": null,
+      "text_en": "We will be continuing to redesign and rebalance underperforming existing uniques in future content updates."
+    },
+    {
+      "id": "s08_b179",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Runemastered base types for Ab Aeterno, Solus Ipse, and Sine Aequo have all been improved."
+    },
+    {
+      "id": "s08_b180",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Raven's Flock Unique Staff now describes the number of Ravens that can join your Flock."
+    },
+    {
+      "id": "s08_b181",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Black Insignia Unique Helmet no longer mentions that you lose all Tailwind when Hit. This is purely a descriptional change, as this is the default behaviour of Tailwind."
+    },
+    {
+      "id": "s08_b182",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Sands of Time Unique Body Armour now has the Sand Blink Skill (previously Blink), which has 3 cooldown uses. This is a descriptive and visual change only."
+    },
+    {
+      "id": "s08_b183",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Splinter of Lorrata Unique Spear now causes Poison you inflict to be Necrotic, instead of allowing Poison to stack infinitely."
+    },
+    {
+      "id": "s08_b184",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Strugglescream Unique Amulet now has a chance to be Corrupted into a Rare."
+    },
+    {
+      "id": "s08_b185",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Runeforged upgrade for the Unique Radiant Grief is now called Runemastered Lace Hood (previously Runeforged Lace Hood)."
+    }
+  ]
+}

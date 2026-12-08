@@ -1,0 +1,506 @@
+{
+  "chunkId": "chunk_04",
+  "sections": [],
+  "items": [
+    {
+      "id": "s08_b134",
+      "text_es": "Objeto único reequilibrado: {{Foxshade|Sombra de zorro}}."
+    },
+    {
+      "id": "s08_b134_c01",
+      "text_es": "Ahora otorga un 20% de velocidad de movimiento aumentada mientras tienes la vida llena (antes 10%) y +80-120 al índice de {{kw_Evasion|Evasion}} (antes +50-70). Se puede usar un {{Divine_Orb|Orbe divino}} en los objetos existentes para actualizarlos a los nuevos valores."
+    },
+    {
+      "id": "s08_b135",
+      "text_es": "Objeto único reequilibrado: {{Fury_of_the_King|Furia del rey}}."
+    },
+    {
+      "id": "s08_b135_c01",
+      "text_es": "La habilidad {{Molten_Crash|Choque fundido}} ahora tiene 0.65 segundos de tiempo de ataque añadido (antes 0.55 segundos de tiempo de ataque total)."
+    },
+    {
+      "id": "s08_b136",
+      "text_es": "Objeto único reequilibrado: {{Glowswarm|Enjambre resplandeciente}}."
+    },
+    {
+      "id": "s08_b136_c01",
+      "text_es": "Ahora otorga: Los {{Mana_Flasks|Frascos de maná}} ganan 0.3-0.5 {{kw_Charges|Cargas}} por segundo (antes 0.17-0.25). Los objetos existentes se pueden mejorar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b137",
+      "text_es": "Objeto único reequilibrado: {{Guiding_Palm_of_the_Eye|Palma guiadora del ojo}}."
+    },
+    {
+      "id": "s08_b137_c01",
+      "text_es": "Ahora tiene un 50% de {{kw_Spirit|Espíritu}} reducido. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b138",
+      "text_es": "Objeto único reequilibrado: {{Guiding_Palm_of_the_Heart|Palma guiadora del corazón}}."
+    },
+    {
+      "id": "s08_b138_c01",
+      "text_es": "Ahora tiene un 50% de {{kw_Spirit|Espíritu}} reducido. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b139",
+      "text_es": "Objeto único reequilibrado: {{Guiding_Palm_of_the_Mind|Palma guiadora de la mente}}."
+    },
+    {
+      "id": "s08_b139_c01",
+      "text_es": "Ahora tiene un 50% de {{kw_Spirit|Espíritu}} reducido. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b140",
+      "text_es": "Objeto único reequilibrado: {{Headhunter|Cazador de cabezas}}."
+    },
+    {
+      "id": "s08_b140_c01",
+      "text_es": "Ahora tiene +10-20 de {{kw_Strength|Fuerza}} (antes +20-40) y +10-20 de {{kw_Dexterity|Destreza}} (antes 20-40). Los objetos existentes se pueden empeorar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b140_c02",
+      "text_es": "Corromper un cinturón único {{Headhunter|Cazador de cabezas}} ahora tiene una probabilidad de otorgar un encantamiento especial de {{kw_Corruption|Corrupción}} que hace que un modificador robado específico se sustituya por otro modificador específico diferente."
+    },
+    {
+      "id": "s08_b141",
+      "text_es": "Objeto único reequilibrado: {{Irongrasp|Restricción de hierro}}."
+    },
+    {
+      "id": "s08_b141_c01",
+      "text_es": "Ahora otorga +100 de {{kw_Strength|Fuerza}} (antes +20-30). Los objetos existentes se pueden mejorar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b141_c02",
+      "text_es": "Ahora aparece en el tipo de objeto base {{Knight_Armour|Armadura de caballero}}, con un requisito de nivel de 45. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b142",
+      "text_es": "Objeto único reequilibrado: Icefang's Orbit."
+    },
+    {
+      "id": "s08_b142_c01",
+      "text_es": "Ya no tiene un 10-20% de probabilidad de aplicar {{kw_Poison|Veneno}} al golpear y ahora tiene un 25-35% de magnitud del {{kw_Poison|Veneno}} que aplicas aumentada. Los objetos existentes se pueden actualizar al nuevo valor de magnitud de {{kw_Poison|Veneno}} con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b143",
+      "text_es": "Objeto único reequilibrado: {{Immaculate_Adherence|Adherencia inmaculada}}."
+    },
+    {
+      "id": "s08_b143_c01",
+      "text_es": "La tasa de regeneración de {{kw_Divinity|Divinidad}} ahora es del 8% de la {{kw_Divinity|Divinidad}} base (antes 25%) y ahora otorga un 50% de {{kw_Divinity|Divinidad}} máxima reducida por cada objeto corrupto equipado (antes 20%)."
+    },
+    {
+      "id": "s08_b144",
+      "text_es": "Objeto único reequilibrado: {{Keeper_of_the_Arc|Guardián del arco}}."
+    },
+    {
+      "id": "s08_b144_c01",
+      "text_es": "Ya no tiene: Recibes un 40% menos de daño de los golpes o Recibes un 40% menos de daño, alternando cada 5 segundos."
+    },
+    {
+      "id": "s08_b144_c02",
+      "text_es": "Ahora proporciona Influjo rúnico, que otorga un 40% menos de daño recibido de los golpes, que disminuye hasta el 10% a lo largo de 10 segundos y, a partir de ese momento, vuelve a aumentar hasta el 40%. También otorga un 10% menos de daño recibido del daño degenerativo, que aumenta hasta el 40% a lo largo de 10 segundos y, a partir de ese momento, vuelve a disminuir."
+    },
+    {
+      "id": "s08_b145",
+      "text_es": "Objeto único reequilibrado: {{Killjoy|Aguafiestas}}."
+    },
+    {
+      "id": "s08_b145_c01",
+      "text_es": "Ahora aparecen en el tipo base {{Buckled_Wraps|Vendajes con hebillas}}, tienen un requisito de nivel de 45 (antes 16) y ahora tienen: Ganas 25-35 de vida por cada enemigo asesinado. Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b145_c02",
+      "text_es": "Ahora tienen un 70-100% de {{kw_Evasion|Evasion}} y {{kw_Energy_Shield|Escudo de energía}} aumentados (antes 30-60%) y 60-90 de vida máxima (antes 30-50). Los objetos existentes se pueden actualizar a estos nuevos valores con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b146",
+      "text_es": "Objeto único reequilibrado: {{Legionstride|Avance de la legión}}."
+    },
+    {
+      "id": "s08_b146_c01",
+      "text_es": "Ahora otorga un 20% de velocidad de movimiento aumentada mientras esprintas y un 100% de probabilidad de bloqueo aumentada mientras esprintas. Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b147",
+      "text_es": "Objeto único reequilibrado: {{The_Last_Lament|El último lamento}}."
+    },
+    {
+      "id": "s08_b147_c01",
+      "text_es": "{{Requiem|Requiem}} ya no tiene coste de maná."
+    },
+    {
+      "id": "s08_b148",
+      "text_es": "Objeto único reequilibrado: {{Ligurium_Talisman|Talismán Ligurium}}."
+    },
+    {
+      "id": "s08_b148_c01",
+      "text_es": "El amuleto único {{Ligurium_Talisman|Talismán Ligurium}} ahora es un objeto único vaal."
+    },
+    {
+      "id": "s08_b149",
+      "text_es": "Objeto único reequilibrado: {{Liminal_Coil|Espiral liminal}}."
+    },
+    {
+      "id": "s08_b149_c01",
+      "text_es": "La habilidad {{Coiling_Bolts|Descargas espiraladas}} ahora tiene una probabilidad de impacto crítico base del 9% (antes 7%)."
+    },
+    {
+      "id": "s08_b150",
+      "text_es": "Objeto único reequilibrado: {{Meginords_Girdle|Faja de Meginord}}."
+    },
+    {
+      "id": "s08_b150_c01",
+      "text_es": "Ahora tiene un requisito de nivel de 40. Esto no afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b150_c02",
+      "text_es": "Ahora otorga un 30-45% de resistencia al hielo (antes +10-15%). Los objetos existentes se pueden mejorar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b150_c03",
+      "text_es": "Ahora otorga: Ganas 10 de {{kw_Glory|Gloria}} por segundo durante el efecto de los {{Life_Flasks|Frascos de vida}} y Ganas 5-30 de {{kw_Rage|Furia}} cuando termina el efecto de un frasco de vida si tienes al menos 200 de {{kw_Strength|Fuerza}}. Los objetos existentes no tendrán estos modificadores."
+    },
+    {
+      "id": "s08_b151",
+      "text_es": "Objeto único reequilibrado: {{Melting_Maelstrom|Vorágine fundida}}."
+    },
+    {
+      "id": "s08_b151_c01",
+      "text_es": "Ahora solo puede tener una instancia del efecto del frasco activa a la vez (antes no había límite)."
+    },
+    {
+      "id": "s08_b152",
+      "text_es": "Objeto único reequilibrado: {{Midnight_Braid|Trenza de medianoche}}."
+    },
+    {
+      "id": "s08_b152_c01",
+      "text_es": "Ahora aparece en el tipo de objeto base {{Linen_Belt|Cinturón de lino}} y otorga: Ganas {{kw_Arcane_Surge|Sobrecarga arcana}} al usar un frasco de maná. Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b152_c02",
+      "text_es": "Ahora otorga +10-15% a todas las {{kw_Resistances|Resistencias}} elementales (antes +5-10). Los objetos existentes se pueden mejorar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b153",
+      "text_es": "Objeto único reequilibrado: {{Myris_Uxor|Myris Uxor}}."
+    },
+    {
+      "id": "s08_b153_c01",
+      "text_es": "Ahora otorga el efecto beneficioso Verdugo, que otorga un 100% de umbral de {{kw_Culling_Strike|Golpe de gracia}} aumentado, así como daño contra enemigos con la vida baja."
+    },
+    {
+      "id": "s08_b153_c02",
+      "text_es": "Ya no otorga un 100% de umbral de {{kw_Culling_Strike|Golpe de gracia}} aumentado. Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b154",
+      "text_es": "Objeto único reequilibrado: {{Nightfall|Ocaso}}."
+    },
+    {
+      "id": "s08_b154_c01",
+      "text_es": "La habilidad {{Soaring_Midnight|Vuelo de medianoche}} ahora tiene un coste base de 0, por lo que puede escalar con los costes base de otras fuentes. Este cambio no afecta a Abraza la caída."
+    },
+    {
+      "id": "s08_b154_c02",
+      "text_es": "Abraza la caída de la habilidad {{Soaring_Midnight|Vuelo de medianoche}} ahora tiene 1.5 segundos de tiempo de ataque base (antes 0.6 segundos de tiempo de ataque base y 0.6 segundos de tiempo de ataque total)."
+    },
+    {
+      "id": "s08_b155",
+      "text_es": "Objeto único reequilibrado: {{Olroths_Resolve|Determinación de Olroth}}."
+    },
+    {
+      "id": "s08_b155_c01",
+      "text_es": "Ya no tiene: Regeneras un 2.5-5% de la {{kw_Runic_Ward|Barrera rúnica}} máxima por segundo durante el efecto, ni Ganas una cantidad de {{kw_Guard|Protección}} igual a tu {{kw_Runic_Ward|Barrera rúnica}} actual durante 10 segundos cuando termina el efecto."
+    },
+    {
+      "id": "s08_b155_c02",
+      "text_es": "Ahora tiene: Pierdes un 50% de la {{kw_Runic_Ward|Barrera rúnica}} actual cuando termina el efecto para ganar un 200% de esa cantidad como {{kw_Guard|Protección}} durante 10 segundos."
+    },
+    {
+      "id": "s08_b156",
+      "text_es": "Objeto único reequilibrado: {{Palm_of_the_Dreamer|Palma del soñador}}."
+    },
+    {
+      "id": "s08_b156_c01",
+      "text_es": "Ahora tiene un 100% de {{kw_Spirit|Espíritu}} reducido. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b157",
+      "text_es": "Objeto único reequilibrado: {{Redemption|Redención}}."
+    },
+    {
+      "id": "s08_b157_c01",
+      "text_es": "Ahora tiene: Ganas 1 de {{kw_Explosive_Rhythm|Ritmo explosivo}} cada 1-2 veces que usas una habilidad de granada (antes cada 2-3 veces que usas una habilidad de granada). Los objetos existentes se pueden actualizar a los nuevos valores con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b158",
+      "text_es": "Objeto único reequilibrado: {{Redflare_Conduit|Conducto de fulgor rojo}}."
+    },
+    {
+      "id": "s08_b158_c01",
+      "text_es": "Ahora otorga un 80-100% de {{kw_Evasion|Evasion}} y {{kw_Energy_Shield|Escudo de energía}} aumentados y +3 al máximo de cargas de poder. Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b158_c02",
+      "text_es": "Un {{Vaal_Cultivation_Orb|Orbe de cultivación vaal}} ya no puede eliminar el modificador que hace que pierdas todas las cargas de poder al alcanzar el máximo de cargas de poder."
+    },
+    {
+      "id": "s08_b159",
+      "text_es": "Objeto único reequilibrado: {{Revered_Resin|Resina respetada}}."
+    },
+    {
+      "id": "s08_b159_c01",
+      "text_es": "Ahora otorga: Los {{Life_Flasks|Frascos de vida}} ganan 0.3-0.5 {{kw_Charges|Cargas}} por segundo (antes 0.17-0.25). Los objetos existentes se pueden mejorar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b160",
+      "text_es": "Objeto único reequilibrado: {{The_Knight-errant|Pisadas del caballero}}."
+    },
+    {
+      "id": "s08_b160_c01",
+      "text_es": "Ya no otorgan {{kw_Iron_Reflexes|Reflejos de hierro}}."
+    },
+    {
+      "id": "s08_b160_c02",
+      "text_es": "Ahora otorgan 1 de {{kw_Valour|Valor}} por cada metro recorrido."
+    },
+    {
+      "id": "s08_b160_c03",
+      "text_es": "El {{kw_Valour|Valor}} sustituye a la {{kw_Rage|Furia}} y otorga un 1% más de {{kw_Armour|Armadura}} y {{kw_Evasion|Evasion}}, hasta un máximo del 40%. Además, ahora tiene: Alterna cada 5 segundos entre un 100% de {{kw_Armour|Armadura}} aumentada, un 100% de índice de {{kw_Evasion|Evasion}} aumentado y +30-50 al umbral de {{kw_Stun|Aturdimiento}} y de estados alterados."
+    },
+    {
+      "id": "s08_b161",
+      "text_es": "Objeto único reequilibrado: {{Rathpith_Globe|Orbe de médula}}."
+    },
+    {
+      "id": "s08_b161_c01",
+      "text_es": "Ahora otorga: Las habilidades que no son de canalización tienen un 1% de probabilidad de impacto crítico de hechizos aumentada por cada 100 de vida máxima (antes 3%) y Las habilidades que no son de canalización infligen un 7% de daño de hechizos aumentado por cada 100 de vida máxima (antes 6%). Se han actualizado las descripciones para aclarar que proporciona probabilidad de impacto crítico de hechizos aumentada y daño de hechizos aumentado. Esto no cambia su funcionamiento."
+    },
+    {
+      "id": "s08_b161_c02",
+      "text_es": "Se han añadido los siguientes modificadores al conjunto de modificadores del {{Vaal_Cultivation_Orb|Orbe de cultivación vaal}}: Pierdes un 4% de la vida máxima por segundo, Daño degenerativo aumentado un 7% por cada 100 de vida máxima, {{Decay|Decaimiento}} aplicado aumentado un 3% por cada 100 de vida máxima. Pierdes un 4% de la vida máxima por segundo, Los {{kw_Minions|Esbirros}} tienen un 2% de probabilidad de impacto crítico aumentada por cada 100 de tu vida máxima, Los {{kw_Minions|Esbirros}} infligen un 7% de daño aumentado por cada 100 de tu vida máxima."
+    },
+    {
+      "id": "s08_b161_c03",
+      "text_es": "Se han eliminado los siguientes modificadores del conjunto de modificadores del {{Vaal_Cultivation_Orb|Orbe de cultivación vaal}}: Los hechizos que no son de canalización tienen un 3% de probabilidad de impacto crítico de hechizos aumentada por cada 100 de maná máximo y Los hechizos que no son de canalización infligen un 6% de daño aumentado por cada 100 de maná máximo."
+    },
+    {
+      "id": "s08_b161_c04",
+      "text_es": "Los siguientes modificadores ahora cuentan como un único modificador: Los hechizos que no son de canalización cuestan un 7% adicional de tu vida máxima, Las habilidades que no son de canalización tienen un 1% de probabilidad de impacto crítico de hechizos aumentada por cada 100 de vida máxima, Las habilidades que no son de canalización infligen un 7% de daño de hechizos aumentado por cada 100 de vida máxima."
+    },
+    {
+      "id": "s08_b162",
+      "text_es": "Objeto único reequilibrado: {{Reverie|Ensoñación}}."
+    },
+    {
+      "id": "s08_b162_c01",
+      "text_es": "Ahora tiene un 60-70% menos de recuperación de los frascos de vida (antes 40-60%). Los objetos existentes se pueden actualizar usando un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b162_c02",
+      "text_es": "La habilidad {{Rite_of_Restoration|Rito de restauración}} ahora indica su {{kw_Limit|Límite}}, que antes se podía aumentar pero no se describía."
+    },
+    {
+      "id": "s08_b163",
+      "text_es": "Objeto único reequilibrado: {{Runeseekers_Call|Llamada del buscador de runas}}."
+    },
+    {
+      "id": "s08_b163_c01",
+      "text_es": "Ahora tiene un 100% de efecto de las runas engarzadas aumentado (antes 200%)."
+    },
+    {
+      "id": "s08_b163_c02",
+      "text_es": "{{The_Stars_Answer|Las estrellas responden}}: Las estrellas pequeñas ahora tienen una probabilidad de impacto crítico base del 11% (antes 8) y las estrellas grandes ahora tienen una probabilidad de impacto crítico base del 14% (antes 12%). Las estrellas pequeñas ahora infligen de 245 a 368 de {{kw_Physical_Damage|Daño físico}} y de 245 a 368 de {{kw_Cold_Damage|Daño de hielo}} con la gema de nivel 20 (antes ambas de 240 a 361), pero ahora tienen menos crecimiento de la habilidad por nivel. Las estrellas grandes ahora infligen de 394 a 592 de {{kw_Physical_Damage|Daño físico}} y de 394 a 592 de {{kw_Cold_Damage|Daño de hielo}} con la gema de nivel 20 (antes ambas de 601 a 902), pero ahora tienen menos crecimiento de la habilidad por nivel. Las estrellas pequeñas ahora tienen un área de efecto base de 1 metro (antes 0.8) y las estrellas grandes tienen un área de efecto base de 1.7 metros (antes 1.4)."
+    },
+    {
+      "id": "s08_b164",
+      "text_es": "Objeto único reequilibrado: {{Ryslathas_Coil|Espiral de Ryslatha}}."
+    },
+    {
+      "id": "s08_b164_c01",
+      "text_es": "Ahora tiene un 30% menos de daño físico mínimo de ataques (antes 30-40%). Los objetos existentes se pueden actualizar usando un {{Divine_Orb|Orbe divino}}, si te apetece mucho hacerlo."
+    },
+    {
+      "id": "s08_b165",
+      "text_es": "Objeto único reequilibrado: {{Sacred_Flame|Llama sagrada}}."
+    },
+    {
+      "id": "s08_b165_c01",
+      "text_es": "Ahora tiene un 50% de {{kw_Spirit|Espíritu}} reducido. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b166",
+      "text_es": "Objeto único reequilibrado: {{Seed_of_Cataclysm|Semilla del cataclismo}}."
+    },
+    {
+      "id": "s08_b166_c01",
+      "text_es": "Ahora otorga un 25-40% de probabilidad de impacto crítico de hechizos aumentada (antes 30-50%). Se puede usar un {{Divine_Orb|Orbe divino}} para obtener los nuevos valores en los objetos existentes."
+    },
+    {
+      "id": "s08_b167",
+      "text_es": "Objeto único reequilibrado: {{Tangletongue|Lengua enredada}}."
+    },
+    {
+      "id": "s08_b167_c01",
+      "text_es": "Ahora otorga +4-6% a la probabilidad de impacto crítico (antes +5-8%)."
+    },
+    {
+      "id": "s08_b168",
+      "text_es": "Objeto único reequilibrado: {{The_Adorned|Los adornados}}."
+    },
+    {
+      "id": "s08_b168_c01",
+      "text_es": "Ahora tiene un 13-127% de efecto aumentado de las habilidades pasivas de los engarces de joyas que contienen joyas mágicas corruptas (antes 0-150%)."
+    },
+    {
+      "id": "s08_b168_c02",
+      "text_es": "Ahora tiene un 3-29% de efecto aumentado de las habilidades pasivas de los engarces de joyas que contienen joyas raras corruptas (antes 0-75%)."
+    },
+    {
+      "id": "s08_b168_c03",
+      "text_es": "Los objetos existentes se pueden actualizar con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b169",
+      "text_es": "Objeto único reequilibrado: {{The_Auspex|El augur}}."
+    },
+    {
+      "id": "s08_b169_c01",
+      "text_es": "{{Mist_Raven|Cuervo brumoso}} ahora da prioridad a los enemigos a los que se puede rematar con mucha más fiabilidad que a aquellos a los que no se puede rematar."
+    },
+    {
+      "id": "s08_b170",
+      "text_es": "Objeto único reequilibrado: {{Belly_of_the_Beast|Barriga de la bestia}}."
+    },
+    {
+      "id": "s08_b170_c01",
+      "text_es": "Ahora también proporciona: La vida recuperada mediante frascos puede generar {{kw_Overflow|Rebosamiento}}. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b171",
+      "text_es": "Objeto único reequilibrado: {{The_Brass_Dome|Domo de bronce}}."
+    },
+    {
+      "id": "s08_b171_c01",
+      "text_es": "Ahora tiene de -10 a -5% a todas las {{kw_Resistances|Resistencias}} elementales máximas (antes de -5 a -1%). Las versiones existentes de este objeto único se pueden actualizar a los nuevos valores con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b172",
+      "text_es": "Objeto único reequilibrado: {{The_Ordained|Los ordenados}}."
+    },
+    {
+      "id": "s08_b172_c01",
+      "text_es": "Ahora otorga +3-7% a la probabilidad de impacto crítico base (antes +5-8%)."
+    },
+    {
+      "id": "s08_b172_c02",
+      "text_es": "Ahora tiene un 100-150% de {{kw_Physical_Damage|Daño físico}} aumentado (antes 150-250%)."
+    },
+    {
+      "id": "s08_b172_c03",
+      "text_es": "La habilidad {{Righteous_Descent|Descenso justiciero}} ahora puede usar correctamente las asistencias que benefician a las habilidades que saltan por los aires. Ahora tiene 2.5 segundos de tiempo de ataque añadido (antes 2 segundos de tiempo de ataque total)."
+    },
+    {
+      "id": "s08_b173",
+      "text_es": "Objeto único reequilibrado: {{The_Sentry|El centinela}}."
+    },
+    {
+      "id": "s08_b173_c01",
+      "text_es": "Ya no otorga índice de {{kw_Accuracy|Precisión}}. Ahora otorga: Tus quemaduras infligen daño un 10% más rápido por cada {{kw_Ignite|Quemadura}} que hayas aplicado recientemente, hasta un máximo del 200%. Estos cambios no afectan a los objetos existentes."
+    },
+    {
+      "id": "s08_b173_c02",
+      "text_es": "Además, ahora otorga +20-30% de resistencia al fuego (antes 20%). Los objetos existentes pueden obtener los nuevos valores con un {{Divine_Orb|Orbe divino}}."
+    },
+    {
+      "id": "s08_b174",
+      "text_es": "Objeto único reequilibrado: {{The_Taming|El domador}}."
+    },
+    {
+      "id": "s08_b174_c01",
+      "text_es": "Ya no tiene: Las {{kw_Wind_Skills|Habilidades de viento}} que pueden potenciarse mediante {{kw_Elemental_Ground_Surfaces|Superficies de suelo elemental}} cuentan como potenciadas por {{kw_Ignited_Ground|Suelo quemado}}, {{kw_Shocked_Ground|Suelo electrificado}} y {{kw_Chilled_Ground|Suelo escarchado}}."
+    },
+    {
+      "id": "s08_b174_c02",
+      "text_es": "En su lugar, ahora tiene: Las {{kw_Wind_Skills|Habilidades de viento}} que pueden potenciarse mediante {{kw_Elemental_Ground_Surfaces|Superficies de suelo elemental}} tienen un 25-50% de probabilidad de contar como potenciadas por {{kw_Ignited_Ground|Suelo quemado}}, un 25-50% de probabilidad de contar como potenciadas por {{kw_Shocked_Ground|Suelo electrificado}} y un 25-50% de probabilidad de contar como potenciadas por {{kw_Chilled_Ground|Suelo escarchado}}."
+    },
+    {
+      "id": "s08_b175",
+      "text_es": "Objeto único reequilibrado: {{The_Unborn_Lich|El liche nonato}}."
+    },
+    {
+      "id": "s08_b175_c01",
+      "text_es": "El modificador profanado de prefijo ya no otorga un 20-30% de probabilidad de aplicar {{kw_Bleeding|Sangrado}} al golpear; en su lugar, ahora proporciona un 40-50% de acumulación de inmovilización aumentada."
+    },
+    {
+      "id": "s08_b175_c02",
+      "text_es": "La habilidad {{His_Foul_Emergence|Su surgimiento vil}} ya no tiene +1 segundo al tiempo de lanzamiento total. Ahora tiene 2.4 segundos de tiempo de lanzamiento base (antes 1 segundo)."
+    },
+    {
+      "id": "s08_b175_c03",
+      "text_es": "La habilidad {{His_Grave_Command|Su severa orden}} ahora hace que el esbirro no muerto vinculado gane más daño por cada esbirro no muerto que controles. Los monstruos vinculados a los cristales de alma creados ahora cuentan como esbirros no muertos."
+    },
+    {
+      "id": "s08_b176",
+      "text_es": "Objeto único reequilibrado: {{Treefingers|Dedos de árbol}}."
+    },
+    {
+      "id": "s08_b176_c01",
+      "text_es": "Ahora otorga «Ignoras los requisitos de {{kw_Strength|Fuerza}} del arma de la mano principal». Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_b177",
+      "text_es": "Objeto único reequilibrado: {{Twisted_Empyrean|Empíreo retorcido}}."
+    },
+    {
+      "id": "s08_b177_c01",
+      "text_es": "La habilidad {{Starborn_Onslaught|Fervor estelar}} ahora tiene 1.5 segundos de tiempo de ataque añadido (antes 1.2 segundos de tiempo de ataque total)."
+    },
+    {
+      "id": "s08_b178",
+      "text_es": "Objeto único reequilibrado: {{Venopuncture|Punción venenosa}}."
+    },
+    {
+      "id": "s08_b178_c01",
+      "text_es": "Ya no tiene un 10-20% de probabilidad de aplicar {{kw_Bleeding|Sangrado}} al golpear."
+    },
+    {
+      "id": "s08_b178_c02",
+      "text_es": "En su lugar, ahora tiene: Los enemigos con {{kw_Bleeding|Sangrado}} que matas con golpes se hacen añicos. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s08_p02",
+      "text_es": "Seguiremos rediseñando y reequilibrando los objetos únicos existentes que rinden por debajo de lo esperado en futuras actualizaciones de contenido."
+    },
+    {
+      "id": "s08_b179",
+      "text_es": "Se han mejorado todos los tipos base de maestría rúnica de {{Ab_Aeterno|Ab Aeterno}}, {{Solus_Ipse|Solus Ipse}} y {{Sine_Aequo|Sine Aequo}}."
+    },
+    {
+      "id": "s08_b180",
+      "text_es": "El báculo único {{The_Ravens_Flock|La bandada del cuervo}} ahora describe el número de cuervos que pueden unirse a tu bandada."
+    },
+    {
+      "id": "s08_b181",
+      "text_es": "El casco único {{The_Black_Insignia|La insignia negra}} ya no menciona que pierdes todo el {{kw_Tailwind|Viento a favor}} al recibir un golpe. Este cambio solo afecta a la descripción, ya que ese es el comportamiento predeterminado de {{kw_Tailwind|Viento a favor}}."
+    },
+    {
+      "id": "s08_b182",
+      "text_es": "La armadura corporal única {{The_Sands_of_Time|The Sands of Time}} ahora tiene la habilidad Parpadeo de arena (antes {{Blink|Parpadeo}}), que dispone de 3 usos de tiempo de recarga. Este cambio solo afecta a la descripción y al aspecto visual."
+    },
+    {
+      "id": "s08_b183",
+      "text_es": "La lanza única {{Splinter_of_Lorrata|Astilla de Lorrata}} ahora hace que el {{kw_Poison|Veneno}} que aplicas sea necrítico, en lugar de permitir que el {{kw_Poison|Veneno}} se acumule infinitamente."
+    },
+    {
+      "id": "s08_b184",
+      "text_es": "El amuleto único {{Strugglescream|Grito desgarrador}} ahora tiene una probabilidad de convertirse en un objeto raro al corromperlo."
+    },
+    {
+      "id": "s08_b185",
+      "text_es": "La mejora forjada con runas del objeto único {{Radiant_Grief|Radiant Grief}} ahora se llama Capucha de tela de maestría rúnica (antes {{Runeforged_Lace_Hood|Capucha de tela forjada con runas}})."
+    }
+  ]
+}

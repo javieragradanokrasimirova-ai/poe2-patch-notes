@@ -1,0 +1,327 @@
+{
+  "chunkId": "chunk_10",
+  "sections": [
+    {
+      "id": "s37",
+      "title_es": "Cambios en las habilidades primigenias"
+    },
+    {
+      "id": "s38",
+      "title_es": "Cambios en las habilidades de lanza"
+    },
+    {
+      "id": "s39",
+      "title_es": "Cambios en las habilidades de bastón"
+    },
+    {
+      "id": "s40",
+      "title_es": "Cambios en las habilidades kalguuranas"
+    },
+    {
+      "id": "s41",
+      "title_es": "Cambios en las habilidades de {{kw_Spirit|Espíritu}}"
+    },
+    {
+      "id": "s42",
+      "title_es": "Cambios en las habilidades de objetos"
+    }
+  ],
+  "items": [
+    {
+      "id": "s37_b001",
+      "text_es": "{{Cross_Slash|Corte cruzado}}: Ahora obtiene más daño de los niveles de gema que antes."
+    },
+    {
+      "id": "s37_b002",
+      "text_es": "{{Ferocious_Roar|Rugido feroz}}: La {{kw_Armour_Break|Rotura de armadura}} por impacto {{kw_Empowered|Potenciado}} se ha reducido aproximadamente un 30%."
+    },
+    {
+      "id": "s37_b003",
+      "text_es": "{{Flame_Breath|Aliento de llamas}}: Ahora tiene un enfriamiento de 6 segundos (antes 10 segundos). Ahora tiene una penalización del 30% a la velocidad de movimiento durante su uso (antes 40%)."
+    },
+    {
+      "id": "s37_b004",
+      "text_es": "{{Furious_Slam|Embate furioso}}: Ahora obtiene un 20% del daño como {{kw_Physical_Damage|Daño físico}} extra con un 20% de calidad (antes el umbral de {{kw_Stun|Aturdimiento}} aumentado un 40%)."
+    },
+    {
+      "id": "s37_b005",
+      "text_es": "{{Fury_of_the_Mountain|Furia de la montaña}}: El coste base de maná se ha reducido un 25%. Ahora tiene la etiqueta de fuego."
+    },
+    {
+      "id": "s37_b006",
+      "text_es": "{{Lunar_Assault|Asalto lunar}}: Ahora obtiene un 20% del daño como {{kw_Cold_Damage|Daño de hielo}} extra con un 20% de calidad (antes 10%)."
+    },
+    {
+      "id": "s37_b007",
+      "text_es": "{{Oil_Barrage|Aluvión de aceite}}: La versión potenciada de {{Oil_Barrage|Aluvión de aceite}} ahora impide obtener cargas de poder mientras usas esta habilidad."
+    },
+    {
+      "id": "s37_b008",
+      "text_es": "{{Pounce|Acometida}}: Ahora tiene un tiempo de ataque añadido de 0,35 segundos (antes un tiempo de ataque total de 0,2 segundos). Ahora tiene un tiempo mínimo de uso de 0,5 segundos."
+    },
+    {
+      "id": "s37_b009",
+      "text_es": "{{Rampage|Descontrol}}: Ahora cuesta 4 de furia por segundo (antes 5). Ahora inflige aproximadamente un 6% más de daño en todos los niveles. Esto supone una mejora."
+    },
+    {
+      "id": "s37_b010",
+      "text_es": "{{Rolling_Magma|Bola de magma}}: Ahora tiene un 100% de la velocidad de ataque base (antes 80%). Ahora tiene una penalización del 50% a la velocidad de movimiento durante su uso (antes 70%)."
+    },
+    {
+      "id": "s37_b011",
+      "text_es": "{{Spell_Totem|Tótem de hechizos}}: Ahora hace que las habilidades engarzadas inflijan un 20% más de daño por cada carga de poder consumida (antes 10%)."
+    },
+    {
+      "id": "s37_b012",
+      "text_es": "{{Thrashing_Vines|Enredaderas destructoras}}: Ahora los modificadores de velocidad de lanzamiento de hechizos afectan al intervalo con el que las enredaderas fijan objetivos cercanos."
+    },
+    {
+      "id": "s37_b013",
+      "text_es": "{{Thunderstorm|Tormenta atronadora}}: Ahora la calidad otorga un 0-20% más de magnitud de {{kw_Drenched|Empapado}} (antes otorgaba un 0-5% más de acumulación de {{kw_Freeze|Congelamiento}} y un 0-10% más de probabilidad de sufrir {{kw_Shock|Electrocución}})."
+    },
+    {
+      "id": "s37_b014",
+      "text_es": "{{Tornado|Tornado}}: Ahora inflige un 50% más de {{kw_Physical_Damage|Daño físico}} en todos los niveles de gema. Ahora tiene las etiquetas de fuego, hielo y rayo."
+    },
+    {
+      "id": "s37_b015",
+      "text_es": "{{Volcano|Volcán}}: Ahora la erupción inflige 2-6 de {{kw_Fire_Damage|Daño de fuego}} en el nivel 1 y hasta 129-194 en el nivel 20 (antes 121-181 en el nivel 20). Ahora los proyectiles infligen 3-5 de {{kw_Fire_Damage|Daño de fuego}} en el nivel 1 y hasta 99-149 en el nivel 20 (antes 92-138 en el nivel 20). Ahora obtiene +1 al {{kw_Limit|Límite}} en el nivel de gema 10 y +2 al {{kw_Limit|Límite}} en el nivel de gema 20. Ahora puedes cambiar su objetivo más rápido mientras canalizas."
+    },
+    {
+      "id": "s37_b016",
+      "text_es": "{{Wing_Blast|Explosión alada}}: Ahora tiene un tiempo de ataque añadido de 0,3 segundos (antes un tiempo de ataque total de 0,3 segundos). Ahora inflige aproximadamente un 10% más de daño en todos los niveles."
+    },
+    {
+      "id": "s38_b001",
+      "text_es": "Muchas habilidades de lanza ahora tienen una penalización menor a la velocidad de movimiento durante su uso, para que el arma resulte una opción a distancia más ágil. En concreto, las siguientes habilidades ahora tienen una penalización del 50% a la velocidad de movimiento durante su uso (antes 70%): {{Lightning_Spear|Lanza de rayos}}, {{Twister|Torbellino}}, {{Glacial_Lance|Lanzada glacial}}, {{Explosive_Spear|Lanza explosiva}}, {{Whirlwind_Lance|Lanzada de remolino}} y {{Storm_Lance|Lanzada de tormentas}}."
+    },
+    {
+      "id": "s38_b002",
+      "text_es": "{{Blood_Hunt|Cacería de sangre}}: Ahora tiene un tiempo de ataque añadido de 0,15 segundos (antes un tiempo de ataque total de 0,15 segundos)."
+    },
+    {
+      "id": "s38_b003",
+      "text_es": "Sacrificar a los débiles: Ahora golpea a objetivos adicionales al sacrificar con éxito a un enemigo."
+    },
+    {
+      "id": "s38_b004",
+      "text_es": "{{Disengage|Retroceso}}: Ahora tiene un tiempo de ataque añadido de 0,2 segundos (antes un tiempo de ataque total de 0,2 segundos)."
+    },
+    {
+      "id": "s38_b005",
+      "text_es": "{{Elemental_Sundering|Pulso elemental}}: Ahora tiene un 80% de la velocidad de ataque base (antes 55%). El pulso de hielo ya no inflige un 50% más de daño cuando se origina en un enemigo único."
+    },
+    {
+      "id": "s38_b006",
+      "text_es": "{{Explosive_Spear|Lanza explosiva}}: Ahora la variante cargada con frenesí inflige un 200-817% de daño en los niveles de gema 1-20 (antes 200-724%) y tiene un 100% más de magnitud de {{kw_Ignite|Quemadura}} (antes la magnitud de {{kw_Ignite|Quemadura}} aumentada un 100%)."
+    },
+    {
+      "id": "s38_b007",
+      "text_es": "{{Glacial_Lance|Lanzada glacial}}: Ahora la explosión inflige un 314-755% del daño de ataque en los niveles de gema 7-20 (antes 307-670%)."
+    },
+    {
+      "id": "s38_b008",
+      "text_es": "{{Rake|Tajo}}: Ya no tiene un 100% más de magnitud del {{kw_Bleeding|Sangrado}} que inflige. Ahora tiene un tiempo de ataque añadido de 0,4 segundos (antes un tiempo de ataque total de 0,4 segundos)."
+    },
+    {
+      "id": "s38_b009",
+      "text_es": "{{Rake|Tajo}}: Ahora la calidad otorga hasta un 40% más de daño adicional según la distancia recorrida (antes 30%)."
+    },
+    {
+      "id": "s38_b010",
+      "text_es": "{{Spear_of_Solaris|Lanza de Solaris}}: Ahora tiene un tiempo de ataque añadido de 1,4 segundos (antes un tiempo de ataque total de 1,4 segundos) y el pulso ahora inflige un 75-122% del daño de ataque en los niveles de gema 13-20 (antes 67-110%)."
+    },
+    {
+      "id": "s38_b011",
+      "text_es": "{{Storm_Lance|Lanzada de tormentas}}: Ahora la variante cargada con frenesí inflige un 36-102% del daño de ataque en los niveles de gema 5-20 (antes 36-91%) y la detonación inflige un 189-531% del daño de ataque (antes 185-405%)."
+    },
+    {
+      "id": "s38_b012",
+      "text_es": "{{Thunderous_Leap|Salto atronador}}: Ahora tiene un tiempo de ataque añadido de 1,1 segundos (antes un tiempo de ataque total de 1,1 segundos). La distancia máxima de desplazamiento se ha reducido un 15%. Ahora tiene un tiempo mínimo de uso de 0,7 segundos."
+    },
+    {
+      "id": "s38_b013",
+      "text_es": "{{Twister|Torbellino}}: Ahora inflige un 65-171% del daño de ataque en los niveles de gema 1-20 (antes 80-232%)."
+    },
+    {
+      "id": "s38_b014",
+      "text_es": "{{Twister|Torbellino}}: Los torbellinos lanzados a la vez ahora pueden golpear al mismo objetivo como máximo una vez cada segundo (antes una vez cada 0,66 segundos)."
+    },
+    {
+      "id": "s38_b015",
+      "text_es": "{{Whirlwind_Lance|Lanzada de remolino}}: Ahora el remolino inflige daño de proyectiles en lugar de daño cuerpo a cuerpo."
+    },
+    {
+      "id": "s38_b016",
+      "text_es": "{{Wind_Serpents_Fury|Furia de la serpiente del viento}}: Ahora la serpiente inflige un 258-398% de daño en los niveles de gema 13-20 (antes 129-199%)."
+    },
+    {
+      "id": "s39_b001",
+      "text_es": "{{Falling_Thunder|Rayo atronador}}: Ahora obtiene un 30% más de daño por cada carga de poder con un 20% de calidad (antes 20%)."
+    },
+    {
+      "id": "s39_b002",
+      "text_es": "{{Flicker_Strike|Golpe repentino}}: Ahora los desplazamientos posteriores al primero buscan objetivos a una distancia reducida un 35%."
+    },
+    {
+      "id": "s39_b003",
+      "text_es": "{{Frozen_Locus|Epicentro helado}}: Ahora obtiene un 20% más de {{kw_Cold_Damage|Daño de hielo}} con un 20% de calidad de gema (antes un 20% más de magnitud de {{kw_Chill|Escarchamiento}})."
+    },
+    {
+      "id": "s39_b004",
+      "text_es": "{{Glacial_Cascade|Cascada glacial}}: Ahora el estallido final consume {{kw_Freeze|Congelamiento}} de los enemigos para infligir un 250% más de daño en el nivel 1 y hasta un 345% en el nivel 20 (antes un 250% más de daño contra enemigos no únicos y un 425% más de daño contra enemigos únicos en todos los niveles). Ahora tiene un 80% de la velocidad de ataque base (antes 75%). Ahora obtiene un 20% del daño como {{kw_Cold_Damage|Daño de hielo}} extra con un 20% de calidad (antes 15%)."
+    },
+    {
+      "id": "s39_b005",
+      "text_es": "{{Hand_of_Chayula|Mano de Chayula}}: Ahora tiene un 100% de la velocidad de ataque base (antes 89%) y un tiempo de ataque añadido de 0,5 segundos (antes un tiempo de ataque total de 0,35 segundos)."
+    },
+    {
+      "id": "s39_b006",
+      "text_es": "{{Gathering_Storm|Tormenta inminente}}: Ahora tiene un tiempo de ataque añadido de 0,8 segundos (antes un tiempo de ataque total de 0,8 segundos)."
+    },
+    {
+      "id": "s39_b007",
+      "text_es": "{{Killing_Palm|Palma mortal}}: Ahora se desplaza y golpea a 2-4 objetivos válidos adicionales en los niveles de gema 1-20. Antes, por error, no tenía límite, lo que provocaba situaciones en las que los desplazamientos adicionales golpeaban sin control a una gran cantidad de enemigos."
+    },
+    {
+      "id": "s39_b008",
+      "text_es": "{{Mantra_of_Destruction|Mantra de destrucción}}: Ahora se considera un hechizo."
+    },
+    {
+      "id": "s39_b009",
+      "text_es": "{{Siphoning_Strike|Golpe de sustracción}}: Ahora el daño por consumir {{kw_Shock|Electrocución}} aumenta más con los niveles de gema. Ahora la calidad otorga un 30% más de acumulación de {{kw_Stun|Aturdimiento}} con un 20% de calidad (antes un 50% de probabilidad de infligir {{kw_Daze|Desorientación}})."
+    },
+    {
+      "id": "s39_b010",
+      "text_es": "{{Tempest_Flurry|Arrebato de tempestad}}: Ahora el tercer y el cuarto golpe infligen un 15% más de daño en todos los niveles."
+    },
+    {
+      "id": "s39_b011",
+      "text_es": "{{Vaulting_Impact|Embate impetuoso}}: Ahora tiene un tiempo de ataque añadido de 1 segundo (antes un tiempo de ataque total de 1 segundo). Ahora {{kw_Broken_Stance|Postura rota}} almacena un 20% del {{kw_Physical_Damage|Daño físico}} del impacto (antes 10%)."
+    },
+    {
+      "id": "s39_b012",
+      "text_es": "{{Wave_of_Frost|Ola de escarcha}}: El daño se ha aumentado un 12% en todos los niveles de gema."
+    },
+    {
+      "id": "s39_b013",
+      "text_es": "{{Whirling_Assault|Asalto giratorio}}: Ahora tiene un tiempo de ataque añadido de 1,5 segundos (antes un tiempo de ataque total de 1 segundo). Ahora la calidad otorga un 30% más de acumulación de {{kw_Stun|Aturdimiento}} (antes la velocidad de ataque aumentada un 20%). Ya no obtiene más área de efecto por nivel."
+    },
+    {
+      "id": "s39_b014",
+      "text_es": "{{Wind_Blast|Golpe de viento}}: Ahora inflige un 10% más de daño en todos los niveles de gema."
+    },
+    {
+      "id": "s40_b001",
+      "text_es": "{{Grim_Pillars|Pilares sombríos}}: Ahora la erupción inflige de 74 a 111 de {{kw_Cold_Damage|Daño de hielo}} en el nivel 20 (antes de 99 a 149 en el nivel 20) y la explosión inflige de 128 a 191 de {{kw_Cold_Damage|Daño de hielo}} en el nivel 20 (antes de 159 a 239 en el nivel 20). Ahora tiene un tiempo de lanzamiento de 1,00 segundo (antes 0,70 segundos) y crea 5 pilares sombríos en todos los niveles (antes 8)."
+    },
+    {
+      "id": "s40_b002",
+      "text_es": "{{Leylines|Líneas ley}}: Ahora otorga un 10-29% más de daño mientras estás sobre una línea ley en los niveles de gema 1-20 (antes solo daño de hechizos)."
+    },
+    {
+      "id": "s40_b003",
+      "text_es": "{{Refutation|Refutación}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s40_b004",
+      "text_es": "{{Remnants_of_Kalguur|Remanentes de Kalguur}}: Ahora tiene un 50% de probabilidad de generar un remanente al inmovilizar a un enemigo (antes solo al infligir {{kw_Stun|Aturdimiento}} a un enemigo). Ahora también se aplica correctamente la bonificación de calidad de {{Advanced_Thaumaturgy|Taumaturgia avanzada}} del legionario de gemas."
+    },
+    {
+      "id": "s40_b005",
+      "text_es": "{{Repulsion|Repulsion}}: El coste de {{kw_Runic_Ward|Barrera rúnica}} se ha reducido aproximadamente un 66% y ahora tiene un coste de {{kw_Runic_Ward|Barrera rúnica}} por explosión. Ahora tiene una duración de 8-9 segundos en los niveles de gema 3-20 (antes 6,2-7,4)."
+    },
+    {
+      "id": "s40_b006",
+      "text_es": "{{Skyfall|Caída del cielo}}: Ya no tiene +1 segundo al tiempo de lanzamiento total. Ahora tiene un tiempo de lanzamiento base de 2,4 segundos (antes 1 segundo)."
+    },
+    {
+      "id": "s41_b001",
+      "text_es": "Las {{kw_Banner_Skills|Habilidades de estandarte}} ya no comparten un límite global y ahora tienen un límite de 1 por tipo de estandarte. Ahora requieren 100 de {{kw_Glory|Gloria}} para usarlas (antes 200) y los estandartes generan la mitad de {{kw_Glory|Gloria}} por impacto. Ahora las habilidades de estandarte duran 10 segundos en todos los niveles de gema (antes 6-9,8 segundos en los niveles 4-20) y el radio del aura del estandarte es de 4,5-6,1 metros en los niveles de gema 4-20 (antes 6 metros en todos los niveles de gema). Ahora las habilidades de estandarte generan un 50% menos de {{kw_Glory|Gloria}} al atacar a monstruos únicos."
+    },
+    {
+      "id": "s41_b002",
+      "text_es": "{{Alchemists_Boon|Bendición del alquimista}}: Ahora es una gema de efecto beneficioso persistente de grado 4 (antes grado 14). Ahora otorga 0,40-0,67 cargas de frasco por segundo en los niveles 4-20 (antes 0,22-0,23). Ahora la calidad otorga +0,10 cargas de frasco por segundo con un 20% de calidad (antes +0,03)."
+    },
+    {
+      "id": "s41_b003",
+      "text_es": "{{Arctic_Armour|Armadura ártica}}: Ya no inflige {{kw_Cold_Damage|Daño de hielo}} por fase. Ahora inflige de 164 a 246 de {{kw_Cold_Damage|Daño de hielo}} en el nivel de gema 20 (antes de 101 a 152 por fase), tiene un 300% más de magnitud del {{kw_Chill|Escarchamiento}} que inflige (antes 100%) y un 200% más de acumulación de {{kw_Freeze|Congelamiento}} (antes 100%)."
+    },
+    {
+      "id": "s41_b004",
+      "text_es": "{{Barkskin|Piel de corteza}}: Ahora la calidad otorga {{kw_Armour|Armadura}} adicional equivalente al 15% del {{kw_Energy_Shield|Escudo de energía}} perdido con un 20% de calidad (antes 5%)."
+    },
+    {
+      "id": "s41_b005",
+      "text_es": "{{Cast_on_Critical|Lanzar al infligir impactos críticos}}: Se ha eliminado un multiplicador oculto que provocaba que generase más energía de la prevista."
+    },
+    {
+      "id": "s41_b006",
+      "text_es": "{{Cast_on_Elemental_Ailment|Lanzar al infligir estado alterado elemental}}: Ahora la energía obtenida al infligir {{kw_Ignite|Quemadura}} se modifica correctamente según el porcentaje del umbral de estados alterados del enemigo que infligirá la quemadura como daño. Como resultado, modificar la duración y la magnitud de tus quemaduras ahora generará más energía."
+    },
+    {
+      "id": "s41_b007",
+      "text_es": "{{Charge_Regulation|Regulación de cargas}}: Ahora otorga la probabilidad de impacto crítico aumentada un 27-30% mientras tienes una carga de poder en los niveles de gema 14-20 (antes un 24-26% más de probabilidad de impacto crítico mientras tienes una carga de poder). Ahora también otorga la {{kw_Skill_Speed|Velocidad de habilidades}} aumentada un 18-19% mientras tienes una carga de frenesí en los niveles de gema 14-20 (antes 24-25%)."
+    },
+    {
+      "id": "s41_b008",
+      "text_es": "{{Convalescence|Convalecencia}}: Ya no está disponible en la página de la {{Witch|Bruja}} del menú de talla de gemas de {{kw_Spirit|Espíritu}}."
+    },
+    {
+      "id": "s41_b009",
+      "text_es": "{{Herald_of_Ash|Heraldo de ceniza}}: Ahora inflige {{kw_Ignite|Quemadura}} como si infligiera un 30-49% del daño excedente como {{kw_Fire_Damage|Daño de fuego}} en los niveles de gema 4-20, en lugar de infligir quemaduras equivalentes al 17,67-23% del daño excedente como daño de fuego por segundo. Esto no afecta al funcionamiento básico de la habilidad, pero corrige varios errores que impedían que sus quemaduras funcionaran correctamente."
+    },
+    {
+      "id": "s41_b010",
+      "text_es": "{{kw_Magma_Barrier|Barrera de magma}}: Ahora indica que los modificadores de {{kw_Cooldown_Recovery_Rate|Velocidad de recuperación del enfriamiento}} también se aplican al tiempo de imbuición; esto solo cambia la descripción. Ahora el tiempo de carga es un intervalo de repetición modificable mediante el enfriamiento. Ahora queda completamente imbuida tras 4 segundos (antes 8)."
+    },
+    {
+      "id": "s41_b011",
+      "text_es": "{{Herald_of_Blood|Heraldo de sangre}}: Ya no destruye los cadáveres de los enemigos que hace explotar. Ahora otorga la magnitud del {{kw_Bleeding|Sangrado}} que infliges aumentada un 10-29% en los niveles de gema 4-20 y ya no otorga un 43-59% de probabilidad de agravar el sangrado."
+    },
+    {
+      "id": "s41_b012",
+      "text_es": "{{Herald_of_Plague|Heraldo de plaga}}: Ahora propaga todos los venenos normales del objetivo eliminado en lugar de solo el más potente, pero propaga cada veneno a un único enemigo y prioriza enemigos distintos siempre que sea posible."
+    },
+    {
+      "id": "s41_b013",
+      "text_es": "{{Mirage_Archer|Arquero ilusorio}}: Ahora se llama Ilusión proyectada. Ahora tiene la eficiencia de la {{kw_Reservation|Reserva}} aumentada un 20% (antes 40%)."
+    },
+    {
+      "id": "s41_b014",
+      "text_es": "{{Plague_Bearer|Portador de plaga}}: Ahora almacena {{kw_Poison|Veneno}} a lo largo del tiempo según las magnitudes de los venenos que has infligido y que están afectando a sus objetivos. Ahora el daño que inflige Portador de plaga no se puede modificar, ya que se calcula a partir del daño de los venenos, al que ya se han aplicado modificadores. Ahora almacena un 6% del daño previsto de veneno (antes 4%), hasta 296-22886 en los niveles de gema 4-20 (antes 197-15257). Ahora inflige veneno necrótico."
+    },
+    {
+      "id": "s41_b015",
+      "text_es": "{{Overwhelming_Presence|Presencia abrumadora}}: Ahora hace que los enemigos en tu {{kw_Presence|Presencia}} tengan un 18-24% menos de {{kw_Elemental_Ailment_Threshold|Umbral de los estados alterados elementales}} en los niveles de gema 8-20 (antes el umbral de los estados alterados elementales reducido) y un 19-25% menos de umbral de {{kw_Stun|Aturdimiento}} (antes el umbral de aturdimiento reducido)."
+    },
+    {
+      "id": "s41_b016",
+      "text_es": "{{Raging_Spirits|Espíritus encolerizados}}: Ahora está disponible en la página de la {{Witch|Bruja}} del menú de talla de gemas de {{kw_Spirit|Espíritu}}, en lugar de la página de la {{Sorceress|Hechicera}}."
+    },
+    {
+      "id": "s41_b017",
+      "text_es": "{{Trail_of_Caltrops|Rastro de abrojos}}: Ahora crea 3 {{Caltrops|Abrojos}} cuando esquivas o usas una habilidad de desplazamiento (antes solo cuando esquivabas)."
+    },
+    {
+      "id": "s41_b018",
+      "text_es": "{{Wind_Dancer|Bailarín del viento}}: El ataque activado Fuerza del vendaval ya no inflige daño cuerpo a cuerpo, independientemente del tipo de arma que tengas equipada."
+    },
+    {
+      "id": "s42_b001",
+      "text_es": "{{Galvanic_Field|Campo galvánico}}: Ahora la duración del orbe es de 8 segundos (antes 6)."
+    },
+    {
+      "id": "s42_b002",
+      "text_es": "{{kw_Parry|Parada}}: Ahora progresa con los niveles e inflige un 65-171% de daño en los niveles de gema 1-20 (antes 65% en todos los niveles)."
+    },
+    {
+      "id": "s42_b003",
+      "text_es": "{{kw_Parry|Parada}}: Ahora obtiene {{kw_Physical_Damage|Daño físico}} añadido según la {{kw_Armour|Armadura}} y el índice de {{kw_Evasion|Evasion}} del escudo equipado (antes solo se basaba en el índice de evasión)."
+    },
+    {
+      "id": "s42_b004",
+      "text_es": "{{Sigil_of_Power|Runa de poder}}: Ahora indica su {{kw_Limit|Límite}}, que antes se podía aumentar pero no se describía."
+    }
+  ]
+}

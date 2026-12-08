@@ -1,0 +1,1262 @@
+{
+  "chunkId": "chunk_14",
+  "sections": [],
+  "glossary": [
+    {
+      "en": "Ancient Concentrated Liquid Fear",
+      "es": "Miedo líquido concentrado antiguo",
+      "slug": "Ancient_Concentrated_Liquid_Fear",
+      "category": "currency"
+    },
+    {
+      "en": "Ancient Potent Liquid Melancholy",
+      "es": "Melancolía líquida potente antigua",
+      "slug": "Ancient_Potent_Liquid_Melancholy",
+      "category": "currency"
+    },
+    {
+      "en": "Ancient Potent Liquid Contempt",
+      "es": "Desprecio líquido potente antiguo",
+      "slug": "Ancient_Potent_Liquid_Contempt",
+      "category": "currency"
+    },
+    {
+      "en": "Runemastered Dyad Crossbow",
+      "es": "Ballesta de díada perfeccionada con runas",
+      "slug": "Runemastered_Dyad_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Concentrated Liquid Fear",
+      "es": "Miedo líquido concentrado",
+      "slug": "Concentrated_Liquid_Fear",
+      "category": "currency"
+    },
+    {
+      "en": "Runeforged Dyad Crossbow",
+      "es": "Ballesta de díada forjada con runas",
+      "slug": "Runeforged_Dyad_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Runeforged Marching Mace",
+      "es": "Maza de procesión perfeccionada con runas",
+      "slug": "Runeforged_Marching_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Blacksteel Tower Shield",
+      "es": "Escudo torre de acero negro",
+      "slug": "Blacksteel_Tower_Shield",
+      "category": "base"
+    },
+    {
+      "en": "Ancient Liquid Despair",
+      "es": "Desesperación líquida antigua",
+      "slug": "Ancient_Liquid_Despair",
+      "category": "currency"
+    },
+    {
+      "en": "Runeforged Spiked Club",
+      "es": "Porra con pinchos forjada con runas",
+      "slug": "Runeforged_Spiked_Club",
+      "category": "base"
+    },
+    {
+      "en": "Critical Damage Bonus",
+      "es": "Bonificación de daño crítico",
+      "slug": "kw_Critical_Damage_Bonus",
+      "category": "keyword"
+    },
+    {
+      "en": "Against the Darkness",
+      "es": "Contra la oscuridad",
+      "slug": "Against_the_Darkness",
+      "category": "unique"
+    },
+    {
+      "en": "Fractured Modifiers",
+      "es": "Modificadores fracturados",
+      "slug": "kw_Fractured_Modifiers",
+      "category": "keyword"
+    },
+    {
+      "en": "Blackfire Crossbow",
+      "es": "Ballesta de fuego negro",
+      "slug": "Blackfire_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Cannonade Crossbow",
+      "es": "Ballesta de cañoneo",
+      "slug": "Cannonade_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Construct Crossbow",
+      "es": "Ballesta de construcción",
+      "slug": "Construct_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Varnished Crossbow",
+      "es": "Ballesta barnizada",
+      "slug": "Varnished_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Desolate Crossbow",
+      "es": "Ballesta desolada",
+      "slug": "Desolate_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Engraved Crossbow",
+      "es": "Ballesta grabada",
+      "slug": "Engraved_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Piercing Crossbow",
+      "es": "Ballesta perforante",
+      "slug": "Piercing_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Revered Vestments",
+      "es": "Vestimenta reverenciada",
+      "slug": "Revered_Vestments",
+      "category": "base"
+    },
+    {
+      "en": "Voltfang Talisman",
+      "es": "Talismán colmilloléctrico",
+      "slug": "Voltfang_Talisman",
+      "category": "base"
+    },
+    {
+      "en": "Wyrm Quarterstaff",
+      "es": "Bastón de guiverno",
+      "slug": "Wyrm_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Bombard Crossbow",
+      "es": "Ballesta de bombardeo",
+      "slug": "Bombard_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Construct Hammer",
+      "es": "Martillo de construcción",
+      "slug": "Construct_Hammer",
+      "category": "base"
+    },
+    {
+      "en": "Elegant Crossbow",
+      "es": "Ballesta elegante",
+      "slug": "Elegant_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Engraved Bracers",
+      "es": "Brazales grabados",
+      "slug": "Engraved_Bracers",
+      "category": "base"
+    },
+    {
+      "en": "Enlightened Robe",
+      "es": "Túnica iluminada",
+      "slug": "Enlightened_Robe",
+      "category": "base"
+    },
+    {
+      "en": "Execratus Hammer",
+      "es": "Martillo execratus",
+      "slug": "Execratus_Hammer",
+      "category": "base"
+    },
+    {
+      "en": "Fortified Hammer",
+      "es": "Martillo fortificado",
+      "slug": "Fortified_Hammer",
+      "category": "base"
+    },
+    {
+      "en": "Lightning Damage",
+      "es": "Daño de rayo",
+      "slug": "kw_Lightning_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Medved's Tending",
+      "es": "Cuidado de Medved",
+      "slug": "Medveds_Tending",
+      "category": "currency"
+    },
+    {
+      "en": "Ornate Gauntlets",
+      "es": "Guanteletes ornamentados",
+      "slug": "Ornate_Gauntlets",
+      "category": "base"
+    },
+    {
+      "en": "Painted Crossbow",
+      "es": "Ballesta pintada",
+      "slug": "Painted_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Paralysing Staff",
+      "es": "Báculo paralizante",
+      "slug": "Paralysing_Staff",
+      "category": "base"
+    },
+    {
+      "en": "Sanctified Staff",
+      "es": "Báculo santificado",
+      "slug": "Sanctified_Staff",
+      "category": "base"
+    },
+    {
+      "en": "Stratified Targe",
+      "es": "Targe estratificado",
+      "slug": "Stratified_Targe",
+      "category": "base"
+    },
+    {
+      "en": "Conqueror Plate",
+      "es": "Peto de conquistador",
+      "slug": "Conqueror_Plate",
+      "category": "base"
+    },
+    {
+      "en": "Gemini Crossbow",
+      "es": "Ballesta geminiana",
+      "slug": "Gemini_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Martial Weapons",
+      "es": "Armas marciales",
+      "slug": "kw_Martial_Weapons",
+      "category": "keyword"
+    },
+    {
+      "en": "Robust Crossbow",
+      "es": "Ballesta robusta",
+      "slug": "Robust_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Serrated Quiver",
+      "es": "Carcaj de flechas serradas",
+      "slug": "Serrated_Quiver",
+      "category": "base"
+    },
+    {
+      "en": "Sturdy Crossbow",
+      "es": "Ballesta maciza",
+      "slug": "Sturdy_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Alloy Crossbow",
+      "es": "Ballesta de aleación",
+      "slug": "Alloy_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Bleak Crossbow",
+      "es": "Ballesta lóbrega",
+      "slug": "Bleak_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Exquisite Vest",
+      "es": "Jubón exquisito",
+      "slug": "Exquisite_Vest",
+      "category": "base"
+    },
+    {
+      "en": "Marauding Mace",
+      "es": "Maza merodeador",
+      "slug": "Marauding_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Siege Crossbow",
+      "es": "Ballesta de asedio",
+      "slug": "Siege_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Stout Crossbow",
+      "es": "Ballesta gruesa",
+      "slug": "Stout_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Tense Crossbow",
+      "es": "Ballesta tensa",
+      "slug": "Tense_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Corvus Mantle",
+      "es": "Manto de corvus",
+      "slug": "Corvus_Mantle",
+      "category": "base"
+    },
+    {
+      "en": "Dyad Crossbow",
+      "es": "Ballesta de díada",
+      "slug": "Dyad_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Havoc Raiment",
+      "es": "Atuendo caótico",
+      "slug": "Havoc_Raiment",
+      "category": "base"
+    },
+    {
+      "en": "Heroic Armour",
+      "es": "Armadura heroica",
+      "slug": "Heroic_Armour",
+      "category": "base"
+    },
+    {
+      "en": "Jagged Ground",
+      "es": "Suelo irregular",
+      "slug": "kw_Jagged_Ground",
+      "category": "keyword"
+    },
+    {
+      "en": "Marching Mace",
+      "es": "Maza de procesión",
+      "slug": "Marching_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Twin Crossbow",
+      "es": "Ballesta melliza",
+      "slug": "Twin_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Utility Wraps",
+      "es": "Vendajes utilitarios",
+      "slug": "Utility_Wraps",
+      "category": "base"
+    },
+    {
+      "en": "Body Armours",
+      "es": "Armaduras corporales",
+      "slug": "Body_Armours",
+      "category": "base"
+    },
+    {
+      "en": "Brigand Mace",
+      "es": "Maza de bandido",
+      "slug": "Brigand_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Chaos Damage",
+      "es": "Daño de caos",
+      "slug": "kw_Chaos_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Dueling Wand",
+      "es": "Varita de duelo",
+      "slug": "Dueling_Wand",
+      "category": "base"
+    },
+    {
+      "en": "Morning Star",
+      "es": "Lucero del alba",
+      "slug": "Morning_Star",
+      "category": "passive"
+    },
+    {
+      "en": "Rawhide Belt",
+      "es": "Cinturón de cuero crudo",
+      "slug": "Rawhide_Belt",
+      "category": "base"
+    },
+    {
+      "en": "Torment Club",
+      "es": "Porra de tormento",
+      "slug": "Torment_Club",
+      "category": "base"
+    },
+    {
+      "en": "Toxic Quiver",
+      "es": "Carcaj de flechas tóxicas",
+      "slug": "Toxic_Quiver",
+      "category": "base"
+    },
+    {
+      "en": "Akoyan Club",
+      "es": "Porra akoyana",
+      "slug": "Akoyan_Club",
+      "category": "base"
+    },
+    {
+      "en": "Cold Damage",
+      "es": "Daño de hielo",
+      "slug": "kw_Cold_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Fire Damage",
+      "es": "Daño de fuego",
+      "slug": "kw_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Helix Spear",
+      "es": "Lanza en hélice",
+      "slug": "Helix_Spear",
+      "category": "base"
+    },
+    {
+      "en": "Magus Tiara",
+      "es": "Tiara de magus",
+      "slug": "Magus_Tiara",
+      "category": "base"
+    },
+    {
+      "en": "Plated Mace",
+      "es": "Maza cromada",
+      "slug": "Plated_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Spiked Club",
+      "es": "Porra con pinchos",
+      "slug": "Spiked_Club",
+      "category": "base"
+    },
+    {
+      "en": "Sword Spear",
+      "es": "Lanza espada",
+      "slug": "Sword_Spear",
+      "category": "base"
+    },
+    {
+      "en": "Corruption",
+      "es": "Corrupción",
+      "slug": "kw_Corruption",
+      "category": "keyword"
+    },
+    {
+      "en": "Crown Mace",
+      "es": "Maza coronada",
+      "slug": "Crown_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Death Mask",
+      "es": "Máscara de muerte",
+      "slug": "Death_Mask",
+      "category": "base"
+    },
+    {
+      "en": "Divine Orb",
+      "es": "Orbe divino",
+      "slug": "Divine_Orb",
+      "category": "currency"
+    },
+    {
+      "en": "Giant Maul",
+      "es": "Garrote gigante",
+      "slug": "Giant_Maul",
+      "category": "base"
+    },
+    {
+      "en": "Hit Damage",
+      "es": "Daño de impactos",
+      "slug": "kw_Hit_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Linen Belt",
+      "es": "Cinturón de lino",
+      "slug": "Linen_Belt",
+      "category": "base"
+    },
+    {
+      "en": "Projectile",
+      "es": "Proyectil",
+      "slug": "kw_Projectile",
+      "category": "keyword"
+    },
+    {
+      "en": "Empowered",
+      "es": "Potenciado",
+      "slug": "kw_Empowered",
+      "category": "keyword"
+    },
+    {
+      "en": "Fine Belt",
+      "es": "Cinturón delgado",
+      "slug": "Fine_Belt",
+      "category": "base"
+    },
+    {
+      "en": "Heavy Bow",
+      "es": "Arco pesado",
+      "slug": "Heavy_Bow",
+      "category": "base"
+    },
+    {
+      "en": "Jade Club",
+      "es": "Porra de jade",
+      "slug": "Jade_Club",
+      "category": "base"
+    },
+    {
+      "en": "Jewellery",
+      "es": "Joyería",
+      "slug": "kw_Jewellery",
+      "category": "keyword"
+    },
+    {
+      "en": "Ailments",
+      "es": "Estados alterados",
+      "slug": "kw_Ailments",
+      "category": "keyword"
+    },
+    {
+      "en": "Bleeding",
+      "es": "Sangrado",
+      "slug": "kw_Bleeding",
+      "category": "keyword"
+    },
+    {
+      "en": "Incision",
+      "es": "Incision",
+      "slug": "kw_Incision",
+      "category": "keyword"
+    },
+    {
+      "en": "Amulets",
+      "es": "Amuletos",
+      "slug": "Amulets",
+      "category": "base"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Duelist",
+      "es": "Duelista",
+      "slug": "Duelist",
+      "category": "character"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Quivers",
+      "es": "Carcajes",
+      "slug": "kw_Quivers",
+      "category": "keyword"
+    },
+    {
+      "en": "Warrior",
+      "es": "Guerrero",
+      "slug": "Warrior",
+      "category": "character"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Gloves",
+      "es": "Guantes",
+      "slug": "Gloves",
+      "category": "base"
+    },
+    {
+      "en": "Jewels",
+      "es": "Joyas",
+      "slug": "kw_Jewels",
+      "category": "keyword"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Rarity",
+      "es": "Rareza",
+      "slug": "kw_Rarity",
+      "category": "keyword"
+    },
+    {
+      "en": "Shadow",
+      "es": "Sombra",
+      "slug": "Shadow",
+      "category": "character"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Staves",
+      "es": "Báculos",
+      "slug": "kw_Staves",
+      "category": "keyword"
+    },
+    {
+      "en": "Strike",
+      "es": "Golpe",
+      "slug": "kw_Strike",
+      "category": "keyword"
+    },
+    {
+      "en": "Sunder",
+      "es": "Fisurar",
+      "slug": "Sunder",
+      "category": "skill"
+    },
+    {
+      "en": "Belts",
+      "es": "Cinturones",
+      "slug": "Belts",
+      "category": "base"
+    },
+    {
+      "en": "Blind",
+      "es": "Ceguera",
+      "slug": "kw_Blind",
+      "category": "keyword"
+    },
+    {
+      "en": "Glory",
+      "es": "Gloria",
+      "slug": "kw_Glory",
+      "category": "keyword"
+    },
+    {
+      "en": "Melee",
+      "es": "Cuerpo a cuerpo",
+      "slug": "kw_Melee",
+      "category": "keyword"
+    },
+    {
+      "en": "Rings",
+      "es": "Anillos",
+      "slug": "Rings",
+      "category": "base"
+    },
+    {
+      "en": "Slams",
+      "es": "Embates",
+      "slug": "kw_Slams",
+      "category": "keyword"
+    },
+    {
+      "en": "Wands",
+      "es": "Varitas",
+      "slug": "kw_Wands",
+      "category": "keyword"
+    },
+    {
+      "en": "Daze",
+      "es": "Desorientación",
+      "slug": "kw_Daze",
+      "category": "keyword"
+    },
+    {
+      "en": "Foci",
+      "es": "Focos",
+      "slug": "kw_Foci",
+      "category": "keyword"
+    },
+    {
+      "en": "Maim",
+      "es": "Lisiar",
+      "slug": "kw_Maim",
+      "category": "keyword"
+    },
+    {
+      "en": "Rune",
+      "es": "Runa",
+      "slug": "kw_Rune",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s44_b078",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Alloy Crossbow now has 1.65 Attacks per second (previously 1.7)."
+    },
+    {
+      "id": "s44_b079",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Blackfire Crossbow now has 1.5 Attacks per second (previously 1.6)."
+    },
+    {
+      "id": "s44_b080",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Bleak Crossbow now has 1.55 Attacks per second (previously 1.6), and 1.00 second Reload Time (previously 0.8)."
+    },
+    {
+      "id": "s44_b081",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Bombard Crossbow now has 1.55 Attacks per second (previously 1.65)."
+    },
+    {
+      "id": "s44_b082",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Cannonade Crossbow now has 1.55 Attacks per second (previously 1.65)."
+    },
+    {
+      "id": "s44_b083",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Construct Crossbow now has 1.55 Attacks per second (previously 1.6)."
+    },
+    {
+      "id": "s44_b084",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Dyad Crossbow now has 1.55 Attacks per second (previously 1.6), and 0.8 second Reload Time (previously 1.1)."
+    },
+    {
+      "id": "s44_b085",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Desolate Crossbow now has 1.55 Attacks per second (previously 1.6), and 1.00 second Reload Time (previously 0.8)."
+    },
+    {
+      "id": "s44_b086",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Elegant Crossbow now has 1.55 Attacks per second (previously 1.65), and 8.5% Critical Hit Chance (previously 5%)."
+    },
+    {
+      "id": "s44_b087",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Engraved Crossbow now has 0.6 second Reload Time (previously 0.8)."
+    },
+    {
+      "id": "s44_b088",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Gemini Crossbow now has 1.55 Attacks per second (previously 1.6), and 1.1 second Reload Time (previously 0.8)."
+    },
+    {
+      "id": "s44_b089",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Painted Crossbow now has 0.6 Reload Time (previously 0.8)."
+    },
+    {
+      "id": "s44_b090",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Piercing Crossbow now has 1.55 Attacks per second (previously 1.65), and 8.5% Critical Hit Chance (previously 5%)."
+    },
+    {
+      "id": "s44_b091",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Robust Crossbow now has 1.45 Attacks per second (previously 1.55)."
+    },
+    {
+      "id": "s44_b092",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Runeforged Bombard Crossbow now has 1.6 Attacks per second (previously 1.65), and 0.65 second Reload Time (previously 0.6)."
+    },
+    {
+      "id": "s44_b093",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Runeforged Dyad Crossbow now has 1.55 Attacks per second (previously 1.6), and 0.8 second Reload Time (previously 1.1)."
+    },
+    {
+      "id": "s44_b094",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Runeforged Sturdy Crossbow now has 5% Critical Hit Chance (previously 7%)."
+    },
+    {
+      "id": "s44_b095",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Runemastered Dyad Crossbow now has 1.55 Attacks per second (previously 1.6), 0.5 second Reload Time (previously 0.75), and 10% Critical Hit Chance (previously 7%)."
+    },
+    {
+      "id": "s44_b096",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Siege Crossbow now has 1.55 Attacks per second (previously 1.65)."
+    },
+    {
+      "id": "s44_b097",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Stout Crossbow now has 1.45 Attacks per second (previously 1.55)."
+    },
+    {
+      "id": "s44_b098",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Sturdy Crossbow now has 1.45 Attacks per second (previously 1.55)."
+    },
+    {
+      "id": "s44_b099",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Twin Crossbow now has 1.55 Attacks per second (previously 1.6), and 0.8 second Reload Time (previously 1.1)."
+    },
+    {
+      "id": "s44_b100",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Varnished Crossbow now has 0.6 Reload Time (previously 0.8)."
+    },
+    {
+      "id": "s44_b101",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Tense Crossbow base type now has a level requirement of 5 (previously 4)."
+    },
+    {
+      "id": "s44_b102",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Conqueror Plate, Corvus Mantle, and Enlightened Robe base types now have a level requirement of 67 (previously 68)."
+    },
+    {
+      "id": "s44_b103",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+    },
+    {
+      "id": "s44_b104",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Sanctified Staff base type now has a level requirement of 58 (previously 56)."
+    },
+    {
+      "id": "s44_b105",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Execratus Hammer base type now has a level requirement of 57 (previously 55)."
+    },
+    {
+      "id": "s44_b106",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Paralysing Staff base type now has a level requirement of 54 (previously 52)."
+    },
+    {
+      "id": "s44_b107",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Stratified Targe and Voltfang Talisman base types now have a level requirement of 45 (previously 46)."
+    },
+    {
+      "id": "s44_b108",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 18 new Suffix Modifiers that can roll on Weapons.."
+    },
+    {
+      "id": "s44_b109",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Spiked Club and Runeforged Spiked Club now have an Implicit Modifier, granting 25% increased Melee Strike Range with this weapon. Existing items are not affected by this change."
+    },
+    {
+      "id": "s44_b110",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Plated Mace, Marching Mace, Runeforged Marching Mace, and Crown Mace now have an Implicit Modifier, granting 20-25% chance for Empowered Slams to cause an Aftershock. Existing items are not affected by this change."
+    },
+    {
+      "id": "s44_b111",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Brigand Mace now has an Implicit Modifier, granting Hits Break 15-25 Armour. Existing items are not affected by this change."
+    },
+    {
+      "id": "s44_b112",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Marauding Mace now has an Implicit Modifier, granting Hits Break 150-250 Armour. Existing items are not affected by this change."
+    },
+    {
+      "id": "s44_b113",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Morning Star now has an Implicit Modifier, granting 15-20% chance to Sunder Fully Broken Armour on Hit. Existing items are not affected by this change."
+    },
+    {
+      "id": "s44_b114",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Implicit Modifier for Construct Hammer and Fortified Hammer is now 25% chance for Slam Skills to create Jagged Ground (previously 40% chance to Daze on Hit). Existing items are not affected by this change."
+    },
+    {
+      "id": "s44_b115",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Implicit Modifier for Jade Club and Akoyan Club is now Generate 1 Glory when you kill an enemy (previously Always Hits). Existing items are not affected by this change."
+    },
+    {
+      "id": "s44_b116",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Critical Hit Chance Modifiers on Martial Weapons now provide Increased Local Critical Hit Chance, with values of 57-66% at Tier 1 (previously plus percent to Critical Hit Chance, with values of +4.41-5% at Tier 1). Lower Tier Modifiers have been adjusted accordingly. Existing items are not affected by this change."
+    },
+    {
+      "id": "s44_b117",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The \"of Unmaking\" Modifier now grants 35-40% increased Critical Hit Chance (previously 35-38%). Existing items have the possibility of becoming better with a Divine Orb."
+    },
+    {
+      "id": "s44_b118",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Critical Damage Bonus Modifiers can no longer roll on Gloves."
+    },
+    {
+      "id": "s44_b119",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Critical Hit Chance Modifiers can now roll on Gloves."
+    },
+    {
+      "id": "s44_b120",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Maximum Life Modifiers on Armour now have values of +225-250 at Tier 1 for Body Armour (previously +200-214), with lower Tiers being adjusted accordingly."
+    },
+    {
+      "id": "s44_b121",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Most jewel modifiers now have a smaller range of possible values."
+    },
+    {
+      "id": "s44_b122",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Weapon- and skill-type-specific critical damage bonus modifiers are no longer obtainable on jewels."
+    },
+    {
+      "id": "s44_b123",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Increased Critical Damage Bonus and increased effect of Ailments from Critical hits can now roll on all jewel types."
+    },
+    {
+      "id": "s44_b124",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 16 new Jewel Modifiers relating to Duelist, Shadow and Warrior."
+    },
+    {
+      "id": "s44_b125",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 14 new Time-Lost Jewel Modifiers relating to Duelist, Shadow and Warrior."
+    },
+    {
+      "id": "s44_b126",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Poison Chance is no longer obtainable from Corruption Implicit Modifiers or Jewels."
+    },
+    {
+      "id": "s44_b127",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The effect Radius of all Jewels that modify Passives in a radius has been lowered by 30%. This includes Unique items, and existing items will be affected by this change."
+    },
+    {
+      "id": "s44_b128",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Against the Darkness Unique Jewel Modifier now grants Notable Passive Skills in Radius also grant +6-8 to Spirit (previously +8-12)."
+    },
+    {
+      "id": "s44_b129",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Ancient Liquid Despair now grants increased Ailment Magnitude on Emeralds (previously Critical Hit Chance for Attacks)."
+    },
+    {
+      "id": "s44_b130",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Ancient Liquid Despair now grants Increased Skill Effect Duration when applied to Sapphires (previously Critical Hit Chance for Spells)."
+    },
+    {
+      "id": "s44_b131",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Concentrated Liquid Fear now grants Critical Hit Damage on all Jewels (previously Warcry Speed, Critical Hit Damage for Attacks and Critical Hit Damage for Spells)."
+    },
+    {
+      "id": "s44_b132",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Ancient Concentrated Liquid Fear now grants Critical Hit Damage on all Jewels (previously Warcry Speed, Critical Hit Damage for Attacks and Critical Hit Damage for Spells)."
+    },
+    {
+      "id": "s44_b133",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Ancient Potent Liquid Melancholy now grants Any Time-lost Jewel: Upgrades Radius to Large and 25% reduced effect of Small Passive Skills in Radius (previously no reduced effect)."
+    },
+    {
+      "id": "s44_b134",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The +1 Prefix Modifiers Allowed and +1 Suffix Modifier Allowed Jewel Modifiers granted by the Ancient Potent Liquid Contempt and Ancient Liquid Contempt are now considered Fractured Modifiers."
+    },
+    {
+      "id": "s44_b135",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Bolting Timelost Jewel Modifier now grant 1-2% increased damage with Crossbow attacks (previously 2-3%)."
+    },
+    {
+      "id": "s44_b136",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Perforating Timelost Jewel Modifier now grant 1-2% increased damage with Bow attacks (previously 2-3%)."
+    },
+    {
+      "id": "s44_b137",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Time-Lost Jewel Modifier that grants Notable Passive Skills in Radius also grant Regenerate a percentage of maximum Life per second now has values of 0.1-0.15% (previously 0.03-0.07%)."
+    },
+    {
+      "id": "s44_b138",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Chance to inflict Bleeding on Hit Modifiers can no longer roll on Jewels, Radius Jewels, Mace Corruption Outcomes and Desecration Outcomes."
+    },
+    {
+      "id": "s44_b139",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Chance to Blind on Hit, Daze on Hit, and inflict Incision on Hit Modifiers can no longer roll on Jewels."
+    },
+    {
+      "id": "s44_b140",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "You can no longer roll Attack Speed with specific Weapon types on Jewels, instead you can only roll increased Attack Speed that applies to all Weapon types."
+    },
+    {
+      "id": "s44_b141",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Critical Hit Chance Modifiers can no longer roll on Jewels."
+    },
+    {
+      "id": "s44_b142",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Desecrated Wand Prefix Modifier providing 27-38% increased Magnitude of Bleeding you inflict has been replaced with a Modifier that provides 74-89% increased Damage Over Time."
+    },
+    {
+      "id": "s44_b143",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Serrated Quiver no longer has the Attacks have 20-30% chance to cause Bleeding Implicit Modifier, it instead now has Attacks have a 15-20% chance to Maim on Hit. Existing items are unaffected by this change."
+    },
+    {
+      "id": "s44_b144",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The chance to inflict Incision on Hit with Attacks Desecrated Modifier can no longer roll."
+    },
+    {
+      "id": "s44_b145",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new set of Prefix Modifiers that can roll on Belts that grant your Flasks +0.56-0.62 Flask Charges per second at the highest Tier."
+    },
+    {
+      "id": "s44_b146",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Fine Belt Implicit Modifier now grants Flasks Gain 0.25-0.33 Flask Charges Per Second (previously 0.17). Existing items can be updated by using a Divine Orb."
+    },
+    {
+      "id": "s44_b147",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Implicit Modifiers on Belts now grant +1-2 Charm Slots (previously +1-3)."
+    },
+    {
+      "id": "s44_b148",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Increased Spell Damage Modifiers on Amulets now have values of 39-45% at Tier 1 (previously 27-30%), with lower Tiers being adjusted accordingly."
+    },
+    {
+      "id": "s44_b149",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Increased Fire Damage Modifiers on Rings now have values of 35-40% at Tier 1 (previously 27-30%), with lower Tiers being adjusted accordingly."
+    },
+    {
+      "id": "s44_b150",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Increased Cold Damage Modifiers on Rings now have values of 35-40% at Tier 1 (previously 27-30%), with lower Tiers being adjusted accordingly."
+    },
+    {
+      "id": "s44_b151",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Increased Lightning Damage Modifiers on Rings now have values of 35-40% at Tier 1 (previously 27-30%), with lower Tiers being adjusted accordingly."
+    },
+    {
+      "id": "s44_b152",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Increased Chaos Damage Modifiers on Rings now have values of 35-40% at Tier 1 (previously 27-30%), with lower Tiers being adjusted accordingly."
+    },
+    {
+      "id": "s44_b153",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Increased Cast Speed Modifiers on Jewellery now have values of 21-24% at Tier 1 (previously 25-28%), with lower Tiers being adjusted accordingly."
+    },
+    {
+      "id": "s44_b154",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Increased Cast Speed Modifiers on Wands and Foci now have values of 28-30% at Tier 1 (previously 33-35%), with lower Tiers being adjusted accordingly."
+    },
+    {
+      "id": "s44_b155",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Increased Cast Speed Modifiers on Staves now have values of 43-48% at Tier 1 (previously 50-52%), with lower Tiers being adjusted accordingly."
+    },
+    {
+      "id": "s44_b156",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Cremating added Fire Damage to Attacks Modifier can no longer roll on Quivers."
+    },
+    {
+      "id": "s44_b157",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Entombing added Cold Damage to Attacks Modifier can no longer roll on Quivers."
+    },
+    {
+      "id": "s44_b158",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Electrocuting added Lightning Damage to Attacks Modifier can no longer roll on Quivers."
+    },
+    {
+      "id": "s44_b159",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Increased Projectile Speed modifiers on Quivers now have values of 36-40% at Tier 1 (previously 42-46%), with lower Tiers being adjusted accordingly."
+    },
+    {
+      "id": "s44_b160",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Increased Damage with Bow Skills modifiers on Quivers now have values of 41-45% at Tier 1 (previously 51-58%), with lower Tiers being adjusted accordingly."
+    },
+    {
+      "id": "s44_b161",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Implicit Modifier on the Toxic Quiver is now 15-25% increased Magnitude of Poisons you Inflict (previously 20-30% chance to Poison on Hit with Attacks)."
+    },
+    {
+      "id": "s44_b162",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The of Amanamu Gloves Modifier which granted chance to Daze on Hit can no longer roll."
+    },
+    {
+      "id": "s44_b163",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Lament, Portent, Absent and Corona Amulets no longer always generate as Normal Rarity when created from The Genesis Tree."
+    },
+    {
+      "id": "s44_b164",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Item modifiers which are both Crafted and Fractured are now better visually differentiated."
+    },
+    {
+      "id": "s44_b165",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Implicit Modifier for the Rawhide Belt now grants 30-40% increased Life recovery from Flasks (previously 20-30%). Existing items can be upgraded with a Divine Orb"
+    },
+    {
+      "id": "s44_b166",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Implicit Modifier for the Linen Belt now grants 30-40% increased Mana recovery from Flasks (previously 20-30%). Existing items can be upgraded with a Divine Orb"
+    },
+    {
+      "id": "s44_b167",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Soul Modifiers available on Body Armours with Medved's Tending socketed now grant 1–15% increased Life, Mana or Spirit (previously 1–20%)."
+    },
+    {
+      "id": "s44_b168",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Renamed the Spear base type Sword Spear to Bladed Spear. We will probably avoid adding a Sword base type called Spear Sword."
+    },
+    {
+      "id": "s44_b169",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The hard cap on item quality is now 50% (previously 40%). Note for worried Gemlings: this cap only applies to quality on the item itself, not quality granted to the item by another source."
+    }
+  ]
+}

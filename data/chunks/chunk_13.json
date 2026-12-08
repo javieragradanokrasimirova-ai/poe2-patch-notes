@@ -1,0 +1,1465 @@
+{
+  "chunkId": "chunk_13",
+  "sections": [
+    {
+      "id": "s44",
+      "title_en": "Item Changes"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Omen of Sinistral Crystallisation",
+      "es": "Augurio de cristalización izquierda",
+      "slug": "Omen_of_Sinistral_Crystallisation",
+      "category": "currency"
+    },
+    {
+      "en": "Ancient Potent Liquid Melancholy",
+      "es": "Melancolía líquida potente antigua",
+      "slug": "Ancient_Potent_Liquid_Melancholy",
+      "category": "currency"
+    },
+    {
+      "en": "Runeforged Crescent Quarterstaff",
+      "es": "Bastón de medialuna forjado con runas",
+      "slug": "Runeforged_Crescent_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Runemastered Gothic Quarterstaff",
+      "es": "Bastón tormentoso perfeccionado con runas",
+      "slug": "Runemastered_Gothic_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Omen of Dextral Crystallisation",
+      "es": "Augurio de cristalización derecha",
+      "slug": "Omen_of_Dextral_Crystallisation",
+      "category": "currency"
+    },
+    {
+      "en": "Runeforged Gothic Quarterstaff",
+      "es": "Bastón gótico forjado con runas",
+      "slug": "Runeforged_Gothic_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Runemastered Studded Greatclub",
+      "es": "Garrote remachado perfeccionado con runas",
+      "slug": "Runemastered_Studded_Greatclub",
+      "category": "base"
+    },
+    {
+      "en": "Runemastered Felled Greatclub",
+      "es": "Garrote talado perfeccionado con runas",
+      "slug": "Runemastered_Felled_Greatclub",
+      "category": "base"
+    },
+    {
+      "en": "Runeforged Long Quarterstaff",
+      "es": "Bastón largo forjado con runas",
+      "slug": "Runeforged_Long_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Runeforged Studded Greatclub",
+      "es": "Garrote remachado forjado con runas",
+      "slug": "Runeforged_Studded_Greatclub",
+      "category": "base"
+    },
+    {
+      "en": "Runemastered Oak Greathammer",
+      "es": "Gran martillo de roble perfeccionado con runas",
+      "slug": "Runemastered_Oak_Greathammer",
+      "category": "base"
+    },
+    {
+      "en": "Legacy of Runeseeker's Call",
+      "es": "Legado de Llamada del buscador de runas",
+      "slug": "Legacy_of_Runeseekers_Call",
+      "category": "currency"
+    },
+    {
+      "en": "Runeforged Felled Greatclub",
+      "es": "Garrote talado forjado con runas",
+      "slug": "Runeforged_Felled_Greatclub",
+      "category": "base"
+    },
+    {
+      "en": "Runeforged Oak Greathammer",
+      "es": "Gran martillo de roble forjado con runas",
+      "slug": "Runeforged_Oak_Greathammer",
+      "category": "base"
+    },
+    {
+      "en": "Legacy of Spiteful Floret",
+      "es": "Legado de Brote malicioso",
+      "slug": "Legacy_of_Spiteful_Floret",
+      "category": "currency"
+    },
+    {
+      "en": "Legacy of The Blood Thorn",
+      "es": "Legado de La espina de sangre",
+      "slug": "Legacy_of_The_Blood_Thorn",
+      "category": "currency"
+    },
+    {
+      "en": "Saqawal's Rune of the Sky",
+      "es": "Runa del cielo de Saqawal",
+      "slug": "Saqawals_Rune_of_the_Sky",
+      "category": "currency"
+    },
+    {
+      "en": "Skullcrusher Quarterstaff",
+      "es": "Bastón rompecráneos",
+      "slug": "Skullcrusher_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Runeforged Marching Mace",
+      "es": "Maza de procesión perfeccionada con runas",
+      "slug": "Runeforged_Marching_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Legacy of Edyrn's Tusks",
+      "es": "Legado de Colmillos de Edyrn",
+      "slug": "Legacy_of_Edyrns_Tusks",
+      "category": "currency"
+    },
+    {
+      "en": "Legacy of The Unleashed",
+      "es": "Legado de El desatado",
+      "slug": "Legacy_of_The_Unleashed",
+      "category": "currency"
+    },
+    {
+      "en": "Runeforged Morning Star",
+      "es": "Estrella de la mañana forjada con runas",
+      "slug": "Runeforged_Morning_Star",
+      "category": "base"
+    },
+    {
+      "en": "Runeforged Winged Spear",
+      "es": "Lanza alada forjada con runas",
+      "slug": "Runeforged_Winged_Spear",
+      "category": "base"
+    },
+    {
+      "en": "Steelpoint Quarterstaff",
+      "es": "Bastón con punta de acero",
+      "slug": "Steelpoint_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Warding Rune of Equinox",
+      "es": "Runa protectora del equinoccio",
+      "slug": "Warding_Rune_of_Equinox",
+      "category": "currency"
+    },
+    {
+      "en": "Barbarous Quarterstaff",
+      "es": "Bastón barbárico",
+      "slug": "Barbarous_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Cooldown Recovery Rate",
+      "es": "Velocidad de recuperación del enfriamiento",
+      "slug": "kw_Cooldown_Recovery_Rate",
+      "category": "keyword"
+    },
+    {
+      "en": "Crackling Quarterstaff",
+      "es": "Bastón tormentoso",
+      "slug": "Crackling_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Eyes of the Runefather",
+      "es": "Ojos del padre de las runas",
+      "slug": "Eyes_of_the_Runefather",
+      "category": "unique"
+    },
+    {
+      "en": "Runeforged Spiked Club",
+      "es": "Porra con pinchos forjada con runas",
+      "slug": "Runeforged_Spiked_Club",
+      "category": "base"
+    },
+    {
+      "en": "Soul Core of Quipolatl",
+      "es": "Núcleo de alma de Quipolatl",
+      "slug": "Soul_Core_of_Quipolatl",
+      "category": "currency"
+    },
+    {
+      "en": "Crescent Quarterstaff",
+      "es": "Bastón de medialuna",
+      "slug": "Crescent_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Dreaming Quarterstaff",
+      "es": "Bastón soñador",
+      "slug": "Dreaming_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Essence of the Breach",
+      "es": "Esencia de la fisura",
+      "slug": "Essence_of_the_Breach",
+      "category": "currency"
+    },
+    {
+      "en": "Guardian Quarterstaff",
+      "es": "Bastón de guardián",
+      "slug": "Guardian_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Legacy of Bristleboar",
+      "es": "Legado de Cuero de jabalí",
+      "slug": "Legacy_of_Bristleboar",
+      "category": "currency"
+    },
+    {
+      "en": "Runeforged Forge Maul",
+      "es": "Mazo de forja forjado con runas",
+      "slug": "Runeforged_Forge_Maul",
+      "category": "base"
+    },
+    {
+      "en": "Sinister Quarterstaff",
+      "es": "Bastón siniestro",
+      "slug": "Sinister_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Striking Quarterstaff",
+      "es": "Bastón impactante",
+      "slug": "Striking_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Barrier Quarterstaff",
+      "es": "Bastón de barrera",
+      "slug": "Barrier_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Bolting Quarterstaff",
+      "es": "Bastón tormentoso experto",
+      "slug": "Bolting_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Desecrated Modifiers",
+      "es": "Modificadores profanados",
+      "slug": "kw_Desecrated_Modifiers",
+      "category": "keyword"
+    },
+    {
+      "en": "Ironwood Greathammer",
+      "es": "Gran martillo de palofierro",
+      "slug": "Ironwood_Greathammer",
+      "category": "base"
+    },
+    {
+      "en": "Legacy of Kingsguard",
+      "es": "Legado de Guardia de reyes",
+      "slug": "Legacy_of_Kingsguard",
+      "category": "currency"
+    },
+    {
+      "en": "Legacy of Wanderlust",
+      "es": "Legado de Deseos del viajero",
+      "slug": "Legacy_of_Wanderlust",
+      "category": "currency"
+    },
+    {
+      "en": "Runeforged Slim Mace",
+      "es": "Maza liviana forjada con runas",
+      "slug": "Runeforged_Slim_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Runeforged War Spear",
+      "es": "Lanza de guerra forjada con runas",
+      "slug": "Runeforged_War_Spear",
+      "category": "base"
+    },
+    {
+      "en": "Slicing Quarterstaff",
+      "es": "Bastón cortante",
+      "slug": "Slicing_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Arcing Quarterstaff",
+      "es": "Bastón electrificante",
+      "slug": "Arcing_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Astrid's Creativity",
+      "es": "Creatividad de Astrid",
+      "slug": "Astrids_Creativity",
+      "category": "currency"
+    },
+    {
+      "en": "Bladed Quarterstaff",
+      "es": "Bastón afilado",
+      "slug": "Bladed_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Gothic Quarterstaff",
+      "es": "Bastón gótico",
+      "slug": "Gothic_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Smooth Quarterstaff",
+      "es": "Bastón suave",
+      "slug": "Smooth_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Soul Core of Vizoma",
+      "es": "Núcleo de alma de Vizoma",
+      "slug": "Soul_Core_of_Vizoma",
+      "category": "currency"
+    },
+    {
+      "en": "Waxing Quarterstaff",
+      "es": "Bastón menguante",
+      "slug": "Waxing_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Aegis Quarterstaff",
+      "es": "Bastón de égida",
+      "slug": "Aegis_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Blackfire Crossbow",
+      "es": "Ballesta de fuego negro",
+      "slug": "Blackfire_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Construct Crossbow",
+      "es": "Ballesta de construcción",
+      "slug": "Construct_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Hefty Quarterstaff",
+      "es": "Bastón pesado",
+      "slug": "Hefty_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Lunar Quarterstaff",
+      "es": "Bastón lunar",
+      "slug": "Lunar_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Razor Quarterstaff",
+      "es": "Bastón de navajas",
+      "slug": "Razor_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Rune of Acrobatics",
+      "es": "Runa de acrobacia",
+      "slug": "Rune_of_Acrobatics",
+      "category": "currency"
+    },
+    {
+      "en": "Runeforged Warpick",
+      "es": "Pico de guerra forjado con runas",
+      "slug": "Runeforged_Warpick",
+      "category": "base"
+    },
+    {
+      "en": "Desolate Crossbow",
+      "es": "Ballesta desolada",
+      "slug": "Desolate_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Extra Cold Damage",
+      "es": "Daño de hielo extra",
+      "slug": "kw_Extra_Cold_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Extra Fire Damage",
+      "es": "Daño de fuego extra",
+      "slug": "kw_Extra_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Idol of Thruldana",
+      "es": "Ídolo de Thruldana",
+      "slug": "Idol_of_Thruldana",
+      "category": "currency"
+    },
+    {
+      "en": "Legacy of Elevore",
+      "es": "Legado de Elevore",
+      "slug": "Legacy_of_Elevore",
+      "category": "currency"
+    },
+    {
+      "en": "Legacy of Hoghunt",
+      "es": "Legado de La caza del puerco",
+      "slug": "Legacy_of_Hoghunt",
+      "category": "currency"
+    },
+    {
+      "en": "Long Quarterstaff",
+      "es": "Bastón largo",
+      "slug": "Long_Quarterstaff",
+      "category": "base"
+    },
+    {
+      "en": "Piercing Crossbow",
+      "es": "Ballesta perforante",
+      "slug": "Piercing_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Structured Hammer",
+      "es": "Martillo estructurado",
+      "slug": "Structured_Hammer",
+      "category": "base"
+    },
+    {
+      "en": "Studded Greatclub",
+      "es": "Garrote remachado",
+      "slug": "Studded_Greatclub",
+      "category": "base"
+    },
+    {
+      "en": "Bonded Modifiers",
+      "es": "Modificadores chamánicos",
+      "slug": "kw_Bonded_Modifiers",
+      "category": "keyword"
+    },
+    {
+      "en": "Calescent Hammer",
+      "es": "Martillo de calentamiento",
+      "slug": "Calescent_Hammer",
+      "category": "base"
+    },
+    {
+      "en": "Construct Hammer",
+      "es": "Martillo de construcción",
+      "slug": "Construct_Hammer",
+      "category": "base"
+    },
+    {
+      "en": "Crossblade Spear",
+      "es": "Lanza de hoja cruzada",
+      "slug": "Crossblade_Spear",
+      "category": "base"
+    },
+    {
+      "en": "Elegant Crossbow",
+      "es": "Ballesta elegante",
+      "slug": "Elegant_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Felled Greatclub",
+      "es": "Garrote talado",
+      "slug": "Felled_Greatclub",
+      "category": "base"
+    },
+    {
+      "en": "Fortified Hammer",
+      "es": "Martillo fortificado",
+      "slug": "Fortified_Hammer",
+      "category": "base"
+    },
+    {
+      "en": "Idol of Maxarius",
+      "es": "Ídolo de Maxarius",
+      "slug": "Idol_of_Maxarius",
+      "category": "currency"
+    },
+    {
+      "en": "Blacksmith Maul",
+      "es": "Mazo del herrero",
+      "slug": "Blacksmith_Maul",
+      "category": "base"
+    },
+    {
+      "en": "Celestial Alloy",
+      "es": "Aleación celestial",
+      "slug": "Celestial_Alloy",
+      "category": "currency"
+    },
+    {
+      "en": "Gemini Crossbow",
+      "es": "Ballesta geminiana",
+      "slug": "Gemini_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Martial Weapons",
+      "es": "Armas marciales",
+      "slug": "kw_Martial_Weapons",
+      "category": "keyword"
+    },
+    {
+      "en": "Maximum Quality",
+      "es": "Calidad máxima",
+      "slug": "kw_Maximum_Quality",
+      "category": "keyword"
+    },
+    {
+      "en": "Oak Greathammer",
+      "es": "Gran martillo de roble",
+      "slug": "Oak_Greathammer",
+      "category": "base"
+    },
+    {
+      "en": "Physical Damage",
+      "es": "Daño físico",
+      "slug": "kw_Physical_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Smithing Hammer",
+      "es": "Martillo de herrería",
+      "slug": "Smithing_Hammer",
+      "category": "base"
+    },
+    {
+      "en": "Trarthan Cannon",
+      "es": "Cañón trarthano",
+      "slug": "Trarthan_Cannon",
+      "category": "base"
+    },
+    {
+      "en": "Aldur's Legacy",
+      "es": "Legado de Aldur",
+      "slug": "Aldurs_Legacy",
+      "category": "currency"
+    },
+    {
+      "en": "Bleak Crossbow",
+      "es": "Ballesta lóbrega",
+      "slug": "Bleak_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Grenade Skills",
+      "es": "Habilidades de granadas",
+      "slug": "kw_Grenade_Skills",
+      "category": "keyword"
+    },
+    {
+      "en": "Marauding Mace",
+      "es": "Maza merodeador",
+      "slug": "Marauding_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Martial Artist",
+      "es": "Artista marcial",
+      "slug": "Martial_Artist",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Seaglass Spear",
+      "es": "Lanza de cristal marino",
+      "slug": "Seaglass_Spear",
+      "category": "base"
+    },
+    {
+      "en": "Dyad Crossbow",
+      "es": "Ballesta de díada",
+      "slug": "Dyad_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Energy Shield",
+      "es": "Escudo de energía",
+      "slug": "kw_Energy_Shield",
+      "category": "keyword"
+    },
+    {
+      "en": "Marching Mace",
+      "es": "Maza de procesión",
+      "slug": "Marching_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Molten Hammer",
+      "es": "Martillo fundido",
+      "slug": "Molten_Hammer",
+      "category": "base"
+    },
+    {
+      "en": "Quarterstaves",
+      "es": "Bastones",
+      "slug": "kw_Quarterstaves",
+      "category": "keyword"
+    },
+    {
+      "en": "Soaring Spear",
+      "es": "Lanza elevada",
+      "slug": "Soaring_Spear",
+      "category": "base"
+    },
+    {
+      "en": "Thrud's Might",
+      "es": "Poder de Thrud",
+      "slug": "Thruds_Might",
+      "category": "currency"
+    },
+    {
+      "en": "Twin Crossbow",
+      "es": "Ballesta melliza",
+      "slug": "Twin_Crossbow",
+      "category": "base"
+    },
+    {
+      "en": "Akoyan Spear",
+      "es": "Lanza akoyana",
+      "slug": "Akoyan_Spear",
+      "category": "base"
+    },
+    {
+      "en": "Brigand Mace",
+      "es": "Maza de bandido",
+      "slug": "Brigand_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Flanged Mace",
+      "es": "Maza con rebordes",
+      "slug": "Flanged_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Flying Spear",
+      "es": "Lanza voladora",
+      "slug": "Flying_Spear",
+      "category": "base"
+    },
+    {
+      "en": "Morning Star",
+      "es": "Lucero del alba",
+      "slug": "Morning_Star",
+      "category": "passive"
+    },
+    {
+      "en": "Raise Shield",
+      "es": "Levantar escudo",
+      "slug": "Raise_Shield",
+      "category": "skill"
+    },
+    {
+      "en": "Slow Potency",
+      "es": "Potencia lenta",
+      "slug": "Slow_Potency",
+      "category": "support"
+    },
+    {
+      "en": "Winged Spear",
+      "es": "Lanza alada",
+      "slug": "Winged_Spear",
+      "category": "base"
+    },
+    {
+      "en": "Akoyan Club",
+      "es": "Porra akoyana",
+      "slug": "Akoyan_Club",
+      "category": "base"
+    },
+    {
+      "en": "Bandit Mace",
+      "es": "Maza de bandido",
+      "slug": "Bandit_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Battle Pick",
+      "es": "Pico de batalla",
+      "slug": "Battle_Pick",
+      "category": "base"
+    },
+    {
+      "en": "Cold Damage",
+      "es": "Daño de hielo",
+      "slug": "kw_Cold_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Fire Damage",
+      "es": "Daño de fuego",
+      "slug": "kw_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Flared Mace",
+      "es": "Maza ensanchada",
+      "slug": "Flared_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Plated Mace",
+      "es": "Maza cromada",
+      "slug": "Plated_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Spiked Club",
+      "es": "Porra con pinchos",
+      "slug": "Spiked_Club",
+      "category": "base"
+    },
+    {
+      "en": "Strife Pick",
+      "es": "Pico de conflicto",
+      "slug": "Strife_Pick",
+      "category": "base"
+    },
+    {
+      "en": "Swift Spear",
+      "es": "Lanza veloz",
+      "slug": "Swift_Spear",
+      "category": "base"
+    },
+    {
+      "en": "Anvil Maul",
+      "es": "Mazo de yunque",
+      "slug": "Anvil_Maul",
+      "category": "base"
+    },
+    {
+      "en": "Crown Mace",
+      "es": "Maza coronada",
+      "slug": "Crown_Mace",
+      "category": "base"
+    },
+    {
+      "en": "Forge Maul",
+      "es": "Mazo de forja",
+      "slug": "Forge_Maul",
+      "category": "base"
+    },
+    {
+      "en": "Giant Maul",
+      "es": "Garrote gigante",
+      "slug": "Giant_Maul",
+      "category": "base"
+    },
+    {
+      "en": "Projectile",
+      "es": "Proyectil",
+      "slug": "kw_Projectile",
+      "category": "keyword"
+    },
+    {
+      "en": "Unaffected",
+      "es": "No te afecta",
+      "slug": "kw_Unaffected",
+      "category": "keyword"
+    },
+    {
+      "en": "Crossbows",
+      "es": "Ballestas",
+      "slug": "kw_Crossbows",
+      "category": "keyword"
+    },
+    {
+      "en": "Iron Rune",
+      "es": "Runa de hierro",
+      "slug": "Iron_Rune",
+      "category": "currency"
+    },
+    {
+      "en": "Jade Club",
+      "es": "Porra de jade",
+      "slug": "Jade_Club",
+      "category": "base"
+    },
+    {
+      "en": "Slim Mace",
+      "es": "Maza liviana",
+      "slug": "Slim_Mace",
+      "category": "base"
+    },
+    {
+      "en": "War Spear",
+      "es": "Lanza de guerra",
+      "slug": "War_Spear",
+      "category": "base"
+    },
+    {
+      "en": "Bleeding",
+      "es": "Sangrado",
+      "slug": "kw_Bleeding",
+      "category": "keyword"
+    },
+    {
+      "en": "Bucklers",
+      "es": "Broqueles",
+      "slug": "kw_Bucklers",
+      "category": "keyword"
+    },
+    {
+      "en": "Fox Idol",
+      "es": "Ídolo del zorro",
+      "slug": "Fox_Idol",
+      "category": "currency"
+    },
+    {
+      "en": "Strength",
+      "es": "Fuerza",
+      "slug": "kw_Strength",
+      "category": "keyword"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Debuffs",
+      "es": "Efectos nocivos",
+      "slug": "kw_Debuffs",
+      "category": "keyword"
+    },
+    {
+      "en": "Deflect",
+      "es": "Desviar",
+      "slug": "kw_Deflect",
+      "category": "keyword"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Shields",
+      "es": "Escudos",
+      "slug": "kw_Shields",
+      "category": "keyword"
+    },
+    {
+      "en": "Warpick",
+      "es": "Pico de guerra",
+      "slug": "Warpick",
+      "category": "base"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Charms",
+      "es": "Viales",
+      "slug": "kw_Charms",
+      "category": "keyword"
+    },
+    {
+      "en": "Ignite",
+      "es": "Quemadura",
+      "slug": "kw_Ignite",
+      "category": "keyword"
+    },
+    {
+      "en": "Knight",
+      "es": "El Caballero",
+      "slug": "Knight",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Pierce",
+      "es": "Perforar",
+      "slug": "kw_Pierce",
+      "category": "keyword"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Staves",
+      "es": "Báculos",
+      "slug": "kw_Staves",
+      "category": "keyword"
+    },
+    {
+      "en": "Thorns",
+      "es": "Espinas",
+      "slug": "kw_Thorns",
+      "category": "keyword"
+    },
+    {
+      "en": "Maces",
+      "es": "Mazas",
+      "slug": "kw_Maces",
+      "category": "keyword"
+    },
+    {
+      "en": "Parry",
+      "es": "Parada",
+      "slug": "kw_Parry",
+      "category": "keyword"
+    },
+    {
+      "en": "Wands",
+      "es": "Varitas",
+      "slug": "kw_Wands",
+      "category": "keyword"
+    },
+    {
+      "en": "Foci",
+      "es": "Focos",
+      "slug": "kw_Foci",
+      "category": "keyword"
+    },
+    {
+      "en": "Rage",
+      "es": "Furia",
+      "slug": "kw_Rage",
+      "category": "keyword"
+    },
+    {
+      "en": "Rune",
+      "es": "Runa",
+      "slug": "kw_Rune",
+      "category": "keyword"
+    },
+    {
+      "en": "Stun",
+      "es": "Aturdimiento",
+      "slug": "kw_Stun",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s44_b001",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "A number of changes have been made to reduce the amount to which gem level modifiers outcompete all other sources of damage for spellcaster builds:"
+    },
+    {
+      "id": "s44_b001_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Staff modifiers can now grant up to +4 levels to all Spell Gems (previously +6), and these modifiers are now prefixes instead of suffixes."
+    },
+    {
+      "id": "s44_b001_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Staff modifiers can now grant up to +5 levels to specific Spell Gem tags (previously +7), and these modifiers are now prefixes instead of suffixes."
+    },
+    {
+      "id": "s44_b001_c03",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Wand modifiers can now grant up to +3 levels to all Spell Gems (previously +4), and these modifiers are now prefixes instead of suffixes."
+    },
+    {
+      "id": "s44_b001_c04",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Wand modifiers can now grant up to +4 levels to specific Spell Gem tags (previously +5), and these modifiers are now prefixes instead of suffixes."
+    },
+    {
+      "id": "s44_b001_c05",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Focus modifiers can now grant +1 levels to all Spell Gems (previously up to +2), and this modifier is now a prefix instead of a suffix."
+    },
+    {
+      "id": "s44_b001_c06",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Prefixes on Staves, Wands and Foci that grant increased Spell damage or increased Damage of a specific type have been changed to grant more damage of the appropriate type instead. The values of these modifiers have not been finalised, though they will generally be lower than the modifiers they replaced, particularly at higher tiers."
+    },
+    {
+      "id": "s44_b001_c07",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Additional Suffix modifiers will be added to Staves, Wands and Foci. The details of these modifiers have not been finalised, please check back soon."
+    },
+    {
+      "id": "s44_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added new Socketable: Soul Core of Vizoma."
+    },
+    {
+      "id": "s44_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Celestial Alloy now grants 5-8% increased Critical Hit Chance when used on Martial Weapons (previously 5-8% increased Attack Speed)."
+    },
+    {
+      "id": "s44_b004",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Swift Allow no longer grants Flasks Gain 0.75-1 Charges per Second when used on a Belt."
+    },
+    {
+      "id": "s44_b005",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Chilling, Blazing, Crackling and Void Fluxes now transform a single random modifier to their corresponding type, and can no longer create multiple modifiers of the same type."
+    },
+    {
+      "id": "s44_b006",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fracturing Orbs can now only be used on a Rare item with at least 4 Fracturable Modifiers (previously 4 Modifiers)."
+    },
+    {
+      "id": "s44_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Desecrated Modifiers now state that they cannot be Fractured."
+    },
+    {
+      "id": "s44_b008",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Essence of the Breach now applies +20% to Maximum Quality as a Fractured Modifier."
+    },
+    {
+      "id": "s44_b009",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Runes created by Aldur's Legacy can no longer be socketed into the same Unique item they came from."
+    },
+    {
+      "id": "s44_b010",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 7 new Aldur's Legacy Runes."
+    },
+    {
+      "id": "s44_b011",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Aldur's Legacy Runes are now Socket-Bound. Because of this change, Legacy Runes can no longer be socketed in the Martial Artist Runic Meridian Tattoos. Martial Artists can enter the /reclaimsocketboundtattooedrunes chat command to reclaim Legacy Runes that have been Tattooed."
+    },
+    {
+      "id": "s44_b012",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Legacy of Bristleboar Rune no longer grants Gain 10 Rage when Critically Hit. It now provides Every Rage also grants 1 Life Regeneration per second."
+    },
+    {
+      "id": "s44_b013",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Legacy of The Unleashed Rune now grants 20% of Damage Taken from hits bypasses Energy Shield if Energy Shield is below half (previously 25%)."
+    },
+    {
+      "id": "s44_b014",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Legacy of Wanderlust Rune now grants 66% reduced Slowing Potency of Debuffs on You (previously Your Speed is Unaffected by Slows)."
+    },
+    {
+      "id": "s44_b015",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Legacy of Hoghunt Rune now grants +3% to Critical Hit Chance (previously +5%)."
+    },
+    {
+      "id": "s44_b016",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Legacy of Runeseeker's Call Rune now grants 65% Increased Effect of Socketed Runes for Wands (previously 75%)."
+    },
+    {
+      "id": "s44_b017",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Legacy of Kingsguard Rune has been disabled, existing items are unaffected by these changes."
+    },
+    {
+      "id": "s44_b018",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Legacy of the Smiling Knight Rune now grants 50% chance to Aggravate Bleed on Critical Hit (previously 100%). The Bonded Modifier now grants 15% increased Critical Hit Chance (previously 20%)."
+    },
+    {
+      "id": "s44_b019",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Legacy of Edyrn's Tusks Rune no longer grants 50% chance to inflict Bleeding on Hit, or 50% reduced Slow Potency on you. It instead now provides +120-160 Physical Thorns Damage."
+    },
+    {
+      "id": "s44_b020",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Legacy of The Blood Thorn Rune now Adds 10 to 17 Physical Damage (previously 4 to 8), and no longer causes Bleeding on Hit. The Bonded Modifier has also changed to provide +5% to Thorns Critical Hit Chance (previously 10% increased Magnitude of Bleeding you inflict)."
+    },
+    {
+      "id": "s44_b021",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Legacy of Elevore Rune now grants Use a Random Charm when you Deflect a Hit (previously Charms gain 1 charge per Second and +1 Charm Slot)."
+    },
+    {
+      "id": "s44_b022",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Legacy of a Worthy Foe Rune has been renamed to Legacy of Eyes of the Runefather."
+    },
+    {
+      "id": "s44_b023",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Bonded Modifier on Legacy of Spiteful Floret Rune now grants +10 to Strength (previously Attacks have 20% chance to cause Bleeding)."
+    },
+    {
+      "id": "s44_b024",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Rune of Acrobatics has been renamed to Rune of Liberation, and now grants +1 Charm Slot when socketed into a Weapon."
+    },
+    {
+      "id": "s44_b025",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Omen of Sinistral Crystallisation and Omen of Dextral Crystallisation now state that they also work with Alloys, this is purely a descriptive change."
+    },
+    {
+      "id": "s44_b026",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Body Runes now grant Leeches 5/6/7/8% of Physical Damage as Life when socketed in Martial Weapons (previously 3/4/5/6%), +30/45/60/75 to Maximum Energy Shield when socketed in Wands or Staves (previously +30/40/50/60), and +30/60/75/90 to Maximum Life when socketed in Armour items (previously +30/45/60/75)."
+    },
+    {
+      "id": "s44_b027",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Desert Runes now grant Gain 12/14/16/18% of Damage as Extra Fire Damage when socketed in Wand or Staff items (previously 6/8/10/12%)."
+    },
+    {
+      "id": "s44_b028",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Glacial Runes now grant Gain 12/14/16/18% of Damage as Extra Cold Damage when socketed in Wand or Staff items (previously 6/8/10/12%)."
+    },
+    {
+      "id": "s44_b029",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Iron Runes now grant 25/40/50/60% Increased Spell Damage when socketed in Wand or Staff items (previously 20/25/30/35%)."
+    },
+    {
+      "id": "s44_b030",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Iron Rune Bonded Modifiers on Wand or Staff now grant 15% increased Immobilisation Buildup (previously Break Armour on Critical Hit with Spells equal to 12% of Physical Damage dealt)."
+    },
+    {
+      "id": "s44_b031",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Mind Runes now grant Leeches 5/6/7/8% of Physical Damage as Mana when socketed in Martial Weapons (previously 2/3/4/5%)."
+    },
+    {
+      "id": "s44_b032",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Stone Runes now grant +50/80/110/140 to Stun and Ailment Threshold when socketed in Armour items (previously +50/75/100/125 to Stun Threshold Only)."
+    },
+    {
+      "id": "s44_b033",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Storm Runes now grant Gain 12/14/16/18% of Damage as Extra Lightning when socketed in Wand or Staff items (previously 6/8/10/12)."
+    },
+    {
+      "id": "s44_b034",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Saqawal's Rune of the Sky now grants Gain 7% of Damage as Extra Damage of All Elements for Wand or Staff items (previously 5%)."
+    },
+    {
+      "id": "s44_b035",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Thrud's Might rune no longer allows items it is socketed into to roll increased speed or critical modifier magnitudes."
+    },
+    {
+      "id": "s44_b036",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Astrid's Creativity Rune is now Socket-Bound."
+    },
+    {
+      "id": "s44_b037",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Vision Runes can no longer be obtained."
+    },
+    {
+      "id": "s44_b038",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Warding Rune of Equinox now grants 60% Less Mana Regeneration Rate (previously 40%)."
+    },
+    {
+      "id": "s44_b039",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Soul Core of Quipolatl is now Limited to 1."
+    },
+    {
+      "id": "s44_b040",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fox Idol no longer grants the benefits of its own Bonded Modifier when socketed into Body Armour."
+    },
+    {
+      "id": "s44_b041",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Idol of Thruldana now grants Targets can be affected by +1 of your Poisons at the same time, Poisons you inflict deal Damage 10% slower (previously 25% reduced Poison Duration) when socketed in a Martial Weapon."
+    },
+    {
+      "id": "s44_b042",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Idol of Maxarius now grants +0.30 Flask Charges Per Second when Socketed into a Sceptre (previously +0.20)."
+    },
+    {
+      "id": "s44_b043",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Ancient Potent Liquid Melancholy Emotion now grants the Upgrades Radius to Large crafted Modifier (previously Very Large)."
+    },
+    {
+      "id": "s44_b044",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Shields have been split into three different item classes: Tower Shields, Crest Shields, and Targes. All three, as well as Bucklers, are still considered Shields. Existing items have been updated to their new respective item class."
+    },
+    {
+      "id": "s44_b045",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Targes now grant Parry instead of Raise Shield."
+    },
+    {
+      "id": "s44_b046",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Adjusted the Attack Speed, Critical Hit Chance and base Damage of many Martial Weapons. The Attack Speed and Critical Hit Chance changes are listed below, but the base Damage changes are far too numerous to list. If a Weapon has had an Attack Speed adjustment made, its base Damage has also received changes."
+    },
+    {
+      "id": "s44_b047",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Two-handed Martial Weapons now deal roughly 1.3 times the damage of a One-handed Martial Weapon (previously roughly 1.4 times the damage). This affects Quarterstaves, Two-hand Maces, and Crossbows."
+    },
+    {
+      "id": "s44_b048",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Physical and Elemental Added Damage Explicit Modifiers on Two-hand Weapons have also been reduced by roughly 9%."
+    },
+    {
+      "id": "s44_b049",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Winged Spear, Runeforged Winged Spear and Soaring Spear now have 1.6 Attacks per second (previously 1.7)."
+    },
+    {
+      "id": "s44_b050",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "War Spear, Runeforged War Spear, Swift Spear, Flying Spear and Crossblade Spear now have 1.55 Attacks per second (previously 1.6)."
+    },
+    {
+      "id": "s44_b051",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Seaglass Spear and Akoyan Spear now have 1.55 Attacks per second (previously 1.6), and now have a 7.5% base Critical Hit Chance (previously 7%)."
+    },
+    {
+      "id": "s44_b052",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Construct Hammer, Structured Hammer and Fortified Hammer now have 1.3 Attacks per second (previously 1.4)."
+    },
+    {
+      "id": "s44_b053",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Plated Mace, Marching Mace, Runeforged Marching Mace and Crown Mace now have 1.35 Attacks per second (previously 1.4)."
+    },
+    {
+      "id": "s44_b054",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Morning Star and Runeforged Morning Star now have 1.35 Attacks per second (previously 1.45)."
+    },
+    {
+      "id": "s44_b055",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Warpick, Runeforged Warpick, Battle Pick and Strife Pick now have 1.4 Attacks per second (previously 1.45)."
+    },
+    {
+      "id": "s44_b056",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45)."
+    },
+    {
+      "id": "s44_b057",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Runeforged Spiked Club now has 1.4 Attacks per second (previously 1.5)."
+    },
+    {
+      "id": "s44_b058",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Slim Mace, Runeforged Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per second (previously 1.55)."
+    },
+    {
+      "id": "s44_b059",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Felled Greatclub, Runeforged Felled Greatclub and Runemastered Felled Greatclub now have 1.2 Attacks per second (previously 1.1)."
+    },
+    {
+      "id": "s44_b060",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Studded Greatclub, Runeforged Studded Greatclub and Runemastered Studded Greatclub now have 1.15 Attacks per second (previously 1.1)."
+    },
+    {
+      "id": "s44_b061",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Forge Maul, Runeforged Forge Maul, Blacksmith Maul and Anvil Maul now have 1.1 Attacks per second (previously 1.05)."
+    },
+    {
+      "id": "s44_b062",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Oak Greathammer, Runeforged Oak Greathammer, Runemastered Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per second (previously 1)."
+    },
+    {
+      "id": "s44_b063",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Giant Maul now has 1 Attack per second (previously 1.1)."
+    },
+    {
+      "id": "s44_b064",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Hefty Quarterstaff and Skullcrusher Quarterstaff now have 1.25 Attacks per second (previously 1.3)."
+    },
+    {
+      "id": "s44_b065",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Barrier Quarterstaff, Guardian Quarterstaff and Aegis Quarterstaff now have 1.3 Attacks per second (previously 1.4)."
+    },
+    {
+      "id": "s44_b066",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Barbarous Quarterstaff now has 1.3 Attacks per second (previously 1.4), and now has 13% base Critical Hit Chance (previously 12%)."
+    },
+    {
+      "id": "s44_b067",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4)."
+    },
+    {
+      "id": "s44_b068",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Runeforged Crescent Quarterstaff now have 1.4 Attacks per second (previously 1.5)."
+    },
+    {
+      "id": "s44_b069",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Sinister Quarterstaff now has 1.3 Attacks per second (previously 1.4), and now has 13% base Critical Hit Chance. (previously 12%)."
+    },
+    {
+      "id": "s44_b070",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Gothic Quarterstaff now has 1.3 Attacks per second (previously 1.4), and now has 13% base Critical Hit Chance (previously 12%)."
+    },
+    {
+      "id": "s44_b071",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Runeforged Gothic Quarterstaff now has 13% base Critical Hit Chance (previously 12%)."
+    },
+    {
+      "id": "s44_b072",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Runemastered Gothic Quarterstaff now has 1.5 Attacks per second (previously 1.4), and now has 13% base Critical Hit Chance (previously 12%)."
+    },
+    {
+      "id": "s44_b073",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Implicit Modifier on Dyad Crossbow, Twin Crossbow and Gemini Crossbow is now Rain Skills fire an additional Projectile (previously Loads an additional Bolt). This does not affect existing items."
+    },
+    {
+      "id": "s44_b074",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Implicit Modifier on Construct Crossbow, Bleak Crossbow and Desolate Crossbow is now Loads an additional Bolt. This does not affect existing items."
+    },
+    {
+      "id": "s44_b075",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Implicit Modifier on Piercing Crossbow and Elegant Crossbow is now Bolts Pierce an additional target (previously 20-30% chance to Pierce an enemy). This does not affect existing items."
+    },
+    {
+      "id": "s44_b076",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Implicit Modifier on Blackfire Crossbow is now 30-40% increased Ignite Magnitude, and the weapon now deals 6-36 Fire Damage. Existing Blackfire Crossbows are not affected by these changes."
+    },
+    {
+      "id": "s44_b077",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Trarthan Cannon Crossbow now additionally has the 15-25% increasd Cooldown Recovery Rate for Grenade Skills Implicit Modifier. This does not affect existing items."
+    }
+  ]
+}

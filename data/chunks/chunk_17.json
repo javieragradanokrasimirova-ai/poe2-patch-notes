@@ -1,0 +1,981 @@
+{
+  "chunkId": "chunk_17",
+  "sections": [
+    {
+      "id": "s60",
+      "title_en": "Bug Fixes — Campaign"
+    },
+    {
+      "id": "s61",
+      "title_en": "Bug Fixes — Endgame"
+    },
+    {
+      "id": "s62",
+      "title_en": "Bug Fixes — Leagues"
+    },
+    {
+      "id": "s63",
+      "title_en": "Bug Fixes — User Interface"
+    },
+    {
+      "id": "s64",
+      "title_en": "Bug Fixes — Microtransactions"
+    },
+    {
+      "id": "s65",
+      "title_en": "Bug Fixes — Audio"
+    },
+    {
+      "id": "s66",
+      "title_en": "Updated Patch Notes:"
+    },
+    {
+      "id": "s67",
+      "title_en": "Unique Items"
+    },
+    {
+      "id": "s68",
+      "title_en": "Gemling Legionnaire"
+    },
+    {
+      "id": "s69",
+      "title_en": "Acolyte of Chayula"
+    },
+    {
+      "id": "s70",
+      "title_en": "Occult Skill Changes"
+    },
+    {
+      "id": "s71",
+      "title_en": "Bug Fixes — Skill Gems"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Benedictus, First Herald of Utopia",
+      "es": "Benedictus, Primer heraldo de Utopía",
+      "slug": "Benedictus%2C_First_Herald_of_Utopia",
+      "category": "monster"
+    },
+    {
+      "en": "Syvora, Daughter of the Deep",
+      "es": "Syvora, la Hija de las profundidades",
+      "slug": "Syvora%2C_Daughter_of_the_Deep",
+      "category": "monster"
+    },
+    {
+      "en": "Brakkus, the Juggernaut",
+      "es": "Brakkus, el Coloso",
+      "slug": "Brakkus%2C_the_Juggernaut",
+      "category": "monster"
+    },
+    {
+      "en": "Caedron, the Hyena Lord",
+      "es": "Caedron, el Señor de las hienas",
+      "slug": "Caedron%2C_the_Hyena_Lord",
+      "category": "monster"
+    },
+    {
+      "en": "The Triskelion Reforged",
+      "es": "El trisquel reforjado",
+      "slug": "The_Triskelion_Reforged",
+      "category": "quest"
+    },
+    {
+      "en": "Cooldown Recovery Rate",
+      "es": "Velocidad de recuperación del enfriamiento",
+      "slug": "kw_Cooldown_Recovery_Rate",
+      "category": "keyword"
+    },
+    {
+      "en": "Invigorated Sacrifices",
+      "es": "Sacrificios vigorizados",
+      "slug": "Invigorated_Sacrifices",
+      "category": "passive"
+    },
+    {
+      "en": "Pledge of Absolution",
+      "es": "Promesa de absolución",
+      "slug": "Pledge_of_Absolution",
+      "category": "unique"
+    },
+    {
+      "en": "Crux of Nothingness",
+      "es": "El quid de la nada",
+      "slug": "Crux_of_Nothingness",
+      "category": "area"
+    },
+    {
+      "en": "Gemling Legionnaire",
+      "es": "Legionario gemita",
+      "slug": "Gemling_Legionnaire",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Acolyte of Chayula",
+      "es": "Acólito de Chayula",
+      "slug": "Acolyte_of_Chayula",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Escalating Rivalry",
+      "es": "Rivalidad creciente",
+      "slug": "Escalating_Rivalry",
+      "category": "passive"
+    },
+    {
+      "en": "Aerisvane's Wings",
+      "es": "Alas de Aerisvane",
+      "slug": "Aerisvanes_Wings",
+      "category": "unique"
+    },
+    {
+      "en": "Doryani's Science",
+      "es": "Ciencia de Doryani",
+      "slug": "Doryanis_Science",
+      "category": "quest"
+    },
+    {
+      "en": "Microtransactions",
+      "es": "Microtransacciones",
+      "slug": "Microtransactions",
+      "category": "base"
+    },
+    {
+      "en": "Monster Modifiers",
+      "es": "Modificadores de monstruos",
+      "slug": "kw_Monster_Modifiers",
+      "category": "keyword"
+    },
+    {
+      "en": "Powerful Map Boss",
+      "es": "Jefe de mapa poderoso",
+      "slug": "kw_Powerful_Map_Boss",
+      "category": "keyword"
+    },
+    {
+      "en": "Supercharged Slam",
+      "es": "Embate sobrecargado",
+      "slug": "Supercharged_Slam",
+      "category": "skill"
+    },
+    {
+      "en": "Fate of the Vaal",
+      "es": "Destino de los vaal",
+      "slug": "Fate_of_the_Vaal",
+      "category": "quest"
+    },
+    {
+      "en": "Corrupted Nexus",
+      "es": "Nexo corrupto",
+      "slug": "kw_Corrupted_Nexus",
+      "category": "keyword"
+    },
+    {
+      "en": "Jado's Spycraft",
+      "es": "Espionaje de Jado",
+      "slug": "Jados_Spycraft",
+      "category": "quest"
+    },
+    {
+      "en": "Graveturn Bell",
+      "es": "Graveturn Bell",
+      "slug": "Graveturn_Bell",
+      "category": "unique"
+    },
+    {
+      "en": "Vile Communion",
+      "es": "Vile Communion",
+      "slug": "Vile_Communion",
+      "category": "unique"
+    },
+    {
+      "en": "Chaos Damage",
+      "es": "Daño de caos",
+      "slug": "kw_Chaos_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Grand Mirror",
+      "es": "Espejo grande",
+      "slug": "kw_Grand_Mirror",
+      "category": "keyword"
+    },
+    {
+      "en": "Razed Fields",
+      "es": "Campos arrasados",
+      "slug": "Razed_Fields",
+      "category": "area"
+    },
+    {
+      "en": "Benevolence",
+      "es": "Benevolence",
+      "slug": "Benevolence",
+      "category": "unique"
+    },
+    {
+      "en": "Candlemaker",
+      "es": "Fabricante de velas",
+      "slug": "Candlemaker",
+      "category": "unique"
+    },
+    {
+      "en": "Endless War",
+      "es": "Guerra sin fin",
+      "slug": "Endless_War",
+      "category": "passive"
+    },
+    {
+      "en": "Reservation",
+      "es": "Reserva",
+      "slug": "kw_Reservation",
+      "category": "keyword"
+    },
+    {
+      "en": "Enervation",
+      "es": "Enervación",
+      "slug": "Enervation",
+      "category": "support"
+    },
+    {
+      "en": "Sable Edge",
+      "es": "Sable Edge",
+      "slug": "Sable_Edge",
+      "category": "unique"
+    },
+    {
+      "en": "Skill Gems",
+      "es": "Gemas de habilidad",
+      "slug": "Skill_Gems",
+      "category": "base"
+    },
+    {
+      "en": "Contagion",
+      "es": "Contagio",
+      "slug": "Contagion",
+      "category": "skill"
+    },
+    {
+      "en": "Crossbows",
+      "es": "Ballestas",
+      "slug": "kw_Crossbows",
+      "category": "keyword"
+    },
+    {
+      "en": "Hiveblood",
+      "es": "Sangre de colmena",
+      "slug": "kw_Hiveblood",
+      "category": "keyword"
+    },
+    {
+      "en": "Hourglass",
+      "es": "Reloj de arena",
+      "slug": "Hourglass",
+      "category": "support"
+    },
+    {
+      "en": "Strongbox",
+      "es": "Caja fuerte",
+      "slug": "kw_Strongbox",
+      "category": "keyword"
+    },
+    {
+      "en": "Bucklers",
+      "es": "Broqueles",
+      "slug": "kw_Bucklers",
+      "category": "keyword"
+    },
+    {
+      "en": "Currency",
+      "es": "Objetos monetarios",
+      "slug": "Currency",
+      "category": "base"
+    },
+    {
+      "en": "Delirium",
+      "es": "Delirio",
+      "slug": "kw_Delirium",
+      "category": "keyword"
+    },
+    {
+      "en": "Low Life",
+      "es": "Vida baja",
+      "slug": "kw_Low_Life",
+      "category": "keyword"
+    },
+    {
+      "en": "Presence",
+      "es": "Presencia",
+      "slug": "kw_Presence",
+      "category": "keyword"
+    },
+    {
+      "en": "Verisium",
+      "es": "Verisium",
+      "slug": "Verisium",
+      "category": "currency"
+    },
+    {
+      "en": "Wetlands",
+      "es": "Humedales",
+      "slug": "Wetlands",
+      "category": "area"
+    },
+    {
+      "en": "Shatter",
+      "es": "Hacerse añicos",
+      "slug": "kw_Shatter",
+      "category": "keyword"
+    },
+    {
+      "en": "Tablets",
+      "es": "Tablillas",
+      "slug": "kw_Tablets",
+      "category": "keyword"
+    },
+    {
+      "en": "Breach",
+      "es": "Fisura",
+      "slug": "kw_Breach",
+      "category": "keyword"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Ritual",
+      "es": "Ritual",
+      "slug": "kw_Ritual",
+      "category": "keyword"
+    },
+    {
+      "en": "Rugosa",
+      "es": "Rugosa",
+      "slug": "Rugosa",
+      "category": "area"
+    },
+    {
+      "en": "Spears",
+      "es": "Lanzas",
+      "slug": "kw_Spears",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Abyss",
+      "es": "Abismo",
+      "slug": "kw_Abyss",
+      "category": "keyword"
+    },
+    {
+      "en": "Chain",
+      "es": "Encadenar",
+      "slug": "kw_Chain",
+      "category": "keyword"
+    },
+    {
+      "en": "Decay",
+      "es": "Decaimiento",
+      "slug": "Decay",
+      "category": "skill"
+    },
+    {
+      "en": "Foci",
+      "es": "Focos",
+      "slug": "kw_Foci",
+      "category": "keyword"
+    },
+    {
+      "en": "Snap",
+      "es": "Ruptura",
+      "slug": "Snap",
+      "category": "skill"
+    },
+    {
+      "en": "Arc",
+      "es": "Arco eléctrico",
+      "slug": "Arc",
+      "category": "skill"
+    }
+  ],
+  "items": [
+    {
+      "id": "s60_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed several cases where the world map connections between areas did not match the layouts of the in-game locations."
+    },
+    {
+      "id": "s60_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where some of The Bloated Miller's basic melee attacks could not be blocked or parried"
+    },
+    {
+      "id": "s60_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixing a bug where the acid ground blocking the entrances of The Devourer's arena was not visible."
+    },
+    {
+      "id": "s60_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug in Deshar where no monsters could spawn in a large area around the Path of Mourning exit."
+    },
+    {
+      "id": "s60_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where the \"Scrying Pool\" icon on the Act 3 World Map wouldn't complete properly, leading you to believe there was still something to do in the Mystic Refuge."
+    },
+    {
+      "id": "s60_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a progression block that could occur when respawning at a checkpoint immediately after defeating Benedictus, First Herald of Utopia."
+    },
+    {
+      "id": "s61_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an exploit allowing players to reveal certain Atlas features from much further away than intended on the Endgame World Map."
+    },
+    {
+      "id": "s61_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the on-death effect of Syvora, Daughter of the Deep (the boss of the Rugosa map) could cause Corrupted Bosses to become stuck."
+    },
+    {
+      "id": "s61_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where Caedron, the Hyena Lord (the boss of the Wetlands map) would become invulnerable if you stood in a specific location in its arena."
+    },
+    {
+      "id": "s61_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where you could kill Brakkus, the Juggernaut (the boss of the Pit map) from outside its arena."
+    },
+    {
+      "id": "s61_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the boss fight in the Razed Fields map could be started before entering the boss arena."
+    },
+    {
+      "id": "s61_b006",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fixed a bug causing Atlas Passive Tree skills providing increased Chest and Strongbox Item Quantity to have less effect than stated."
+    },
+    {
+      "id": "s61_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where items dropped by reward chests from hideouts encountered on the Atlas were not always allocated to the map owner."
+    },
+    {
+      "id": "s61_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where hideouts encountered on the Atlas could add mods to hidden maps, such as unrevealed Breach Cities."
+    },
+    {
+      "id": "s61_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed Mothersoul and Corrupted Nexus map pins playing audio while hidden in fog on the endgame world map."
+    },
+    {
+      "id": "s61_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Atlas would fail to load around bookmarked locations that were a long way away from the starting location."
+    },
+    {
+      "id": "s61_b011",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Stone Circle additional bosses were being summoned before the animation completed."
+    },
+    {
+      "id": "s61_b012",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Delirium monsters and Delirium shards could spawn in boss arenas"
+    },
+    {
+      "id": "s61_b013",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug which could sometimes cause characters to gain more than the intended number of Fate of the Vaal Atlas Passives upon each defeat of Atziri."
+    },
+    {
+      "id": "s61_b014",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Ritual Atlas Passive \"Invigorated Sacrifices: Contrition\" was not applying the increased damage to all skills used by Ritual Altars."
+    },
+    {
+      "id": "s61_b015",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed Rogue Exiles fleeing from the \"Escalating Rivalry\" Notable, Abyss Overrun spreading from the Abyss \"Endless War\" Notable and Azmeri Spirits migrating from the \"Spirit Migration\" Ancient Modifier sometimes failing to appear."
+    },
+    {
+      "id": "s61_b016",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed Jado's Spycraft Passive \"Ancient Activations\" and Doryani's Science Passive \"Head of the Snake\" not requiring maps to have a Powerful Map Boss."
+    },
+    {
+      "id": "s62_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where players could walk through doors in Atziri's Temple before completing a room."
+    },
+    {
+      "id": "s62_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where doors in Atziri's Temple could have mismatched blocking from what was shown."
+    },
+    {
+      "id": "s62_b003",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fixed a bug where minimum empowerment of Azmeri Spirits would add additional power to Released Spirits, rather than just ensuring their empowerment is at or above that value."
+    },
+    {
+      "id": "s62_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed multiple bugs that could prevent rare monsters from spawning in Hourglass Trials in Trial of the Sekhemas."
+    },
+    {
+      "id": "s62_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where The Triskelion Reforged could be lost by cancelling the Dispel animation immediately after using it."
+    },
+    {
+      "id": "s62_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed Spirit of the Fox causing other Spirits that Possess the monster at the same time to be lost."
+    },
+    {
+      "id": "s62_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Grand Mirror map objective was displaying as \"Kill all Rare Monsters\" when the actual objective was \"Investigate the Grand Mirror\"."
+    },
+    {
+      "id": "s62_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where revealing the Quest version of the Crux of Nothingness in party play could cause other party members' quest progress to get into an invalid state."
+    },
+    {
+      "id": "s62_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Clasped Hands created by Vruun, Marshal of Xesht are now removed when Vruun is defeated."
+    },
+    {
+      "id": "s62_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where monsters guarding an Ancient Beacon could not drop Temple Tablets."
+    },
+    {
+      "id": "s62_b011",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Vessel of Kulemak's life bar could disappear."
+    },
+    {
+      "id": "s63_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where binding a skill with \"always attack in place\" set to left click would prevent players using mouse and keyboard controls from picking up items or interacting with objects. Holding shift still prevents movement in these cases."
+    },
+    {
+      "id": "s63_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where map pins could be hidden behind the environment on the Endgame World Map."
+    },
+    {
+      "id": "s63_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where minimap landscape geometry could fail to render correctly on PlayStation 5."
+    },
+    {
+      "id": "s63_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug that could cause the Corrupted Precursor Beacon encountered in hideouts on the atlas to become unable to apply mods to surrounding maps until closed and interacted with again."
+    },
+    {
+      "id": "s63_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Performance Metrics UI could not be toggled during loading screens."
+    },
+    {
+      "id": "s63_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where the Presence range indicator shown when highlighting the Presence keyword could become permanently visible."
+    },
+    {
+      "id": "s63_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where loot filter minimap icons would reappear at a shorter range than where they disappeared."
+    },
+    {
+      "id": "s63_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Petition Splinters in a remove-only slot in the Ritual Stash Tab could not be removed."
+    },
+    {
+      "id": "s63_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where down-leveled item skill popups would not always update."
+    },
+    {
+      "id": "s63_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where explosions created by \"Periodic Fire/Cold/Lightning Explosions\" Rare Monster Modifiers could become invisible or display incorrectly."
+    },
+    {
+      "id": "s63_b011",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where hideout NPCs became invisible when placed from the Decorations panel."
+    },
+    {
+      "id": "s63_b012",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Guild version of the Abyss Stash Tab wouldn't allow you to remove currency from it using Left Click."
+    },
+    {
+      "id": "s63_b013",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where player resource notifications could overlap, such as gold and Breach Hiveblood."
+    },
+    {
+      "id": "s63_b014",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the virtual keyboard could obscure text when using the Endgame Map Search on PlayStation and Xbox."
+    },
+    {
+      "id": "s63_b015",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where below-ground Map Pins didn't display Quest Information when hovering over related Quest Tracker entries."
+    },
+    {
+      "id": "s63_b016",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where interfaces related to listing trade items would not adjust number formatting based on the player's language."
+    },
+    {
+      "id": "s63_b017",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug preventing inspecting keywords while paused when playing with a controller."
+    },
+    {
+      "id": "s63_b018",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where boss life bars could display the wrong name."
+    },
+    {
+      "id": "s63_b019",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed the \"Disable Pausing\" option not taking effect immediately if the game was already paused."
+    },
+    {
+      "id": "s63_b020",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the minimap sometimes did not render terrain on the checkpoint teleport screen."
+    },
+    {
+      "id": "s63_b021",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where if you modified an item while holding the \"Pin Popups\" keybind, the item popup would not update."
+    },
+    {
+      "id": "s63_b022",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed various bugs with the in-game Market Panel when searching and filtering by stats."
+    },
+    {
+      "id": "s63_b023",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where disabling the Low Life Warning option would also inhibit the visual effect from being poisoned."
+    },
+    {
+      "id": "s63_b024",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Currency Exchange rate text could become misaligned when the rate was a decimal number or a large integer."
+    },
+    {
+      "id": "s63_b025",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the \"Output Dialogue To Chat\" setting wasn't being respected."
+    },
+    {
+      "id": "s63_b026",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the 2D icons above maps on the Endgame World Map did not darken when performing a search if they did not match the criteria."
+    },
+    {
+      "id": "s64_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug preventing Skill Effects from being applied to skills that are socketed into meta gems or granted by items."
+    },
+    {
+      "id": "s64_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed several cases of Microtransactions missing audio:"
+    },
+    {
+      "id": "s64_b002_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Cauldron Map Device"
+    },
+    {
+      "id": "s64_b002_c02",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Jellyfish Portal Effects"
+    },
+    {
+      "id": "s64_b002_c03",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Crustacean Back Attachments"
+    },
+    {
+      "id": "s64_b002_c04",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Baby Boss Pets"
+    },
+    {
+      "id": "s64_b002_c05",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Suspicious Rock Pets"
+    },
+    {
+      "id": "s64_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a visual bug where the Blightborn Bow and Quiver microtransactions could glow strangely."
+    },
+    {
+      "id": "s64_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed the Abyssal Portal Effect being too large."
+    },
+    {
+      "id": "s64_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed being unable to sit on Burdenback Billy Goat Pets."
+    },
+    {
+      "id": "s64_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the following Weapon Effect microtransactions could not be applied to Crossbows: Annihilator, Astral, Deepwater, Divergence, Elite Emberkeep, Harmonious, Harmony, Heritage, Incinerator, Nullifier, Onyx Oblivion, Ravager, and Siren."
+    },
+    {
+      "id": "s64_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the following Weapon Effect microtransactions could not be applied to Spears: Annihilator, Astral, Deepwater, Divergence, Elite Emberkeep, Harmonious, Harmony, Heritage, Incinerator, Nullifier, Onyx Oblivion, Phrecian Magistrate, Ravager, and Siren."
+    },
+    {
+      "id": "s64_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the following Weapon Effect microtransactions could not be applied to Bucklers: Annihilator, Astral, Deepwater, Divergence, Elite Emberkeep, Exsanguinator, Harmonious, Harmony, Heritage, Incinerator, Nullifier, Onyx Oblivion, Phrecian Magistrate, Ravager, and Siren."
+    },
+    {
+      "id": "s64_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the following Weapon Effect microtransactions could not be applied to Foci: Annihilator, Astral, Deepwater, Divergence, Elite Emberkeep, Exsanguinator, Harmonious, Harmony, Heritage, Incinerator, Mirage, Nullifier, Onyx Oblivion, Phrecian Magistrate, Ravager, Siren, and Verisium."
+    },
+    {
+      "id": "s64_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where the Aesir Lightning Rare Finisher Effect could not be equipped."
+    },
+    {
+      "id": "s64_b011",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where the Sulphite Shatter Rare Finisher Effect could not be equipped."
+    },
+    {
+      "id": "s64_b012",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Invisible Buff Effect Microtransaction could cause unexpected visuals when used on some skills."
+    },
+    {
+      "id": "s64_b013",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where swapping a socketed skill gem for another copy of the same gem could prevent unequipping Skill Effect Microtransactions."
+    },
+    {
+      "id": "s65_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where disconnecting all audio devices would permanently prevent the game from playing audio, even if a device was then reconnected."
+    },
+    {
+      "id": "s65_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug that would cause boss music to stop playing in couch co-op if one player died."
+    },
+    {
+      "id": "s65_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where character dialogue was sometimes incorrect when picking up Mushroom quest items in the Apex of Filth."
+    },
+    {
+      "id": "s65_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where dropped items could replay their drop sounds if you walked away and came back."
+    },
+    {
+      "id": "s65_p01",
+      "kind": "paragraph",
+      "tag": null,
+      "text_en": "We really hope you enjoy the Full Release of Path of Exile 2. Thank you for your continued support!"
+    },
+    {
+      "id": "s66_p01",
+      "kind": "paragraph",
+      "tag": null,
+      "text_en": "Updates for 8th December:"
+    },
+    {
+      "id": "s67_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Unique item: Benevolence. (previously Keeper's Oblation)"
+    },
+    {
+      "id": "s67_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Unique item: Graveturn Bell. (previously Dead Ringer)"
+    },
+    {
+      "id": "s67_b003",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Unique item: Sable Edge. (previously Rod of Enervation)"
+    },
+    {
+      "id": "s67_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Unique item: Vile Communion. (previously Feast of Entropy)"
+    },
+    {
+      "id": "s67_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Aerisvane's Wings: Has been renamed to Pledge of Absolution."
+    },
+    {
+      "id": "s67_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Vow of Noama: Has been renamed to Vow of Noama."
+    },
+    {
+      "id": "s67_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added missing \"Reworked Unique item: Candlemaker.\""
+    },
+    {
+      "id": "s68_b001",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "(NEW) Arc: Projectiles deal 2% more Damage with Hits for each remaining Chain (previously 3%)."
+    },
+    {
+      "id": "s68_b002",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Snap: Now has 20% more Area of Effect (previously 100% increased Cooldown Recovery Rate)."
+    },
+    {
+      "id": "s69_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "(NEW) Added a new Ascendancy Passive Skill, Herald of the Dreamer. This grants the Herald of Chayula Reservation Skill, which makes non-Herald Attack Hits inflict Decay, and creates explosions of Chaos Damage when Consuming Decay via Killing Blows on afflicted enemies. Also grants the Active Skill Dreamer's Wrath, which can be used to cause these Herald explosions on living targets that have Decay."
+    },
+    {
+      "id": "s70_b001",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "(NEW) Contagion: Now spreads each Poison affecting the killed target to one enemy in range, rather than spreading each of them to all enemies. The poisons will each be spread to a different enemy if possible. Spreading behaviour for other Chaos damage over time debuffs is unchanged. Now has Inflicts 1-47 Decay per second at Gem levels 1 to 20."
+    },
+    {
+      "id": "s71_b001",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "(NEW) Fixed a bug where Supercharged Slam was gaining stages three times as fast as intended."
+    }
+  ]
+}

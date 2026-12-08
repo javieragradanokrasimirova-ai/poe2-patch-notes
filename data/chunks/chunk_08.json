@@ -1,0 +1,1079 @@
+{
+  "chunkId": "chunk_08",
+  "sections": [
+    {
+      "id": "s30",
+      "title_en": "Passive Skill Tree Changes"
+    },
+    {
+      "id": "s31",
+      "title_en": "Skill Changes"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Elemental Ground Surfaces",
+      "es": "Superficies de suelo elemental",
+      "slug": "kw_Elemental_Ground_Surfaces",
+      "category": "keyword"
+    },
+    {
+      "en": "Critical Damage Bonus",
+      "es": "Bonificación de daño crítico",
+      "slug": "kw_Critical_Damage_Bonus",
+      "category": "keyword"
+    },
+    {
+      "en": "Burning Inscription",
+      "es": "Inscripción ardiente",
+      "slug": "Burning_Inscription",
+      "category": "support"
+    },
+    {
+      "en": "Elemental Discharge",
+      "es": "Descarga elemental",
+      "slug": "Elemental_Discharge",
+      "category": "support"
+    },
+    {
+      "en": "Accelerated Growth",
+      "es": "Crecimiento acelerado",
+      "slug": "Accelerated_Growth",
+      "category": "support"
+    },
+    {
+      "en": "Starborn Onslaught",
+      "es": "Fervor estelar",
+      "slug": "Starborn_Onslaught",
+      "category": "skill"
+    },
+    {
+      "en": "Mighty Silverfist",
+      "es": "Puñoplateado poderoso",
+      "slug": "Mighty_Silverfist",
+      "category": "unique"
+    },
+    {
+      "en": "Righteous Descent",
+      "es": "Descenso justiciero",
+      "slug": "Righteous_Descent",
+      "category": "skill"
+    },
+    {
+      "en": "Unwavering Stance",
+      "es": "Postura inquebrantable",
+      "slug": "kw_Unwavering_Stance",
+      "category": "keyword"
+    },
+    {
+      "en": "Volcanic Eruption",
+      "es": "Erupción volcánica",
+      "slug": "Volcanic_Eruption",
+      "category": "support"
+    },
+    {
+      "en": "Armour Explosion",
+      "es": "Explosión de armadura",
+      "slug": "Armour_Explosion",
+      "category": "support"
+    },
+    {
+      "en": "Coursing Current",
+      "es": "Flujo de corriente",
+      "slug": "Coursing_Current",
+      "category": "support"
+    },
+    {
+      "en": "Dance with Death",
+      "es": "Baile con la muerte",
+      "slug": "kw_Dance_with_Death",
+      "category": "keyword"
+    },
+    {
+      "en": "Electromagnetism",
+      "es": "Electromagnetismo",
+      "slug": "Electromagnetism",
+      "category": "support"
+    },
+    {
+      "en": "Living Lightning",
+      "es": "Living Lightning",
+      "slug": "Living_Lightning",
+      "category": "support"
+    },
+    {
+      "en": "Shattering Spite",
+      "es": "Rencor fragmentador",
+      "slug": "Shattering_Spite",
+      "category": "skill"
+    },
+    {
+      "en": "Soaring Midnight",
+      "es": "Vuelo de medianoche",
+      "slug": "Soaring_Midnight",
+      "category": "skill"
+    },
+    {
+      "en": "Triggered Skills",
+      "es": "Habilidades de activación",
+      "slug": "kw_Triggered_Skills",
+      "category": "keyword"
+    },
+    {
+      "en": "Volcanic Fissure",
+      "es": "Fisura volcánica",
+      "slug": "Volcanic_Fissure",
+      "category": "skill"
+    },
+    {
+      "en": "Ancestral Boost",
+      "es": "Fortalecimiento ancestral",
+      "slug": "kw_Ancestral_Boost",
+      "category": "keyword"
+    },
+    {
+      "en": "Elemental Surge",
+      "es": "Sobrecarga elemental",
+      "slug": "Elemental_Surge",
+      "category": "skill"
+    },
+    {
+      "en": "Molten Fissures",
+      "es": "Fisuras fundidas",
+      "slug": "kw_Molten_Fissures",
+      "category": "keyword"
+    },
+    {
+      "en": "Pain Attunement",
+      "es": "Ajuste al dolor",
+      "slug": "kw_Pain_Attunement",
+      "category": "keyword"
+    },
+    {
+      "en": "Sundered Armour",
+      "es": "Armadura fisurada",
+      "slug": "kw_Sundered_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Valako's Charge",
+      "es": "Carga de Valako",
+      "slug": "Valakos_Charge",
+      "category": "skill"
+    },
+    {
+      "en": "Creeping Chill",
+      "es": "Escalofrío",
+      "slug": "Creeping_Chill",
+      "category": "support"
+    },
+    {
+      "en": "Deadly Resolve",
+      "es": "Resolución letal",
+      "slug": "Deadly_Resolve",
+      "category": "support"
+    },
+    {
+      "en": "Fan the Flames",
+      "es": "Avivar las llamas",
+      "slug": "Fan_the_Flames",
+      "category": "passive"
+    },
+    {
+      "en": "Fortifying Cry",
+      "es": "Grito fortificador",
+      "slug": "Fortifying_Cry",
+      "category": "skill"
+    },
+    {
+      "en": "Grenade Skills",
+      "es": "Habilidades de granadas",
+      "slug": "kw_Grenade_Skills",
+      "category": "keyword"
+    },
+    {
+      "en": "Small Passives",
+      "es": "Pasivas pequeñas",
+      "slug": "kw_Small_Passives",
+      "category": "keyword"
+    },
+    {
+      "en": "Bone Shrapnel",
+      "es": "Metralla de hueso",
+      "slug": "Bone_Shrapnel",
+      "category": "support"
+    },
+    {
+      "en": "Broken Stance",
+      "es": "Postura rota",
+      "slug": "kw_Broken_Stance",
+      "category": "keyword"
+    },
+    {
+      "en": "Energy Shield",
+      "es": "Escudo de energía",
+      "slug": "kw_Energy_Shield",
+      "category": "keyword"
+    },
+    {
+      "en": "Growing Peril",
+      "es": "Peligro creciente",
+      "slug": "Growing_Peril",
+      "category": "passive"
+    },
+    {
+      "en": "Haemocrystals",
+      "es": "Hemocristales",
+      "slug": "Haemocrystals",
+      "category": "support"
+    },
+    {
+      "en": "Ice Fragments",
+      "es": "Fragmentos de hielo",
+      "slug": "kw_Ice_Fragments",
+      "category": "keyword"
+    },
+    {
+      "en": "Molten Shower",
+      "es": "Lluvia fundida",
+      "slug": "Molten_Shower",
+      "category": "skill"
+    },
+    {
+      "en": "Monster Power",
+      "es": "Poder de los monstruos",
+      "slug": "kw_Monster_Power",
+      "category": "keyword"
+    },
+    {
+      "en": "Plague Bearer",
+      "es": "Portador de plaga",
+      "slug": "Plague_Bearer",
+      "category": "skill"
+    },
+    {
+      "en": "Poison Spores",
+      "es": "Esporas venenosas",
+      "slug": "Poison_Spores",
+      "category": "support"
+    },
+    {
+      "en": "Static Shocks",
+      "es": "Choques electrostáticos",
+      "slug": "Static_Shocks",
+      "category": "support"
+    },
+    {
+      "en": "Armour Break",
+      "es": "Rotura de armadura",
+      "slug": "kw_Armour_Break",
+      "category": "keyword"
+    },
+    {
+      "en": "Chaos Damage",
+      "es": "Daño de caos",
+      "slug": "kw_Chaos_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Charged Mark",
+      "es": "Señal cargada",
+      "slug": "Charged_Mark",
+      "category": "support"
+    },
+    {
+      "en": "Flame Pillar",
+      "es": "Pilar de fuego",
+      "slug": "Flame_Pillar",
+      "category": "support"
+    },
+    {
+      "en": "Forge Hammer",
+      "es": "Martillo de la forja",
+      "slug": "Forge_Hammer",
+      "category": "skill"
+    },
+    {
+      "en": "Raise Shield",
+      "es": "Levantar escudo",
+      "slug": "Raise_Shield",
+      "category": "skill"
+    },
+    {
+      "en": "Raise Zombie",
+      "es": "Levantar zombi",
+      "slug": "Raise_Zombie",
+      "category": "skill"
+    },
+    {
+      "en": "Riven Armour",
+      "es": "Armadura rajada",
+      "slug": "kw_Riven_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Aftershocks",
+      "es": "Réplicas",
+      "slug": "kw_Aftershocks",
+      "category": "keyword"
+    },
+    {
+      "en": "Battershout",
+      "es": "Grito vapuleador",
+      "slug": "Battershout",
+      "category": "support"
+    },
+    {
+      "en": "Brambleslam",
+      "es": "Embate de matorral",
+      "slug": "Brambleslam",
+      "category": "support"
+    },
+    {
+      "en": "Fiery Death",
+      "es": "Muerte ardiente",
+      "slug": "Fiery_Death",
+      "category": "support"
+    },
+    {
+      "en": "Fire Damage",
+      "es": "Daño de fuego",
+      "slug": "kw_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Life Flasks",
+      "es": "Frascos de vida",
+      "slug": "Life_Flasks",
+      "category": "passive"
+    },
+    {
+      "en": "Quill Burst",
+      "es": "Estallido de espinas",
+      "slug": "Quill_Burst",
+      "category": "support"
+    },
+    {
+      "en": "Reservation",
+      "es": "Reserva",
+      "slug": "kw_Reservation",
+      "category": "keyword"
+    },
+    {
+      "en": "Companions",
+      "es": "Compañeros",
+      "slug": "kw_Companions",
+      "category": "keyword"
+    },
+    {
+      "en": "Heavy Stun",
+      "es": "Aturdimiento total",
+      "slug": "kw_Heavy_Stun",
+      "category": "keyword"
+    },
+    {
+      "en": "Hit Damage",
+      "es": "Daño de impactos",
+      "slug": "kw_Hit_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Mana Flare",
+      "es": "Destello de maná",
+      "slug": "Mana_Flare",
+      "category": "support"
+    },
+    {
+      "en": "Volatility",
+      "es": "Volatilidad",
+      "slug": "kw_Volatility",
+      "category": "keyword"
+    },
+    {
+      "en": "Decompose",
+      "es": "Descomposición",
+      "slug": "Decompose",
+      "category": "skill"
+    },
+    {
+      "en": "Empowered",
+      "es": "Potenciado",
+      "slug": "kw_Empowered",
+      "category": "keyword"
+    },
+    {
+      "en": "Ingenuity",
+      "es": "Ingenuidad",
+      "slug": "Ingenuity",
+      "category": "unique"
+    },
+    {
+      "en": "Iron Ward",
+      "es": "Barrera de hierro",
+      "slug": "Iron_Ward",
+      "category": "skill"
+    },
+    {
+      "en": "Mercenary",
+      "es": "Mercenario",
+      "slug": "Mercenary",
+      "category": "character"
+    },
+    {
+      "en": "Sorceress",
+      "es": "Hechicera",
+      "slug": "Sorceress",
+      "category": "character"
+    },
+    {
+      "en": "Arsonist",
+      "es": "Pirómano",
+      "slug": "Arsonist",
+      "category": "passive"
+    },
+    {
+      "en": "Bleeding",
+      "es": "Sangrado",
+      "slug": "kw_Bleeding",
+      "category": "keyword"
+    },
+    {
+      "en": "Caltrops",
+      "es": "Abrojos",
+      "slug": "Caltrops",
+      "category": "support"
+    },
+    {
+      "en": "Equipped",
+      "es": "Equipado",
+      "slug": "kw_Equipped",
+      "category": "keyword"
+    },
+    {
+      "en": "Huntress",
+      "es": "Cazadora",
+      "slug": "Huntress",
+      "category": "character"
+    },
+    {
+      "en": "Incision",
+      "es": "Incision",
+      "slug": "kw_Incision",
+      "category": "keyword"
+    },
+    {
+      "en": "Low Life",
+      "es": "Vida baja",
+      "slug": "kw_Low_Life",
+      "category": "keyword"
+    },
+    {
+      "en": "Withered",
+      "es": "Marchitamiento",
+      "slug": "kw_Withered",
+      "category": "keyword"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Duelist",
+      "es": "Duelista",
+      "slug": "Duelist",
+      "category": "character"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Minions",
+      "es": "Esbirros",
+      "slug": "kw_Minions",
+      "category": "keyword"
+    },
+    {
+      "en": "Unearth",
+      "es": "Exhumar",
+      "slug": "Unearth",
+      "category": "skill"
+    },
+    {
+      "en": "Warrior",
+      "es": "Guerrero",
+      "slug": "Warrior",
+      "category": "character"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Crater",
+      "es": "Crater",
+      "slug": "Crater",
+      "category": "support"
+    },
+    {
+      "en": "Ignite",
+      "es": "Quemadura",
+      "slug": "kw_Ignite",
+      "category": "keyword"
+    },
+    {
+      "en": "Impale",
+      "es": "Empalamiento",
+      "slug": "kw_Impale",
+      "category": "keyword"
+    },
+    {
+      "en": "Jewels",
+      "es": "Joyas",
+      "slug": "kw_Jewels",
+      "category": "keyword"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Ranger",
+      "es": "Exploradora",
+      "slug": "Ranger",
+      "category": "character"
+    },
+    {
+      "en": "Recoup",
+      "es": "Recobro",
+      "slug": "kw_Recoup",
+      "category": "keyword"
+    },
+    {
+      "en": "Shadow",
+      "es": "Sombra",
+      "slug": "Shadow",
+      "category": "character"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Totems",
+      "es": "Totems",
+      "slug": "kw_Totems",
+      "category": "keyword"
+    },
+    {
+      "en": "Blind",
+      "es": "Ceguera",
+      "slug": "kw_Blind",
+      "category": "keyword"
+    },
+    {
+      "en": "Decay",
+      "es": "Decaimiento",
+      "slug": "Decay",
+      "category": "skill"
+    },
+    {
+      "en": "Druid",
+      "es": "Druida",
+      "slug": "Druid",
+      "category": "character"
+    },
+    {
+      "en": "Glory",
+      "es": "Gloria",
+      "slug": "kw_Glory",
+      "category": "keyword"
+    },
+    {
+      "en": "Limit",
+      "es": "Límite",
+      "slug": "kw_Limit",
+      "category": "keyword"
+    },
+    {
+      "en": "Parry",
+      "es": "Parada",
+      "slug": "kw_Parry",
+      "category": "keyword"
+    },
+    {
+      "en": "Power",
+      "es": "Energía",
+      "slug": "kw_Power",
+      "category": "keyword"
+    },
+    {
+      "en": "Witch",
+      "es": "Bruja",
+      "slug": "Witch",
+      "category": "character"
+    },
+    {
+      "en": "Daze",
+      "es": "Desorientación",
+      "slug": "kw_Daze",
+      "category": "keyword"
+    },
+    {
+      "en": "Monk",
+      "es": "Monje",
+      "slug": "Monk",
+      "category": "character"
+    },
+    {
+      "en": "Rage",
+      "es": "Furia",
+      "slug": "kw_Rage",
+      "category": "keyword"
+    },
+    {
+      "en": "Stun",
+      "es": "Aturdimiento",
+      "slug": "kw_Stun",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s30_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Due to the sheer amount of Passive Skill Tree additions, removals and alterations, existing characters have been granted a free Passive Tree refund."
+    },
+    {
+      "id": "s30_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Passive Skill Tree data and JSON with the full range of changes will be available shortly before release!"
+    },
+    {
+      "id": "s30_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Jewel Sockets no longer appear on the main attribute highways of the Passive Skill Tree. There are now 63 Jewel Sockets throughout the Passive Skill Tree, appearing behind Notables and connecting parts of the Passive Skill Tree. The goal with this change is to reward players for investing into the key aspects of your builds and improving the connectivity of the tree. Existing characters with missing socketed Jewels can reclaim their missing Jewels to their main inventory using the /reclaimjewels chat command."
+    },
+    {
+      "id": "s30_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 140 new Duelist-themed Passive Skills to the Duelist and Mercenary section of the Passive Skill Tree."
+    },
+    {
+      "id": "s30_b005",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 166 new Shadow-themed Passive Skills to the Shadow and Monk section of the Passive Skill Tree."
+    },
+    {
+      "id": "s30_b006",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 31 new Huntress-themed Passive Skills to the Huntress and Ranger section of the Passive Skill Tree."
+    },
+    {
+      "id": "s30_b007",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 22 new Fissure-themed Passive Skills to the Warrior section of the Passive Skill Tree."
+    },
+    {
+      "id": "s30_b008",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 20 new Passive Skills interacting with Fragment Skills to the Passive Skill Tree."
+    },
+    {
+      "id": "s30_b009",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 37 new Totem Passive Skills to the Warrior and Druid section of the Passive Skill Tree."
+    },
+    {
+      "id": "s30_b010",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 23 new Physical Spell and Pin Passive Skills to the Witch and Sorceress section of Passive Skill Tree."
+    },
+    {
+      "id": "s30_b011",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 23 new Mana Flask Passive Skills to the Witch and Sorcerer section of the Passive Skill Tree."
+    },
+    {
+      "id": "s30_b012",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 35 new Flask Passive Skills to the Huntress and Ranger section of the Passive Skill Tree."
+    },
+    {
+      "id": "s30_b013",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 12 new Decay Passive Skills to the Witch and Sorceress section of the Passive Skill Tree."
+    },
+    {
+      "id": "s30_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 5 new Recoup Speed Passive Skills to the Druid section of the Passive Skill Tree. Small Passives granting Recoup now have values of 4% (previously 3%)."
+    },
+    {
+      "id": "s30_b015",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 8 new Ignite Speed and Fire Damage related Passive Skills to the Mercenary section of the Passive Skill Tree."
+    },
+    {
+      "id": "s30_b016",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new Keystone Passive Skill to the south-east of the Duelist/Mercenary starting location: Emergency Aid. This grants Your Companions use your Life Flasks when reaching Low Life."
+    },
+    {
+      "id": "s30_b017",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new Keystone Passive Skill to the south-east of the Duelist/Mercenary starting location: Trarthan Ingenuity. This grants You can use Grenade Skills with any Main Hand Martial Weapon and Grenade Skills require consuming 10 Mana Flask charges."
+    },
+    {
+      "id": "s30_b018",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new Keystone Passive Skill to the east of the Ranger/Huntress starting location: Arcane Archery. This grants You can equip a Wand while wielding a Bow, and 50% reduced bonuses gained from Equipped Wand."
+    },
+    {
+      "id": "s30_b019",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new Keystone Passive Skill to the north-east of the Witch/Sorceress starting location: Withering Disintegration. This grants Withered you inflict also increased Chaos Hit Damage Taken, and You deal no Damage over Time."
+    },
+    {
+      "id": "s30_b020",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new Keystone Passive Skill to the north-west of the Witch/Sorceress starting location: Indomitable Will. This provides Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or Ailment Threshold instead."
+    },
+    {
+      "id": "s30_b021",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new Keystone Passive Skill to the north-east of the Shadow/Monk starting location: Embrace the Night. This grants You have no Spirit, Base Maximum Nightguard is 100, +10 to Maximum Nightguard per level, Damage taken is Reserved from Nightguard before being taken from Life or Energy Shield, and Nightguard Reservation lasts for 5 seconds."
+    },
+    {
+      "id": "s30_b022",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Pain Attunement Keystone Passive Skill has been reworked. It now grants: \"Deal 20% more Damage for 8 seconds when you are Hit by an Enemy when on Low Life\" and \"Hits against you have 50% more Critical Damage Bonus\"."
+    },
+    {
+      "id": "s30_b023",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Unwavering Stance Keystone Passive Skill has been reworked. It now grants: \"Cannot be Light Stunned\", \"Hits you take while Sprinting build up 35% Heavy Stun instead of Heavily Stunning\" and \"Sprint bonus is halved\"."
+    },
+    {
+      "id": "s30_b024",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Dance with Death Keystone Passive Skill has been reworked and moved to the Duelist area of the passive tree, it now grants: \"Hits with Parry Heavily Stun Enemies unless you have Danced with Death\", \"Gain Danced with Death when you Heavily Stun with Parry for 2 seconds per Monster Power\", \"Hits taken while using Parry Heavily Stun you, unless you started using Parry in the past 0.5 seconds\" and \"Using Parry causes 20% Heavy Stun buildup on you\"."
+    },
+    {
+      "id": "s30_b025",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Removed sources of Maximum Endurance, Frenzy and Power Charges from the Passive Skill Tree aside from the Notable Passive Skills that granted +2, which now instead grant +1 to Maximum of a Charge."
+    },
+    {
+      "id": "s30_b026",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Notable Passive Skills that previously had +1 Maximum Charge now instead have higher values of the other stats they were paired with."
+    },
+    {
+      "id": "s30_b027",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "All sources of Slam Aftershock chance are now Surpassing, and the amount of these stats available has been increased."
+    },
+    {
+      "id": "s30_b028",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Removed almost all sources of increased Critical Hit chance from the Passive Skill Tree, as part of the suite of changes intended to bring crit scaling into line with other damage scaling options and prevent 100% crit chance from being easily reachable. The existing passive nodes have generally been replaced with conditional damage from Critically Hitting or Critical Damage Bonus."
+    },
+    {
+      "id": "s30_b029",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Removed sources of Bleeding and Poison from the Passive Skill Tree, to support the goal of these ailments being harder to inflict but more powerful. This includes sources of Incision."
+    },
+    {
+      "id": "s30_b030",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Removed sources of Armour Break, Blind, Daze and Impale from the Passive Skill Tree. These debuffs were all trivially obtainable, causing them to feel more like checkboxes than rewarding scaling vectors, and making them harder to inflict allows them to be more powerful and have more interesting interactions for builds that invest in them."
+    },
+    {
+      "id": "s30_b031",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Flask Passive Skills that granted additional bonuses during Flask Effects have been changed to instead grant them for a fixed duration. Generally when you are using a Flask, you want to recover that resource as fast as possible, getting back to full Life or Mana to continue fighting. Previously investing into the potency of your Flasks could be a downside as the Flask effects are removed when the resource reaches Full. With fixed durations on the additional bonuses, you will get full benefit of those effects despite investing into Flasks."
+    },
+    {
+      "id": "s30_b032",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The values of Mana Flask Recovery Rate Passive Skills have been multiplied by approximately 2.5 times their current value. This results in most granting 25% (previously 10%)."
+    },
+    {
+      "id": "s30_b033",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The values of Life Recovery from Flasks Passive Skills have been multiplied by approximately 2 times their current value. This results in most of them granting 20% (previously 10%)."
+    },
+    {
+      "id": "s30_b034",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The values of Flask Passive Skills granting Flask charges per Second has been multiplied by approximately 2.5 times their current value. This results in most granting 0.25 charges per Second (previously 0.1)."
+    },
+    {
+      "id": "s30_b035",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Removed sources of Maximum Endurance, Frenzy and Power Charges from the Passive Skill Tree aside from the Notable Passive Skills that granted +2, which now instead grants +1 to Maximum of a Charge."
+    },
+    {
+      "id": "s30_b036",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Growing Peril Annoint-Only Notable now grants 1% increased Chaos Damage over Time per Capped Chaos Resistance (previously 1% increased Chaos Damage over Time per Volatility)."
+    },
+    {
+      "id": "s30_b037",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Crystal Immunities Notable Passive Skill has had its description updated to clarify that it requires more support gems of one colour than any other, not over half your support gems being the same colour."
+    },
+    {
+      "id": "s31_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Hooded One can now reshape your skill and support gems in exchange for gold, turning them into an uncut gem of the matching type and level. Gems that cannot be crafted using an uncut gem cannot be reshaped."
+    },
+    {
+      "id": "s31_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Total Attack Time has been removed from all Skills that previously had it, and replaced with Added Attack Time. This allows these skills to gain full benefits from global attack speed modifiers, while maintaining the goal of reducing the impact of your weapon on their attack speed. As a result of this change, a small number of travel skills now have a minimum attack time. These value are not expected to be reached by normal builds, and are solely to prevent these skills from being able to move at an unreasonable speed on builds with extremely high attack speed. Details of these changes are provided for each affected skill below."
+    },
+    {
+      "id": "s31_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Player Skill cooldowns have had their functionality adjusted:"
+    },
+    {
+      "id": "s31_b003_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Most skills with cooldowns are now put on cooldown when their effect begins, rather than immediately when you begin to use the skill. This means being interrupted no longer puts a skill on cooldown."
+    },
+    {
+      "id": "s31_b003_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Bypassing a skill's cooldown now also restarts its cooldown."
+    },
+    {
+      "id": "s31_b003_c03",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Improved and standardised some stat descriptions relating to cooldowns."
+    },
+    {
+      "id": "s31_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Animation-driven movement in player skills, such as stepping towards enemies to hit them or jumping into the air to slam, has been reworked. Its behaviour has been changed in the following ways:"
+    },
+    {
+      "id": "s31_b004_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "The movement can now pathfind around obstacles (in cases where it previously couldn't), reducing cases of getting stuck on small pieces of terrain or other enemies."
+    },
+    {
+      "id": "s31_b004_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "The distance travelled now scales up with the player's movement speed modifiers, if the movement begins at the start of the skill use and is in a similar direction to the direction the player was moving before starting the skill. This prevents the abrupt loss of momentum many of these skills previously suffered when used while moving at high speeds. The effect of movement speed on the distance travelled is highest at the beginning of the skill, and scales down as the skill progresses (though the details are different for each skill)."
+    },
+    {
+      "id": "s31_b004_c03",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "The distance travelled now scales down based on the skill's use speed, reducing cases where spamming some attacks with significant inbuilt movement could be faster than running at high attack speeds. Many melee attacks already had this behaviour, and those have not been adjusted further."
+    },
+    {
+      "id": "s31_b004_c04",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "None of the above changes apply to dashes, teleports, large leaps, and other cases where the movement is a major part of the skill (though most of these already pathfind around obstacles)."
+    },
+    {
+      "id": "s31_b005",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "All Wind skills which can gain benefits from Elemental Ground Surfaces can now gain benefits from all three Elements at once."
+    },
+    {
+      "id": "s31_b006",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Spirit Strikes (such as those created by ancestrally boosted strikes) have been reworked in order to fix a number of bugs and allow them to be used in a greater variety of circumstances. Among other changes, they are now always created rather than requiring an enemy to target, and now attack shortly after the player rather than at the exact same time."
+    },
+    {
+      "id": "s31_b007",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Ancestrally boosted strikes now create 2 Ancestors with much improved behaviour across the game, often allowing you to hit the same target. Ancestors deal damage as if they were you, but deal 50% Less Damage."
+    },
+    {
+      "id": "s31_b008",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Channelled strike skills can now be Ancestrally Boosted. The spirit will channel the skill for as long as the player did, capped by the skill's sustain time for sustained skills."
+    },
+    {
+      "id": "s31_b009",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Skills with a usage condition (such as a Glory requirement) can no longer be used by the ancestral spirits from Ancestral Boost."
+    },
+    {
+      "id": "s31_b010",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Generating Energy with Skills modified by the percentage of the enemy's Ailment Threshold is now accurate to it's description, and the percentage is capped at 100%, resulting in the maximum base Energy generated per instance of Energy generation being equal to Monster Power of the target. Previously, scaling damage beyond a certain point relative to enemy Ailment Threshold resulted in generating more Energy."
+    },
+    {
+      "id": "s31_b011",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The costs of skills used by Totems now must be spent by the player each time they are used."
+    },
+    {
+      "id": "s31_b012",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Objects which use your skills for you, such as totems, use the cooldowns from your skill when they use them, rather than having their own independent cooldowns for using your skill. These objects can also consume your charges or infusions for those skills."
+    },
+    {
+      "id": "s31_b013",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Inherently Triggered Skills and Supports which had 0 Mana Cost now have no Cost. Previously this caused sources of added costs (Mana, Life cost, Rage) to apply to these Triggered Skills. The following Skills and Supports are affected by this change: Accelerated Growth, Armour Explosion, Battershout, Blood Explosion, Bone Shrapnel Explosion, Brambleslam, Burning Inscription, Bursting Fen Toads, Caltrops, Catalysing Discharge, Charged Mark Support, Corrupted Cry, Coursing Current, Crash Lightning, Crater, Creeping Chill, Dark Consequences, Deadly Resolve, Decompose, Electromagnetism, Elemental Discharge, Elemental Surge, Embrace The Fall, Empowered Sparks, Fan the Flames, Fiery Death, Fiery Reclamation, Flame Pillar, Fortifying Cry, Fragment Self, Gale Force, Grim Resurrection, Grisly Pyre, Haemocrystals, Hailstorm, Ice Fragments, Iron Ward, Living Lightning, Mana Flare, Meteor, Molten Shower, Plague Bearer, Plague Burst, Poison Spores, Profane Decay, Quill Burst, Righteous Descent, Shattering Spite, Skittering Stone, Soaring Midnight, Starborn Onslaught, Starfall, Static Shocks, Summon Wolf, Tawhoa's Vengeance, Twisted Pact, Valako's Charge, Volcanic Eruption, and Volcanic Steps."
+    },
+    {
+      "id": "s31_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Aftershocks of Molten Fissures (from skills such as Volcanic Fissure or Forge Hammer) can now hit the same target multiple times if multiple fissures aftershock underneath them at the same time. Branching fissures are part of the same fissure for this purpose."
+    },
+    {
+      "id": "s31_b015",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The minimum time between Molten Fissure aftershocks is now 0.5 seconds (previously 0.2 seconds), and all skills which create Molten Fissures now deal 70% less damage with Aftershocks."
+    },
+    {
+      "id": "s31_b016",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added a new Undead type to Minion Skills that are in the Undead monster category. They are currently as follows: Raise Zombie, Soul Crystal, Summon Skeleton Arsonist, Summon Skeleton Brute, Summon Skeleton Cleric, Summon Skeleton Frost Mage, Summon Skeleton Reaver, Summon Skeleton Sniper, Summon Spectre, Summon Skeleton Storm Mage, Summon Skeleton Warrior, and Unearth."
+    },
+    {
+      "id": "s31_b017",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Minion damage calculations have been standardised and unified, fixing a number of issues with Spectres and Tamed Beasts. Two of the bugs fixed have significant balance impacts:"
+    },
+    {
+      "id": "s31_b017_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Calculations intended to set the base Physical Attack Damage of a Spectre or Tamed Beast were instead applying to all of their damage. Fixing this means that Spectres and Tamed Beasts now deal much less damage with Spells and gain much less benefit from flat added damage to Attacks — approximately 25% less at gem level 10, 55% less at gem level 20, and 70% less at gem level 30."
+    },
+    {
+      "id": "s31_b017_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "High-power Minions are intended to gain more benefit from flat added Attack Damage than weaker ones. Due to an unrelated bug, this was not applying to Spectres and Tamed Beasts. This has now been fixed, which has a minor effect in most cases but significantly counteracts the previous bugfix for high-power attack Spectres and Tame Beasts. For example, Quadrillas gain 100% more added damage, and the Mighty Silverfist gains 363% more!"
+    },
+    {
+      "id": "s31_b018",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Upgrading the level of a Skill that Summons Minions now explicitly states that the base stats of those Minions will be improved."
+    },
+    {
+      "id": "s31_b019",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Gem Quality of Persistent Minion gems now also applies to the skills these Minions use when commanded, instead of only affecting the Persistent skill the player uses to summon the Minion."
+    },
+    {
+      "id": "s31_b020",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Parry and Raise Shield now have inherent gem level scaling from level 1 to 20, previously these skills only had one level. Existing items are unaffected by this change."
+    },
+    {
+      "id": "s31_b021",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Persistent buff skills granted by items no longer allow an additional copy of the skill to be active. Previously possible if, for example, the character had a Persistent buff gem equipped granting the same skill as granted by the item."
+    },
+    {
+      "id": "s31_b022",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Using a Limit skill when the number of active objects from that skill is over the skill's limit now only removes objects equal to the number of new objects created, rather than removing objects until the skill's Limit has been reached. This makes using multiple different skills with different values of a shared Limit more forgiving. Totem Limit is unaffected by this change, as Totems already behaved this way."
+    },
+    {
+      "id": "s31_b023",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Poison clouds no longer detonate when they are touching an ignited enemy."
+    },
+    {
+      "id": "s31_b024",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Sundered Armour and Riven Armour now refresh the duration of Fully Broken Armour on targets when applied, and inherit the duration of that Fully Broken Armour (previously these effects expired either when the Fully Broken Armour expired, or after 6 seconds)."
+    },
+    {
+      "id": "s31_b025",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Broken Stance now refreshes the duration of the existing Daze on targets when applied, and inherits the duration of that Daze (previously lasted 60 seconds or until the Daze Debuff ended, and did not refresh the Daze duration)."
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "chunkId": "chunk_01",
+  "sections": [
+    {
+      "id": "s01",
+      "title_es": "Introducción"
+    },
+    {
+      "id": "s02",
+      "title_es": "La campaña completa de seis actos"
+    },
+    {
+      "id": "s03",
+      "title_es": "Liga Conquistadores de Wraeclast"
+    },
+    {
+      "id": "s04",
+      "title_es": "Nuevas plataformas e idiomas"
+    },
+    {
+      "id": "s05",
+      "title_es": "Nueva clase: el {{Duelist|Duelista}}"
+    },
+    {
+      "id": "s06",
+      "title_es": "Nueva clase: el {{Shadow|Sombra}}"
+    },
+    {
+      "id": "s07",
+      "title_es": "Otras habilidades nuevas"
+    }
+  ],
+  "items": [
+    {
+      "id": "s01_p01",
+      "text_es": "Con el lanzamiento de la versión completa, se ha cerrado la creación de personajes en las ligas de acceso anticipado. Podéis seguir accediendo a todos vuestros personajes y objetos obtenidos durante el acceso anticipado, pero os animamos encarecidamente a participar en las nuevas ligas Conquistadores de Wraeclast o Estándar."
+    },
+    {
+      "id": "s02_b001",
+      "text_es": "La actualización de la versión completa añade los actos 5 y 6, los capítulos finales de la historia de Path of Exile 2. ¡Regresad a una Oriath asolada por innumerables desastres, abríos paso entre los horrores que os aguardan y acabad con la Orden del Crepúsculo y la Bestia de una vez por todas!"
+    },
+    {
+      "id": "s02_b002",
+      "text_es": "Los actos 5 y 6 ofrecen, en conjunto, 24 zonas distintas que explorar."
+    },
+    {
+      "id": "s02_b003",
+      "text_es": "18 jefes únicos nuevos y más de 20 encuentros nuevos con campeones raros."
+    },
+    {
+      "id": "s02_b004",
+      "text_es": "Se han añadido más de 120 tipos de objetos base nuevos con diseños acordes con el estilo de los actos 5 y 6."
+    },
+    {
+      "id": "s02_b005",
+      "text_es": "Se han eliminado los interludios. Su contenido se ha trasladado a otras partes del juego."
+    },
+    {
+      "id": "s02_b006",
+      "text_es": "Para obtener más información, visitad pathofexile2.com/fullrelease."
+    },
+    {
+      "id": "s03_b001",
+      "text_es": "¡Uníos a Varric y sus mercenarios en la liga de desafíos Conquistadores de Wraeclast y conquistad Wraeclast!"
+    },
+    {
+      "id": "s03_b002",
+      "text_es": "Explorad la nueva historia del contenido de final del juego e impedid el despertar del antiguo Señor de la Sangre. Rescatad a nuevos aliados, localizad fortificaciones enemigas, desplegad vuestras tropas en el campo de batalla y conducid a vuestro ejército a la victoria."
+    },
+    {
+      "id": "s03_b003",
+      "text_es": "Engrosad vuestras filas reclutando guerreros diestros para hacer frente al ejército enemigo. Cada unidad tiene sus propios puntos fuertes y débiles, así que elegid vuestras tropas con cuidado. ¡Cuando comience la batalla, apoyad a vuestro ejército avanzando hasta la retaguardia enemiga y derrotando a sus combatientes más fuertes!"
+    },
+    {
+      "id": "s03_b004",
+      "text_es": "En cada zona de la campaña encontraréis pequeños alijos de suministros. Matad a los monstruos que los custodian, recoged los suministros y regresad junto a Varric para preparar vuestro próximo plan de batalla."
+    },
+    {
+      "id": "s03_b005",
+      "text_es": "A medida que avancéis por la campaña, descubriréis más de 70 puntos de interés nuevos que os ofrecerán oportunidades de reclutar tropas y emprender misiones únicas."
+    },
+    {
+      "id": "s03_b006",
+      "text_es": "En el contenido de final del juego, ayudaos de Varric para establecer un bastión para vuestro creciente ejército. Elegid entre tres facciones, cada una con su propio estilo de fortaleza y tropas únicas que reclutar."
+    },
+    {
+      "id": "s03_b007",
+      "text_es": "Conquistad castillos para descubrir sus cámaras del tesoro. Además de montones de oro y objetos útiles, a menudo encontraréis un nuevo tipo de material de fabricación que os permitirá reforjar vuestro equipo, sustituyendo los modificadores no deseados por modificadores fracturados aleatorios que quedarán fijados al objeto incluso cuando realicéis otras operaciones de fabricación."
+    },
+    {
+      "id": "s03_b008",
+      "text_es": "Conquistadores de Wraeclast también incorpora un nuevo sistema de final del juego en tiempo real que os permite delegar vuestro progreso en el Atlas en vuestros propios comandantes."
+    },
+    {
+      "id": "s03_b009",
+      "text_es": "Asignad tropas y {{kw_Waystones|Piedras guía}} a vuestro comandante y enviará a su ejército a completar mapas y recoger las recompensas."
+    },
+    {
+      "id": "s03_b010",
+      "text_es": "Eso no es todo: también hay una nueva función global disponible para todos los que hayan completado la historia del contenido de final del juego."
+    },
+    {
+      "id": "s03_b011",
+      "text_es": "¡Uníos a los demás jugadores de vuestra facción para conquistar Wraeclast! Hay más de 100 castillos que asediar a lo largo de la liga. Capturad un castillo de otra facción para obtener diversas ventajas, como rareza de los objetos aumentada y acceso a mapas especiales con modificadores que otorgan buenas recompensas. Además, cualquier castillo controlado por vuestra facción puede servir de punto de partida para explorar el Atlas."
+    },
+    {
+      "id": "s03_b012",
+      "text_es": "La nueva liga de desafíos Conquistadores de Wraeclast incluye un nuevo conjunto de desafíos en Path of Exile 2. Conseguiréis piezas del conjunto de {{kw_Armour|Armadura}} de los Juramentados al completar 2, 4, 6 y 8 desafíos en Conquistadores de Wraeclast. Estas recompensas de desafíos solo se pueden obtener en esta liga."
+    },
+    {
+      "id": "s03_b013",
+      "text_es": "Desde el desafío 1 y por cada desafío posterior, recibiréis piezas de la decoración Tótem de Conquistadores de Wraeclast para exponer en vuestra guarida. El poste totémico mostrará de forma permanente cuántos desafíos de Conquistadores de Wraeclast completasteis durante la liga."
+    },
+    {
+      "id": "s03_b014",
+      "text_es": "Con la versión 1.0.0, están disponibles las variantes Estándar, Extremo y Solo y sin comercio de la liga de desafíos Conquistadores de Wraeclast. Comparten las mismas mecánicas principales y objetos, y podéis crear versiones privadas de estas ligas."
+    },
+    {
+      "id": "s03_b015",
+      "text_es": "Las variantes Extremo de Conquistadores de Wraeclast están vinculadas a sus equivalentes Estándar de Conquistadores de Wraeclast, de modo que, si morís en Conquistadores de Wraeclast Extremo, podréis continuar en la liga Conquistadores de Wraeclast Estándar."
+    },
+    {
+      "id": "s04_b001",
+      "text_es": "Se ha añadido compatibilidad con macOS, disponible tanto en el cliente independiente de Path of Exile como en el cliente de Steam."
+    },
+    {
+      "id": "s04_b002",
+      "text_es": "Se ha añadido el turco a los idiomas disponibles en Path of Exile 2."
+    },
+    {
+      "id": "s05_p01",
+      "text_es": "El {{Duelist|Duelista}} aprendió a blandir una espada en las brutales arenas de Oriath. Criado en los barrios bajos, entró en la arena para vengarse y hacer justicia contra los luchadores que abusaban de su poder. Es un espadachín diestro que confía en la velocidad, la precisión y los golpes en el momento oportuno para arrollar a sus oponentes."
+    },
+    {
+      "id": "s05_b001",
+      "text_es": "Se ha añadido una nueva clase de personaje jugable: el {{Duelist|Duelista}}."
+    },
+    {
+      "id": "s05_b002",
+      "text_es": "Nueva ascendencia: {{Knight|El Caballero}}"
+    },
+    {
+      "id": "s05_b003",
+      "text_es": "Nueva ascendencia: {{Master_at_Arms|El Maestro de Armas}}"
+    },
+    {
+      "id": "s05_b004",
+      "text_es": "Se han añadido más de 20 tipos de objetos base de espadas a una mano."
+    },
+    {
+      "id": "s05_b005",
+      "text_es": "Se han añadido más de 20 tipos de objetos base de espadas a dos manos."
+    },
+    {
+      "id": "s05_b006",
+      "text_es": "Nueva habilidad: {{Arcane_Parry|Arcane Parry}}."
+    },
+    {
+      "id": "s05_b007",
+      "text_es": "Nueva habilidad: {{Blade_Conduit|Blade Conduit}}."
+    },
+    {
+      "id": "s05_b008",
+      "text_es": "Nueva habilidad: {{Blade_Plunge|Blade Plunge}}."
+    },
+    {
+      "id": "s05_b009",
+      "text_es": "Nueva habilidad: {{Bloodied_Blade|Bloodied Blade}}."
+    },
+    {
+      "id": "s05_b010",
+      "text_es": "Nueva habilidad: {{Charged_Slash|Charged Slash}}."
+    },
+    {
+      "id": "s05_b011",
+      "text_es": "Nueva habilidad: {{Cyclone|Cyclone}}."
+    },
+    {
+      "id": "s05_b012",
+      "text_es": "Nueva habilidad: {{Earthrend|Earthrend}}."
+    },
+    {
+      "id": "s05_b013",
+      "text_es": "Nueva habilidad: {{Echoing_Strikes|Echoing Strikes}}."
+    },
+    {
+      "id": "s05_b014",
+      "text_es": "Nueva habilidad: {{Engage|Engage}}."
+    },
+    {
+      "id": "s05_b015",
+      "text_es": "Nueva habilidad: {{Eviscerate|Eviscerate}}."
+    },
+    {
+      "id": "s05_b016",
+      "text_es": "Nueva habilidad: {{Gladiators_Prowess|Gladiator's Prowess}}."
+    },
+    {
+      "id": "s05_b017",
+      "text_es": "Nueva habilidad: {{Haemorrhage|Haemorrhage}}."
+    },
+    {
+      "id": "s05_b018",
+      "text_es": "Nueva habilidad: {{kw_Intimidate|Intimidación}}."
+    },
+    {
+      "id": "s05_b019",
+      "text_es": "Nueva habilidad: {{Perforate|Perforate}}."
+    },
+    {
+      "id": "s05_b020",
+      "text_es": "Nueva habilidad: {{Rain_of_Steel|Rain of Steel}}."
+    },
+    {
+      "id": "s05_b021",
+      "text_es": "Nueva habilidad: {{Rending_Dash|Rending Dash}}."
+    },
+    {
+      "id": "s05_b022",
+      "text_es": "Nueva habilidad: {{Sand_Scour|Sand Scour}}."
+    },
+    {
+      "id": "s05_b023",
+      "text_es": "Nueva habilidad: {{Sandblast|Explosión de arena}}."
+    },
+    {
+      "id": "s05_b024",
+      "text_es": "Nueva habilidad: {{Seething_Metal|Seething Metal}}."
+    },
+    {
+      "id": "s05_b025",
+      "text_es": "Nueva habilidad: {{Slicing_Winds|Slicing Winds}}."
+    },
+    {
+      "id": "s05_b026",
+      "text_es": "Nueva habilidad: {{Shock_and_Awe|Shock and Awe}}."
+    },
+    {
+      "id": "s05_b027",
+      "text_es": "Nueva habilidad: {{Skewer|Skewer}}."
+    },
+    {
+      "id": "s05_b028",
+      "text_es": "Nueva habilidad: {{Worldcutter|Worldcutter}}."
+    },
+    {
+      "id": "s06_p01",
+      "text_es": "El {{Shadow|Sombra}} acecha sin ser visto y utiliza dagas, trampas y espectros para abatir a sus enemigos. Descendiente del linaje Perandus, el {{Shadow|Sombra}} recurrió en su día a la fortuna de su padre para salvar la vida. Ahora tiene una deuda con el dios oscuro Prospero, cuyo favor siempre tiene un precio."
+    },
+    {
+      "id": "s06_b001",
+      "text_es": "Se ha añadido una nueva clase de personaje jugable: el {{Shadow|Sombra}}."
+    },
+    {
+      "id": "s06_b002",
+      "text_es": "Nueva ascendencia: {{Assassin|El Asesino}}"
+    },
+    {
+      "id": "s06_b003",
+      "text_es": "Nueva ascendencia: {{Infiltrator|El Infiltrador}}"
+    },
+    {
+      "id": "s06_b004",
+      "text_es": "Se han añadido más de 20 tipos de objetos base de dagas."
+    },
+    {
+      "id": "s06_b005",
+      "text_es": "Se han añadido más de 20 tipos de objetos base de trampas."
+    },
+    {
+      "id": "s06_b006",
+      "text_es": "Nueva habilidad: {{Blade_of_Night|Blade of Night}}."
+    },
+    {
+      "id": "s06_b007",
+      "text_es": "Nueva habilidad: {{Blade_Vortex|Blade Vortex}}."
+    },
+    {
+      "id": "s06_b008",
+      "text_es": "Nueva habilidad: {{Cloak_of_Darkness|Cloak of Darkness}}."
+    },
+    {
+      "id": "s06_b009",
+      "text_es": "Nueva habilidad: {{Cluster_Trap|Cluster Trap}}."
+    },
+    {
+      "id": "s06_b010",
+      "text_es": "Nueva habilidad: {{Cobra_Lash|Latigazo de cobra}}."
+    },
+    {
+      "id": "s06_b011",
+      "text_es": "Nueva habilidad: {{Concussive_Trap|Concussive Trap}}."
+    },
+    {
+      "id": "s06_b012",
+      "text_es": "Nueva habilidad: {{Contingency_Plan|Contingency Plan}}."
+    },
+    {
+      "id": "s06_b013",
+      "text_es": "Nueva habilidad: {{Detonate|Detonate}}."
+    },
+    {
+      "id": "s06_b014",
+      "text_es": "Nueva habilidad: {{Duplicity|Duplicity}}."
+    },
+    {
+      "id": "s06_b015",
+      "text_es": "Nueva habilidad: {{Eclipse|Eclipse}}."
+    },
+    {
+      "id": "s06_b016",
+      "text_es": "Nueva habilidad: {{Electrocution_Trap|Electrocution Trap}}."
+    },
+    {
+      "id": "s06_b017",
+      "text_es": "Nueva habilidad: {{Ethereal_Knives|Ethereal Knives}}."
+    },
+    {
+      "id": "s06_b018",
+      "text_es": "Nueva habilidad: {{Fire_Trap|Fire Trap}}."
+    },
+    {
+      "id": "s06_b019",
+      "text_es": "Nueva habilidad: {{Freezing_Trap|Freezing Trap}}."
+    },
+    {
+      "id": "s06_b020",
+      "text_es": "Nueva habilidad: {{Grim_Bargain|Grim Bargain}}."
+    },
+    {
+      "id": "s06_b021",
+      "text_es": "Nueva habilidad: {{Jagged_Edge|Jagged Edge}}."
+    },
+    {
+      "id": "s06_b022",
+      "text_es": "Nueva habilidad: {{Nightmare|Nightmare}}."
+    },
+    {
+      "id": "s06_b023",
+      "text_es": "Nueva habilidad: {{Null_Trap|Null Trap}}."
+    },
+    {
+      "id": "s06_b024",
+      "text_es": "Nueva habilidad: {{Pestilent_Volley|Pestilent Volley}}."
+    },
+    {
+      "id": "s06_b025",
+      "text_es": "Nueva habilidad: {{Poison_Trap|Poison Trap}}."
+    },
+    {
+      "id": "s06_b026",
+      "text_es": "Nueva habilidad: {{Scrap_Collector|Scrap Collector}}."
+    },
+    {
+      "id": "s06_b027",
+      "text_es": "Nueva habilidad: {{Shadow_Assault|Shadow Assault}}."
+    },
+    {
+      "id": "s06_b028",
+      "text_es": "Nueva habilidad: {{Shadow_Extraction|Shadow Extraction}}."
+    },
+    {
+      "id": "s06_b029",
+      "text_es": "Nueva habilidad: {{Shroud|Shroud}}."
+    },
+    {
+      "id": "s06_b030",
+      "text_es": "Nueva habilidad: {{Vipers_Bite|Viper's Bite}}."
+    },
+    {
+      "id": "s06_b031",
+      "text_es": "Nueva habilidad: {{Viper_Strike|Viper Strike}}."
+    },
+    {
+      "id": "s06_b032",
+      "text_es": "Nueva habilidad: {{Weavers_Trap|Weaver's Trap}}."
+    },
+    {
+      "id": "s06_b033",
+      "text_es": "Nueva habilidad: {{Whirling_Blades|Whirling Blades}}."
+    },
+    {
+      "id": "s06_b034",
+      "text_es": "Nueva habilidad: {{Whispers_of_the_Damned|Whispers of the Damned}}."
+    },
+    {
+      "id": "s07_b001",
+      "text_es": "Nueva habilidad de mazas: {{Molten_Forge|Molten Forge}}."
+    },
+    {
+      "id": "s07_b002",
+      "text_es": "Nueva habilidad de lanzas: {{Blood_Rage|Blood Rage}}."
+    },
+    {
+      "id": "s07_b003",
+      "text_es": "Nueva habilidad persistente de la {{Sorceress|Hechicera}}: Espíritus de Solerai."
+    },
+    {
+      "id": "s07_b004",
+      "text_es": "Nueva habilidad de ocultismo: {{Soul_Extraction|Soul Extraction}}."
+    }
+  ]
+}

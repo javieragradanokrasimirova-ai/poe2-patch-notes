@@ -1,0 +1,359 @@
+{
+  "chunkId": "chunk_07",
+  "sections": [
+    {
+      "id": "s18",
+      "title_es": "{{Deadeye|Tiradora}}"
+    },
+    {
+      "id": "s19",
+      "title_es": "{{Pathfinder|Rastreadora}}"
+    },
+    {
+      "id": "s20",
+      "title_es": "{{Spirit_Walker|Caminante espiritual}}"
+    },
+    {
+      "id": "s21",
+      "title_es": "{{Ritualist|Ritualista}}"
+    },
+    {
+      "id": "s22",
+      "title_es": "{{Blood_Mage|Maga de sangre}}"
+    },
+    {
+      "id": "s23",
+      "title_es": "{{Infernalist|Infernalista}}"
+    },
+    {
+      "id": "s24",
+      "title_es": "{{Lich|Liche}}"
+    },
+    {
+      "id": "s25",
+      "title_es": "{{Abyssal_Lich|Liche abisal}}"
+    },
+    {
+      "id": "s26",
+      "title_es": "{{Disciple_of_Varashta|Discípula de Varashta}}"
+    },
+    {
+      "id": "s27",
+      "title_es": "{{Acolyte_of_Chayula|Acólito de Chayula}}"
+    },
+    {
+      "id": "s28",
+      "title_es": "{{Martial_Artist|Artista marcial}}"
+    },
+    {
+      "id": "s29",
+      "title_es": "{{Invoker|Invocador}}"
+    }
+  ],
+  "items": [
+    {
+      "id": "s18_b001",
+      "text_es": "La habilidad pasiva de ascendencia {{Gathering_Winds|Vientos confluyentes}} ya no menciona que pierdes todo el {{kw_Tailwind|Viento a favor}} al recibir un impacto. Este cambio solo afecta a la descripción, ya que este es el comportamiento predeterminado de {{kw_Tailwind|Viento a favor}}."
+    },
+    {
+      "id": "s19_b001",
+      "text_es": "La habilidad pasiva de ascendencia {{Running_Assault|Asalto a la carrera}} ahora otorga un 40% menos de penalización a la velocidad de movimiento por usar habilidades mientras te mueves (antes 30%)."
+    },
+    {
+      "id": "s19_b002",
+      "text_es": "La habilidad pasiva de ascendencia {{Sustainable_Practices|Prácticas sostenibles}} ahora hace que el 60% del índice de {{kw_Evasion|Evasion}} también otorgue reducción del daño elemental (antes 50%)."
+    },
+    {
+      "id": "s19_b003",
+      "text_es": "{{Shattering_Concoction|Sustancia fragmentadora}}: Ahora tiene una efectividad del daño de ataque añadido del 90-281% (antes 70-185%)."
+    },
+    {
+      "id": "s19_b004",
+      "text_es": "{{Shattering_Concoction|Sustancia fragmentadora}}: Ahora tiene un 12% de probabilidad de impacto crítico (antes 11%)."
+    },
+    {
+      "id": "s19_b005",
+      "text_es": "{{Shattering_Concoction|Sustancia fragmentadora}}: Ahora otorga una duración del {{kw_Freeze|Congelamiento}} aumentada un 20%."
+    },
+    {
+      "id": "s19_b006",
+      "text_es": "{{Shattering_Concoction|Sustancia fragmentadora}}: La calidad ahora otorga un efecto de la {{kw_Exposure|Exposición}} aumentado un 30% (antes duración del {{kw_Freeze|Congelamiento}} aumentada un 20%)."
+    },
+    {
+      "id": "s19_b007",
+      "text_es": "{{Fulminating_Concoction|Sustancia fulminante}}: Ahora tiene una efectividad del daño de ataque añadido del 90-281% (antes 70-185%)."
+    },
+    {
+      "id": "s19_b008",
+      "text_es": "{{Fulminating_Concoction|Sustancia fulminante}}: Ahora tiene un 9% de probabilidad de impacto crítico (antes 8%)."
+    },
+    {
+      "id": "s19_b009",
+      "text_es": "{{Fulminating_Concoction|Sustancia fulminante}}: La calidad ahora otorga un 30% más de magnitud de la {{kw_Shock|Electrocución}} infligida (antes 40% más de probabilidad de {{kw_Shock|Electrocución}})."
+    },
+    {
+      "id": "s19_b010",
+      "text_es": "{{Explosive_Concoction|Sustancia explosiva}}: Ahora inflige de 17 a 25 de {{kw_Fire_Damage|Daño de fuego}} con la gema de nivel 1 (antes 14-21), y aumenta hasta infligir de 461 a 691 de daño con la gema de nivel 20 (antes de 384 a 576)."
+    },
+    {
+      "id": "s19_b011",
+      "text_es": "{{Explosive_Concoction|Sustancia explosiva}}: Ahora tiene una efectividad del daño de ataque añadido del 100-408% (antes 70-185%)."
+    },
+    {
+      "id": "s19_b012",
+      "text_es": "Minifrascos de {{Explosive_Concoction|Sustancia explosiva}}: Ahora tienen una efectividad del daño de ataque añadido del 80-327% (antes 50-145%)."
+    },
+    {
+      "id": "s19_b013",
+      "text_es": "{{Explosive_Concoction|Sustancia explosiva}}: El radio de explosión ahora es de 2 metros (antes 1.8 metros)."
+    },
+    {
+      "id": "s19_b014",
+      "text_es": "Minifrascos de {{Explosive_Concoction|Sustancia explosiva}}: El radio de explosión ahora es de 1.4 metros (antes 1.2 metros)."
+    },
+    {
+      "id": "s19_b015",
+      "text_es": "{{Bleeding_Concoction|Sustancia sangrienta}}: Ahora tiene una efectividad del daño de ataque añadido del 70-218% (antes 70-185%)."
+    },
+    {
+      "id": "s20_b001",
+      "text_es": "Se han actualizado varias bestias únicas que se pueden domar tras asignar la habilidad pasiva de ascendencia {{The_Natural_Order|El orden natural}}:"
+    },
+    {
+      "id": "s20_b001_c01",
+      "text_es": "{{Ashar%2C_the_Sand_Mother|Ashar, la Madre de las arenas}} domada ahora inflige {{kw_Chaos_Damage|Daño de caos}} añadido en lugar de infligir {{kw_Impale|Empalamiento}}."
+    },
+    {
+      "id": "s20_b001_c02",
+      "text_es": "{{Akthi%2C_the_Final_Sting|Akthi, el Último aguijón}} domado ahora inflige {{kw_Chaos_Damage|Daño de caos}} añadido en lugar de infligir {{kw_Impale|Empalamiento}}."
+    },
+    {
+      "id": "s20_b001_c03",
+      "text_es": "{{Chetza%2C_the_Feathered_Plague|Chetza, la Plaga emplumada}} domada ahora inflige más {{kw_Physical_Damage|Daño físico}} en lugar de infligir {{kw_Corrupted_Blood|Sangre corrupta}}."
+    },
+    {
+      "id": "s20_b001_c04",
+      "text_es": "{{Karash%2C_The_Dune_Dweller|Karash, el morador de las dunas}} domado ahora inflige {{kw_Chaos_Damage|Daño de caos}} añadido en lugar de infligir {{kw_Impale|Empalamiento}}."
+    },
+    {
+      "id": "s20_b001_c05",
+      "text_es": "{{Scourge_of_the_Skies|Azote de los cielos}} domado ahora inflige más {{kw_Physical_Damage|Daño físico}} en lugar de infligir {{kw_Corrupted_Blood|Sangre corrupta}}."
+    },
+    {
+      "id": "s20_b002",
+      "text_es": "Se han añadido dos nuevos compañeros de bestia domada únicos que se pueden domar tras asignar la habilidad pasiva de ascendencia {{The_Natural_Order|El orden natural}}: el Señor de las alimañas y Siro, la Bestia torturada."
+    },
+    {
+      "id": "s20_b003",
+      "text_es": "La habilidad {{Primal_Bounty|Profusión primitiva}} (otorgada por la habilidad pasiva de ascendencia del mismo nombre) ahora otorga a las {{kw_Empowered_Skills|Habilidades potenciadas}} una velocidad de {{kw_Projectile|Proyectil}} aumentada un 20% - 25% con la gema de nivel 1-20 (antes 30% - 68%). Además, ahora otorga a las {{kw_Empowered_Skills|Habilidades potenciadas}} un 5% - 8% del daño como {{kw_Extra_Cold_Damage|Daño de hielo extra}} con la gema de nivel 1-20. La calidad ahora otorga una velocidad de {{kw_Projectile|Proyectil}} aumentada un 20% con un 20% de calidad (antes 30%)."
+    },
+    {
+      "id": "s20_b004",
+      "text_es": "{{Primal_Bounty|Profusión primitiva}} ahora interactúa de forma más favorable con la asistencia de linaje {{Olroths_Conviction|Convicción de Olroth}} cuando la habilidad pasiva Regalo de Mhacha está asignada. Ahora registra por separado el número de potenciaciones de habilidades restantes por cada pluma de búho que gastas, en lugar de eliminar siempre el beneficio tras tres potenciaciones."
+    },
+    {
+      "id": "s20_b005",
+      "text_es": "La {{Spirit_Walker|Caminante espiritual}} había confundido dos aspectos de la Diosa, pero el {{kw_Spirit|Espíritu}} la sacó de su error. Se han actualizado los nombres de dos habilidades pasivas de ascendencia de la {{Spirit_Walker|Caminante espiritual}} a Guía de Catha y Equilibrio de Mórrigan para reflejar esta nueva sabiduría."
+    },
+    {
+      "id": "s21_b001",
+      "text_es": "Se ha rediseñado la habilidad {{Blood_Boil|Forúnculo sangriento}} que otorga la habilidad pasiva de ascendencia {{Corrupted_Lifeforce|Fuerza vital corrupta}}. Aplicar forúnculos sangrientos ahora hace que los objetivos reciban un 0.2-0.3% de su {{kw_Corrupted_Blood|Sangre corrupta}} como {{kw_Physical_Damage|Daño físico}} durante 1 segundo por cada {{Blood_Boil|Forúnculo sangriento}}, y las explosiones de {{Blood_Boil|Forúnculo sangriento}} cuando mueren los objetivos ahora infligen {{kw_Corrupted_Blood|Sangre corrupta}} a los enemigos circundantes equivalente al 2% de la vida máxima del objetivo asesinado."
+    },
+    {
+      "id": "s22_b001",
+      "text_es": "Se ha añadido una nueva habilidad pasiva de ascendencia, Dominio de la sangre, que otorga la habilidad Dominar. Esta maldice a todos los objetivos de un área tras un breve retraso e invoca bajo tu control a los monstruos asesinados durante un breve periodo de tiempo."
+    },
+    {
+      "id": "s22_b002",
+      "text_es": "Se ha rediseñado la habilidad pasiva de ascendencia {{Blood_Barbs|Púas sangrientas}}, que ahora otorga la habilidad {{Exsanguinate|Desangrar}}. Esta habilidad expulsa tu propia sangre en forma de zarcillos de sangre que se encadenan en un cono frente a ti. Los enemigos golpeados por los zarcillos reciben daño físico y se les inflige {{kw_Corrupted_Blood|Sangre corrupta}}."
+    },
+    {
+      "id": "s22_b003",
+      "text_es": "Se ha rediseñado la habilidad pasiva de ascendencia {{Sanguine_Tides|Mareas sanguinas}}. Ahora requiere la habilidad pasiva {{Vitality_Siphon|Drenaje de vitalidad}} y otorga la habilidad Depósito de sangre. Mientras está activa, esta habilidad almacena sangre equivalente a un porcentaje de la vida que recuperas mediante {{kw_Leech|Absorción}}. Usar esta habilidad expulsa violentamente la sangre almacenada e inflige daño a los enemigos que te rodean durante un breve periodo de tiempo."
+    },
+    {
+      "id": "s22_b004",
+      "text_es": "Se ha eliminado la habilidad pasiva de ascendencia {{Gore_Spike|Estaca sangrienta}}."
+    },
+    {
+      "id": "s23_b001",
+      "text_es": "Se ha rediseñado la habilidad pasiva de ascendencia {{Pyromantic_Pact|Pyromantic Pact}}: ahora otorga la habilidad {{Pyromantic_Pact|Pyromantic Pact}} y obtienes un 5% del daño como {{kw_Extra_Fire_Damage|Daño de fuego extra}}. La habilidad hace que tus hechizos que no son de {{kw_Channelling|Canalización}} cuesten maná adicional en función de tu maná máximo e inflijan daño de fuego extra en función de tu maná actual; ambos valores se duplican mientras tienes el maná alto."
+    },
+    {
+      "id": "s23_b002",
+      "text_es": "El sabueso infernal invocado que otorga la habilidad pasiva de ascendencia {{Loyal_Hellhound|Cancerbero leal}} ya no se considera un compañero y ahora tiene una habilidad de orden que le permite cargar contra un objetivo y explotar para infligir daño de fuego."
+    },
+    {
+      "id": "s23_b003",
+      "text_es": "Se ha añadido una nueva habilidad pasiva de ascendencia, Manada leal, que permite invocar 2 sabuesos infernales adicionales. Requiere {{Loyal_Hellhound|Cancerbero leal}} para asignarla."
+    },
+    {
+      "id": "s23_b004",
+      "text_es": "Se ha añadido una nueva habilidad pasiva de ascendencia, Vasallo de K'Tash, que otorga la habilidad Invocar {{Demon_Magus|Demon Magus}}. Esta habilidad invoca un {{Demon_Magus|Demon Magus}} que revive y lanza los hechizos engarzados."
+    },
+    {
+      "id": "s23_b005",
+      "text_es": "Se ha añadido una nueva habilidad pasiva de ascendencia con varias opciones, Pacto infernal. Estas habilidades de pacto son beneficios de área que consumen un porcentaje de un recurso para otorgar beneficios a ti y a los aliados del área. Las opciones disponibles son:"
+    },
+    {
+      "id": "s23_b005_c01",
+      "text_es": "Otorga la habilidad: Pacto de Beidat. Forma un Pacto de Beidat que drena tu maná mientras está activo y sacrifica a todos tus {{kw_Minions|Esbirros}} no muertos al lanzarlo para otorgarte Tributo de Beidat. Tú y tus aliados infligís más daño de hechizos y recuperáis maná al matar mientras estáis dentro del pacto."
+    },
+    {
+      "id": "s23_b005_c02",
+      "text_es": "Otorga la habilidad: Pacto de Ghorr. Forma un Pacto de Ghorr que drena tu vida mientras está activo para crear un enjambre de moscardones marchitantes cada pocos segundos. Tú y tus aliados infligís más daño degenerativo y recuperáis vida al matar mientras estáis dentro del pacto."
+    },
+    {
+      "id": "s23_b005_c03",
+      "text_es": "Otorga la habilidad: Pacto de K'Tash. Forma un Pacto de K'Tash que drena tu {{kw_Energy_Shield|Escudo de energía}} e interrumpe la {{kw_Energy_Shield_Recharge|Recarga del escudo de energía}} mientras está activo. Tú y tus aliados tenéis más daño de esbirros y recuperáis {{kw_Energy_Shield|Escudo de energía}} al matar mientras estáis dentro del pacto. Todos los {{kw_Minions|Esbirros}} aliados dentro del pacto obtienen un alma cuando cualquier aliado dentro del pacto mata."
+    },
+    {
+      "id": "s23_b006",
+      "text_es": "Las habilidades pasivas de ascendencia {{Beidats_Gaze|Beidat's Gaze}}, {{Beidats_Hand|Beidat's Hand}} y {{Beidats_Will|Beidat's Will}} ahora reservan cada una un 33% de la vida máxima (antes 25%)."
+    },
+    {
+      "id": "s23_b007",
+      "text_es": "La habilidad pasiva de ascendencia {{Altered_Flesh|Carne alterada}} ahora otorga que el 15% del {{kw_Physical_Damage|Daño físico}} se reciba como {{kw_Fire_Damage|Daño de fuego}} (antes el 20% del {{kw_Physical_Damage|Daño físico}} se recibía como {{kw_Chaos_Damage|Daño de caos}})."
+    },
+    {
+      "id": "s23_b008",
+      "text_es": "Se han eliminado las habilidades pasivas de ascendencia {{Bringer_of_Flame|Portadora de la llama}}, {{Grinning_Immolation|Inmolación sonriente}} y {{Seething_Body|Cuerpo hirviente}}."
+    },
+    {
+      "id": "s24_b001",
+      "text_es": "La habilidad pasiva de ascendencia {{Price_of_Power|El precio del poder}} ahora especifica que no puede añadir consumo adicional de cargas de energía ni añadir daño a los hechizos que ya consumen cargas de energía. Ahora indica que los hechizos que no consumen ya cargas de energía consumen una carga de energía, si pueden, para infligir un 40% más de daño. Este cambio no afecta a su funcionamiento."
+    },
+    {
+      "id": "s25_b001",
+      "text_es": "Se han ajustado las bonificaciones de las {{kw_Umbral_Souls|Almas de la umbra}} que otorga la habilidad pasiva de ascendencia Pozo umbrío:"
+    },
+    {
+      "id": "s25_b001_c01",
+      "text_es": "Los guerreros esqueleto ahora otorgan una probabilidad de bloqueo aumentada un 10% (antes daño de ataque aumentado un 15%)."
+    },
+    {
+      "id": "s25_b001_c02",
+      "text_es": "Los francotiradores esqueleto ahora otorgan un 25% de probabilidad de {{kw_Pierce|Perforar}} (antes velocidad de {{kw_Projectile|Proyectil}} aumentada un 15%)."
+    },
+    {
+      "id": "s25_b001_c03",
+      "text_es": "Los clérigos esqueleto ahora otorgan un {{kw_Energy_Shield|Escudo de energía}} máximo aumentado un 15% (antes {{kw_Energy_Shield_Recharge_Rate|Velocidad de recarga del escudo de energía}} aumentada un 30%)."
+    },
+    {
+      "id": "s25_b001_c04",
+      "text_es": "Los incendiarios esqueleto ahora otorgan una magnitud de la {{kw_Ignite|Quemadura}} aumentada un 20% (antes área de efecto aumentada un 15%)."
+    },
+    {
+      "id": "s25_b001_c05",
+      "text_es": "Los magos esqueleto de tormenta ahora otorgan una velocidad de regeneración de maná aumentada un 20% (antes daño de hechizos aumentado un 25%)."
+    },
+    {
+      "id": "s25_b001_c06",
+      "text_es": "Los magos esqueleto de escarcha ahora otorgan un 10% del daño obtenido como {{kw_Extra_Cold_Damage|Daño de hielo extra}} (antes {{kw_Energy_Shield|Escudo de energía}} máximo aumentado un 35%)."
+    },
+    {
+      "id": "s25_b001_c07",
+      "text_es": "Los brutos esqueleto ahora otorgan una acumulación de inmovilización aumentada un 25% (antes acumulación de {{kw_Stun|Aturdimiento}} aumentada un 60%)."
+    },
+    {
+      "id": "s25_b002",
+      "text_es": "Los saqueadores esqueleto ahora otorgan una magnitud del {{kw_Impale|Empalamiento}} aumentada un 20% (antes {{kw_Skill_Speed|Velocidad de habilidades}} aumentada un 6%)."
+    },
+    {
+      "id": "s26_b001",
+      "text_es": "La habilidad {{Kelaris_Malediction|Maldición de Kelari}} que otorga la habilidad pasiva de ascendencia {{Kelaris_Malediction|Maldición de Kelari}} ya no reduce su frecuencia de aparición de escarabajos al aumentar la duración del efecto de las habilidades. Ahora escala con la velocidad de recuperación del tiempo de recarga."
+    },
+    {
+      "id": "s26_b002",
+      "text_es": "La habilidad pasiva de ascendencia {{Ruzhans_Trap|Trampa de Ruzhan}} y la habilidad que otorga ahora se llaman «Gambito de Ruzhan»."
+    },
+    {
+      "id": "s27_b001",
+      "text_es": "Se ha añadido una nueva habilidad pasiva de ascendencia, Orden de los guardianes. Te otorga un compañero, un Guardián de la llama. El guardián usará los ataques de bastón de guerra engarzados."
+    },
+    {
+      "id": "s27_b002",
+      "text_es": "Se ha añadido una nueva habilidad pasiva de ascendencia, Enseñanzas compartidas. Otorga la habilidad Senda del soñador, que te permite ocupar la posición de tu Guardián de la llama y hacer explotar el cuerpo que dejas atrás. Tus impactos {{kw_Melee|Cuerpo a cuerpo}} o los de tu guardián otorgan al otro Entrenamiento de la llama, que otorga daño de caos extra con ataques por cada acumulación."
+    },
+    {
+      "id": "s27_b003",
+      "text_es": "Se ha añadido una nueva habilidad pasiva de ascendencia, Heraldo del soñador. Otorga la habilidad de {{kw_Reservation|Reserva}} Heraldo de Chayula, que hace que los impactos de ataques que no sean de heraldo inflijan {{Decay|Decaimiento}} y crea explosiones de {{kw_Chaos_Damage|Daño de caos}} al consumir {{Decay|Decaimiento}} mediante golpes mortales contra enemigos afectados. También otorga la habilidad activa Ira del soñador, que se puede usar para provocar estas explosiones de heraldo en objetivos vivos que tengan {{Decay|Decaimiento}}."
+    },
+    {
+      "id": "s27_b004",
+      "text_es": "La habilidad pasiva de ascendencia {{kw_Unravelling|Descontrol}} ahora requiere {{Waking_Dream|Soñar despierto}} y es una pasiva con varias opciones, con 4 opciones disponibles. Una de ellas otorga los beneficios anteriores de {{kw_Unravelling|Descontrol}}, y las otras 3 son:"
+    },
+    {
+      "id": "s27_b005",
+      "text_es": "Tu {{kw_Chaos_Damage|Daño de caos}} también contribuye a la acumulación de {{kw_Freeze|Congelamiento}}."
+    },
+    {
+      "id": "s27_b006",
+      "text_es": "Tu {{kw_Chaos_Damage|Daño de caos}} también contribuye a las magnitudes de {{kw_Flammability|Inflamabilidad}} y {{kw_Ignite|Quemadura}}."
+    },
+    {
+      "id": "s27_b007",
+      "text_es": "Tu {{kw_Chaos_Damage|Daño de caos}} también contribuye a la probabilidad de {{kw_Shock|Electrocución}}."
+    },
+    {
+      "id": "s27_b008",
+      "text_es": "La habilidad pasiva de ascendencia {{Chayulas_Gift|Regalo de Chayula}} ahora también otorga que el 20% del {{kw_Physical_Damage|Daño físico}} se reciba como {{kw_Chaos_Damage|Daño de caos}}."
+    },
+    {
+      "id": "s27_b009",
+      "text_es": "Se ha eliminado la habilidad pasiva de ascendencia {{Inner_Turmoil|Tormento interno}}."
+    },
+    {
+      "id": "s27_b010",
+      "text_es": "La ilusión creada por la habilidad {{Void_Illusion|Ilusión de vacío}} (otorgada por la habilidad pasiva de ascendencia {{Grasp_of_the_Void|Comprensión del vacío}}) ahora es una sombra. Su comportamiento no ha cambiado en ningún otro aspecto."
+    },
+    {
+      "id": "s27_b011",
+      "text_es": "{{Archon_of_Chayula|Arconte de Chayula}}: Ahora tiene la etiqueta Sostenida."
+    },
+    {
+      "id": "s28_b001",
+      "text_es": "La habilidad {{Hollow_Form|Forma hueca}} que otorga la habilidad de ascendencia {{Hollow_Form_Technique|Técnica de la palma hueca}} ahora tiene «No puedes obtener cargas de energía mientras usas esta habilidad»."
+    },
+    {
+      "id": "s28_b002",
+      "text_es": "Se han ajustado los modificadores de los {{Gloves|Guantes}} Puño de piedra de la habilidad pasiva de ascendencia Camino de la piedra:"
+    },
+    {
+      "id": "s28_b003",
+      "text_es": "El modificador de probabilidad de impacto crítico base ahora otorga hasta +2% a la probabilidad de impacto crítico (antes +3%)."
+    },
+    {
+      "id": "s28_b004",
+      "text_es": "El modificador de área de efecto de los ataques ahora otorga un área de efecto de los ataques aumentada hasta un 22% (antes 32%)."
+    },
+    {
+      "id": "s28_b005",
+      "text_es": "El modificador de inicio más rápido de la {{kw_Energy_Shield_Recharge|Recarga del escudo de energía}} ahora otorga un inicio de la {{kw_Energy_Shield_Recharge|Recarga del escudo de energía}} hasta un 33% más rápido (antes 55%)."
+    },
+    {
+      "id": "s28_b006",
+      "text_es": "Los modificadores explícitos e implícitos que se aplicaban por cada nivel del jugador ahora se aplican por cada 2 niveles del jugador; por ejemplo, +1 al {{kw_Energy_Shield|Escudo de energía}} máximo por cada 2 niveles del jugador."
+    },
+    {
+      "id": "s29_b001",
+      "text_es": "La habilidad pasiva de ascendencia {{I_am_the_Blizzard...|Soy la ventisca...}} ahora otorga un 15% del daño como {{kw_Extra_Cold_Damage|Daño de hielo extra}} (antes 10%)."
+    },
+    {
+      "id": "s29_b002",
+      "text_es": "La habilidad pasiva de ascendencia {{I_am_the_Thunder...|Soy el trueno...}} ahora otorga un 15% del daño como {{kw_Extra_Lightning_Damage|Daño de rayo extra}} (antes 10%)."
+    },
+    {
+      "id": "s29_b003",
+      "text_es": "La habilidad {{Unbound_Avatar|Avatar desatado}} que otorga la habilidad pasiva de ascendencia {{...and_I_Shall_Rage|...y me enfureceré}} ahora otorga un 50% más de daño elemental mientras estás desatado (antes 40%) y hace que todo el daño infligido contribuya a {{kw_Shock|Electrocución}}, {{kw_Ignite|Quemadura}}, {{kw_Chill|Escarchamiento}} y {{kw_Freeze|Congelamiento}}. Ya no otorga más probabilidad ni acumulación de estados alterados elementales."
+    },
+    {
+      "id": "s29_b004",
+      "text_es": "La habilidad pasiva de ascendencia {{...and_Protect_me_from_Harm|...y protégeme de todo mal}} ahora otorga un 25% menos de índice de {{kw_Evasion|Evasion}} (antes 35%)."
+    },
+    {
+      "id": "s29_b005",
+      "text_es": "La habilidad {{Elemental_Expression|Expresión elemental}} que otorga la habilidad pasiva de ascendencia {{...and_Scatter_Them_to_the_Winds|...y espárcelos en el viento}} ahora es un ataque. La Explosión ígnea convierte el 100% del daño físico en daño de fuego e inflige un 95-296% de daño base en los niveles 1-20. El Rayo arqueado convierte el 100% del daño físico en daño de rayo e inflige un 85-265% de daño base en los niveles 1-20. La Ola gélida convierte el 100% del daño físico en daño de hielo e inflige un 75-234% de daño base en los niveles 1-20."
+    }
+  ]
+}

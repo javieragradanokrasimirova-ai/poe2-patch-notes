@@ -1,0 +1,435 @@
+{
+  "chunkId": "chunk_17",
+  "sections": [
+    {
+      "id": "s60",
+      "title_es": "Correcciones de errores — Campaña"
+    },
+    {
+      "id": "s61",
+      "title_es": "Correcciones de errores — Final del juego"
+    },
+    {
+      "id": "s62",
+      "title_es": "Correcciones de errores — Ligas"
+    },
+    {
+      "id": "s63",
+      "title_es": "Correcciones de errores — Interfaz de usuario"
+    },
+    {
+      "id": "s64",
+      "title_es": "Correcciones de errores — {{Microtransactions|Microtransacciones}}"
+    },
+    {
+      "id": "s65",
+      "title_es": "Correcciones de errores — Audio"
+    },
+    {
+      "id": "s66",
+      "title_es": "Notas del parche actualizadas:"
+    },
+    {
+      "id": "s67",
+      "title_es": "Objetos únicos"
+    },
+    {
+      "id": "s68",
+      "title_es": "{{Gemling_Legionnaire|Legionario gemita}}"
+    },
+    {
+      "id": "s69",
+      "title_es": "{{Acolyte_of_Chayula|Acólito de Chayula}}"
+    },
+    {
+      "id": "s70",
+      "title_es": "Cambios en las habilidades de ocultismo"
+    },
+    {
+      "id": "s71",
+      "title_es": "Correcciones de errores — {{Skill_Gems|Gemas de habilidad}}"
+    }
+  ],
+  "items": [
+    {
+      "id": "s60_b001",
+      "text_es": "Se han corregido varios casos en los que las conexiones entre áreas del mapa del mundo no coincidían con la distribución de las ubicaciones del juego."
+    },
+    {
+      "id": "s60_b002",
+      "text_es": "Se ha corregido un error que impedía bloquear o parar algunos de los ataques cuerpo a cuerpo básicos de The Bloated Miller."
+    },
+    {
+      "id": "s60_b003",
+      "text_es": "Se ha corregido un error que hacía que el suelo ácido que bloqueaba las entradas de la arena de The Devourer no fuera visible."
+    },
+    {
+      "id": "s60_b004",
+      "text_es": "Se ha corregido un error en Deshar que impedía que aparecieran monstruos en una zona amplia alrededor de la salida hacia Path of Mourning."
+    },
+    {
+      "id": "s60_b005",
+      "text_es": "Se ha corregido un problema que impedía que el icono de \"Scrying Pool\" del mapa del mundo del acto 3 se marcara correctamente como completado, lo que daba a entender que aún quedaba algo por hacer en Mystic Refuge."
+    },
+    {
+      "id": "s60_b006",
+      "text_es": "Se ha corregido un bloqueo de la progresión que podía producirse al reaparecer en un punto de control inmediatamente después de derrotar a {{Benedictus%2C_First_Herald_of_Utopia|Benedictus, Primer heraldo de Utopía}}."
+    },
+    {
+      "id": "s61_b001",
+      "text_es": "Se ha corregido un abuso que permitía a los jugadores revelar ciertos elementos del Atlas desde mucho más lejos de lo previsto en el mapa del mundo del final del juego."
+    },
+    {
+      "id": "s61_b002",
+      "text_es": "Se ha corregido un error que hacía que el efecto al morir de {{Syvora%2C_Daughter_of_the_Deep|Syvora, la Hija de las profundidades}} (la jefa del mapa de {{Rugosa|Rugosa}}) pudiera dejar atascados a los jefes corruptos."
+    },
+    {
+      "id": "s61_b003",
+      "text_es": "Se ha corregido un problema que hacía que {{Caedron%2C_the_Hyena_Lord|Caedron, el Señor de las hienas}} (el jefe del mapa de {{Wetlands|Humedales}}) se volviera invulnerable si te situabas en un lugar concreto de su arena."
+    },
+    {
+      "id": "s61_b004",
+      "text_es": "Se ha corregido un error que permitía matar a {{Brakkus%2C_the_Juggernaut|Brakkus, el Coloso}} (el jefe del mapa de Pit) desde fuera de su arena."
+    },
+    {
+      "id": "s61_b005",
+      "text_es": "Se ha corregido un error que permitía iniciar el combate contra el jefe del mapa de {{Razed_Fields|Campos arrasados}} antes de entrar en su arena."
+    },
+    {
+      "id": "s61_b006",
+      "text_es": "Se ha corregido un error que hacía que las habilidades del árbol de pasivas del Atlas que otorgan cantidad aumentada de objetos de cofres y {{kw_Strongbox|Caja fuerte}} tuvieran un efecto menor del indicado."
+    },
+    {
+      "id": "s61_b007",
+      "text_es": "Se ha corregido un error que hacía que los objetos que soltaban los cofres de recompensa de las guaridas encontradas en el Atlas no siempre se asignaran al propietario del mapa."
+    },
+    {
+      "id": "s61_b008",
+      "text_es": "Se ha corregido un error que permitía que las guaridas encontradas en el Atlas añadieran modificadores a mapas ocultos, como ciudades de {{kw_Breach|Fisura}} sin revelar."
+    },
+    {
+      "id": "s61_b009",
+      "text_es": "Se ha corregido que los marcadores de Mothersoul y {{kw_Corrupted_Nexus|Nexo corrupto}} reprodujeran audio mientras estaban ocultos por la niebla en el mapa del mundo del final del juego."
+    },
+    {
+      "id": "s61_b010",
+      "text_es": "Se ha corregido un error que impedía que el Atlas se cargara alrededor de ubicaciones guardadas como favoritas que estuvieran muy lejos de la ubicación inicial."
+    },
+    {
+      "id": "s61_b011",
+      "text_es": "Se ha corregido un error que hacía que los jefes adicionales de Stone Circle fueran invocados antes de que terminara la animación."
+    },
+    {
+      "id": "s61_b012",
+      "text_es": "Se ha corregido un error que permitía que aparecieran monstruos y esquirlas de {{kw_Delirium|Delirio}} en las arenas de los jefes."
+    },
+    {
+      "id": "s61_b013",
+      "text_es": "Se ha corregido un error que a veces podía hacer que los personajes obtuvieran más pasivas del Atlas de {{Fate_of_the_Vaal|Destino de los vaal}} de las previstas cada vez que derrotaban a Atziri."
+    },
+    {
+      "id": "s61_b014",
+      "text_es": "Se ha corregido un error que impedía que la pasiva de {{kw_Ritual|Ritual}} del Atlas \"{{Invigorated_Sacrifices|Sacrificios vigorizados}}: Contrición\" aplicara el daño aumentado a todas las habilidades usadas por los altares de {{kw_Ritual|Ritual}}."
+    },
+    {
+      "id": "s61_b015",
+      "text_es": "Se ha corregido que a veces no aparecieran los exiliados renegados que huyen de la notable \"{{Escalating_Rivalry|Rivalidad creciente}}\", la invasión del {{kw_Abyss|Abismo}} que se propaga desde la notable del {{kw_Abyss|Abismo}} \"{{Endless_War|Guerra sin fin}}\" y los espíritus azmeri que migran por el modificador ancestral \"Migración de {{kw_Spirit|Espíritu}}\"."
+    },
+    {
+      "id": "s61_b016",
+      "text_es": "Se ha corregido que la pasiva de {{Jados_Spycraft|Espionaje de Jado}} \"Activaciones ancestrales\" y la pasiva de {{Doryanis_Science|Ciencia de Doryani}} \"Cabeza de la serpiente\" no exigieran que los mapas tuvieran un {{kw_Powerful_Map_Boss|Jefe de mapa poderoso}}."
+    },
+    {
+      "id": "s62_b001",
+      "text_es": "Se ha corregido un error que permitía a los jugadores atravesar las puertas del templo de Atziri antes de completar una sala."
+    },
+    {
+      "id": "s62_b002",
+      "text_es": "Se ha corregido un error que hacía que el bloqueo de las puertas del templo de Atziri no se correspondiera con lo que se mostraba."
+    },
+    {
+      "id": "s62_b003",
+      "text_es": "Se ha corregido un error que hacía que la potenciación mínima de los espíritus azmeri añadiera poder adicional a los espíritus liberados, en lugar de limitarse a garantizar que su potenciación fuera igual o superior a ese valor."
+    },
+    {
+      "id": "s62_b004",
+      "text_es": "Se han corregido varios errores que podían impedir que aparecieran monstruos raros en las pruebas de {{Hourglass|Reloj de arena}} de la Prueba de las sekhemas."
+    },
+    {
+      "id": "s62_b005",
+      "text_es": "Se ha corregido un error que permitía perder {{The_Triskelion_Reforged|El trisquel reforjado}} al cancelar la animación de disipación inmediatamente después de usarlo."
+    },
+    {
+      "id": "s62_b006",
+      "text_es": "Se ha corregido que el {{kw_Spirit|Espíritu}} del zorro hiciera que se perdieran otros espíritus que poseyeran al monstruo al mismo tiempo."
+    },
+    {
+      "id": "s62_b007",
+      "text_es": "Se ha corregido un error que hacía que el objetivo del mapa de {{kw_Grand_Mirror|Espejo grande}} se mostrara como \"Mata a todos los monstruos raros\" cuando el objetivo real era \"Investiga el {{kw_Grand_Mirror|Espejo grande}}\"."
+    },
+    {
+      "id": "s62_b008",
+      "text_es": "Se ha corregido un problema que hacía que revelar la versión de misión de {{Crux_of_Nothingness|El quid de la nada}} al jugar en grupo pudiera dejar el progreso de la misión de otros miembros del grupo en un estado no válido."
+    },
+    {
+      "id": "s62_b009",
+      "text_es": "Las manos entrelazadas creadas por Vruun, mariscal de Xesht ahora se eliminan al derrotar a Vruun."
+    },
+    {
+      "id": "s62_b010",
+      "text_es": "Se ha corregido un error que impedía que los monstruos que custodian una baliza ancestral soltaran {{kw_Tablets|Tablillas}} del templo."
+    },
+    {
+      "id": "s62_b011",
+      "text_es": "Se ha corregido un error que podía hacer desaparecer la barra de vida del Receptáculo de Kulemak."
+    },
+    {
+      "id": "s63_b001",
+      "text_es": "Se ha corregido un error que impedía a los jugadores con controles de ratón y teclado recoger objetos o interactuar con ellos si asignaban al clic izquierdo una habilidad con \"Atacar siempre sin moverse\" activado. Mantener pulsada la tecla Mayús sigue impidiendo el movimiento en estos casos."
+    },
+    {
+      "id": "s63_b002",
+      "text_es": "Se ha corregido un error que podía ocultar los marcadores del mapa detrás del entorno en el mapa del mundo del final del juego."
+    },
+    {
+      "id": "s63_b003",
+      "text_es": "Se ha corregido un error que podía impedir que la geometría del terreno del minimapa se renderizara correctamente en PlayStation 5."
+    },
+    {
+      "id": "s63_b004",
+      "text_es": "Se ha corregido un error que podía impedir que la baliza precursora corrupta encontrada en las guaridas del Atlas aplicara modificadores a los mapas circundantes hasta que se cerrara su interfaz y se volviera a interactuar con ella."
+    },
+    {
+      "id": "s63_b005",
+      "text_es": "Se ha corregido un error que impedía mostrar u ocultar la interfaz de métricas de rendimiento durante las pantallas de carga."
+    },
+    {
+      "id": "s63_b006",
+      "text_es": "Se ha corregido un problema que podía dejar permanentemente visible el indicador del alcance de {{kw_Presence|Presencia}} que aparece al resaltar la palabra clave {{kw_Presence|Presencia}}."
+    },
+    {
+      "id": "s63_b007",
+      "text_es": "Se ha corregido un error que hacía que los iconos del filtro de botín del minimapa reaparecieran a una distancia menor que aquella a la que desaparecían."
+    },
+    {
+      "id": "s63_b008",
+      "text_es": "Se ha corregido un error que impedía retirar las esquirlas de petición situadas en una casilla de solo retirada de la pestaña de alijo de {{kw_Ritual|Ritual}}."
+    },
+    {
+      "id": "s63_b009",
+      "text_es": "Se ha corregido un problema que impedía que las ventanas emergentes de habilidades de objetos cuyo nivel se había reducido se actualizaran siempre."
+    },
+    {
+      "id": "s63_b010",
+      "text_es": "Se ha corregido un error que podía hacer que las explosiones creadas por los {{kw_Monster_Modifiers|Modificadores de monstruos}} raros \"Explosiones periódicas de fuego/hielo/rayo\" se volvieran invisibles o se mostraran incorrectamente."
+    },
+    {
+      "id": "s63_b011",
+      "text_es": "Se ha corregido un error que hacía que los PNJ de la guarida se volvieran invisibles al colocarlos desde el panel de decoraciones."
+    },
+    {
+      "id": "s63_b012",
+      "text_es": "Se ha corregido un error que impedía retirar {{Currency|Objetos monetarios}} con el clic izquierdo de la versión de hermandad de la pestaña de alijo de {{kw_Abyss|Abismo}}."
+    },
+    {
+      "id": "s63_b013",
+      "text_es": "Se ha corregido un error que podía hacer que se superpusieran las notificaciones de recursos del jugador, como las de oro y {{kw_Hiveblood|Sangre de colmena}} de {{kw_Breach|Fisura}}."
+    },
+    {
+      "id": "s63_b014",
+      "text_es": "Se ha corregido un error que podía hacer que el teclado virtual tapara el texto al usar la búsqueda de mapas del final del juego en PlayStation y Xbox."
+    },
+    {
+      "id": "s63_b015",
+      "text_es": "Se ha corregido un problema que impedía que los marcadores subterráneos del mapa mostraran información de misión al pasar el cursor sobre las entradas relacionadas del seguimiento de misiones."
+    },
+    {
+      "id": "s63_b016",
+      "text_es": "Se ha corregido un problema que impedía que las interfaces para poner objetos a la venta ajustaran el formato de los números al idioma del jugador."
+    },
+    {
+      "id": "s63_b017",
+      "text_es": "Se ha corregido un error que impedía inspeccionar palabras clave con el juego en pausa al jugar con mando."
+    },
+    {
+      "id": "s63_b018",
+      "text_es": "Se ha corregido un error que podía hacer que las barras de vida de los jefes mostraran un nombre incorrecto."
+    },
+    {
+      "id": "s63_b019",
+      "text_es": "Se ha corregido que la opción \"Desactivar pausa\" no surtiera efecto inmediatamente si el juego ya estaba en pausa."
+    },
+    {
+      "id": "s63_b020",
+      "text_es": "Se ha corregido un error que hacía que el minimapa a veces no mostrara el terreno en la pantalla de teletransporte a puntos de control."
+    },
+    {
+      "id": "s63_b021",
+      "text_es": "Se ha corregido un error que impedía que la ventana emergente de un objeto se actualizara si modificabas el objeto mientras mantenías pulsada la tecla de \"Fijar ventanas emergentes\"."
+    },
+    {
+      "id": "s63_b022",
+      "text_es": "Se han corregido varios errores del panel de mercado del juego al buscar y filtrar por estadísticas."
+    },
+    {
+      "id": "s63_b023",
+      "text_es": "Se ha corregido un error que hacía que desactivar la opción de aviso de {{kw_Low_Life|Vida baja}} también suprimiera el efecto visual de estar envenenado."
+    },
+    {
+      "id": "s63_b024",
+      "text_es": "Se ha corregido un error que podía desalinear el texto de la tasa de cambio del intercambio de {{Currency|Objetos monetarios}} cuando la tasa era un número decimal o un entero grande."
+    },
+    {
+      "id": "s63_b025",
+      "text_es": "Se ha corregido un error que hacía que no se respetara la opción \"Mostrar diálogos en el chat\"."
+    },
+    {
+      "id": "s63_b026",
+      "text_es": "Se ha corregido un error que impedía que los iconos 2D situados sobre los mapas en el mapa del mundo del final del juego se oscurecieran al realizar una búsqueda cuando no cumplían los criterios."
+    },
+    {
+      "id": "s64_b001",
+      "text_es": "Se ha corregido un error que impedía aplicar efectos de habilidad a habilidades engarzadas en metagemas u otorgadas por objetos."
+    },
+    {
+      "id": "s64_b002",
+      "text_es": "Se han corregido varios casos de {{Microtransactions|Microtransacciones}} sin audio:"
+    },
+    {
+      "id": "s64_b002_c01",
+      "text_es": "Dispositivo de mapas de caldero"
+    },
+    {
+      "id": "s64_b002_c02",
+      "text_es": "Efectos de portal de medusa"
+    },
+    {
+      "id": "s64_b002_c03",
+      "text_es": "Accesorios para la espalda de crustáceo"
+    },
+    {
+      "id": "s64_b002_c04",
+      "text_es": "Mascotas de jefes bebé"
+    },
+    {
+      "id": "s64_b002_c05",
+      "text_es": "Mascotas de roca sospechosa"
+    },
+    {
+      "id": "s64_b003",
+      "text_es": "Se ha corregido un error visual que podía hacer que las {{Microtransactions|Microtransacciones}} de arco y carcaj Blightborn brillaran de forma extraña."
+    },
+    {
+      "id": "s64_b004",
+      "text_es": "Se ha corregido el tamaño excesivo del efecto de portal abisal."
+    },
+    {
+      "id": "s64_b005",
+      "text_es": "Se ha corregido que no fuera posible sentarse sobre las mascotas Burdenback Billy Goat."
+    },
+    {
+      "id": "s64_b006",
+      "text_es": "Se ha corregido un error que impedía aplicar las siguientes {{Microtransactions|Microtransacciones}} de efecto de arma a {{kw_Crossbows|Ballestas}}: Annihilator, Astral, Deepwater, Divergence, Elite Emberkeep, Harmonious, Harmony, Heritage, Incinerator, Nullifier, Onyx Oblivion, Ravager y Siren."
+    },
+    {
+      "id": "s64_b007",
+      "text_es": "Se ha corregido un error que impedía aplicar las siguientes {{Microtransactions|Microtransacciones}} de efecto de arma a {{kw_Spears|Lanzas}}: Annihilator, Astral, Deepwater, Divergence, Elite Emberkeep, Harmonious, Harmony, Heritage, Incinerator, Nullifier, Onyx Oblivion, Phrecian Magistrate, Ravager y Siren."
+    },
+    {
+      "id": "s64_b008",
+      "text_es": "Se ha corregido un error que impedía aplicar las siguientes {{Microtransactions|Microtransacciones}} de efecto de arma a {{kw_Bucklers|Broqueles}}: Annihilator, Astral, Deepwater, Divergence, Elite Emberkeep, Exsanguinator, Harmonious, Harmony, Heritage, Incinerator, Nullifier, Onyx Oblivion, Phrecian Magistrate, Ravager y Siren."
+    },
+    {
+      "id": "s64_b009",
+      "text_es": "Se ha corregido un error que impedía aplicar las siguientes {{Microtransactions|Microtransacciones}} de efecto de arma a {{kw_Foci|Focos}}: Annihilator, Astral, Deepwater, Divergence, Elite Emberkeep, Exsanguinator, Harmonious, Harmony, Heritage, Incinerator, Mirage, Nullifier, Onyx Oblivion, Phrecian Magistrate, Ravager, Siren y {{Verisium|Verisium}}."
+    },
+    {
+      "id": "s64_b010",
+      "text_es": "Se ha corregido un problema que impedía equipar el efecto de remate de monstruos raros de rayo de Aesir."
+    },
+    {
+      "id": "s64_b011",
+      "text_es": "Se ha corregido un problema que impedía equipar el efecto de remate de monstruos raros de fragmentación de sulfito."
+    },
+    {
+      "id": "s64_b012",
+      "text_es": "Se ha corregido un error que podía hacer que la microtransacción de efecto de beneficio invisible generara efectos visuales inesperados al usarla con algunas habilidades."
+    },
+    {
+      "id": "s64_b013",
+      "text_es": "Se ha corregido un error que podía impedir desequipar {{Microtransactions|Microtransacciones}} de efecto de habilidad al sustituir una gema de habilidad engarzada por otra copia de la misma gema."
+    },
+    {
+      "id": "s65_b001",
+      "text_es": "Se ha corregido un problema que hacía que desconectar todos los dispositivos de audio impidiera permanentemente que el juego reprodujera audio, incluso si después se volvía a conectar un dispositivo."
+    },
+    {
+      "id": "s65_b002",
+      "text_es": "Se ha corregido un error que hacía que la música del jefe dejara de sonar en el modo cooperativo local si moría uno de los jugadores."
+    },
+    {
+      "id": "s65_b003",
+      "text_es": "Se ha corregido un problema que hacía que los diálogos de los personajes fueran a veces incorrectos al recoger los objetos de misión de setas en Apex of Filth."
+    },
+    {
+      "id": "s65_b004",
+      "text_es": "Se ha corregido un error que podía hacer que los objetos caídos volvieran a reproducir sus sonidos de caída si te alejabas y regresabas."
+    },
+    {
+      "id": "s65_p01",
+      "text_es": "Esperamos que disfrutéis mucho del lanzamiento completo de Path of Exile 2. ¡Gracias por vuestro apoyo constante!"
+    },
+    {
+      "id": "s66_p01",
+      "text_es": "Actualizaciones del 8 de diciembre:"
+    },
+    {
+      "id": "s67_b001",
+      "text_es": "Nuevo objeto único: {{Benevolence|Benevolence}}. (antes Keeper's Oblation)"
+    },
+    {
+      "id": "s67_b002",
+      "text_es": "Nuevo objeto único: {{Graveturn_Bell|Graveturn Bell}}. (antes Dead Ringer)"
+    },
+    {
+      "id": "s67_b003",
+      "text_es": "Nuevo objeto único: {{Sable_Edge|Sable Edge}}. (antes Rod of Enervation)"
+    },
+    {
+      "id": "s67_b004",
+      "text_es": "Nuevo objeto único: {{Vile_Communion|Vile Communion}}. (antes Feast of Entropy)"
+    },
+    {
+      "id": "s67_b005",
+      "text_es": "{{Aerisvanes_Wings|Alas de Aerisvane}}: Ahora se llama {{Pledge_of_Absolution|Promesa de absolución}}."
+    },
+    {
+      "id": "s67_b006",
+      "text_es": "Vow of Noama: Ahora se llama Vow of Noama."
+    },
+    {
+      "id": "s67_b007",
+      "text_es": "Se ha añadido la nota que faltaba: \"Objeto único rediseñado: {{Candlemaker|Fabricante de velas}}\"."
+    },
+    {
+      "id": "s68_b001",
+      "text_es": "(NUEVO) {{Arc|Arco eléctrico}}: Los proyectiles infligen un 2% más de daño con golpes por cada {{kw_Chain|Encadenar}} restante (antes 3%)."
+    },
+    {
+      "id": "s68_b002",
+      "text_es": "{{Snap|Ruptura}}: Ahora tiene un 20% más de área de efecto (antes {{kw_Cooldown_Recovery_Rate|Velocidad de recuperación del enfriamiento}} aumentada un 100%)."
+    },
+    {
+      "id": "s69_b001",
+      "text_es": "(NUEVO) Se ha añadido una nueva habilidad pasiva de ascendencia, Heraldo del soñador. Otorga la habilidad de {{kw_Reservation|Reserva}} Heraldo de Chayula, que hace que los golpes de ataques que no sean de heraldos inflijan {{Decay|Decaimiento}} y crea explosiones de {{kw_Chaos_Damage|Daño de caos}} al consumir {{Decay|Decaimiento}} mediante golpes mortales contra enemigos afectados. También otorga la habilidad activa Ira del soñador, que puede usarse para provocar estas explosiones de heraldo en objetivos vivos que tengan {{Decay|Decaimiento}}."
+    },
+    {
+      "id": "s70_b001",
+      "text_es": "(NUEVO) {{Contagion|Contagio}}: Ahora propaga cada {{kw_Poison|Veneno}} que afecta al objetivo muerto a un enemigo dentro del alcance, en lugar de propagarlos todos a todos los enemigos. Cada {{kw_Poison|Veneno}} se propagará a un enemigo distinto si es posible. El comportamiento de propagación de las demás penalizaciones de {{kw_Chaos_Damage|Daño de caos}} degenerativo no ha cambiado. Ahora inflige de 1 a 47 de {{Decay|Decaimiento}} por segundo con la gema de nivel 1 a 20."
+    },
+    {
+      "id": "s71_b001",
+      "text_es": "(NUEVO) Se ha corregido un error que hacía que {{Supercharged_Slam|Embate sobrecargado}} ganara fases tres veces más rápido de lo previsto."
+    }
+  ]
+}

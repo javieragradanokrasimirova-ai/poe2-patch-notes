@@ -1,0 +1,347 @@
+{
+  "chunkId": "chunk_13",
+  "sections": [
+    {
+      "id": "s44",
+      "title_es": "Cambios en los objetos"
+    }
+  ],
+  "items": [
+    {
+      "id": "s44_b001",
+      "text_es": "Se han hecho varios cambios para reducir la ventaja de los modificadores de nivel de gema frente al resto de fuentes de daño en las configuraciones de personajes que lanzan hechizos:"
+    },
+    {
+      "id": "s44_b001_c01",
+      "text_es": "Los modificadores de báculo ahora pueden otorgar hasta +4 niveles a todas las gemas de hechizo (antes +6) y han pasado de sufijos a prefijos."
+    },
+    {
+      "id": "s44_b001_c02",
+      "text_es": "Los modificadores de báculo ahora pueden otorgar hasta +5 niveles a las gemas de hechizo con etiquetas específicas (antes +7) y han pasado de sufijos a prefijos."
+    },
+    {
+      "id": "s44_b001_c03",
+      "text_es": "Los modificadores de varita ahora pueden otorgar hasta +3 niveles a todas las gemas de hechizo (antes +4) y han pasado de sufijos a prefijos."
+    },
+    {
+      "id": "s44_b001_c04",
+      "text_es": "Los modificadores de varita ahora pueden otorgar hasta +4 niveles a las gemas de hechizo con etiquetas específicas (antes +5) y han pasado de sufijos a prefijos."
+    },
+    {
+      "id": "s44_b001_c05",
+      "text_es": "Los modificadores de foco ahora pueden otorgar +1 nivel a todas las gemas de hechizo (antes hasta +2). Este modificador ha pasado de sufijo a prefijo."
+    },
+    {
+      "id": "s44_b001_c06",
+      "text_es": "Los prefijos de {{kw_Staves|Báculos}}, {{kw_Wands|Varitas}} y {{kw_Foci|Focos}} que otorgaban daño de hechizos aumentado o daño aumentado de un tipo específico ahora otorgan más daño del tipo correspondiente. Los valores de estos modificadores aún no son definitivos, aunque por lo general serán inferiores a los de los modificadores a los que sustituyen, especialmente en los grados superiores."
+    },
+    {
+      "id": "s44_b001_c07",
+      "text_es": "Se añadirán modificadores de sufijo a los {{kw_Staves|Báculos}}, las {{kw_Wands|Varitas}} y los {{kw_Foci|Focos}}. Los detalles de estos modificadores aún no son definitivos. Vuelve a consultar las notas pronto."
+    },
+    {
+      "id": "s44_b002",
+      "text_es": "Se ha añadido un nuevo engarzable, el {{Soul_Core_of_Vizoma|Núcleo de alma de Vizoma}}."
+    },
+    {
+      "id": "s44_b003",
+      "text_es": "La {{Celestial_Alloy|Aleación celestial}} ahora otorga un 5-8% de probabilidad de impacto crítico aumentada al usarse en {{kw_Martial_Weapons|Armas marciales}} (antes un 5-8% de velocidad de ataque aumentada)."
+    },
+    {
+      "id": "s44_b004",
+      "text_es": "La aleación veloz ya no hace que los frascos obtengan 0.75-1 {{kw_Charges|Cargas}} por segundo al usarse en un cinturón."
+    },
+    {
+      "id": "s44_b005",
+      "text_es": "Los fundentes gélidos, abrasadores, crepitantes y del vacío ahora transforman un único modificador aleatorio en uno del tipo correspondiente y ya no pueden crear varios modificadores del mismo tipo."
+    },
+    {
+      "id": "s44_b006",
+      "text_es": "Los orbes de fractura ahora solo se pueden usar en un objeto raro con al menos 4 modificadores fracturables (antes 4 modificadores)."
+    },
+    {
+      "id": "s44_b007",
+      "text_es": "Los {{kw_Desecrated_Modifiers|Modificadores profanados}} ahora indican que no se pueden fracturar."
+    },
+    {
+      "id": "s44_b008",
+      "text_es": "La {{Essence_of_the_Breach|Esencia de la fisura}} ahora aplica +20% a la {{kw_Maximum_Quality|Calidad máxima}} como modificador fracturado."
+    },
+    {
+      "id": "s44_b009",
+      "text_es": "Las runas creadas por el {{Aldurs_Legacy|Legado de Aldur}} ya no se pueden engarzar en el mismo objeto único del que proceden."
+    },
+    {
+      "id": "s44_b010",
+      "text_es": "Se han añadido 7 runas nuevas del {{Aldurs_Legacy|Legado de Aldur}}."
+    },
+    {
+      "id": "s44_b011",
+      "text_es": "Las runas del {{Aldurs_Legacy|Legado de Aldur}} ahora quedan ligadas al engarce. Por este cambio, las runas de legado ya no se pueden engarzar en los tatuajes de meridianos rúnicos del {{Martial_Artist|Artista marcial}}. Los personajes de esta ascendencia pueden introducir el comando de chat /reclaimsocketboundtattooedrunes para recuperar las runas de legado tatuadas."
+    },
+    {
+      "id": "s44_b012",
+      "text_es": "La {{kw_Rune|Runa}} {{Legacy_of_Bristleboar|Legado de Cuero de jabalí}} ya no otorga 10 de {{kw_Rage|Furia}} al recibir un impacto crítico. Ahora, cada punto de {{kw_Rage|Furia}} también otorga 1 de regeneración de vida por segundo."
+    },
+    {
+      "id": "s44_b013",
+      "text_es": "La {{kw_Rune|Runa}} {{Legacy_of_The_Unleashed|Legado de El desatado}} ahora hace que el 20% del daño recibido de los impactos atraviese el {{kw_Energy_Shield|Escudo de energía}} si el {{kw_Energy_Shield|Escudo de energía}} está por debajo de la mitad (antes 25%)."
+    },
+    {
+      "id": "s44_b014",
+      "text_es": "La {{kw_Rune|Runa}} {{Legacy_of_Wanderlust|Legado de Deseos del viajero}} ahora otorga una potencia de ralentización de los {{kw_Debuffs|Efectos nocivos}} sobre ti reducida un 66% (antes {{kw_Unaffected|No te afecta}} la ralentización de tu velocidad)."
+    },
+    {
+      "id": "s44_b015",
+      "text_es": "La {{kw_Rune|Runa}} {{Legacy_of_Hoghunt|Legado de La caza del puerco}} ahora otorga +3% a la probabilidad de impacto crítico (antes +5%)."
+    },
+    {
+      "id": "s44_b016",
+      "text_es": "La {{kw_Rune|Runa}} {{Legacy_of_Runeseekers_Call|Legado de Llamada del buscador de runas}} ahora otorga un 65% de efecto aumentado de las runas engarzadas en {{kw_Wands|Varitas}} (antes 75%)."
+    },
+    {
+      "id": "s44_b017",
+      "text_es": "Se ha deshabilitado la {{kw_Rune|Runa}} {{Legacy_of_Kingsguard|Legado de Guardia de reyes}}. Este cambio no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b018",
+      "text_es": "La {{kw_Rune|Runa}} Legado del Caballero Sonriente ahora otorga un 50% de probabilidad de agravar el sangrado con un impacto crítico (antes 100%). Su modificador chamánico ahora otorga un 15% de probabilidad de impacto crítico aumentada (antes 20%)."
+    },
+    {
+      "id": "s44_b019",
+      "text_es": "La {{kw_Rune|Runa}} {{Legacy_of_Edyrns_Tusks|Legado de Colmillos de Edyrn}} ya no otorga un 50% de probabilidad de infligir {{kw_Bleeding|Sangrado}} al golpear ni una {{Slow_Potency|Potencia lenta}} sobre ti reducida un 50%. Ahora otorga +120-160 de daño físico de {{kw_Thorns|Espinas}}."
+    },
+    {
+      "id": "s44_b020",
+      "text_es": "La {{kw_Rune|Runa}} {{Legacy_of_The_Blood_Thorn|Legado de La espina de sangre}} ahora añade de 10 a 17 de {{kw_Physical_Damage|Daño físico}} (antes de 4 a 8) y ya no causa {{kw_Bleeding|Sangrado}} al golpear. Su modificador chamánico ahora otorga +5% a la probabilidad de impacto crítico de las {{kw_Thorns|Espinas}} (antes una magnitud aumentada un 10% del {{kw_Bleeding|Sangrado}} que infliges)."
+    },
+    {
+      "id": "s44_b021",
+      "text_es": "La {{kw_Rune|Runa}} {{Legacy_of_Elevore|Legado de Elevore}} ahora hace que uses un vial aleatorio al {{kw_Deflect|Desviar}} un impacto (antes los {{kw_Charms|Viales}} obtenían 1 carga por segundo y obtenías +1 hueco para viales)."
+    },
+    {
+      "id": "s44_b022",
+      "text_es": "La {{kw_Rune|Runa}} Legado de un enemigo digno ahora se llama Legado de {{Eyes_of_the_Runefather|Ojos del padre de las runas}}."
+    },
+    {
+      "id": "s44_b023",
+      "text_es": "El modificador chamánico de la {{kw_Rune|Runa}} {{Legacy_of_Spiteful_Floret|Legado de Brote malicioso}} ahora otorga +10 a la {{kw_Strength|Fuerza}} (antes los ataques tenían un 20% de probabilidad de causar {{kw_Bleeding|Sangrado}})."
+    },
+    {
+      "id": "s44_b024",
+      "text_es": "La {{Rune_of_Acrobatics|Runa de acrobacia}} ahora se llama Runa de liberación y otorga +1 hueco para viales al engarzarse en un arma."
+    },
+    {
+      "id": "s44_b025",
+      "text_es": "El {{Omen_of_Sinistral_Crystallisation|Augurio de cristalización izquierda}} y el {{Omen_of_Dextral_Crystallisation|Augurio de cristalización derecha}} ahora indican que también funcionan con aleaciones. El cambio solo afecta a la descripción."
+    },
+    {
+      "id": "s44_b026",
+      "text_es": "Las runas del cuerpo ahora absorben el 5/6/7/8% del {{kw_Physical_Damage|Daño físico}} como vida al engarzarse en {{kw_Martial_Weapons|Armas marciales}} (antes 3/4/5/6%), otorgan +30/45/60/75 al {{kw_Maximum|Máximo}} de {{kw_Energy_Shield|Escudo de energía}} al engarzarse en {{kw_Wands|Varitas}} o {{kw_Staves|Báculos}} (antes +30/40/50/60) y otorgan +30/60/75/90 a la vida máxima al engarzarse en piezas de {{kw_Armour|Armadura}} (antes +30/45/60/75)."
+    },
+    {
+      "id": "s44_b027",
+      "text_es": "Las runas del desierto ahora hacen que ganes un 12/14/16/18% del daño como {{kw_Extra_Fire_Damage|Daño de fuego extra}} al engarzarlas en una varita o un báculo (antes 6/8/10/12%)."
+    },
+    {
+      "id": "s44_b028",
+      "text_es": "Las runas glaciales ahora hacen que ganes un 12/14/16/18% del daño como {{kw_Extra_Cold_Damage|Daño de hielo extra}} al engarzarlas en una varita o un báculo (antes 6/8/10/12%)."
+    },
+    {
+      "id": "s44_b029",
+      "text_es": "Las runas de hierro ahora otorgan un 25/40/50/60% de daño de hechizos aumentado al engarzarlas en una varita o un báculo (antes 20/25/30/35%)."
+    },
+    {
+      "id": "s44_b030",
+      "text_es": "Los {{kw_Bonded_Modifiers|Modificadores chamánicos}} de la {{Iron_Rune|Runa de hierro}} en una varita o un báculo ahora otorgan un 15% de acumulación de inmovilización aumentada (antes rompían {{kw_Armour|Armadura}} con los impactos críticos de hechizos en una cantidad igual al 12% del {{kw_Physical_Damage|Daño físico}} infligido)."
+    },
+    {
+      "id": "s44_b031",
+      "text_es": "Las runas de la mente ahora absorben el 5/6/7/8% del {{kw_Physical_Damage|Daño físico}} como maná al engarzarlas en {{kw_Martial_Weapons|Armas marciales}} (antes 2/3/4/5%)."
+    },
+    {
+      "id": "s44_b032",
+      "text_es": "Las runas de piedra ahora otorgan +50/80/110/140 al umbral de {{kw_Stun|Aturdimiento}} y de estados alterados al engarzarlas en piezas de {{kw_Armour|Armadura}} (antes +50/75/100/125 solo al umbral de {{kw_Stun|Aturdimiento}})."
+    },
+    {
+      "id": "s44_b033",
+      "text_es": "Las runas de tormenta ahora hacen que ganes un 12/14/16/18% del daño como daño de rayo extra al engarzarlas en una varita o un báculo (antes 6/8/10/12)."
+    },
+    {
+      "id": "s44_b034",
+      "text_es": "La {{Saqawals_Rune_of_the_Sky|Runa del cielo de Saqawal}} ahora hace que ganes un 7% del daño como daño extra de todos los elementos en una varita o un báculo (antes 5%)."
+    },
+    {
+      "id": "s44_b035",
+      "text_es": "La {{kw_Rune|Runa}} {{Thruds_Might|Poder de Thrud}} ya no permite que los objetos en los que se engarza obtengan magnitudes aumentadas en los modificadores de velocidad o de críticos."
+    },
+    {
+      "id": "s44_b036",
+      "text_es": "La {{kw_Rune|Runa}} {{Astrids_Creativity|Creatividad de Astrid}} ahora queda ligada al engarce."
+    },
+    {
+      "id": "s44_b037",
+      "text_es": "Ya no se pueden obtener runas de visión."
+    },
+    {
+      "id": "s44_b038",
+      "text_es": "La {{Warding_Rune_of_Equinox|Runa protectora del equinoccio}} ahora otorga un 60% menos de velocidad de regeneración de maná (antes 40%)."
+    },
+    {
+      "id": "s44_b039",
+      "text_es": "El {{Soul_Core_of_Quipolatl|Núcleo de alma de Quipolatl}} ahora está limitado a 1."
+    },
+    {
+      "id": "s44_b040",
+      "text_es": "El {{Fox_Idol|Ídolo del zorro}} ya no otorga los beneficios de su propio modificador chamánico al engarzarse en una pieza de {{kw_Armour|Armadura}} corporal."
+    },
+    {
+      "id": "s44_b041",
+      "text_es": "El {{Idol_of_Thruldana|Ídolo de Thruldana}} ahora, al engarzarse en un arma marcial, permite que los objetivos se vean afectados por +1 de tus venenos a la vez y hace que los venenos que infliges causen daño un 10% más despacio (antes la duración del {{kw_Poison|Veneno}} estaba reducida un 25%)."
+    },
+    {
+      "id": "s44_b042",
+      "text_es": "El {{Idol_of_Maxarius|Ídolo de Maxarius}} ahora otorga +0.30 {{kw_Charges|Cargas}} de frasco por segundo al engarzarse en un cetro (antes +0.20)."
+    },
+    {
+      "id": "s44_b043",
+      "text_es": "La emoción {{Ancient_Potent_Liquid_Melancholy|Melancolía líquida potente antigua}} ahora otorga el modificador de fabricación que aumenta el radio a grande (antes muy grande)."
+    },
+    {
+      "id": "s44_b044",
+      "text_es": "Los {{kw_Shields|Escudos}} se han dividido en tres clases de objeto, escudos de torre, escudos con blasón y tarjas. Las tres clases, al igual que los {{kw_Bucklers|Broqueles}}, siguen contando como {{kw_Shields|Escudos}}. Los objetos existentes se han actualizado a su nueva clase correspondiente."
+    },
+    {
+      "id": "s44_b045",
+      "text_es": "Las tarjas ahora otorgan la habilidad {{kw_Parry|Parada}} en lugar de {{Raise_Shield|Levantar escudo}}."
+    },
+    {
+      "id": "s44_b046",
+      "text_es": "Se han ajustado la velocidad de ataque, la probabilidad de impacto crítico y el daño base de muchas {{kw_Martial_Weapons|Armas marciales}}. Los cambios de velocidad de ataque y probabilidad de impacto crítico se detallan a continuación. Los cambios de daño base son demasiado numerosos para enumerarlos. Todas las armas cuya velocidad de ataque se ha ajustado también han recibido cambios en su daño base."
+    },
+    {
+      "id": "s44_b047",
+      "text_es": "Las {{kw_Martial_Weapons|Armas marciales}} de dos manos ahora infligen aproximadamente 1.3 veces el daño de un arma marcial de una mano (antes aproximadamente 1.4 veces el daño). Esto afecta a los {{kw_Quarterstaves|Bastones}}, las {{kw_Maces|Mazas}} de dos manos y las {{kw_Crossbows|Ballestas}}."
+    },
+    {
+      "id": "s44_b048",
+      "text_es": "Los modificadores explícitos de daño físico y elemental añadido de las armas de dos manos también se han reducido aproximadamente un 9%."
+    },
+    {
+      "id": "s44_b049",
+      "text_es": "{{Winged_Spear|Lanza alada}}, {{Runeforged_Winged_Spear|Lanza alada forjada con runas}} y {{Soaring_Spear|Lanza elevada}} ahora tienen 1.6 ataques por segundo (antes 1.7)."
+    },
+    {
+      "id": "s44_b050",
+      "text_es": "{{War_Spear|Lanza de guerra}}, {{Runeforged_War_Spear|Lanza de guerra forjada con runas}}, {{Swift_Spear|Lanza veloz}}, {{Flying_Spear|Lanza voladora}} y {{Crossblade_Spear|Lanza de hoja cruzada}} ahora tienen 1.55 ataques por segundo (antes 1.6)."
+    },
+    {
+      "id": "s44_b051",
+      "text_es": "{{Seaglass_Spear|Lanza de cristal marino}} y {{Akoyan_Spear|Lanza akoyana}} ahora tienen 1.55 ataques por segundo (antes 1.6) y una probabilidad base de impacto crítico del 7.5% (antes 7%)."
+    },
+    {
+      "id": "s44_b052",
+      "text_es": "{{Construct_Hammer|Martillo de construcción}}, {{Structured_Hammer|Martillo estructurado}} y {{Fortified_Hammer|Martillo fortificado}} ahora tienen 1.3 ataques por segundo (antes 1.4)."
+    },
+    {
+      "id": "s44_b053",
+      "text_es": "{{Plated_Mace|Maza cromada}}, {{Marching_Mace|Maza de procesión}}, {{Runeforged_Marching_Mace|Maza de procesión perfeccionada con runas}} y {{Crown_Mace|Maza coronada}} ahora tienen 1.35 ataques por segundo (antes 1.4)."
+    },
+    {
+      "id": "s44_b054",
+      "text_es": "{{Morning_Star|Lucero del alba}} y {{Runeforged_Morning_Star|Estrella de la mañana forjada con runas}} ahora tienen 1.35 ataques por segundo (antes 1.45)."
+    },
+    {
+      "id": "s44_b055",
+      "text_es": "{{Warpick|Pico de guerra}}, {{Runeforged_Warpick|Pico de guerra forjado con runas}}, {{Battle_Pick|Pico de batalla}} y {{Strife_Pick|Pico de conflicto}} ahora tienen 1.4 ataques por segundo (antes 1.45)."
+    },
+    {
+      "id": "s44_b056",
+      "text_es": "{{Smithing_Hammer|Martillo de herrería}}, {{Spiked_Club|Porra con pinchos}}, {{Brigand_Mace|Maza de bandido}}, {{Jade_Club|Porra de jade}}, {{Calescent_Hammer|Martillo de calentamiento}}, {{Bandit_Mace|Maza de bandido}}, {{Molten_Hammer|Martillo fundido}}, {{Marauding_Mace|Maza merodeador}} y {{Akoyan_Club|Porra akoyana}} ahora tienen 1.4 ataques por segundo (antes 1.45)."
+    },
+    {
+      "id": "s44_b057",
+      "text_es": "{{Runeforged_Spiked_Club|Porra con pinchos forjada con runas}} ahora tiene 1.4 ataques por segundo (antes 1.5)."
+    },
+    {
+      "id": "s44_b058",
+      "text_es": "{{Slim_Mace|Maza liviana}}, {{Runeforged_Slim_Mace|Maza liviana forjada con runas}}, {{Flared_Mace|Maza ensanchada}} y {{Flanged_Mace|Maza con rebordes}} ahora tienen 1.45 ataques por segundo (antes 1.55)."
+    },
+    {
+      "id": "s44_b059",
+      "text_es": "{{Felled_Greatclub|Garrote talado}}, {{Runeforged_Felled_Greatclub|Garrote talado forjado con runas}} y {{Runemastered_Felled_Greatclub|Garrote talado perfeccionado con runas}} ahora tienen 1.2 ataques por segundo (antes 1.1)."
+    },
+    {
+      "id": "s44_b060",
+      "text_es": "{{Studded_Greatclub|Garrote remachado}}, {{Runeforged_Studded_Greatclub|Garrote remachado forjado con runas}} y {{Runemastered_Studded_Greatclub|Garrote remachado perfeccionado con runas}} ahora tienen 1.15 ataques por segundo (antes 1.1)."
+    },
+    {
+      "id": "s44_b061",
+      "text_es": "{{Forge_Maul|Mazo de forja}}, {{Runeforged_Forge_Maul|Mazo de forja forjado con runas}}, {{Blacksmith_Maul|Mazo del herrero}} y {{Anvil_Maul|Mazo de yunque}} ahora tienen 1.1 ataques por segundo (antes 1.05)."
+    },
+    {
+      "id": "s44_b062",
+      "text_es": "{{Oak_Greathammer|Gran martillo de roble}}, {{Runeforged_Oak_Greathammer|Gran martillo de roble forjado con runas}}, {{Runemastered_Oak_Greathammer|Gran martillo de roble perfeccionado con runas}} y {{Ironwood_Greathammer|Gran martillo de palofierro}} ahora tienen 1.05 ataques por segundo (antes 1)."
+    },
+    {
+      "id": "s44_b063",
+      "text_es": "{{Giant_Maul|Garrote gigante}} ahora tiene 1 ataque por segundo (antes 1.1)."
+    },
+    {
+      "id": "s44_b064",
+      "text_es": "{{Hefty_Quarterstaff|Bastón pesado}} y {{Skullcrusher_Quarterstaff|Bastón rompecráneos}} ahora tienen 1.25 ataques por segundo (antes 1.3)."
+    },
+    {
+      "id": "s44_b065",
+      "text_es": "{{Barrier_Quarterstaff|Bastón de barrera}}, {{Guardian_Quarterstaff|Bastón de guardián}} y {{Aegis_Quarterstaff|Bastón de égida}} ahora tienen 1.3 ataques por segundo (antes 1.4)."
+    },
+    {
+      "id": "s44_b066",
+      "text_es": "{{Barbarous_Quarterstaff|Bastón barbárico}} ahora tiene 1.3 ataques por segundo (antes 1.4) y una probabilidad base de impacto crítico del 13% (antes 12%)."
+    },
+    {
+      "id": "s44_b067",
+      "text_es": "{{Long_Quarterstaff|Bastón largo}}, {{Crackling_Quarterstaff|Bastón tormentoso}}, {{Steelpoint_Quarterstaff|Bastón con punta de acero}}, {{Slicing_Quarterstaff|Bastón cortante}}, {{Arcing_Quarterstaff|Bastón electrificante}}, {{Bladed_Quarterstaff|Bastón afilado}}, {{Striking_Quarterstaff|Bastón impactante}}, {{Bolting_Quarterstaff|Bastón tormentoso experto}}, {{Razor_Quarterstaff|Bastón de navajas}} y {{Runeforged_Long_Quarterstaff|Bastón largo forjado con runas}} ahora tienen 1.35 ataques por segundo (antes 1.4)."
+    },
+    {
+      "id": "s44_b068",
+      "text_es": "{{Crescent_Quarterstaff|Bastón de medialuna}}, {{Smooth_Quarterstaff|Bastón suave}}, {{Waxing_Quarterstaff|Bastón menguante}}, {{Lunar_Quarterstaff|Bastón lunar}}, {{Dreaming_Quarterstaff|Bastón soñador}} y {{Runeforged_Crescent_Quarterstaff|Bastón de medialuna forjado con runas}} ahora tienen 1.4 ataques por segundo (antes 1.5)."
+    },
+    {
+      "id": "s44_b069",
+      "text_es": "{{Sinister_Quarterstaff|Bastón siniestro}} ahora tiene 1.3 ataques por segundo (antes 1.4) y una probabilidad base de impacto crítico del 13% (antes 12%)."
+    },
+    {
+      "id": "s44_b070",
+      "text_es": "{{Gothic_Quarterstaff|Bastón gótico}} ahora tiene 1.3 ataques por segundo (antes 1.4) y una probabilidad base de impacto crítico del 13% (antes 12%)."
+    },
+    {
+      "id": "s44_b071",
+      "text_es": "{{Runeforged_Gothic_Quarterstaff|Bastón gótico forjado con runas}} ahora tiene una probabilidad base de impacto crítico del 13% (antes 12%)."
+    },
+    {
+      "id": "s44_b072",
+      "text_es": "{{Runemastered_Gothic_Quarterstaff|Bastón tormentoso perfeccionado con runas}} ahora tiene 1.5 ataques por segundo (antes 1.4) y una probabilidad base de impacto crítico del 13% (antes 12%)."
+    },
+    {
+      "id": "s44_b073",
+      "text_es": "El modificador implícito de {{Dyad_Crossbow|Ballesta de díada}}, {{Twin_Crossbow|Ballesta melliza}} y {{Gemini_Crossbow|Ballesta geminiana}} ahora hace que las habilidades de lluvia disparen un {{kw_Projectile|Proyectil}} adicional (antes cargaba un virote adicional). Esto no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b074",
+      "text_es": "El modificador implícito de {{Construct_Crossbow|Ballesta de construcción}}, {{Bleak_Crossbow|Ballesta lóbrega}} y {{Desolate_Crossbow|Ballesta desolada}} ahora carga un virote adicional. Esto no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b075",
+      "text_es": "El modificador implícito de {{Piercing_Crossbow|Ballesta perforante}} y {{Elegant_Crossbow|Ballesta elegante}} ahora permite a los virotes {{kw_Pierce|Perforar}} a un objetivo adicional (antes un 20-30% de probabilidad de {{kw_Pierce|Perforar}} a un enemigo). Esto no afecta a los objetos existentes."
+    },
+    {
+      "id": "s44_b076",
+      "text_es": "El modificador implícito de {{Blackfire_Crossbow|Ballesta de fuego negro}} ahora otorga un 30-40% de magnitud de {{kw_Ignite|Quemadura}} aumentada y el arma ahora inflige 6-36 de {{kw_Fire_Damage|Daño de fuego}}. Estos cambios no afectan a las {{kw_Crossbows|Ballestas}} existentes de esta base."
+    },
+    {
+      "id": "s44_b077",
+      "text_es": "La ballesta {{Trarthan_Cannon|Cañón trarthano}} ahora tiene además un modificador implícito que otorga un 15-25% de {{kw_Cooldown_Recovery_Rate|Velocidad de recuperación del enfriamiento}} aumentada para las {{kw_Grenade_Skills|Habilidades de granadas}}. Esto no afecta a los objetos existentes."
+    }
+  ]
+}

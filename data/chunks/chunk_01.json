@@ -1,0 +1,973 @@
+{
+  "chunkId": "chunk_01",
+  "sections": [
+    {
+      "id": "s01",
+      "title_en": "Introduction"
+    },
+    {
+      "id": "s02",
+      "title_en": "The Complete Six-Act Campaign"
+    },
+    {
+      "id": "s03",
+      "title_en": "Conquerors of Wraeclast League"
+    },
+    {
+      "id": "s04",
+      "title_en": "New Platforms and Languages"
+    },
+    {
+      "id": "s05",
+      "title_en": "New Class: The Duelist"
+    },
+    {
+      "id": "s06",
+      "title_en": "New Class: The Shadow"
+    },
+    {
+      "id": "s07",
+      "title_en": "Other New Skills"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Whispers of the Damned",
+      "es": "Whispers of the Damned",
+      "slug": "Whispers_of_the_Damned",
+      "category": "skill"
+    },
+    {
+      "en": "Gladiator's Prowess",
+      "es": "Gladiator's Prowess",
+      "slug": "Gladiators_Prowess",
+      "category": "skill"
+    },
+    {
+      "en": "Electrocution Trap",
+      "es": "Electrocution Trap",
+      "slug": "Electrocution_Trap",
+      "category": "skill"
+    },
+    {
+      "en": "The Master at Arms",
+      "es": "El Maestro de Armas",
+      "slug": "Master_at_Arms",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Cloak of Darkness",
+      "es": "Cloak of Darkness",
+      "slug": "Cloak_of_Darkness",
+      "category": "skill"
+    },
+    {
+      "en": "Shadow Extraction",
+      "es": "Shadow Extraction",
+      "slug": "Shadow_Extraction",
+      "category": "skill"
+    },
+    {
+      "en": "Contingency Plan",
+      "es": "Contingency Plan",
+      "slug": "Contingency_Plan",
+      "category": "skill"
+    },
+    {
+      "en": "Pestilent Volley",
+      "es": "Pestilent Volley",
+      "slug": "Pestilent_Volley",
+      "category": "skill"
+    },
+    {
+      "en": "Concussive Trap",
+      "es": "Concussive Trap",
+      "slug": "Concussive_Trap",
+      "category": "skill"
+    },
+    {
+      "en": "Echoing Strikes",
+      "es": "Echoing Strikes",
+      "slug": "Echoing_Strikes",
+      "category": "skill"
+    },
+    {
+      "en": "Ethereal Knives",
+      "es": "Ethereal Knives",
+      "slug": "Ethereal_Knives",
+      "category": "skill"
+    },
+    {
+      "en": "Scrap Collector",
+      "es": "Scrap Collector",
+      "slug": "Scrap_Collector",
+      "category": "skill"
+    },
+    {
+      "en": "Soul Extraction",
+      "es": "Soul Extraction",
+      "slug": "Soul_Extraction",
+      "category": "skill"
+    },
+    {
+      "en": "The Infiltrator",
+      "es": "El Infiltrador",
+      "slug": "Infiltrator",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Whirling Blades",
+      "es": "Whirling Blades",
+      "slug": "Whirling_Blades",
+      "category": "skill"
+    },
+    {
+      "en": "Blade of Night",
+      "es": "Blade of Night",
+      "slug": "Blade_of_Night",
+      "category": "skill"
+    },
+    {
+      "en": "Bloodied Blade",
+      "es": "Bloodied Blade",
+      "slug": "Bloodied_Blade",
+      "category": "skill"
+    },
+    {
+      "en": "Seething Metal",
+      "es": "Seething Metal",
+      "slug": "Seething_Metal",
+      "category": "skill"
+    },
+    {
+      "en": "Shadow Assault",
+      "es": "Shadow Assault",
+      "slug": "Shadow_Assault",
+      "category": "skill"
+    },
+    {
+      "en": "Blade Conduit",
+      "es": "Blade Conduit",
+      "slug": "Blade_Conduit",
+      "category": "skill"
+    },
+    {
+      "en": "Charged Slash",
+      "es": "Charged Slash",
+      "slug": "Charged_Slash",
+      "category": "skill"
+    },
+    {
+      "en": "Freezing Trap",
+      "es": "Freezing Trap",
+      "slug": "Freezing_Trap",
+      "category": "skill"
+    },
+    {
+      "en": "Rain of Steel",
+      "es": "Rain of Steel",
+      "slug": "Rain_of_Steel",
+      "category": "skill"
+    },
+    {
+      "en": "Shock and Awe",
+      "es": "Shock and Awe",
+      "slug": "Shock_and_Awe",
+      "category": "skill"
+    },
+    {
+      "en": "Slicing Winds",
+      "es": "Slicing Winds",
+      "slug": "Slicing_Winds",
+      "category": "skill"
+    },
+    {
+      "en": "Weaver's Trap",
+      "es": "Weaver's Trap",
+      "slug": "Weavers_Trap",
+      "category": "skill"
+    },
+    {
+      "en": "Arcane Parry",
+      "es": "Arcane Parry",
+      "slug": "Arcane_Parry",
+      "category": "skill"
+    },
+    {
+      "en": "Blade Plunge",
+      "es": "Blade Plunge",
+      "slug": "Blade_Plunge",
+      "category": "skill"
+    },
+    {
+      "en": "Blade Vortex",
+      "es": "Blade Vortex",
+      "slug": "Blade_Vortex",
+      "category": "skill"
+    },
+    {
+      "en": "Cluster Trap",
+      "es": "Cluster Trap",
+      "slug": "Cluster_Trap",
+      "category": "skill"
+    },
+    {
+      "en": "Grim Bargain",
+      "es": "Grim Bargain",
+      "slug": "Grim_Bargain",
+      "category": "skill"
+    },
+    {
+      "en": "Molten Forge",
+      "es": "Molten Forge",
+      "slug": "Molten_Forge",
+      "category": "skill"
+    },
+    {
+      "en": "Rending Dash",
+      "es": "Rending Dash",
+      "slug": "Rending_Dash",
+      "category": "skill"
+    },
+    {
+      "en": "The Assassin",
+      "es": "El Asesino",
+      "slug": "Assassin",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Viper Strike",
+      "es": "Viper Strike",
+      "slug": "Viper_Strike",
+      "category": "skill"
+    },
+    {
+      "en": "Viper's Bite",
+      "es": "Viper's Bite",
+      "slug": "Vipers_Bite",
+      "category": "skill"
+    },
+    {
+      "en": "Haemorrhage",
+      "es": "Haemorrhage",
+      "slug": "Haemorrhage",
+      "category": "skill"
+    },
+    {
+      "en": "Jagged Edge",
+      "es": "Jagged Edge",
+      "slug": "Jagged_Edge",
+      "category": "skill"
+    },
+    {
+      "en": "Poison Trap",
+      "es": "Poison Trap",
+      "slug": "Poison_Trap",
+      "category": "skill"
+    },
+    {
+      "en": "Worldcutter",
+      "es": "Worldcutter",
+      "slug": "Worldcutter",
+      "category": "skill"
+    },
+    {
+      "en": "Blood Rage",
+      "es": "Blood Rage",
+      "slug": "Blood_Rage",
+      "category": "skill"
+    },
+    {
+      "en": "Cobra Lash",
+      "es": "Latigazo de cobra",
+      "slug": "Cobra_Lash",
+      "category": "skill"
+    },
+    {
+      "en": "Eviscerate",
+      "es": "Eviscerate",
+      "slug": "Eviscerate",
+      "category": "skill"
+    },
+    {
+      "en": "Intimidate",
+      "es": "Intimidación",
+      "slug": "kw_Intimidate",
+      "category": "keyword"
+    },
+    {
+      "en": "Sand Scour",
+      "es": "Sand Scour",
+      "slug": "Sand_Scour",
+      "category": "skill"
+    },
+    {
+      "en": "The Knight",
+      "es": "El Caballero",
+      "slug": "Knight",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Duplicity",
+      "es": "Duplicity",
+      "slug": "Duplicity",
+      "category": "skill"
+    },
+    {
+      "en": "Earthrend",
+      "es": "Earthrend",
+      "slug": "Earthrend",
+      "category": "skill"
+    },
+    {
+      "en": "Fire Trap",
+      "es": "Fire Trap",
+      "slug": "Fire_Trap",
+      "category": "skill"
+    },
+    {
+      "en": "Nightmare",
+      "es": "Nightmare",
+      "slug": "Nightmare",
+      "category": "skill"
+    },
+    {
+      "en": "Null Trap",
+      "es": "Null Trap",
+      "slug": "Null_Trap",
+      "category": "skill"
+    },
+    {
+      "en": "Perforate",
+      "es": "Perforate",
+      "slug": "Perforate",
+      "category": "skill"
+    },
+    {
+      "en": "Sandblast",
+      "es": "Explosión de arena",
+      "slug": "Sandblast",
+      "category": "skill"
+    },
+    {
+      "en": "Sorceress",
+      "es": "Hechicera",
+      "slug": "Sorceress",
+      "category": "character"
+    },
+    {
+      "en": "Waystones",
+      "es": "Piedras guía",
+      "slug": "kw_Waystones",
+      "category": "keyword"
+    },
+    {
+      "en": "Detonate",
+      "es": "Detonate",
+      "slug": "Detonate",
+      "category": "skill"
+    },
+    {
+      "en": "Cyclone",
+      "es": "Cyclone",
+      "slug": "Cyclone",
+      "category": "skill"
+    },
+    {
+      "en": "Duelist",
+      "es": "Duelista",
+      "slug": "Duelist",
+      "category": "character"
+    },
+    {
+      "en": "Eclipse",
+      "es": "Eclipse",
+      "slug": "Eclipse",
+      "category": "skill"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Engage",
+      "es": "Engage",
+      "slug": "Engage",
+      "category": "skill"
+    },
+    {
+      "en": "Shadow",
+      "es": "Sombra",
+      "slug": "Shadow",
+      "category": "character"
+    },
+    {
+      "en": "Shroud",
+      "es": "Shroud",
+      "slug": "Shroud",
+      "category": "skill"
+    },
+    {
+      "en": "Skewer",
+      "es": "Skewer",
+      "slug": "Skewer",
+      "category": "skill"
+    }
+  ],
+  "items": [
+    {
+      "id": "s01_p01",
+      "kind": "paragraph",
+      "tag": null,
+      "text_en": "With the launch of Full Release, character creation for the Early Access Leagues has closed. All of your characters and items obtained in Early Access can still be accessed, but we highly encourage you to take part in the new Conquerors of Wraeclast or Standard Leagues."
+    },
+    {
+      "id": "s02_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The full release update adds Acts 5 and 6, the final chapters in the Path of Exile 2 storyline. Return to an Oriath ravaged by countless disasters, make your way through the horrors that await and put an end to the Twilight Order and the Beast once and for all!"
+    },
+    {
+      "id": "s02_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "There are 24 distinct areas to explore in Acts 5 and 6 combined"
+    },
+    {
+      "id": "s02_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "18 new Unique Bosses and over 20 new Champion Rare encounters."
+    },
+    {
+      "id": "s02_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added over 120 new base item types with new art in the style of Act 5 and 6"
+    },
+    {
+      "id": "s02_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Interludes have been removed. Content from the interludes has been moved elsewhere in the game."
+    },
+    {
+      "id": "s02_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "For more information check out pathofexile2.com/fullrelease"
+    },
+    {
+      "id": "s03_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "In the Conquerors of Wraeclast Challenge League, join Varric and his mercenaries and conquer Wraeclast!"
+    },
+    {
+      "id": "s03_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Explore the new endgame storyline and prevent the awakening of the ancient Blood Lord. Rescue new allies, locate enemy fortifications, deploy your troops on the battlefield, and lead your army to victory."
+    },
+    {
+      "id": "s03_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Build your ranks by recruiting skilled warriors to stand against the enemy army. Each unit has its own strengths and weaknesses, so choose your troops carefully. Once the battle begins, support your army by pushing into the enemy's back line and taking down their strongest fighters!"
+    },
+    {
+      "id": "s03_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "In each area throughout the campaign you will find small caches of supplies. Kill the monsters guarding them, grab them, and return to Varric to make your next battle plan."
+    },
+    {
+      "id": "s03_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "As you progress through the Campaign, you'll discover over 70 new points of interest, offering opportunities to recruit troops and take on unique missions."
+    },
+    {
+      "id": "s03_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "In the endgame, join Varric in establishing a stronghold for your growing army. Choose between three factions, each with its own style of fortress and unique troops to recruit."
+    },
+    {
+      "id": "s03_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Conquer castles to uncover their treasury rooms. Alongside piles of gold and useful items, you'll often find a new type of crafting material that lets you reforge your gear, replacing unwanted modifiers with random fractured modifiers which are then locked onto the item even when doing other crafts."
+    },
+    {
+      "id": "s03_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Conquerors of Wraeclast also introduces a new real-time endgame system that lets you delegate your Atlas progression to your own commanders."
+    },
+    {
+      "id": "s03_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Assign your commander with troops and Waystones, and they'll send their army to clear maps and collect the rewards."
+    },
+    {
+      "id": "s03_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "That's not all, there's also a new global feature available to everyone who has completed the endgame storyline."
+    },
+    {
+      "id": "s03_b011",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Team up with all the other players in your chosen faction to conquer Wraeclast! There are over 100 castles to siege across the league. Capture a castle from another faction to gain various benefits, including increased item rarity and access to special maps with rewarding modifiers. In addition, any castle held by your faction can serve as a launching point for exploring the Atlas."
+    },
+    {
+      "id": "s03_b012",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The new Conquerors of Wraeclast challenge league includes a new set of challenges in Path of Exile 2. Earn pieces of the Lordsworn Armour Set when you complete 2, 4, 6, and 8 challenges in Conquerors of Wraeclast. These challenge rewards are only obtainable in this league."
+    },
+    {
+      "id": "s03_b013",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "From the 1st challenge onwards and for every challenge after that, you will receive pieces of the Conquerors of Wraeclast Totem decoration to display in your hideout. The Totem Pole permanently showcases how many of the Conquerors of Wraeclast challenges you completed during the league."
+    },
+    {
+      "id": "s03_b014",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "With 1.0.0, there are Standard, Hardcore and Solo Self-Found variations of the Conquerors of Wraeclast challenge league available. They have the same core mechanics and items, and you can create private league versions of these leagues."
+    },
+    {
+      "id": "s03_b015",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Hardcore variations of Conquerors of Wraeclast are parented to their Standard Conquerors of Wraeclast equivalent, meaning if you die in Hardcore Conquerors of Wraeclast you can continue on in the Standard Conquerors of Wraeclast League."
+    },
+    {
+      "id": "s04_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added support for macOS, available for both the standalone Path of Exile client and Steam client."
+    },
+    {
+      "id": "s04_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added Turkish language support to Path of Exile 2."
+    },
+    {
+      "id": "s05_p01",
+      "kind": "paragraph",
+      "tag": null,
+      "text_en": "The Duelist learned to wield a blade in the brutal arenas of Oriath. Raised in the slums, he entered the arena to seek vengeance and bring justice to the fighters who abused their power. A skilled swordsman, he relies on speed, precision, and well-timed strikes to overwhelm his opponents."
+    },
+    {
+      "id": "s05_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added a new playable character class, the Duelist."
+    },
+    {
+      "id": "s05_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Ascendancy: The Knight"
+    },
+    {
+      "id": "s05_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Ascendancy: The Master at Arms"
+    },
+    {
+      "id": "s05_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added over 20 One Hand Sword base item types"
+    },
+    {
+      "id": "s05_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added over 20 Two Hand Sword base item types"
+    },
+    {
+      "id": "s05_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Arcane Parry."
+    },
+    {
+      "id": "s05_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Blade Conduit."
+    },
+    {
+      "id": "s05_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Blade Plunge."
+    },
+    {
+      "id": "s05_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Bloodied Blade."
+    },
+    {
+      "id": "s05_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Charged Slash."
+    },
+    {
+      "id": "s05_b011",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Cyclone."
+    },
+    {
+      "id": "s05_b012",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Earthrend."
+    },
+    {
+      "id": "s05_b013",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Echoing Strikes."
+    },
+    {
+      "id": "s05_b014",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Engage."
+    },
+    {
+      "id": "s05_b015",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Eviscerate."
+    },
+    {
+      "id": "s05_b016",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Gladiator's Prowess."
+    },
+    {
+      "id": "s05_b017",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Haemorrhage."
+    },
+    {
+      "id": "s05_b018",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Intimidate."
+    },
+    {
+      "id": "s05_b019",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Perforate."
+    },
+    {
+      "id": "s05_b020",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Rain of Steel."
+    },
+    {
+      "id": "s05_b021",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Rending Dash."
+    },
+    {
+      "id": "s05_b022",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Sand Scour."
+    },
+    {
+      "id": "s05_b023",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Sandblast."
+    },
+    {
+      "id": "s05_b024",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Seething Metal."
+    },
+    {
+      "id": "s05_b025",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Slicing Winds."
+    },
+    {
+      "id": "s05_b026",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Shock and Awe."
+    },
+    {
+      "id": "s05_b027",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Skewer."
+    },
+    {
+      "id": "s05_b028",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Worldcutter."
+    },
+    {
+      "id": "s06_p01",
+      "kind": "paragraph",
+      "tag": null,
+      "text_en": "The Shadow lurks unseen, using daggers, traps, and shades to bring down his foes. A descendant of the Perandus lineage, the Shadow once relied on his father’s wealth to save his life. Now, he owes a debt to the dark god Prospero, whose favour always comes at a price."
+    },
+    {
+      "id": "s06_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added a new playable character class, the Shadow."
+    },
+    {
+      "id": "s06_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Ascendancy: The Assassin"
+    },
+    {
+      "id": "s06_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Ascendancy: The Infiltrator"
+    },
+    {
+      "id": "s06_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added over 20 Dagger base item types."
+    },
+    {
+      "id": "s06_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added over 20 Trap base item types."
+    },
+    {
+      "id": "s06_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Blade of Night."
+    },
+    {
+      "id": "s06_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Blade Vortex."
+    },
+    {
+      "id": "s06_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Cloak of Darkness."
+    },
+    {
+      "id": "s06_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Cluster Trap."
+    },
+    {
+      "id": "s06_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Cobra Lash."
+    },
+    {
+      "id": "s06_b011",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Concussive Trap."
+    },
+    {
+      "id": "s06_b012",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Contingency Plan."
+    },
+    {
+      "id": "s06_b013",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Detonate."
+    },
+    {
+      "id": "s06_b014",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Duplicity."
+    },
+    {
+      "id": "s06_b015",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Eclipse."
+    },
+    {
+      "id": "s06_b016",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Electrocution Trap."
+    },
+    {
+      "id": "s06_b017",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Ethereal Knives."
+    },
+    {
+      "id": "s06_b018",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Fire Trap."
+    },
+    {
+      "id": "s06_b019",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Freezing Trap."
+    },
+    {
+      "id": "s06_b020",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Grim Bargain."
+    },
+    {
+      "id": "s06_b021",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Jagged Edge."
+    },
+    {
+      "id": "s06_b022",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Nightmare."
+    },
+    {
+      "id": "s06_b023",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Null Trap."
+    },
+    {
+      "id": "s06_b024",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Pestilent Volley."
+    },
+    {
+      "id": "s06_b025",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Poison Trap."
+    },
+    {
+      "id": "s06_b026",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Scrap Collector."
+    },
+    {
+      "id": "s06_b027",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Shadow Assault."
+    },
+    {
+      "id": "s06_b028",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Shadow Extraction."
+    },
+    {
+      "id": "s06_b029",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Shroud."
+    },
+    {
+      "id": "s06_b030",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Viper's Bite."
+    },
+    {
+      "id": "s06_b031",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Viper Strike."
+    },
+    {
+      "id": "s06_b032",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Weaver's Trap."
+    },
+    {
+      "id": "s06_b033",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Whirling Blades."
+    },
+    {
+      "id": "s06_b034",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Skill: Whispers of the Damned."
+    },
+    {
+      "id": "s07_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Mace Skill: Molten Forge."
+    },
+    {
+      "id": "s07_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Spear Skill: Blood Rage."
+    },
+    {
+      "id": "s07_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Sorceress Persistent Skill: Spirits of Solerai"
+    },
+    {
+      "id": "s07_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "New Occult Skill: Soul Extraction."
+    }
+  ]
+}

@@ -1,0 +1,1472 @@
+{
+  "chunkId": "chunk_03",
+  "sections": [],
+  "glossary": [
+    {
+      "en": "Corona of the Red Sun",
+      "es": "Corona del sol rojo",
+      "slug": "Corona_of_the_Red_Sun",
+      "category": "unique"
+    },
+    {
+      "en": "Critical Damage Bonus",
+      "es": "Bonificación de daño crítico",
+      "slug": "kw_Critical_Damage_Bonus",
+      "category": "keyword"
+    },
+    {
+      "en": "Mirror of Refraction",
+      "es": "Espejo de refracción",
+      "slug": "Mirror_of_Refraction",
+      "category": "skill"
+    },
+    {
+      "en": "The Infinite Pursuit",
+      "es": "La persecución infinita",
+      "slug": "The_Infinite_Pursuit",
+      "category": "unique"
+    },
+    {
+      "en": "Umbilicus Immortalis",
+      "es": "Umbilicus Immortalis",
+      "slug": "Umbilicus_Immortalis",
+      "category": "unique"
+    },
+    {
+      "en": "Doryani's Prototype",
+      "es": "Prototipo de Doryani",
+      "slug": "Doryanis_Prototype",
+      "category": "unique"
+    },
+    {
+      "en": "Rondel of Fragility",
+      "es": "Rondel de fragilidad",
+      "slug": "Rondel_of_Fragility",
+      "category": "unique"
+    },
+    {
+      "en": "Titanrot Cataphract",
+      "es": "Catafracto de titán",
+      "slug": "Titanrot_Cataphract",
+      "category": "unique"
+    },
+    {
+      "en": "Consecrated Ground",
+      "es": "Suelo consagrado",
+      "slug": "kw_Consecrated_Ground",
+      "category": "keyword"
+    },
+    {
+      "en": "The Dancing Mirage",
+      "es": "El espejismo bailarín",
+      "slug": "The_Dancing_Mirage",
+      "category": "unique"
+    },
+    {
+      "en": "Atziri's Contempt",
+      "es": "Desprecio de Atziri",
+      "slug": "Atziris_Contempt",
+      "category": "unique"
+    },
+    {
+      "en": "Decree of Loyalty",
+      "es": "Decreto de lealtad",
+      "slug": "Decree_of_Loyalty",
+      "category": "unique"
+    },
+    {
+      "en": "Ligurium Talisman",
+      "es": "Talismán Ligurium",
+      "slug": "Ligurium_Talisman",
+      "category": "unique"
+    },
+    {
+      "en": "Pinnacle of Power",
+      "es": "Pináculo de poder",
+      "slug": "Pinnacle_of_Power",
+      "category": "skill"
+    },
+    {
+      "en": "Thunderous Impact",
+      "es": "Thunderous Impact",
+      "slug": "Thunderous_Impact",
+      "category": "skill"
+    },
+    {
+      "en": "Bastion of Light",
+      "es": "Bastión de luz",
+      "slug": "Bastion_of_Light",
+      "category": "passive"
+    },
+    {
+      "en": "Crescendo Arrows",
+      "es": "Flechas in crescendo",
+      "slug": "kw_Crescendo_Arrows",
+      "category": "keyword"
+    },
+    {
+      "en": "Shattering Spite",
+      "es": "Rencor fragmentador",
+      "slug": "Shattering_Spite",
+      "category": "skill"
+    },
+    {
+      "en": "Stone of Lazhwar",
+      "es": "Piedra de Lazhwar",
+      "slug": "Stone_of_Lazhwar",
+      "category": "unique"
+    },
+    {
+      "en": "Surefooted Sigil",
+      "es": "Sello firme",
+      "slug": "Surefooted_Sigil",
+      "category": "unique"
+    },
+    {
+      "en": "Whispers of Doom",
+      "es": "Susurros de condenación",
+      "slug": "kw_Whispers_of_Doom",
+      "category": "keyword"
+    },
+    {
+      "en": "Arakaali's Gift",
+      "es": "Regalo de Arakaali",
+      "slug": "Arakaalis_Gift",
+      "category": "unique"
+    },
+    {
+      "en": "Atziri's Acuity",
+      "es": "Agudeza de Atziri",
+      "slug": "Atziris_Acuity",
+      "category": "unique"
+    },
+    {
+      "en": "Cadiro's Gambit",
+      "es": "Gambito de Cadiro",
+      "slug": "Cadiros_Gambit",
+      "category": "unique"
+    },
+    {
+      "en": "Coward's Legacy",
+      "es": "El legado del cobarde",
+      "slug": "Cowards_Legacy",
+      "category": "unique"
+    },
+    {
+      "en": "Doedre's Tenure",
+      "es": "Ocupación de Doedre",
+      "slug": "Doedres_Tenure",
+      "category": "unique"
+    },
+    {
+      "en": "Obern's Bastion",
+      "es": "Bastión de Obern",
+      "slug": "Oberns_Bastion",
+      "category": "unique"
+    },
+    {
+      "en": "Physical Damage",
+      "es": "Daño físico",
+      "slug": "kw_Physical_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Sundered Armour",
+      "es": "Armadura fisurada",
+      "slug": "kw_Sundered_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Zerphi's Serape",
+      "es": "Sarape de Zerphi",
+      "slug": "Zerphis_Serape",
+      "category": "unique"
+    },
+    {
+      "en": "Avatar of Fire",
+      "es": "Avatar de fuego",
+      "slug": "kw_Avatar_of_Fire",
+      "category": "keyword"
+    },
+    {
+      "en": "Diamond Arrows",
+      "es": "Flechas de diamante",
+      "slug": "kw_Diamond_Arrows",
+      "category": "keyword"
+    },
+    {
+      "en": "Empire's Grasp",
+      "es": "Agarre del imperio",
+      "slug": "Empires_Grasp",
+      "category": "unique"
+    },
+    {
+      "en": "Enfolding Dawn",
+      "es": "Amanecer envolvente",
+      "slug": "Enfolding_Dawn",
+      "category": "unique"
+    },
+    {
+      "en": "Increased Life",
+      "es": "Vida aumentada",
+      "slug": "kw_Increased_Life",
+      "category": "keyword"
+    },
+    {
+      "en": "Shocked Ground",
+      "es": "Suelo electrificado",
+      "slug": "kw_Shocked_Ground",
+      "category": "keyword"
+    },
+    {
+      "en": "Atziri's Rule",
+      "es": "Dictamen de Atziri",
+      "slug": "Atziris_Rule",
+      "category": "unique"
+    },
+    {
+      "en": "Carnage Heart",
+      "es": "Corazón de la matanza",
+      "slug": "Carnage_Heart",
+      "category": "unique"
+    },
+    {
+      "en": "Critical Hits",
+      "es": "Impactos críticos",
+      "slug": "kw_Critical_Hits",
+      "category": "keyword"
+    },
+    {
+      "en": "Edyrn's Tusks",
+      "es": "Edyrn's Tusks",
+      "slug": "Edyrns_Tusks",
+      "category": "unique"
+    },
+    {
+      "en": "Energy Shield",
+      "es": "Escudo de energía",
+      "slug": "kw_Energy_Shield",
+      "category": "keyword"
+    },
+    {
+      "en": "Radiant Grief",
+      "es": "Radiant Grief",
+      "slug": "Radiant_Grief",
+      "category": "unique"
+    },
+    {
+      "en": "Serpent's Egg",
+      "es": "Huevo de serpiente",
+      "slug": "Serpents_Egg",
+      "category": "unique"
+    },
+    {
+      "en": "Adonia's Ego",
+      "es": "Ego de Adonia",
+      "slug": "Adonias_Ego",
+      "category": "unique"
+    },
+    {
+      "en": "Chaos Damage",
+      "es": "Daño de caos",
+      "slug": "kw_Chaos_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Ezomyte Peak",
+      "es": "Ezomyte Peak",
+      "slug": "Ezomyte_Peak",
+      "category": "unique"
+    },
+    {
+      "en": "Heart of Ice",
+      "es": "Corazón de hielo",
+      "slug": "Heart_of_Ice",
+      "category": "skill"
+    },
+    {
+      "en": "Intelligence",
+      "es": "Inteligencia",
+      "slug": "kw_Intelligence",
+      "category": "keyword"
+    },
+    {
+      "en": "Light Radius",
+      "es": "Radio de iluminación",
+      "slug": "kw_Light_Radius",
+      "category": "keyword"
+    },
+    {
+      "en": "Quatl's Molt",
+      "es": "Muda de Quatl",
+      "slug": "Quatls_Molt",
+      "category": "unique"
+    },
+    {
+      "en": "Rawhide Belt",
+      "es": "Cinturón de cuero crudo",
+      "slug": "Rawhide_Belt",
+      "category": "base"
+    },
+    {
+      "en": "Xoph's Blood",
+      "es": "Xoph's Blood",
+      "slug": "Xophs_Blood",
+      "category": "unique"
+    },
+    {
+      "en": "Bristleboar",
+      "es": "Cuero de jabalí",
+      "slug": "Bristleboar",
+      "category": "unique"
+    },
+    {
+      "en": "Empowerment",
+      "es": "Potenciación",
+      "slug": "kw_Empowerment",
+      "category": "keyword"
+    },
+    {
+      "en": "Fire Damage",
+      "es": "Daño de fuego",
+      "slug": "kw_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Life Flasks",
+      "es": "Frascos de vida",
+      "slug": "Life_Flasks",
+      "category": "passive"
+    },
+    {
+      "en": "Pandemonius",
+      "es": "Pandemonius",
+      "slug": "Pandemonius",
+      "category": "unique"
+    },
+    {
+      "en": "Resistances",
+      "es": "Resistencias",
+      "slug": "kw_Resistances",
+      "category": "keyword"
+    },
+    {
+      "en": "Skill Speed",
+      "es": "Velocidad de habilidades",
+      "slug": "kw_Skill_Speed",
+      "category": "keyword"
+    },
+    {
+      "en": "Thunderstep",
+      "es": "Thunderstep",
+      "slug": "Thunderstep",
+      "category": "unique"
+    },
+    {
+      "en": "Tidebreaker",
+      "es": "Destructor de mareas",
+      "slug": "Tidebreaker",
+      "category": "unique"
+    },
+    {
+      "en": "Ab Aeterno",
+      "es": "Ab Aeterno",
+      "slug": "Ab_Aeterno",
+      "category": "unique"
+    },
+    {
+      "en": "Blackflame",
+      "es": "Llama negra",
+      "slug": "Blackflame",
+      "category": "unique"
+    },
+    {
+      "en": "Divine Orb",
+      "es": "Orbe divino",
+      "slug": "Divine_Orb",
+      "category": "currency"
+    },
+    {
+      "en": "Efficiency",
+      "es": "Eficiencia",
+      "slug": "kw_Efficiency",
+      "category": "keyword"
+    },
+    {
+      "en": "Hit Damage",
+      "es": "Daño de impactos",
+      "slug": "kw_Hit_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Life Leech",
+      "es": "Absorción de vida",
+      "slug": "kw_Life_Leech",
+      "category": "keyword"
+    },
+    {
+      "en": "Light Stun",
+      "es": "Aturdimiento leve",
+      "slug": "kw_Light_Stun",
+      "category": "keyword"
+    },
+    {
+      "en": "Nightscale",
+      "es": "Escama nocturna",
+      "slug": "Nightscale",
+      "category": "unique"
+    },
+    {
+      "en": "Powertread",
+      "es": "Pisadas de poder",
+      "slug": "Powertread",
+      "category": "unique"
+    },
+    {
+      "en": "Pragmatism",
+      "es": "Pragmatismo",
+      "slug": "Pragmatism",
+      "category": "unique"
+    },
+    {
+      "en": "Soul Eater",
+      "es": "Devorador de almas",
+      "slug": "kw_Soul_Eater",
+      "category": "keyword"
+    },
+    {
+      "en": "Trampletoe",
+      "es": "Aplastadedos",
+      "slug": "Trampletoe",
+      "category": "unique"
+    },
+    {
+      "en": "Windscream",
+      "es": "Grito de viento",
+      "slug": "Windscream",
+      "category": "unique"
+    },
+    {
+      "en": "Dexterity",
+      "es": "Destreza",
+      "slug": "kw_Dexterity",
+      "category": "keyword"
+    },
+    {
+      "en": "Possessed",
+      "es": "Poseído",
+      "slug": "kw_Possessed",
+      "category": "keyword"
+    },
+    {
+      "en": "Sacrifice",
+      "es": "Sacrificio",
+      "slug": "kw_Sacrifice",
+      "category": "keyword"
+    },
+    {
+      "en": "Accuracy",
+      "es": "Precisión",
+      "slug": "kw_Accuracy",
+      "category": "keyword"
+    },
+    {
+      "en": "Bleeding",
+      "es": "Sangrado",
+      "slug": "kw_Bleeding",
+      "category": "keyword"
+    },
+    {
+      "en": "Leylines",
+      "es": "Líneas ley",
+      "slug": "Leylines",
+      "category": "skill"
+    },
+    {
+      "en": "Low Life",
+      "es": "Vida baja",
+      "slug": "kw_Low_Life",
+      "category": "keyword"
+    },
+    {
+      "en": "Nebuloch",
+      "es": "Nebuloch",
+      "slug": "Nebuloch",
+      "category": "unique"
+    },
+    {
+      "en": "Overflow",
+      "es": "Rebosamiento",
+      "slug": "kw_Overflow",
+      "category": "keyword"
+    },
+    {
+      "en": "Overkill",
+      "es": "Excesivo",
+      "slug": "kw_Overkill",
+      "category": "keyword"
+    },
+    {
+      "en": "Presence",
+      "es": "Presencia",
+      "slug": "kw_Presence",
+      "category": "keyword"
+    },
+    {
+      "en": "Recently",
+      "es": "Recientemente",
+      "slug": "kw_Recently",
+      "category": "keyword"
+    },
+    {
+      "en": "Remnants",
+      "es": "Remanentes",
+      "slug": "kw_Remnants",
+      "category": "keyword"
+    },
+    {
+      "en": "Tailwind",
+      "es": "Viento a favor",
+      "slug": "kw_Tailwind",
+      "category": "keyword"
+    },
+    {
+      "en": "Verisium",
+      "es": "Verisium",
+      "slug": "Verisium",
+      "category": "currency"
+    },
+    {
+      "en": "Withered",
+      "es": "Marchitamiento",
+      "slug": "kw_Withered",
+      "category": "keyword"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Debuffs",
+      "es": "Efectos nocivos",
+      "slug": "kw_Debuffs",
+      "category": "keyword"
+    },
+    {
+      "en": "Despair",
+      "es": "Desesperación",
+      "slug": "kw_Despair",
+      "category": "keyword"
+    },
+    {
+      "en": "Evasion",
+      "es": "Evasion",
+      "slug": "kw_Evasion",
+      "category": "keyword"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Minions",
+      "es": "Esbirros",
+      "slug": "kw_Minions",
+      "category": "keyword"
+    },
+    {
+      "en": "Shatter",
+      "es": "Hacerse añicos",
+      "slug": "kw_Shatter",
+      "category": "keyword"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Charms",
+      "es": "Viales",
+      "slug": "kw_Charms",
+      "category": "keyword"
+    },
+    {
+      "en": "Frozen",
+      "es": "Congelado",
+      "slug": "kw_Frozen",
+      "category": "keyword"
+    },
+    {
+      "en": "Gloves",
+      "es": "Guantes",
+      "slug": "Gloves",
+      "category": "base"
+    },
+    {
+      "en": "Ignite",
+      "es": "Quemadura",
+      "slug": "kw_Ignite",
+      "category": "keyword"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Blind",
+      "es": "Ceguera",
+      "slug": "kw_Blind",
+      "category": "keyword"
+    },
+    {
+      "en": "Boots",
+      "es": "Botas",
+      "slug": "Boots",
+      "category": "base"
+    },
+    {
+      "en": "Chain",
+      "es": "Encadenar",
+      "slug": "kw_Chain",
+      "category": "keyword"
+    },
+    {
+      "en": "Leech",
+      "es": "Absorción",
+      "slug": "kw_Leech",
+      "category": "keyword"
+    },
+    {
+      "en": "Lucky",
+      "es": "Afortunado",
+      "slug": "kw_Lucky",
+      "category": "keyword"
+    },
+    {
+      "en": "Power",
+      "es": "Energía",
+      "slug": "kw_Power",
+      "category": "keyword"
+    },
+    {
+      "en": "Rage",
+      "es": "Furia",
+      "slug": "kw_Rage",
+      "category": "keyword"
+    },
+    {
+      "en": "Stun",
+      "es": "Aturdimiento",
+      "slug": "kw_Stun",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s08_b092",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Ligurium Talisman."
+    },
+    {
+      "id": "s08_b092_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now has the Self Sacrifice Skill, which lets you sacrifice your life to regenerate more of that back as Energy Shield. This does not affect existing items."
+    },
+    {
+      "id": "s08_b093",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Nebuloch."
+    },
+    {
+      "id": "s08_b093_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "No longer has Attacks consume an Endurance Charge if able to Critically Hit."
+    },
+    {
+      "id": "s08_b093_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It now consumes an Endurance Charge to gain 150% of damage as extra Chaos Damage and also has 40-75% increased Critical Hit Chance. Existing items are unaffected by this change."
+    },
+    {
+      "id": "s08_b094",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Nightscale."
+    },
+    {
+      "id": "s08_b094_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants the Siren's Scales Skill, a persistent buff which, while active, drains mana and reduces physical and cold damage taken."
+    },
+    {
+      "id": "s08_b094_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "It no longer has Cannot Regenerate Mana if you haven't dealt a Critical Hit Recently."
+    },
+    {
+      "id": "s08_b094_c03",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now grants 100% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently (previously 150%), and 30-40% increased Critical Hit Chance (previously 30-50%). A Divine Orb can be used to update the values on existing items, if you really wanted to."
+    },
+    {
+      "id": "s08_b095",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Pragmatism."
+    },
+    {
+      "id": "s08_b095_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Is now found on the Maji Platemail base item type."
+    },
+    {
+      "id": "s08_b095_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has 200-260% Increased Armour and Evasion (previously 200-300%)."
+    },
+    {
+      "id": "s08_b095_c03",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now has +17% to Chaos Resistance (previously -17% to Chaos Resistance)."
+    },
+    {
+      "id": "s08_b095_c04",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now also has +1-3 Charm Slots."
+    },
+    {
+      "id": "s08_b095_c05",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "No longer has Charms use no Charges. It now has Charms cannot be used, and Grants Wildwood Empowerment Bonuses based on your Charms. Wildwood Empowerment Bonuses are buffs that are tied to each equipped charm which also includes unique bonuses for Unique charms."
+    },
+    {
+      "id": "s08_b096",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Reworked Unique item: Obern's Bastion."
+    },
+    {
+      "id": "s08_b096_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now also grants the Bastion of Light Skill. While stationary a Bastion of Light starts to charge. When fully charged, Consecrated Ground is placed at your feet and grants the Bastion of Light Buff which provides Life Regeneration, Movement Speed, Elemental Ailment Immunity and Light Stun Immunity."
+    },
+    {
+      "id": "s08_b097",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Pandemonius."
+    },
+    {
+      "id": "s08_b097_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants the Heart of Ice Skill, which chills enemies in your Presence."
+    },
+    {
+      "id": "s08_b097_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants Hits against Frozen Enemies treat Monster Elemental Resistances values as inverted, Blind Chilled enemies on Hit, and 50-100% to Cold Resistance."
+    },
+    {
+      "id": "s08_b097_c03",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Existing items are not affected by these changes."
+    },
+    {
+      "id": "s08_b098",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Powertread."
+    },
+    {
+      "id": "s08_b098_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants 20% chance for Remnants to be Power Charge remnants instead."
+    },
+    {
+      "id": "s08_b098_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants Power Leylines Skill, which allow you to see powerful leylines on the ground which grant you power charges for standing on them"
+    },
+    {
+      "id": "s08_b098_c03",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer grants 12% increased Critical Damage Bonus per Power Charge."
+    },
+    {
+      "id": "s08_b098_c04",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Existing items will not be affected by these changes."
+    },
+    {
+      "id": "s08_b099",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Quatl's Molt."
+    },
+    {
+      "id": "s08_b099_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants the Serpent Bearer Skill. While active, this Skill stores Venom while you Sprint. When your sprint ends, this skill is Triggered to unleash the stored Venom to damage and apply Necrotic Poison to enemies around you."
+    },
+    {
+      "id": "s08_b099_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "It also now grants +17-31% Chaos Resistance (previously +17-23%). Existing versions of this Unique can try to obtain better Chaos Resistance values with a Divine Orb, but cannot receive the new Skill."
+    },
+    {
+      "id": "s08_b100",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Radiant Grief."
+    },
+    {
+      "id": "s08_b100_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants +25-35% to Fire Resistance (previously 15-25%), existing items can be upgraded with a Divine Orb."
+    },
+    {
+      "id": "s08_b100_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants Increases and Reductions to Light Radius also apply to Ignite Magnitude, and +30-50 to Maximum Life."
+    },
+    {
+      "id": "s08_b100_c03",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "No longer has Enemies in your Presence are Ignited as though dealt 200 Base Fire Damage."
+    },
+    {
+      "id": "s08_b100_c04",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It now grants the Radiance Skill, which ignites enemies in an area, and increases to Light Radius also apply to Area of effect for the Radiance Skill. The goal of making this a skill is to allow the Ignite to scale with increased levels and the ability to socket supports."
+    },
+    {
+      "id": "s08_b100_c05",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "The Radiant Grief Runemastered Verisium Upgrade no longer grants 30-50% increased Ignite Magnitude. Existing items will not be affected by this change."
+    },
+    {
+      "id": "s08_b101",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Rondel of Fragility."
+    },
+    {
+      "id": "s08_b101_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants 10% increased Skill Speed (previously 15-30%), 12-15% increased Critical Hit Chance (previously 20-30%), 20-30% increased Damage (previously 30-50%), and -10% to all Elemental Resistances (previously -30%)."
+    },
+    {
+      "id": "s08_b101_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants the Empower Medallion Skill, which grants a stacking Buff that increases the effect of Modifiers on this Amulet."
+    },
+    {
+      "id": "s08_b101_c03",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Existing items can be updated to the new values with a Divine Orb."
+    },
+    {
+      "id": "s08_b102",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique Item: Serpent's Egg"
+    },
+    {
+      "id": "s08_b102_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Is now Incubating a New Modifier when dropped. After killing 1000 monsters while the amulet is equipped, it will hatch. Existing items will sadly remain unhatchable."
+    },
+    {
+      "id": "s08_b103",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Surefooted Sigil."
+    },
+    {
+      "id": "s08_b103_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants +10-15 Dexterity (previously +5-15), existing items can be updated with a Divine Orb."
+    },
+    {
+      "id": "s08_b103_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants Skills which leap into the air grant Agility when you land. Agility is a buff which grants you the benefits of sprinting temporarily."
+    },
+    {
+      "id": "s08_b104",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Stone of Lazhwar."
+    },
+    {
+      "id": "s08_b104_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants 20-30% increased Mana Cost Efficiency, +5% chance to Block per 10% of Maximum Mana you have, and Lose 5% of Maximum Mana when you block."
+    },
+    {
+      "id": "s08_b104_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It no longer has +15-25% chance to Block while holding a Focus."
+    },
+    {
+      "id": "s08_b104_c03",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "These changes do not affect existing items."
+    },
+    {
+      "id": "s08_b105",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Trampletoe."
+    },
+    {
+      "id": "s08_b105_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Deal 30% of Overkill damage to enemies within 2 metres of the enemy killed no longer scales with your damage modifiers (as it is already scaled by the original Hit)."
+    },
+    {
+      "id": "s08_b105_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It now deals damage proportional to the damage dealt of the Overkilling Hit (instead of always dealing Physical damage), this affects existing items."
+    },
+    {
+      "id": "s08_b105_c03",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now provides 20% increased Movement Speed (previously 15%), existing versions of this Unique can be updated to the new value with a Divine Orb."
+    },
+    {
+      "id": "s08_b106",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: The Dancing Mirage."
+    },
+    {
+      "id": "s08_b106_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Has been renamed to Vow of Noama."
+    },
+    {
+      "id": "s08_b106_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants the Dancing Mirages Skill, which lets you retrace your steps teleporting to your past location and gaining 10 Tailwind stacks. Existing Items will not be affected by this change."
+    },
+    {
+      "id": "s08_b107",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique Item: The Infinite Pursuit."
+    },
+    {
+      "id": "s08_b107_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants the Bonespear Field Skill, which stomps the ground causing a field of bone spears to burst out of the ground in front of you. The spears remain for a duration, or explode when enemies touch them, damaging, Maiming and Impaling them."
+    },
+    {
+      "id": "s08_b107_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grant 10-20% increased Hazard Critical Hit Chance, 50% increased Hazard Critical Hit Damage Bonus and 15% Movement Speed (previously 10%). Existing versions of this Unique can be updated to the new Movement Speed value with a Divine Orb."
+    },
+    {
+      "id": "s08_b107_c03",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "The Boots no longer grant increased chance to be afflicted by ailments when hit, or 25% increased Movement Speed while affected by an Ailment."
+    },
+    {
+      "id": "s08_b108",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Thunderstep."
+    },
+    {
+      "id": "s08_b108_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Can once again be obtained."
+    },
+    {
+      "id": "s08_b108_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "They now have 80-100% increased Evasion Rating, 15-25% increased Movement Speed, +10-15 to Dexterity, and +30-50% Lightning Resistance."
+    },
+    {
+      "id": "s08_b108_c03",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants the Thunderous Impact Skill, and Skills which Leap into the air Trigger Thunderous Impact when you land. Thunderous Impact slams the ground with thunderous force, dealing attack damage which isn't based on your equipped weapon, and leaving Shocked Ground in the area. Existing items are not affected by these changes."
+    },
+    {
+      "id": "s08_b109",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Reworked Unique item: Tidebreaker."
+    },
+    {
+      "id": "s08_b109_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now has 140-180% increased Physical Damage (previously 120-150%), existing items can be updated to the new values with a Divine Orb."
+    },
+    {
+      "id": "s08_b109_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "It also now grants the Anchor Drop Skill which after Heavy Stunning a Rare or Unique enemy, causes you to receive the aid of the Brine King to send a massive Anchor that falls from the sky onto your target, Slamming into the ground after a short delay to deal immense damage and Crush your enemies."
+    },
+    {
+      "id": "s08_b110",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Reworked Unique item: Titanrot Cataphract."
+    },
+    {
+      "id": "s08_b110_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants Cannot be Light Stunned, and the Stone Ward Skill, which builds up stone when you prevent damage, after building up enough, forms the stone into your own suit of armour, granting you guard for a duration. Existing items will not be affected by these changes."
+    },
+    {
+      "id": "s08_b111",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Umbilicus Immortalis"
+    },
+    {
+      "id": "s08_b111_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "No longer has 30-40% reduced Flask Effect Duration, 20-30% increased Flask Charges gained, or Minions cannot Die while affected by a Life Flask."
+    },
+    {
+      "id": "s08_b111_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It now has Minions have 20-30% increased maximum Life, Undead Minions Cannot be Killed, and Undead Minions deal 5% less Damage per 5% of maximum Life they have missing."
+    },
+    {
+      "id": "s08_b111_c03",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It also now has +20-30 to Intelligence, Your Life Flask also applies to your Minions, and Life Flasks gain 0.5 Charges per second."
+    },
+    {
+      "id": "s08_b111_c04",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "It is now found on the Rawhide Belt base item type."
+    },
+    {
+      "id": "s08_b111_c05",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Existing items will not be affected by these changes."
+    },
+    {
+      "id": "s08_b112",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Reworked Unique item: Windscream."
+    },
+    {
+      "id": "s08_b112_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants 15-20% Movement Speed (previously 10-20%), and existing Items can be updated with a Divine Orb."
+    },
+    {
+      "id": "s08_b112_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants Whispers of Doom."
+    },
+    {
+      "id": "s08_b113",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Xoph's Blood."
+    },
+    {
+      "id": "s08_b113_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants Avatar of Fire and 10-20% of Non-Fire Damage is taken as Fire Damage. Existing items will not receive these changes."
+    },
+    {
+      "id": "s08_b114",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Reworked Unique item: Zerphi's Serape."
+    },
+    {
+      "id": "s08_b114_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Is now found on the Torment Jacket base item type, with a level requirement of 65."
+    },
+    {
+      "id": "s08_b114_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants 210-270% Increased Evasion and Energy Shield, Life Regeneration can Overflow Maximum Life, and -50 to 0% less Life Regeneration Rate."
+    },
+    {
+      "id": "s08_b114_c03",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "It also now grants Lose 1% of Life per second while you have a Soul, 2-4% Increased Life Regeneration Rate per Soul, and Soul Eater."
+    },
+    {
+      "id": "s08_b114_c04",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Existing Items will not be affected by these changes."
+    },
+    {
+      "id": "s08_b115",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Adonia's Ego"
+    },
+    {
+      "id": "s08_b115_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "The Pinnacle of Power skill now has a base duration of 12 seconds (previously 5 seconds per power charge consumed)."
+    },
+    {
+      "id": "s08_b116",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: Ab Aeterno."
+    },
+    {
+      "id": "s08_b116_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grant 30% Movement Speed (previously 15-30%). Existing versions of this Unique can be updated to the new value with a Divine Orb."
+    },
+    {
+      "id": "s08_b117",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique Item: Arakaali's Gift."
+    },
+    {
+      "id": "s08_b117_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants Recover Life equal to 40-60% of Mana Flask's Recovery Amount when used (previously 15-20%). Existing versions of this Unique can be updated using a Divine Orb."
+    },
+    {
+      "id": "s08_b118",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Atziri's Acuity."
+    },
+    {
+      "id": "s08_b118_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Can no longer have the Chance to Bleed on Hit Mutated Modifier, this has been replaced with a Mutated Modifier that provides 30-50% increased Magnitude of Bleeding you inflict."
+    },
+    {
+      "id": "s08_b119",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced unique item: Atziri's Contempt"
+    },
+    {
+      "id": "s08_b119_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Shattering Spite, granted by the Atziri's Contempt Unique Spear: Now has 0.45 seconds Added Attack Time (previously 0.35 seconds Total Attack Time)."
+    },
+    {
+      "id": "s08_b120",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique Item: Atziri's Rule."
+    },
+    {
+      "id": "s08_b120_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "The Mirror of Refraction skill can no longer create additional Projectiles from shattering Mirrors."
+    },
+    {
+      "id": "s08_b121",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Blackflame."
+    },
+    {
+      "id": "s08_b121_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has Withered you inflict also increased Fire Hit Damage Taken (previously all Fire Damage Taken)."
+    },
+    {
+      "id": "s08_b122",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Bristleboar."
+    },
+    {
+      "id": "s08_b122_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer grants 3-5 Life Regenerated Per Second."
+    },
+    {
+      "id": "s08_b122_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants +15-20 to Maximum Rage, and Rage Grants 1 Life Regenerated Per second."
+    },
+    {
+      "id": "s08_b122_c03",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Also now has Gain 30 Rage when Critically Hit by an enemy (previously +10), existing versions of this Unique can be updated to the new values with a Divine Orb."
+    },
+    {
+      "id": "s08_b123",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Rebalanced Unique item: Cadiro's Gambit."
+    },
+    {
+      "id": "s08_b123_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has Crescendo Arrows Chain 6 additional times (previously Crescendo Arrows Chain 6 additional times, and deals 60% increased Damage for each time they have Chained)."
+    },
+    {
+      "id": "s08_b123_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has Critical Hit Chance with Diamond Arrows is Lucky with 60% increased Critical Damage Bonus (previously All Hits with Diamond Arrows are Critical Hits with 60% increased Critical Damage Bonus)."
+    },
+    {
+      "id": "s08_b124",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Carnage Heart."
+    },
+    {
+      "id": "s08_b124_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants 25% of Physical Attack Damage Leeched as Life, and no longer grants 100-200% increased amount of Life Leeched. Existing items will not be affected by these changes."
+    },
+    {
+      "id": "s08_b124_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants gain 50% damage while leeching (previously 25-50%). A Divine Orb can be used on existing items to obtain the new value."
+    },
+    {
+      "id": "s08_b125",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Corona of the Red Sun."
+    },
+    {
+      "id": "s08_b125_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer grants Accuracy Rating."
+    },
+    {
+      "id": "s08_b125_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "It now grants 40-60% increased Armour, Leech 5-15% of Physical Attack Damage as Life against Ignited Enemies, and Life Leech Recovers based on Fire Damage as well as Physical Damage. Existing items will not be affected by these changes."
+    },
+    {
+      "id": "s08_b126",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Coward's Legacy."
+    },
+    {
+      "id": "s08_b126_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants 5% increased Movement Speed, You are Cursed with Despair, and You count as on Low Life (previously while at 75% of maximum Life or Below). Existing items are unaffected by these changes."
+    },
+    {
+      "id": "s08_b127",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Decree of Loyalty."
+    },
+    {
+      "id": "s08_b127_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now has 100-200% Increased Armour and Energy Shield (previously 200-300%)."
+    },
+    {
+      "id": "s08_b128",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: Doedre's Tenure."
+    },
+    {
+      "id": "s08_b128_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now has Spells have +0.1 second to Total Cast Time (previously 15-25% reduced cast speed). Existing versions of these Gloves will not be affected."
+    },
+    {
+      "id": "s08_b129",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rebalanced Unique item: Doryani's Prototype."
+    },
+    {
+      "id": "s08_b129_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Now also provides -20 to -40% Lightning Resistance. Existing items will be unaffected by this change."
+    },
+    {
+      "id": "s08_b129_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Can no longer gain the cultivated modifier that grants lightning resistance."
+    },
+    {
+      "id": "s08_b130",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Edyrn's Tusks."
+    },
+    {
+      "id": "s08_b130_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Now grants Cannot be Heavy Stunned While Sprinting, and Possessed by Spirit of the Boar."
+    },
+    {
+      "id": "s08_b130_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer has 50% reduced Slowing Potency of Debuffs on You."
+    },
+    {
+      "id": "s08_b130_c03",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer grants 50% chance to inflict Bleeding on Hit."
+    },
+    {
+      "id": "s08_b130_c04",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Existing Items are not affected by these changes."
+    },
+    {
+      "id": "s08_b131",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Rebalanced Unique item: Empire's Grasp."
+    },
+    {
+      "id": "s08_b131_c01",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "No longer grant 10-20% increased Global Physical Damage."
+    },
+    {
+      "id": "s08_b131_c02",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants Sundered Armour on Knocking back enemies with Fully Broken Armour. Existing Items will not have these changes."
+    },
+    {
+      "id": "s08_b132",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: Enfolding Dawn"
+    },
+    {
+      "id": "s08_b132_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants +10-20% All Elemental Resistances (previously +5-15%). Existing items can be buffed with a Divine Orb."
+    },
+    {
+      "id": "s08_b133",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rebalanced Unique item: Ezomyte Peak."
+    },
+    {
+      "id": "s08_b133_c01",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Now grants +100-160 to Stun Threshold, and 15-25% increased Area of Effect (previously 10-20%). A Divine Orb can be used on existing items to receive the new Area of Effect values."
+    }
+  ]
+}

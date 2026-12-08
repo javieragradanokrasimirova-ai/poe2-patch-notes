@@ -1,0 +1,399 @@
+{
+  "chunkId": "chunk_09",
+  "sections": [
+    {
+      "id": "s32",
+      "title_es": "Cambios en las habilidades de arco"
+    },
+    {
+      "id": "s33",
+      "title_es": "Cambios en las habilidades de ballesta"
+    },
+    {
+      "id": "s34",
+      "title_es": "Cambios en las habilidades elementales"
+    },
+    {
+      "id": "s35",
+      "title_es": "Cambios en las habilidades de maza"
+    },
+    {
+      "id": "s36",
+      "title_es": "Cambios en las habilidades ocultistas"
+    }
+  ],
+  "items": [
+    {
+      "id": "s32_b001",
+      "text_es": "{{Detonating_Arrow|Flecha detonadora}}: El coste de maná base se ha reducido un 20%."
+    },
+    {
+      "id": "s32_b002",
+      "text_es": "{{Electrocuting_Arrow|Flecha paralizante}}: Ahora tiene \"Los impactos contra objetivos con varas adheridas obtienen un 20% del daño como {{kw_Extra_Lightning_Damage|Daño de rayo extra}}\" de forma predeterminada."
+    },
+    {
+      "id": "s32_b003",
+      "text_es": "{{Escape_Shot|Disparo de huida}}: Ahora tiene 0.4 segundos de tiempo de ataque añadido (antes 0.4 segundos de tiempo de ataque total). Distancia recorrida reducida un 15%. Ahora tiene un tiempo mínimo de uso de 0.5 segundos. Los {{kw_Ice_Fragments|Fragmentos de hielo}} ahora infligen un 60-245% de daño (antes 60-187%)."
+    },
+    {
+      "id": "s32_b004",
+      "text_es": "{{Gas_Arrow|Flecha de gas}}: La nube de gas ahora aplica un {{kw_Poison|Veneno}} necrótico. La explosión ahora inflige un 307-876% de daño de ataque a niveles de gema 7-20 (antes 147-281%), y la nube de gas ahora inflige un 273-779% de daño de ataque (antes 115-218%)."
+    },
+    {
+      "id": "s32_b005",
+      "text_es": "{{Ice_Shot|Disparo de hielo}}: Ahora se ofrece como gema de habilidad de grado 5. Ya no se puede modificar la cantidad de proyectiles de las esquirlas. Las esquirlas ahora disparan 7 proyectiles a todos los niveles (antes 8-11 a niveles de gema 9-20)."
+    },
+    {
+      "id": "s32_b006",
+      "text_es": "Flechas con punta de hielo: Ahora se ofrece como gema de habilidad de grado 9. Los {{kw_Ice_Fragments|Fragmentos de hielo}} ahora solo pueden activarse una vez por enemigo y por uso de la habilidad."
+    },
+    {
+      "id": "s32_b007",
+      "text_es": "{{Lightning_Arrow|Flecha de rayo}}: La velocidad de ataque ahora es del 100% de la base (antes 90%)."
+    },
+    {
+      "id": "s32_b008",
+      "text_es": "{{Poisonburst_Arrow|Flecha de estallido venenoso}}: La duración del {{kw_Poison|Veneno}} es de 4 segundos (antes 3)."
+    },
+    {
+      "id": "s32_b009",
+      "text_es": "Las pústulas creadas por {{Toxic_Domain|Dominio tóxico}} y la asistencia {{Poison_Spores|Esporas venenosas}} ya no predicen cuánto daño de {{kw_Poison|Veneno}} recibiría el objetivo de un {{kw_Poison|Veneno}} en el momento de aplicarse; en su lugar, obtienen bonificaciones con el tiempo a medida que el objetivo recibe daño de ese {{kw_Poison|Veneno}} de forma normal. La cantidad de daño de {{kw_Poison|Veneno}} que recibe el objetivo está restringida, como de costumbre, por el número máximo de venenos que pueden afectar al objetivo, una restricción que estas pústulas antes eludían en la práctica. Por tanto, los modificadores del objetivo que aumentan el daño recibido de {{kw_Poison|Veneno}}, como estar bajo los efectos de {{kw_Shock|Electrocución}} o tener la resistencia al caos reducida, afectarán a la velocidad a la que crecen las pústulas. Esto también significa que los venenos que ya afectaban al objetivo antes de aplicar una pústula pueden afectar a su crecimiento."
+    },
+    {
+      "id": "s32_b010",
+      "text_es": "{{Rain_of_Arrows|Lluvia de flechas}}: Ahora dispara flechas con mayor frecuencia al consumir una carga de frenesí. También se ha mejorado la selección de los lugares donde caen las flechas."
+    },
+    {
+      "id": "s32_b011",
+      "text_es": "{{Snipe|Disparo certero}}: Ahora tiene \"No interrumpe el sigilo hasta que se suelta\". El coste de maná base se ha reducido un 50%. Las explosiones de ráfaga helada ahora infligen un 484-2337% de daño de ataque a niveles de gema 3-20 (antes 764-3067%), y ya no tiene un 33-50% más de daño con impactos para las explosiones originadas en un enemigo único. {{Snipe|Disparo certero}}, al igual que otras habilidades que consumen {{kw_Freeze|Congelamiento}}, ahora puede consumir congelamientos varias veces en enemigos raros y únicos."
+    },
+    {
+      "id": "s32_b012",
+      "text_es": "{{Snipers_Mark|Señal del tirador}}: Ahora otorga 1 carga de frenesí cuando se consume la {{kw_Mark|Señal}} sobre un monstruo normal o mágico, 2 cuando se consume sobre un monstruo raro y 3 cuando se consume sobre un monstruo único."
+    },
+    {
+      "id": "s32_b013",
+      "text_es": "{{Spiral_Volley|Salva espiralada}}: Ahora tiene +0.4 segundos de tiempo de ataque añadido en lugar de +0.4 segundos de tiempo de ataque total. Ahora tiene un 60% más de daño por cada carga de frenesí consumida (antes 30%). Ahora se encadena 2 veces por cada carga de frenesí consumida (antes 1)."
+    },
+    {
+      "id": "s32_b014",
+      "text_es": "{{Stormcaller_Arrow|Flecha invocadora de tormentas}}: Ahora tiene una velocidad de ataque del 90% de la base (antes 80%). El rayo ahora inflige un 110-367% de daño a niveles de gema 3-20 (antes 109-281%)."
+    },
+    {
+      "id": "s32_b015",
+      "text_es": "{{Toxic_Domain|Dominio tóxico}}: Las habilidades de plantas ahora crecen de forma exuberante cuando se ejecutan desde el interior de la floración tóxica."
+    },
+    {
+      "id": "s32_b016",
+      "text_es": "{{Toxic_Domain|Dominio tóxico}}: La explosión de la pústula tóxica ahora inflige un 89-138% de daño a niveles de gema 13-20 (antes 84-119%). La regeneración de vida dentro del dominio ahora es de 52.87-81.67 de vida por segundo (antes 27.27-41.67). También se ha cambiado la explosión de la pústula para permitir una progresión más fluida al subir el nivel de la gema. Antes, el daño de {{kw_Poison|Veneno}} necesario por nivel para que las pústulas detonasen más rápido podía llevar a los jugadores a renunciar a subir de nivel {{Toxic_Domain|Dominio tóxico}}, ya que las pústulas tardaban demasiado en detonar. Aunque esto aún puede ocurrir, se ha mejorado considerablemente."
+    },
+    {
+      "id": "s32_b017",
+      "text_es": "{{Toxic_Growth|Crecimiento tóxico}}: Ahora dispara 4 pústulas (antes 5), con un límite de 12 (antes 5). Además, ahora tiene un coste de maná de 16-64 (antes 24-98). La explosión de la pústula ahora inflige un 45-93% de daño de ataque a niveles de gema 5-20 (antes 46-100%). La calidad ahora otorga un 0-20% más de magnitud de los venenos aplicados (antes disparaba +0-1 pústula y {{kw_Limit|Límite}} +0-1 pústula). Se ha cambiado la explosión de la pústula para permitir una progresión más fluida al subir el nivel de la gema. Antes, el daño de {{kw_Poison|Veneno}} necesario por nivel para que las pústulas detonasen más rápido podía llevar a los jugadores a renunciar a subir de nivel {{Toxic_Growth|Crecimiento tóxico}}, ya que las pústulas tardaban demasiado en detonar. Aunque esto aún puede ocurrir, se ha mejorado considerablemente."
+    },
+    {
+      "id": "s32_b018",
+      "text_es": "{{Vine_Arrow|Flecha de enredaderas}}: La duración de las enredaderas es de 12 segundos (antes 8 segundos). Envenenar la planta hace que inflija {{kw_Chaos_Damage|Daño de caos}} adicional por segundo equivalente al 50% del daño de {{kw_Poison|Veneno}} por segundo; este valor ahora aumenta hasta el 67% del daño de {{kw_Poison|Veneno}} por segundo a nivel 20."
+    },
+    {
+      "id": "s33_b001",
+      "text_es": "Se han rediseñado las habilidades de ballesta para que sus combinaciones resulten más satisfactorias, mejorando la relación entre granadas y saetas y haciendo, en general, que las saetas resulten más útiles."
+    },
+    {
+      "id": "s33_b002",
+      "text_es": "Las habilidades de munición de ballesta ahora siguen recargándose en segundo plano mientras se usan otras habilidades de munición. Esto facilita usarlas en combinación."
+    },
+    {
+      "id": "s33_b003",
+      "text_es": "Las habilidades de munición de ballesta ahora pagan sus costes al usar la habilidad (antes al recargar)."
+    },
+    {
+      "id": "s33_b004",
+      "text_es": "Las granadas ahora consumen 1 uso del tiempo de recarga por cada granada disparada desde la ballesta, y las granadas adicionales ahora se disparan en una rápida ráfaga en lugar de simultáneamente. Este cambio debe considerarse junto con las nuevas formas de invertir en los tiempos de recarga y una nueva habilidad de reserva que también permite recuperar los usos de recarga de las granadas."
+    },
+    {
+      "id": "s33_b005",
+      "text_es": "{{Artillery_Ballista|Balista de artillería}}: Las saetas ahora infligen un 29-52% del daño de ataque base a niveles de gema 7-20 (antes 24-40%). Ahora tiene un 35% menos de vida."
+    },
+    {
+      "id": "s33_b006",
+      "text_es": "{{Cluster_Grenade|Granada de racimo}}: Ahora consume 5 de calor (antes 15)."
+    },
+    {
+      "id": "s33_b007",
+      "text_es": "{{Fragmentation_Rounds|Saetas de fragmentación}}: Ya no tiene un 50% más de daño con impactos para las explosiones originadas en un enemigo único."
+    },
+    {
+      "id": "s33_b008",
+      "text_es": "{{Explosive_Grenade|Explosive Grenade}}: Ahora consume 5 de calor (antes 15)."
+    },
+    {
+      "id": "s33_b009",
+      "text_es": "{{Explosive_Shot|Disparo explosivo}}: Ahora provoca una explosión al golpear a enemigos con {{kw_Ignite|Quemadura}}, que inflige una parte del daño por segundo de esa {{kw_Ignite|Quemadura}} en un área alrededor del enemigo. {{Explosive_Shot|Disparo explosivo}} ya no puede aplicar {{kw_Ignite|Quemadura}}."
+    },
+    {
+      "id": "s33_b010",
+      "text_es": "{{Galvanic_Shards|Esquirlas galvánicas}}: Se ha renombrado como Esquirlas de estallido eléctrico. Ahora provoca un pulso de daño al golpear a enemigos con {{kw_Shock|Electrocución}}, que inflige más daño y tiene mayor área de efecto según la cantidad de fragmentos que impacten. Ya no puede aplicar {{kw_Shock|Electrocución}} ni acumular {{kw_Electrocution|Parálisis}}, y ya no se encadena. Ahora es una habilidad de grado 9 (antes grado 5)."
+    },
+    {
+      "id": "s33_b011",
+      "text_es": "{{Gas_Grenade|Granada de gas}}: Ahora tiene un radio base de 1.8 metros a todos los niveles de gema (antes 1.4-2 metros). Ahora obtiene {{kw_Charges|Cargas}} de tiempo de recarga adicionales al subir de nivel, hasta alcanzar 6 {{kw_Charges|Cargas}} de tiempo de recarga a nivel de gema 20 (antes 3 a todos los niveles de gema). Las nubes de {{kw_Poison|Veneno}} ahora se expanden más rápido y alcanzan una mayor área de efecto según el nivel de gema. La explosión ahora inflige un 261-735% de daño de ataque a niveles de gema 5-20 (antes 218-612%), y la nube de gas ahora inflige un 232-779% de daño de ataque (antes 218-612%)."
+    },
+    {
+      "id": "s33_b012",
+      "text_es": "{{High_Velocity_Rounds|Saetas de alta velocidad}}: {{kw_Riven_Armour|Armadura rajada}} ahora tiene una duración igual a la de la {{kw_Armour|Armadura}} rota (15 segundos), y renueva la duración al aplicarse."
+    },
+    {
+      "id": "s33_b013",
+      "text_es": "{{Ice_Shards|Esquirlas de hielo}}: Ahora tiene una duración base de 10 segundos (antes duración ilimitada)."
+    },
+    {
+      "id": "s33_b014",
+      "text_es": "{{Incendiary_Shot|Disparo incendiario}}: Ahora tiene \"Las quemaduras que aplicas con esta habilidad infligen daño un 200% más deprisa\" (antes un 200% más rápido), un 30% más de duración de {{kw_Ignite|Quemadura}} por cada fragmento de un mismo impacto (antes duración aumentada), y tiene un daño de ataque del 13-40% a niveles 3-20 (antes 11-36%). Ahora consume 5 de calor (antes 15)."
+    },
+    {
+      "id": "s33_b015",
+      "text_es": "{{Mortar_Cannon|Cañón de mortero}}: Ahora tiene un tiempo de recarga igual al de la habilidad de granada engarzada. Ahora tiene una duración de 12 segundos (antes 8), y ahora tiene un 35% menos de vida. Ahora cuesta un 50% menos colocarlo, y tiene un 50% menos de coste de maná de las {{kw_Grenade_Skills|Habilidades de granadas}} asistidas. Se ha corregido un problema por el que {{Mortar_Cannon|Cañón de mortero}} tenía un límite de 2 de forma predeterminada, pese a indicar que estaba limitado a 1."
+    },
+    {
+      "id": "s33_b016",
+      "text_es": "{{Plasma_Blast|Explosión de plasma}}: Para evitar cancelaciones accidentales, {{Plasma_Blast|Explosión de plasma}} no se puede cancelar si ya había alcanzado el 90% de carga. Seguirá cargándose hasta alcanzar el 100% y entonces disparará la saeta. Ahora tiene +2 segundos de tiempo de ataque añadido (antes +2 segundos de tiempo de ataque total). Los jugadores que usan los controles de clic para moverse ahora pueden girar más rápido mientras canalizan."
+    },
+    {
+      "id": "s33_b017",
+      "text_es": "{{Siege_Ballista|Balista de asedio}}: La artillería ahora inflige un 54-87% de daño de ataque a niveles de gema 9-20 (antes 44-66%). La explosión ahora inflige un 108-174% de daño de ataque a niveles de gema 9-20 (antes 88-132%). Ahora tiene una duración de 12 segundos (antes 8), y ahora tiene un 35% menos de vida."
+    },
+    {
+      "id": "s33_b018",
+      "text_es": "{{Rapid_Shot|Disparo rápido}}: Ya no se sobrecalienta, lo que permite seguir disparando tras alcanzar el calor máximo."
+    },
+    {
+      "id": "s33_b019",
+      "text_es": "{{Shockburst_Rounds|Saetas de estallido eléctrico}}: Se ha renombrado como Saetas galvánicas. Ya no tiene \"No puede aplicar {{kw_Shock|Electrocución}}\". Ahora emite haces de rayos que se encadenan cuando impacta contra enemigos. Ahora inflige un 30-190% de daño de ataque a niveles de gema 1-20 (antes 10-36%), y tiene un 400% más de probabilidad de aplicar {{kw_Shock|Electrocución}}. Los haces infligen la misma cantidad de daño que el {{kw_Projectile|Proyectil}} y se encadenan dos veces. Ahora es una habilidad de grado 5 (antes grado 11)."
+    },
+    {
+      "id": "s33_b020",
+      "text_es": "{{Stormblast_Bolts|Saetas de tormenta explosiva}}: Ahora se pueden detonar si reciben el impacto de un disparo eléctrico, como cuando se encadena hacia ellas desde Saetas galvánicas. Las explosiones ahora infligen un 267-632% de daño de ataque a niveles de gema 9-20 (antes 222-470%), y ahora infligen un 30% más de daño cuando las detona un detonador. Ahora es una habilidad de grado 11 (antes grado 9)."
+    },
+    {
+      "id": "s34_b001",
+      "text_es": "Las infusiones generadas con {{Living_Bomb|Bomba viviente}}, {{Frost_Bomb|Bomba de escarcha}} y {{Orb_of_Storms|Orbe de tormentas}} ahora las recoge automáticamente quien las lanza, independientemente de la distancia a la que se encuentre."
+    },
+    {
+      "id": "s34_b002",
+      "text_es": "Se ha eliminado el tiempo de recarga de las siguientes habilidades: {{Flameblast|Explosión de llamas}}, {{Eye_of_Winter|Ojo del invierno}}, {{Snap|Ruptura}} y {{Lightning_Conduit|Conducto de rayo}}."
+    },
+    {
+      "id": "s34_b003",
+      "text_es": "{{Arc|Arco eléctrico}}: Ahora inflige 3-59 de {{kw_Lightning_Damage|Daño de rayo}} a nivel de gema 5 (antes 2-39), que aumenta hasta 31-585 de {{kw_Lightning_Damage|Daño de rayo}} a nivel de gema 20 (antes 20-386), y ahora inflige un 100% más de daño cuando recibe una infusión de rayo (antes 200%)."
+    },
+    {
+      "id": "s34_b004",
+      "text_es": "{{Ball_Lightning|Bola de rayos}}: Ahora inflige 2-35 de {{kw_Lightning_Damage|Daño de rayo}} a nivel de gema 11 (antes 2-33), que aumenta hasta 6-119 de {{kw_Lightning_Damage|Daño de rayo}} a nivel de gema 20 (antes 6-105). Ahora tiene un 500% más de probabilidad de aplicar {{kw_Shock|Electrocución}} (antes 375%)."
+    },
+    {
+      "id": "s34_b005",
+      "text_es": "{{Comet|Cometa}}: Ya no tiene +1 segundo de tiempo de lanzamiento total. Ahora tiene un tiempo de lanzamiento base de 2.4 segundos (antes 1 segundo)."
+    },
+    {
+      "id": "s34_b006",
+      "text_es": "{{kw_Elemental_Weakness|Debilidad elemental}}: Ahora tiene una duración de 8.4-9 segundos a niveles de gema 7-20 (antes 6.4-7.4)."
+    },
+    {
+      "id": "s34_b007",
+      "text_es": "{{Eye_of_Winter|Ojo del invierno}}: Ahora inflige 9-13 de {{kw_Cold_Damage|Daño de hielo}} a nivel de gema 13 (antes 16-24), que aumenta hasta 22-32 de {{kw_Cold_Damage|Daño de hielo}} a nivel de gema 20 (antes 40-59). Ahora dispara 20 proyectiles de esquirlas por segundo (antes 30), obtiene un 50% del daño como daño extra del tipo correspondiente al atravesar un efecto de suelo elemental o un orbe (antes 100%), y tiene un tiempo de lanzamiento de 2 segundos (antes 1.4 segundos). Cada uso de esta habilidad inflige un 400% más de daño con su primer impacto contra cada enemigo (antes 900%)."
+    },
+    {
+      "id": "s34_b008",
+      "text_es": "{{Fireball|Bola de fuego}}: Ahora inflige 16-24 de {{kw_Fire_Damage|Daño de fuego}} a nivel de gema 3 (antes 15-22), que aumenta hasta 266-399 de {{kw_Fire_Damage|Daño de fuego}} a nivel de gema 20 (antes 224-336)."
+    },
+    {
+      "id": "s34_b009",
+      "text_es": "{{Firestorm|Tormenta de fuego}}: Ahora inflige 37-56 de {{kw_Fire_Damage|Daño de fuego}} a nivel de gema 11 (antes 31-47), que aumenta hasta 133-200 de {{kw_Fire_Damage|Daño de fuego}} a nivel de gema 20 (antes 111-167). Los proyectiles de hielo ahora infligen 32-48 de {{kw_Cold_Damage|Daño de hielo}} a nivel de gema 11 (antes 27-40), que aumenta hasta 114-171 de {{kw_Cold_Damage|Daño de hielo}} a nivel de gema 20 (antes 95-143), y los rayos ahora infligen 5-101 de {{kw_Lightning_Damage|Daño de rayo}} a nivel de gema 11 (antes 4-85), que aumenta hasta 19-361 de {{kw_Lightning_Damage|Daño de rayo}} a nivel de gema 20 (antes 16-302). La infusión de fuego otorga un 100% más de daño (antes daño aumentado)."
+    },
+    {
+      "id": "s34_b010",
+      "text_es": "{{Frost_Wall|Muro de hielo}}: Ahora solo tiene un uso del tiempo de recarga (antes 3). El tiempo de recarga ahora es de 3 segundos (antes 5 segundos)."
+    },
+    {
+      "id": "s34_b011",
+      "text_es": "{{Incinerate|Incinerar}}: Ahora inflige 39-201.4 de {{kw_Fire_Damage|Daño de fuego}} por segundo a niveles de gema 9-20 (antes 11.2-57.6). Ahora tiene una penalización del 50% a la velocidad de movimiento durante el uso de la habilidad (antes 70%)."
+    },
+    {
+      "id": "s34_b012",
+      "text_es": "{{Lightning_Conduit|Conducto de rayo}}: Ya no tiene +1 segundo de tiempo de lanzamiento total. Ahora tiene un tiempo de lanzamiento de 2.4 segundos (antes 1 segundo), e inflige 49-146 de {{kw_Lightning_Damage|Daño de rayo}} a nivel de gema 13 (antes 69-208), que aumenta hasta 133-398 de {{kw_Lightning_Damage|Daño de rayo}} a nivel de gema 20 (antes 189-568). Se ha añadido la etiqueta de remate, aunque esto no afecta a su funcionamiento, ya que esta habilidad ya no podía aplicar {{kw_Shock|Electrocución}}."
+    },
+    {
+      "id": "s34_b013",
+      "text_es": "{{Lightning_Warp|Teletransporte de rayo}}: La duración del efecto negativo es de 6 segundos (antes 4 segundos)."
+    },
+    {
+      "id": "s34_b014",
+      "text_es": "{{Living_Bomb|Bomba viviente}}: El {{kw_Limit|Límite}} de 1 semilla activa ahora se aplica por enemigo (antes era global)."
+    },
+    {
+      "id": "s34_b015",
+      "text_es": "{{Orb_of_Storms|Orbe de tormentas}}: Ahora se ofrece como gema de habilidad de grado 5 (antes grado 3)."
+    },
+    {
+      "id": "s34_b016",
+      "text_es": "{{Snap|Ruptura}}: Ahora tiene un tiempo de lanzamiento de 0.75 segundos (antes 0.5 segundos), y ahora puede consumir {{kw_Freeze|Congelamiento}} varias veces en enemigos raros y únicos. Ahora se ofrece como gema de habilidad de grado 3 (antes grado 5). Ya no tiene un 50% más de daño con impactos para las explosiones originadas en un enemigo único."
+    },
+    {
+      "id": "s34_b017",
+      "text_es": "{{Spark|Chispa}}: Los proyectiles disparados al mismo tiempo no pueden golpear al mismo objetivo más de una vez cada 1 segundo (antes 0.66 segundos)."
+    },
+    {
+      "id": "s34_b018",
+      "text_es": "{{kw_Temporal_Chains|Cadenas temporales}}: Ahora tiene una duración de 8.4-9 segundos a niveles de gema 7-20 (antes 6.4-7.4)."
+    },
+    {
+      "id": "s35_b001",
+      "text_es": "Se ha eliminado la penalización a la velocidad de ataque de muchas habilidades de maza y se ha sustituido por tiempo de ataque añadido, que se ajusta con la velocidad de ataque. En general, estas habilidades serán más rápidas con {{kw_Maces|Mazas}} a dos manos, y similares o ligeramente mejores con {{kw_Maces|Mazas}} a una mano."
+    },
+    {
+      "id": "s35_b002",
+      "text_es": "Se han actualizado los efectos visuales de muchas habilidades de maza."
+    },
+    {
+      "id": "s35_b003",
+      "text_es": "{{Armour_Breaker|Rompearmaduras}}: Ahora tiene una velocidad de ataque del 100% de la base (antes 80%), y ahora tiene 0.15 segundos de tiempo de ataque añadido. Ahora tiene un 30% más de velocidad de ataque con {{kw_Dual_Wielding|Doble empuñadura}} (antes 40%), y ya no tiene +0.2 metros al alcance de los golpes {{kw_Melee|Cuerpo a cuerpo}}. La calidad ahora otorga \"Rompe un 0-20% más de {{kw_Armour|Armadura}}\" (antes cantidad de armadura rota aumentada un 0-20%)."
+    },
+    {
+      "id": "s35_b004",
+      "text_es": "{{Ancestral_Warrior_Totem|Tótem de guerrero ancestral}}: Ya no tiene coste de maná para colocarlo."
+    },
+    {
+      "id": "s35_b005",
+      "text_es": "{{Boneshatter|Destrozahuesos}}: Ahora otorga {{kw_Charges|Cargas}} de aguante cuando {{kw_Stuns|Aturde}} a los enemigos. Aturdir a monstruos normales y mágicos otorga 1 carga de aguante, los monstruos raros otorgan 2 {{kw_Charges|Cargas}} de aguante y los monstruos únicos otorgan 3 {{kw_Charges|Cargas}} de aguante. La calidad ahora proporciona un 20% más de {{kw_Physical_Damage|Daño físico}} con un 20% de calidad (antes velocidad de ataque aumentada un 20%). Ahora tiene una velocidad de ataque del 100% de la base (antes 60%), y ahora tiene 0.45 segundos de tiempo de ataque añadido. Ya no tiene +0.2 metros al alcance de los golpes {{kw_Melee|Cuerpo a cuerpo}}."
+    },
+    {
+      "id": "s35_b006",
+      "text_es": "{{Earthquake|Terremoto}}: Ya no tiene la magnitud del {{kw_Jagged_Ground|Suelo irregular}} que crea aumentada un 100%. El retraso antes de que el {{kw_Jagged_Ground|Suelo irregular}} de {{Earthquake|Terremoto}} entre en erupción ahora es un tiempo de detonación en lugar de una duración del efecto de habilidad. {{Earthquake|Terremoto}} ya no tiene la restricción que impedía crear {{kw_Jagged_Ground|Suelo irregular}} sobre una zona existente. Ahora tiene una velocidad de ataque del 100% de la base (antes 75%), y ahora tiene 0.2 segundos de tiempo de ataque añadido."
+    },
+    {
+      "id": "s35_b007",
+      "text_es": "{{Earthshatter|Foco sísmico}}: Las púas de {{Earthshatter|Foco sísmico}} se han renombrado como pilares de tierra. Ahora tiene un máximo de 6-9 pilares de tierra a niveles 7-20 (antes 6 a todos los niveles), y tiene una duración base de 8 segundos (antes 6). Ahora tiene una velocidad de ataque del 100% de la base (antes 80%), y ahora tiene 0.1 segundos de tiempo de ataque añadido. Ahora da un paso hacia delante al atacar, de forma similar a {{Volcanic_Fissure|Fisura volcánica}}."
+    },
+    {
+      "id": "s35_b008",
+      "text_es": "{{Forge_Hammer|Martillo de la forja}}: Ahora tiene una velocidad de ataque del 100% de la base (antes 70%), y ahora tiene 0.3 segundos de tiempo de ataque añadido."
+    },
+    {
+      "id": "s35_b009",
+      "text_es": "{{Hammer_of_the_Gods|Martillo de los dioses}}: La duración de la caída del martillo ahora no se puede modificar."
+    },
+    {
+      "id": "s35_b010",
+      "text_es": "{{Infernal_Cry|Grito infernal}}: Combustión ahora inflige daño de ataque basado en el daño de tu arma, e inflige un 61-181% de daño de ataque a niveles de gema 3-20 (antes daño de fuego de ataque base)."
+    },
+    {
+      "id": "s35_b011",
+      "text_es": "{{Leap_Slam|Salto con impacto}}: Ahora tiene + 0.65 segundos de tiempo de ataque añadido, más hasta 0.5 segundos según la distancia recorrida (antes tiempo de ataque total). Ahora tiene un tiempo mínimo de uso de 0.65 segundos."
+    },
+    {
+      "id": "s35_b012",
+      "text_es": "{{Molten_Blast|Explosión fundida}}: Ahora tiene una velocidad de ataque del 100% de la base (antes 75%), y ahora tiene 0.2 segundos de tiempo de ataque añadido. Ahora tiene \"Las quemaduras aplicadas también rompen una cantidad de {{kw_Armour|Armadura}} equivalente al 50% del daño de {{kw_Ignite|Quemadura}}\"."
+    },
+    {
+      "id": "s35_b013",
+      "text_es": "{{Perfect_Strike|Golpe perfecto}}: Ahora se puede cargar mientras te mueves."
+    },
+    {
+      "id": "s35_b014",
+      "text_es": "{{Shield_Wall|Muro protector}}: Ahora tiene un tiempo de ataque base de 1 segundo (antes 1.25 segundos)."
+    },
+    {
+      "id": "s35_b015",
+      "text_es": "{{Shockwave_Totem|Tótem de onda sísmica}}: El coste de maná se ha reducido un 70%."
+    },
+    {
+      "id": "s35_b016",
+      "text_es": "{{Stampede|Estampida}}: El tiempo de preparación antes de empezar a correr se ha reducido aproximadamente un 70%. El tiempo de preparación ya no se ajusta con la velocidad de ataque, en consonancia con el resto de la habilidad."
+    },
+    {
+      "id": "s35_b017",
+      "text_es": "{{Sunder|Fisurar}}: Se ha cambiado la animación para que su uso sea mucho más fluido. Ahora mantiene su impulso si la estabas usando mientras te movías. Ahora tiene una velocidad de ataque del 100% de la base (antes 40%), y un tiempo de ataque añadido de 0.7 segundos, que se ajusta con la velocidad de ataque."
+    },
+    {
+      "id": "s35_b018",
+      "text_es": "{{Supercharged_Slam|Embate sobrecargado}}: Ahora se puede cargar mientras te mueves."
+    },
+    {
+      "id": "s35_b019",
+      "text_es": "{{Volcanic_Fissure|Fisura volcánica}}: Ahora tiene una velocidad de ataque del 100% de la base (antes 80%), y ahora tiene 0.15 segundos de tiempo de ataque añadido."
+    },
+    {
+      "id": "s36_b001",
+      "text_es": "No nos satisfacía que las habilidades de {{kw_Chaos_Damage|Daño de caos}} degenerativo, como {{Essence_Drain|Drenar esencia}}, se quedasen por detrás de otras opciones en los últimos compases del juego, pese a resultar increíblemente potentes al principio. Estamos ajustando su progresión para mantener la viabilidad de este arquetipo al avanzar hacia contenido de mayor nivel: infligirá un poco menos de daño al principio de la campaña, pero podrá seguir mejorando durante más tiempo en el final del juego. También estamos añadiendo nuevas habilidades y asistencias rediseñadas, como {{Soul_Extraction|Soul Extraction}} y la versión actualizada de {{Decaying_Hex|Maleficio de decaimiento}}, que pueden ofrecer aún más opciones para mejorar el daño en el final del juego."
+    },
+    {
+      "id": "s36_b002",
+      "text_es": "{{Essence_Drain|Drenar esencia}}: El daño degenerativo inflige 16.5-454.8 de {{kw_Chaos_Damage|Daño de caos}} por segundo a niveles 3-20 (antes 19.3-443.5). Esta progresión sigue siendo más potente a niveles superiores; por ejemplo, a nivel 30 ahora inflige 2368.1 de {{kw_Chaos_Damage|Daño de caos}} por segundo (antes 1955.8)."
+    },
+    {
+      "id": "s36_b003",
+      "text_es": "Nueva habilidad: {{Soul_Extraction|Soul Extraction}}. Arranca las almas de los enemigos que tienes delante e inflige {{kw_Chaos_Damage|Daño de caos}}. Elimina el {{Decay|Decaimiento}} del enemigo para infligir daño enormemente aumentado."
+    },
+    {
+      "id": "s36_b004",
+      "text_es": "Nueva habilidad: {{Soul_Rend|Soul Rend}}, disponible en un nuevo objeto base: bastón desgarrador. Esta habilidad elimina el {{Decay|Decaimiento}} de los objetivos para infligir daño enormemente aumentado, de forma similar a {{Soul_Extraction|Soul Extraction}}."
+    },
+    {
+      "id": "s36_b005",
+      "text_es": "{{Bind_Spectre|Vincular espectro}}: El {{kw_Spirit|Espíritu}} necesario para invocar espectros se ha reducido hasta un 35% para los monstruos con menos vida y daño; esta reducción disminuye progresivamente hasta no suponer ningún cambio para los monstruos con vida y daño muy elevados."
+    },
+    {
+      "id": "s36_b006",
+      "text_es": "{{Bone_Offering|Ofrenda de hueso}}: La explosión ahora se ajusta correctamente con los modificadores de área."
+    },
+    {
+      "id": "s36_b007",
+      "text_es": "{{Bone_Offering|Ofrenda de hueso}}: Los {{kw_Minions|Esbirros}} protegidos por un escudo absorben el primer impacto que inflija más del 5% de su vida máxima (antes 25%), con el objetivo de facilitar considerablemente la activación del efecto. Los {{kw_Minions|Esbirros}} protegidos por un escudo ahora también reciben un 30% menos de daño durante 1 segundo después de perder el escudo."
+    },
+    {
+      "id": "s36_b008",
+      "text_es": "{{Contagion|Contagio}}: Ahora propaga cada {{kw_Poison|Veneno}} que afectaba al objetivo muerto a un enemigo dentro del alcance, en lugar de propagarlos todos a todos los enemigos. Cada {{kw_Poison|Veneno}} se propagará a un enemigo distinto si es posible. El comportamiento de propagación de los demás efectos negativos de daño de caos degenerativo no cambia. Ahora tiene \"Aplica 1-47 de {{Decay|Decaimiento}} por segundo a niveles de gema 1 a 20\"."
+    },
+    {
+      "id": "s36_b009",
+      "text_es": "{{kw_Enfeeble|Debilitar}}: Ahora tiene una duración de 8-9 segundos a niveles de gema 3-20 (antes 6.2-7.4)."
+    },
+    {
+      "id": "s36_b010",
+      "text_es": "{{Dark_Effigy|Efigie oscura}}: El coste de maná se ha reducido un 70%."
+    },
+    {
+      "id": "s36_b011",
+      "text_es": "{{Hexblast|Explosión maléfica}}: Ya no requiere que haya transcurrido la mitad de la duración de la maldición para seleccionar a un enemigo como objetivo, pero inflige un 65% menos de daño y tiene un 50% menos de área de efecto en este caso."
+    },
+    {
+      "id": "s36_b012",
+      "text_es": "{{Profane_Ritual|Ritual profano}} ahora tiene \"Aplica 39-326.1 de {{Decay|Decaimiento}} por segundo a niveles de gema 7-20\"."
+    },
+    {
+      "id": "s36_b013",
+      "text_es": "{{Ravenous_Swarm|Enjambre voraz}}: Los enjambres ahora atacan un 40% más rápido y ya no desaparecen tras una duración."
+    },
+    {
+      "id": "s36_b014",
+      "text_es": "{{Skeletal_Arsonist|Pirómano esqueleto}}: Los {{kw_Minions|Esbirros}} que explotan debido al efecto de la habilidad de orden Muerte explosiva ahora se consideran detonadores."
+    },
+    {
+      "id": "s36_b015",
+      "text_es": "{{Skeletal_Brute|Bruto esqueleto}}: Ahora inflige un 20% más de daño en general, y Orden: Rugido quebrantador ahora inflige 125-187 de {{kw_Cold_Damage|Daño de hielo}} a nivel de gema 13 (antes 79-118), que aumenta hasta 326-489 de daño a nivel de gema 20 (antes 188-282). Además, su tiempo de recarga ahora es de 3 segundos (antes 8 segundos)."
+    },
+    {
+      "id": "s36_b016",
+      "text_es": "{{Skeletal_Frost_Mage|Mago de escarcha esqueleto}}: El tiempo de recarga de Orden: {{kw_Armour|Armadura}} de hielo ahora es de 6 segundos (antes 12 segundos), y la duración de la {{kw_Armour|Armadura}} de hielo ahora es de 4 segundos (antes 6 segundos)."
+    },
+    {
+      "id": "s36_b017",
+      "text_es": "Tiradores esqueleto: El tiempo de recarga de Orden: {{Gas_Arrow|Flecha de gas}} ahora es de 4 segundos (antes 6 segundos)."
+    },
+    {
+      "id": "s36_b018",
+      "text_es": "{{kw_Vulnerability|Vulnerabilidad}}: Ahora tiene una duración de 8.4-9 segundos a niveles de gema 7-20 (antes 6.4-7.4)."
+    }
+  ]
+}

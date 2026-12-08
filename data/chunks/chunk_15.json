@@ -1,0 +1,1009 @@
+{
+  "chunkId": "chunk_15",
+  "sections": [
+    {
+      "id": "s45",
+      "title_en": "Endgame Changes"
+    },
+    {
+      "id": "s46",
+      "title_en": "League Changes"
+    },
+    {
+      "id": "s47",
+      "title_en": "Monster Changes"
+    },
+    {
+      "id": "s48",
+      "title_en": "Quest Changes"
+    },
+    {
+      "id": "s49",
+      "title_en": "User Interface Changes"
+    },
+    {
+      "id": "s50",
+      "title_en": "Microtransaction Changes"
+    },
+    {
+      "id": "s51",
+      "title_en": "General Changes and Improvements"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Omen of Chaotic Effectiveness",
+      "es": "Augurio de efectividad caótica",
+      "slug": "Omen_of_Chaotic_Effectiveness",
+      "category": "currency"
+    },
+    {
+      "en": "Rattlecage, the Earthbreaker",
+      "es": "Rompesuelos, el Terremoto",
+      "slug": "Rattlecage%2C_the_Earthbreaker",
+      "category": "monster"
+    },
+    {
+      "en": "Weathered Crisis Fragment",
+      "es": "Fragmento de crisis desgastado",
+      "slug": "Weathered_Crisis_Fragment",
+      "category": "quest"
+    },
+    {
+      "en": "Omen of Chaotic Monsters",
+      "es": "Augurio de monstruos caóticos",
+      "slug": "Omen_of_Chaotic_Monsters",
+      "category": "currency"
+    },
+    {
+      "en": "Omen of Chaotic Quantity",
+      "es": "Augurio de cantidad caótica",
+      "slug": "Omen_of_Chaotic_Quantity",
+      "category": "currency"
+    },
+    {
+      "en": "Ancient Crisis Fragment",
+      "es": "Fragmento de crisis antiguo",
+      "slug": "Ancient_Crisis_Fragment",
+      "category": "quest"
+    },
+    {
+      "en": "Omen of Chaotic Rarity",
+      "es": "Augurio de rareza caótica",
+      "slug": "Omen_of_Chaotic_Rarity",
+      "category": "currency"
+    },
+    {
+      "en": "Zekoa, the Headcrusher",
+      "es": "Zekoa, el Aplastacráneos",
+      "slug": "Zekoa%2C_the_Headcrusher",
+      "category": "monster"
+    },
+    {
+      "en": "Faded Crisis Fragment",
+      "es": "Fragmento de crisis descolorido",
+      "slug": "Faded_Crisis_Fragment",
+      "category": "quest"
+    },
+    {
+      "en": "Recruit the Ezomytes",
+      "es": "Reclutar a los ezomitas",
+      "slug": "Recruit_the_Ezomytes",
+      "category": "quest"
+    },
+    {
+      "en": "Recruit the Maraketh",
+      "es": "Reclutar a los maraketh",
+      "slug": "Recruit_the_Maraketh",
+      "category": "quest"
+    },
+    {
+      "en": "Ruins of Kingsmarch",
+      "es": "Las ruinas de Marca del rey",
+      "slug": "Ruins_of_Kingsmarch",
+      "category": "area"
+    },
+    {
+      "en": "Simulacrum Splinter",
+      "es": "Fragmento de Simulacro",
+      "slug": "Simulacrum_Splinter",
+      "category": "currency"
+    },
+    {
+      "en": "The Matriarch Halls",
+      "es": "Los salones de la matriarca",
+      "slug": "The_Matriarch_Halls",
+      "category": "area"
+    },
+    {
+      "en": "The Patriarch Halls",
+      "es": "Los salones del patriarca",
+      "slug": "The_Patriarch_Halls",
+      "category": "area"
+    },
+    {
+      "en": "Intriguing Designs",
+      "es": "Diseños intrigantes",
+      "slug": "Intriguing_Designs",
+      "category": "passive"
+    },
+    {
+      "en": "Ancient Modifiers",
+      "es": "Modificadores antiguos",
+      "slug": "kw_Ancient_Modifiers",
+      "category": "keyword"
+    },
+    {
+      "en": "Finding the Forge",
+      "es": "En busca de la forja",
+      "slug": "Finding_the_Forge",
+      "category": "quest"
+    },
+    {
+      "en": "Microtransactions",
+      "es": "Microtransacciones",
+      "slug": "Microtransactions",
+      "category": "base"
+    },
+    {
+      "en": "Mighty Silverfist",
+      "es": "Puñoplateado poderoso",
+      "slug": "Mighty_Silverfist",
+      "category": "unique"
+    },
+    {
+      "en": "Shockburst Rounds",
+      "es": "Saetas de estallido eléctrico",
+      "slug": "Shockburst_Rounds",
+      "category": "skill"
+    },
+    {
+      "en": "Clearing the Way",
+      "es": "Despejar el camino",
+      "slug": "Clearing_the_Way",
+      "category": "quest"
+    },
+    {
+      "en": "Derelict Mansion",
+      "es": "Derelict Mansion",
+      "slug": "Derelict_Mansion",
+      "category": "area"
+    },
+    {
+      "en": "Ornate Strongbox",
+      "es": "Caja fuerte ornamentada",
+      "slug": "kw_Ornate_Strongbox",
+      "category": "keyword"
+    },
+    {
+      "en": "Recruit the Vaal",
+      "es": "Reclutar a los vaal",
+      "slug": "Recruit_the_Vaal",
+      "category": "quest"
+    },
+    {
+      "en": "Sacred Reservoir",
+      "es": "Sacred Reservoir",
+      "slug": "Sacred_Reservoir",
+      "category": "area"
+    },
+    {
+      "en": "Summoning Circle",
+      "es": "Círculo de invocación",
+      "slug": "kw_Summoning_Circle",
+      "category": "keyword"
+    },
+    {
+      "en": "Galvanic Shards",
+      "es": "Esquirlas galvánicas",
+      "slug": "Galvanic_Shards",
+      "category": "skill"
+    },
+    {
+      "en": "Martial Weapons",
+      "es": "Armas marciales",
+      "slug": "kw_Martial_Weapons",
+      "category": "keyword"
+    },
+    {
+      "en": "Siege of Oriath",
+      "es": "Asedio de Oriath",
+      "slug": "Siege_of_Oriath",
+      "category": "quest"
+    },
+    {
+      "en": "Sloughed Gully",
+      "es": "Hondonada pantanosa",
+      "slug": "Sloughed_Gully",
+      "category": "area"
+    },
+    {
+      "en": "The Aberration",
+      "es": "La aberración",
+      "slug": "The_Aberration",
+      "category": "unique"
+    },
+    {
+      "en": "The Jade Isles",
+      "es": "The Jade Isles",
+      "slug": "The_Jade_Isles",
+      "category": "area"
+    },
+    {
+      "en": "Azmeri Spirit",
+      "es": "Espíritu azmeri",
+      "slug": "kw_Azmeri_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Energy Shield",
+      "es": "Escudo de energía",
+      "slug": "kw_Energy_Shield",
+      "category": "keyword"
+    },
+    {
+      "en": "Howling Winds",
+      "es": "Vientos huracanados",
+      "slug": "Howling_Winds",
+      "category": "quest"
+    },
+    {
+      "en": "Origin Cradle",
+      "es": "Cuna del origen",
+      "slug": "Origin_Cradle",
+      "category": "quest"
+    },
+    {
+      "en": "Pinnacle Boss",
+      "es": "Jefe final",
+      "slug": "kw_Pinnacle_Boss",
+      "category": "keyword"
+    },
+    {
+      "en": "Immured Fury",
+      "es": "Furia encarcelada",
+      "slug": "kw_Immured_Fury",
+      "category": "keyword"
+    },
+    {
+      "en": "Origin Spark",
+      "es": "Chispa del origen",
+      "slug": "Origin_Spark",
+      "category": "quest"
+    },
+    {
+      "en": "Sealed Vault",
+      "es": "Cámara sellada",
+      "slug": "Sealed_Vault",
+      "category": "area"
+    },
+    {
+      "en": "Support Gems",
+      "es": "Gemas de asistencia",
+      "slug": "kw_Support_Gems",
+      "category": "keyword"
+    },
+    {
+      "en": "Close Range",
+      "es": "Corta distancia",
+      "slug": "kw_Close_Range",
+      "category": "keyword"
+    },
+    {
+      "en": "Caer Tarth",
+      "es": "Caer Tarth",
+      "slug": "Caer_Tarth",
+      "category": "area"
+    },
+    {
+      "en": "Corruption",
+      "es": "Corrupción",
+      "slug": "kw_Corruption",
+      "category": "keyword"
+    },
+    {
+      "en": "Expedition",
+      "es": "Expedición",
+      "slug": "kw_Expedition",
+      "category": "keyword"
+    },
+    {
+      "en": "Hit Damage",
+      "es": "Daño de impactos",
+      "slug": "kw_Hit_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Runic Ward",
+      "es": "Barrera rúnica",
+      "slug": "kw_Runic_Ward",
+      "category": "keyword"
+    },
+    {
+      "en": "Sacred Sap",
+      "es": "Savia sagrada",
+      "slug": "Sacred_Sap",
+      "category": "passive"
+    },
+    {
+      "en": "Skill Gems",
+      "es": "Gemas de habilidad",
+      "slug": "Skill_Gems",
+      "category": "base"
+    },
+    {
+      "en": "Possessed",
+      "es": "Poseído",
+      "slug": "kw_Possessed",
+      "category": "keyword"
+    },
+    {
+      "en": "Strongbox",
+      "es": "Caja fuerte",
+      "slug": "kw_Strongbox",
+      "category": "keyword"
+    },
+    {
+      "en": "Waystones",
+      "es": "Piedras guía",
+      "slug": "kw_Waystones",
+      "category": "keyword"
+    },
+    {
+      "en": "Currency",
+      "es": "Objetos monetarios",
+      "slug": "Currency",
+      "category": "base"
+    },
+    {
+      "en": "Delirium",
+      "es": "Delirio",
+      "slug": "kw_Delirium",
+      "category": "keyword"
+    },
+    {
+      "en": "Daggers",
+      "es": "Dagas",
+      "slug": "kw_Daggers",
+      "category": "keyword"
+    },
+    {
+      "en": "Essence",
+      "es": "Esencia",
+      "slug": "kw_Essence",
+      "category": "keyword"
+    },
+    {
+      "en": "Hideout",
+      "es": "Guarida",
+      "slug": "kw_Hideout",
+      "category": "keyword"
+    },
+    {
+      "en": "Breach",
+      "es": "Fisura",
+      "slug": "kw_Breach",
+      "category": "keyword"
+    },
+    {
+      "en": "Relics",
+      "es": "Reliquias",
+      "slug": "kw_Relics",
+      "category": "keyword"
+    },
+    {
+      "en": "Ritual",
+      "es": "Ritual",
+      "slug": "kw_Ritual",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Swords",
+      "es": "Espadas",
+      "slug": "kw_Swords",
+      "category": "keyword"
+    },
+    {
+      "en": "Tablet",
+      "es": "Tablilla",
+      "slug": "Tablet",
+      "category": "keyword"
+    },
+    {
+      "en": "Abyss",
+      "es": "Abismo",
+      "slug": "kw_Abyss",
+      "category": "keyword"
+    },
+    {
+      "en": "Omens",
+      "es": "Augurios",
+      "slug": "kw_Omens",
+      "category": "keyword"
+    },
+    {
+      "en": "Spark",
+      "es": "Chispa",
+      "slug": "Spark",
+      "category": "skill"
+    },
+    {
+      "en": "Traps",
+      "es": "Trampas",
+      "slug": "kw_Traps",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s45_b001",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Core Atlas Tree Has been completely recreated with the existing bonuses combined into a significantly smaller number of nodes. In addition, some nodes that increased difficulty have been turned into multi-choice nodes allowing these difficulty increases to be optional. The number of points required to fully allocate the new tree is 75. Our intention here was to reduce the time it takes to complete the tree, with most players completing it at approximately the same time as killing the Pinnacle boss of the fortress."
+    },
+    {
+      "id": "s45_b002",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Points for the Core Atlas Tree now only come from maps with Icons in the fortress or quest objectives. There are a lot more points available than points required meaning that the vast majority of these maps are optional. The previous mechanics that involved completing fortress maps for you in order to give you points have been removed, allowing you to complete your tree quickly while still having the bonuses from these maps available to complete later."
+    },
+    {
+      "id": "s45_b003",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Defeating League Pinnacle Bosses now award 3 Atlas Passive Points from their relevant Atlas Passive Tree (previously 6), Expedition is not affected by this change."
+    },
+    {
+      "id": "s45_b004",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The following Boss Fragments no longer scale their drop chance with the increased Waystones found in Area Tablet Modifier, but still scale with Waystone chance found on Waystones themselves: Ancient Crisis Fragment, Faded Crisis Fragment, Weathered Crisis Fragment, Origin Cradle, and Origin Spark."
+    },
+    {
+      "id": "s45_b005",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The following Maps can now be failed, meaning they cannot be repeated on death: The Jade Isles, Sacred Reservoir, Derelict Mansion, Sealed Vault, The Patriarch Halls, and The Matriarch Halls."
+    },
+    {
+      "id": "s45_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Ancient Modifiers no longer appear in City Biomes."
+    },
+    {
+      "id": "s45_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Immured Fury now has a minimap icon before being spawned."
+    },
+    {
+      "id": "s45_b008",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Doryani's Dam the River Atlas Master Option now additionally has Azmeri Spirits may Influence Rare Monsters."
+    },
+    {
+      "id": "s45_b009",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Doryani's Archaic Corruption Atlas Master Option now additionally has 13% chance when Corrupting Essences to Corrupt them an additional time. Updated the description of Essence Corruption source to clarify you're Corrupting the Essence, rather than Corrupting the Essence Monster, to differentiate Corrupted Monster bonus from Archaic Corruption."
+    },
+    {
+      "id": "s45_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Doryani's Head of the Snake Atlas Master Option has been updated to state Players may not Revive during Pinnacle Boss Encounters, rather than Pinnacle Bosses have a single Revive. This is purely a descriptive change."
+    },
+    {
+      "id": "s45_b011",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Jado's Eastern Knowledge Atlas Master Option has been replaced with Secrets of the Azmeri. This grants Players that kill Possessed monsters are Possessed by one Non-Released Spirit for 0.5 seconds per 10 empowerment of the Azmeri Spirit, 50% reduced maximum empowerment of Azmeri Spirits, and Players may only be Possessed by one Azmeri Spirit this way."
+    },
+    {
+      "id": "s45_b012",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Strongbox from Jado's Stolen Relics Atlas Master Option is now an Ornate Strongbox, preventing it from being disabled by the Intriguing Designs Atlas Passive Skill."
+    },
+    {
+      "id": "s45_b013",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The description of Doryani's Stitch the Flesh Atlas Master Option has been updated to clarify that revives may not exceed 6, this is not a functional change."
+    },
+    {
+      "id": "s45_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Azmeri Bloodline Ancient Modifier now causes Rogue Exiles to be Possessed by an additional random Spirit, and 2 additional Azmeri Spirits."
+    },
+    {
+      "id": "s45_b015",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Atlas Passives that Release Spirits have been reworked to improve clarity. These now provide a bonus per empowerment, which will spawn the Spirit if they're released. The Release chance is still split between the Possessing Spirits."
+    },
+    {
+      "id": "s45_b016",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Sacred Sap Atlas Passive Skill choice that provides When a Monster is Possessed by a Sacred Spirit it is also Possessed by another random Spirit now also provides Monsters Possessed by Sacred Spirits have 20% reduced chance to Release Spirits on death.."
+    },
+    {
+      "id": "s45_b017",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 2259 more foiled Unique Item options that the Twilight Reliquary can yield."
+    },
+    {
+      "id": "s45_b018",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added 48 new Unique item reward options to the Corrupted Precursor Beacon."
+    },
+    {
+      "id": "s45_b019",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added Swords, Daggers and Traps as reward options for the Corrupted Precursor Beacon. Additionally all Weapon types have access to \"of Unmaking\" guaranteed modifier."
+    },
+    {
+      "id": "s46_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "After defeating The Aberration in the Ruins of Kingsmarch, there is now a quick-travel button that appears allowing you to quickly return to the ship."
+    },
+    {
+      "id": "s46_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The collision on the Dormant Burrower objects in Grand Expeditions has been removed so that they no longer block access to other parts of the area in the Sloughed Gully."
+    },
+    {
+      "id": "s46_b003",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Simulacrum Splinter drops are no longer withheld until the end of Delirium Encounters."
+    },
+    {
+      "id": "s46_b004",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Amanamu's Void Omens now only have a chance to drop, rather than being 100% chance. All Abyssal Omens now scale with quantity modifiers but have a lower base chance to drop."
+    },
+    {
+      "id": "s46_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Interaction buttons to continue the Abyss boss fight, instead of ending it, are much more obvious."
+    },
+    {
+      "id": "s46_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Rogue Exiles are now able to be found near an Abyss without becoming Lichborn."
+    },
+    {
+      "id": "s46_b007",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The following Ritual Omens are no longer obtainable: Omen of Chaotic Rarity, Omen of Chaotic Quantity, Omen of Chaotic Monsters, and Omen of Chaotic Effectiveness."
+    },
+    {
+      "id": "s46_b008",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Lament, Portent and Absent amulets are now weighted between each type, with Lament being the most common, Portent rarer and Absent the rarest."
+    },
+    {
+      "id": "s46_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Summoning Circle Runes now only spawn a checkpoint if the Summoning Circle checkpoint has been activated."
+    },
+    {
+      "id": "s46_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "If you have not met Aoife when you loot your first Audience with the King, the quest will now direct you to travel to Caer Tarth."
+    },
+    {
+      "id": "s47_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rattlecage, the Earthbreaker in the Trial of the Sekhemas now drops an Uncut Spirit Gem when first defeated."
+    },
+    {
+      "id": "s47_b002",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Mighty Silverfist now has 15% base Critical Hit chance when tamed as a beast (previously 25%), and no longer has additional Critical Hit Damage."
+    },
+    {
+      "id": "s47_b003",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Zekoa, the Headcrusher now has 15% base Critical Hit chance when tamed as a beast (previously 25%), and no longer has additional Critical Hit Damage."
+    },
+    {
+      "id": "s47_b004",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Quadrilla Sergeant now has 15% base Critical Hit chance when tamed as a beast (previously 25%), and no longer has additional Critical Hit Damage."
+    },
+    {
+      "id": "s47_b005",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Spark skill used by Powered Zealots (and a few other monsters) can now hit flying enemies when the monster is summoned as a Spectre."
+    },
+    {
+      "id": "s48_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "As the Interludes have been removed, characters in Early Access leagues who were in the Interludes have been moved back to the Act 4 Town, Kingsmarch, where they will be able to continue playing the new Acts 5 and 6."
+    },
+    {
+      "id": "s48_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "All Early Access characters that previously had access to the Endgame Town are still able to travel there and engage in endgame content. These characters can travel back to Kingsmarch to play through Acts 5 and 6, if so desired."
+    },
+    {
+      "id": "s48_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The following Quests have been disabled due to the removal of the Interludes: Recruit the Ezomytes, Recruit the Maraketh, Recruit the Vaal, Clearing the Way, Howling Winds, and Siege of Oriath."
+    },
+    {
+      "id": "s48_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Finding the Forge Quest in Act 1 now begins from Renly after healing the Hooded One in Clearfell, rather than after freeing the Hooded One from the Tree of Souls."
+    },
+    {
+      "id": "s49_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added support for changing between Mouse and Keyboard UI and Controller UI while in-game."
+    },
+    {
+      "id": "s49_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added support for mouse interaction on various controller UI interfaces, including Passives, Inventory, Character, Skills, Trade Market and Currency Exchange panels."
+    },
+    {
+      "id": "s49_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added the ability to play Couch Co-op with two Path of Exile accounts, rather than both players using a single account."
+    },
+    {
+      "id": "s49_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added the new Death Recap UI."
+    },
+    {
+      "id": "s49_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "While the game is paused, you can now open and inspect your inventory, character screen, and skill screen, and hover over any buffs or debuffs present on you or bosses you are fighting."
+    },
+    {
+      "id": "s49_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The pause menu can now be minimised by pressing the arrow button in the top right corner."
+    },
+    {
+      "id": "s49_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added the option to have English item names display when playing in other languages."
+    },
+    {
+      "id": "s49_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Hovering over the icon for a usable Skill in the Skill menu now displays the same information popup as hovering over it on the Skill hotbar. Hovering over the gem retains its existing functionality."
+    },
+    {
+      "id": "s49_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Skills granted by Support gems can now be selected in the skill information panel to view their damage and other stats."
+    },
+    {
+      "id": "s49_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Keywords on Strongbox world labels are no longer interactable until you hold the Advanced Description bind (Alt by default)."
+    },
+    {
+      "id": "s49_b011",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added the ability to dismiss Atlas passive notification on the HUD with right-click."
+    },
+    {
+      "id": "s49_b012",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Repeat applying Currency items no longer drains each stack in your inventory one at a time. It will now instead drain stacks fully before moving on to the next stack, in reverse order that they were added to the inventory."
+    },
+    {
+      "id": "s49_b013",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Improved the in-game Market quick search feature by disabling filters that generally aren't useful."
+    },
+    {
+      "id": "s49_b014",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The search item textbox is now automatically focused when opening the in-game Market panel. Pressing Enter when within the in-game Market Panel also now performs a search."
+    },
+    {
+      "id": "s49_b015",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Search filters in the Market UI can now be toggled on and off."
+    },
+    {
+      "id": "s49_b016",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Players using a language other than English can now also search the Character and Atlas Passive Skill Trees using English search terms."
+    },
+    {
+      "id": "s49_b017",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Camera Rotation Effects, Skill Panel Effect Notifications, Show Flask Buffs, and Runic Ward Screenspace Effects are now enabled by default, and the option to toggle these have been removed."
+    },
+    {
+      "id": "s49_b018",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Essence Monsters affected by over 5 Essences now say \"...and X other Essences\" for any additional Essence past 5, to reduce screen clutter."
+    },
+    {
+      "id": "s49_b019",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added a new option to split the Life orb for the mouse and keyboard interface, displaying Life and Energy Shield separately."
+    },
+    {
+      "id": "s49_b020",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added a new input option to change the keybind for the Pin Popups behaviour."
+    },
+    {
+      "id": "s49_b021",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Options in the options menu that specific to mouse and keyboard are now hidden when the using a controller, and vice versa."
+    },
+    {
+      "id": "s49_b022",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Waystone item popups now display the monster level an area will have."
+    },
+    {
+      "id": "s49_b023",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Mirages and other ghostly copies of players no longer have minimap icons."
+    },
+    {
+      "id": "s49_b024",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Support gem popups now communicate whether they are supportable on equipped Support skills effects."
+    },
+    {
+      "id": "s49_b025",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Cast on Self targeting option on controller has been modified so the skill uses the player's facing direction instead of their walking direction."
+    },
+    {
+      "id": "s49_b026",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Further adjusted the targeting options for skills when using a controller."
+    },
+    {
+      "id": "s49_b027",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Updated the controller UI for the Challenges panel."
+    },
+    {
+      "id": "s49_b028",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added an option to turn off the character preview when in fullscreen menus while using a controller."
+    },
+    {
+      "id": "s49_b029",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added a new Horde mode for Minion HUD display when using a controller."
+    },
+    {
+      "id": "s49_b030",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added a new compact mode for Party HUD display when using a controller."
+    },
+    {
+      "id": "s49_b031",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added paneled versions of the Trade Market UI for Couch Co-op players."
+    },
+    {
+      "id": "s49_b032",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Updated the visuals of Desecrated Breach Modifiers."
+    },
+    {
+      "id": "s49_b033",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Adjusted the chatbox text font and colour saturation."
+    },
+    {
+      "id": "s50_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Portal Effects can now be marked as favourites by clicking the favourite icon in the top right when using keyboard and mouse, or holding select when using a controller. New versions of the random variation options have been added which only select from among favourites."
+    },
+    {
+      "id": "s50_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Enabled all of the remaining footprints effect microtransactions for use in Path of Exile 2."
+    },
+    {
+      "id": "s50_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Enabled the ExileCon 2023 Hideout microtransaction for use in Path of Exile 2."
+    },
+    {
+      "id": "s50_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Shockburst Shards Microtransactions have been renamed to Galvanic Shards and now apply to Galvanic Shards Skill gems, to reflect the updated made to the Skill gem."
+    },
+    {
+      "id": "s50_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Galvanic Rounds Microtransactions have been renamed to Shockburst Rounds and apply to Shockburst Rounds Skill gems, to reflect the updated made to the Skill gem."
+    },
+    {
+      "id": "s50_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Talisman of the Victor Microtransactions (created using the /convertracereward chat command in Path of Exile 1) can now be used in Path of Exile 2."
+    },
+    {
+      "id": "s51_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "You can now summon Una into the Grim Tangle immediately after freeing the Hooded One from the Tree of Souls, rather than first having to return to Clearfell."
+    },
+    {
+      "id": "s51_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Opening the Gemcutting menu for Skills now defaults to the Martial Weapon type you currently have equipped. The behaviour for non-Martial Weapons and unarmed is unchanged."
+    },
+    {
+      "id": "s51_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Support gems will now try to upgrade in place if a Support gem of a higher tier is crafted while a Skill tab is selected."
+    },
+    {
+      "id": "s51_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The popup that appears when hovering over a Support Gem to indicate which of your skills it can support has been reworked to be easier to read, and provide more clear information in the case where a single gem grants multiple skills."
+    },
+    {
+      "id": "s51_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Some Skill Gems now show additional recommended Support Gems based on other Skill Gems you have equipped."
+    },
+    {
+      "id": "s51_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "You are now able to log directly into town by holding Shift while selecting a character, in the event that you are unable to log into your hideout."
+    },
+    {
+      "id": "s51_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Reforging Bench has been renamed to the Forgemaster's Bench."
+    },
+    {
+      "id": "s51_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Updated the Graphics Upscale Modes available:"
+    },
+    {
+      "id": "s51_b008_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Updated AMD FSR to version 4.1, though non-AMD GPUs will use 3.1.6."
+    },
+    {
+      "id": "s51_b008_c02",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Updated NVidia DLSS to version 4.5."
+    },
+    {
+      "id": "s51_b008_c03",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Updated Intel XeSS to version 3.0."
+    },
+    {
+      "id": "s51_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added support for Intel XeLL as an alternative to NVidia Reflex."
+    },
+    {
+      "id": "s51_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Updated the loading screen art for various areas."
+    },
+    {
+      "id": "s51_b011",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Updated the visuals of the Mana Siphoner Rare Monster Modifier."
+    },
+    {
+      "id": "s51_b012",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Updated the Quest Indicator Minimap Icon to match the updated look of Quest Indicators on NPCs and Important objects."
+    },
+    {
+      "id": "s51_b013",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Improved the audio cue for Energy Shield depletion."
+    },
+    {
+      "id": "s51_b014",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The wording for Close Range has been removed and now specifies 2 metres, this has no functional change."
+    }
+  ]
+}

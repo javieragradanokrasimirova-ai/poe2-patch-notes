@@ -1,0 +1,447 @@
+{
+  "chunkId": "chunk_16",
+  "sections": [
+    {
+      "id": "s52",
+      "title_es": "Correcciones de errores"
+    },
+    {
+      "id": "s53",
+      "title_es": "Correcciones de errores — Personaje"
+    },
+    {
+      "id": "s54",
+      "title_es": "Correcciones de errores — {{Skill_Gems|Gemas de habilidad}}"
+    },
+    {
+      "id": "s55",
+      "title_es": "Correcciones de errores — Monstruos"
+    },
+    {
+      "id": "s56",
+      "title_es": "Correcciones de errores — {{kw_Support_Gems|Gemas de asistencia}}"
+    },
+    {
+      "id": "s57",
+      "title_es": "Correcciones de errores — Clases de ascendencia"
+    },
+    {
+      "id": "s58",
+      "title_es": "Correcciones de errores — Árbol de habilidades pasivas"
+    },
+    {
+      "id": "s59",
+      "title_es": "Correcciones de errores — Objetos"
+    }
+  ],
+  "items": [
+    {
+      "id": "s53_b001",
+      "text_es": "Corregido un error por el que las ralentizaciones de las penalizaciones de {{kw_Temporal_Bubble|Burbuja temporal}}, Arenas movedizas, Toque paralizante y Ahogamiento no se veían afectadas por los modificadores de {{Slow_Potency|Potencia lenta}}."
+    },
+    {
+      "id": "s53_b002",
+      "text_es": "Corregido un problema por el que el efecto visual de agotamiento de la protección parpadeaba con demasiada frecuencia."
+    },
+    {
+      "id": "s53_b003",
+      "text_es": "Corregido un error que podía provocar ritmos incorrectos de pérdida de protección por daño degenerativo."
+    },
+    {
+      "id": "s53_b004",
+      "text_es": "Corregido un problema que impedía que algunas habilidades dieran un paso hacia delante como debían al usarlas mientras esprintabas."
+    },
+    {
+      "id": "s53_b005",
+      "text_es": "Corregido un error por el que algunos {{kw_Slams|Embates}} reforzados ancestralmente no se consideraban en estado {{kw_Empowered|Potenciado}}."
+    },
+    {
+      "id": "s53_b006",
+      "text_es": "Corregido un error por el que la {{kw_Critical_Damage_Bonus|Bonificación de daño crítico}} modificaba el daño «no escalable», lo que permitía aplicar las mejoras dos veces en algunos casos."
+    },
+    {
+      "id": "s53_b007",
+      "text_es": "Corregido un error por el que algunas fuentes que añadían daño no escalable a los golpes interactuaban incorrectamente con los golpes fusionados de algunas habilidades de ballesta, de modo que el golpe fusionado resultante solo tenía suficiente daño no escalable para un golpe."
+    },
+    {
+      "id": "s53_b008",
+      "text_es": "Corregido un error por el que la descripción de la versión del ataque básico otorgada al empuñar dos mazas indicaba que golpeaba con ambas armas simultáneamente, cuando en realidad alterna entre ellas. Ahora también tiene una velocidad de ataque base del 130%; antes otorgaba una propiedad que concedía un 30% más de velocidad de ataque al empuñar dos armas."
+    },
+    {
+      "id": "s54_b001",
+      "text_es": "Corregido un error que podía desactivar permanentemente las habilidades de reserva aunque se encontraran en un estado válido."
+    },
+    {
+      "id": "s54_b002",
+      "text_es": "Corregido un error por el que tener una habilidad de reserva que no se pudiera activar por un motivo distinto de «{{kw_Spirit|Espíritu}} insuficiente» impedía activar las reservas posteriores en el panel de gemas."
+    },
+    {
+      "id": "s54_b003",
+      "text_es": "Corregido un problema por el que cancelar una habilidad potenciada por {{Barrage|Aluvión}} podía impedirte usar habilidades durante unos segundos."
+    },
+    {
+      "id": "s54_b004",
+      "text_es": "Corregido un error por el que varias instancias de «El daño de los golpes se resta de la vida del compañero asistido antes que de la tuya» se sumaban entre sí, en lugar de repartir el daño entre los compañeros aptos."
+    },
+    {
+      "id": "s54_b005",
+      "text_es": "Corregido un error por el que {{Grim_Pillars|Pilares sombríos}} lanzado por {{Spell_Totem|Tótem de hechizos}} creaba pilares alrededor de los enemigos en lugar de alrededor del tótem."
+    },
+    {
+      "id": "s54_b006",
+      "text_es": "Corregido un error por el que {{Whirling_Slash|Corte giratorio}} recorría más distancia de la prevista al usarlo mientras te movías y apuntabas muy cerca de la posición del jugador."
+    },
+    {
+      "id": "s54_b007",
+      "text_es": "Corregido un error por el que {{Supercharged_Slam|Embate sobrecargado}} ganaba fases tres veces más rápido de lo previsto."
+    },
+    {
+      "id": "s54_b008",
+      "text_es": "Corregido un error por el que algunas habilidades que no eran ataques ni hechizos no se veían afectadas por los modificadores de {{kw_Skill_Speed|Velocidad de habilidades}}."
+    },
+    {
+      "id": "s54_b009",
+      "text_es": "Corregido un error por el que los fragmentos de Esquirlas de estallido eléctrico (antes conocidas como {{Galvanic_Shards|Esquirlas galvánicas}}) no se fusionaban en los enemigos, a pesar de que su descripción indicaba que lo hacían."
+    },
+    {
+      "id": "s54_b010",
+      "text_es": "Corregido un error por el que los costes de los siguientes ataques canalizados no se veían afectados por los modificadores de velocidad de ataque: {{Gathering_Storm|Tormenta inminente}}, {{Perfect_Strike|Golpe perfecto}}, {{Shield_Charge|Carga con escudo}} y {{Oil_Barrage|Aluvión de aceite}}."
+    },
+    {
+      "id": "s54_b011",
+      "text_es": "Corregido un error por el que la velocidad de ataque base de una habilidad se aplicaba al coste de maná por segundo de las habilidades de {{kw_Channelling|Canalización}}."
+    },
+    {
+      "id": "s54_b012",
+      "text_es": "Corregido un error por el que la propiedad de Cañón de mortero que otorgaba velocidad de recuperación del tiempo de recarga aumentada a las habilidades engarzadas no funcionaba."
+    },
+    {
+      "id": "s54_b013",
+      "text_es": "Corregido un error que impedía evadir los golpes de Barrera voltaica."
+    },
+    {
+      "id": "s54_b014",
+      "text_es": "Corregido un error por el que {{kw_Magma_Barrier|Barrera de magma}} y {{Fortifying_Cry|Grito fortificador}} no se consideraban habilidades de escudo."
+    },
+    {
+      "id": "s54_b015",
+      "text_es": "Corregido un error por el que {{Seismic_Cry|Grito sísmico}} podía consumir su tiempo de recarga dos veces con un solo uso de la habilidad en determinadas circunstancias."
+    },
+    {
+      "id": "s54_b016",
+      "text_es": "Corregidos varios errores que podían provocar tiempos de recarga incorrectos en las habilidades que potencian otras habilidades y obtienen un tiempo de recarga basado en el de estas (como {{Barrage|Aluvión}} o {{kw_Unleash|Descarga}})."
+    },
+    {
+      "id": "s54_b017",
+      "text_es": "Corregido un error por el que {{Herald_of_Blood|Heraldo de sangre}} no funcionaba con las fuentes de daño aumentado mientras estás afectado por un heraldo."
+    },
+    {
+      "id": "s54_b018",
+      "text_es": "Corregido un error por el que se podían colocar {{kw_Totems|Totems}} dentro de las paredes."
+    },
+    {
+      "id": "s54_b019",
+      "text_es": "Corregido un error por el que las bombas de escarcha podían persistir visualmente después de expirar al jugar en grupo."
+    },
+    {
+      "id": "s54_b020",
+      "text_es": "Corregido un error por el que algunas habilidades no podían potenciar {{Forge_Hammer|Martillo de la forja}}."
+    },
+    {
+      "id": "s54_b021",
+      "text_es": "Corregido un error por el que los modificadores de generación de gloria no se aplicaban a {{Walking_Calamity|Calamidad andante}}."
+    },
+    {
+      "id": "s54_b022",
+      "text_es": "Corregido un error por el que {{Feral_Invocation|Conjuración salvaje}} podía provocar desincronización si también usabas una segunda copia de una de las habilidades engarzadas en ella."
+    },
+    {
+      "id": "s54_b023",
+      "text_es": "Corregido un error por el que consumir una {{Infusion|Infusion}} de fuego con {{Comet|Cometa}} o {{Ball_Lightning|Bola de rayos}} hacía que {{Raging_Spirits|Espíritus encolerizados}} generara espíritus, a pesar de que esos hechizos no son de fuego."
+    },
+    {
+      "id": "s54_b024",
+      "text_es": "Corregido un error por el que los gritos de guerra repetidos mediante eco no podían hacer explotar las púas de Rompeterra."
+    },
+    {
+      "id": "s54_b025",
+      "text_es": "Corregido un error por el que {{Sigil_of_Power|Runa de poder}} ganaba fases al gastar recursos distintos del maná."
+    },
+    {
+      "id": "s54_b026",
+      "text_es": "Corregido un error por el que {{Falling_Thunder|Rayo atronador}} no podía causar {{kw_Aftershocks|Réplicas}}."
+    },
+    {
+      "id": "s54_b027",
+      "text_es": "Corregido un error por el que añadir fases máximas adicionales a {{Supercharged_Slam|Embate sobrecargado}} estropeaba sus efectos visuales."
+    },
+    {
+      "id": "s54_b028",
+      "text_es": "Corregido un error por el que {{Staggering_Palm|Palma desestabilizadora}} no se consideraba una habilidad de viento en algunos casos."
+    },
+    {
+      "id": "s54_b029",
+      "text_es": "Corregido un error visual por el que los efectos de {{Infernal_Cry|Grito infernal}} y {{Fortifying_Cry|Grito fortificador}} podían persistir tras agotar sus potenciaciones."
+    },
+    {
+      "id": "s54_b030",
+      "text_es": "Corregido un error por el que los {{kw_Companions|Compañeros}} tenían unas {{kw_Maximum_Resistances|Resistencias máximas}} base del 90% en lugar del 75%, y una probabilidad de bloqueo máxima base del 100% en lugar del 50%."
+    },
+    {
+      "id": "s54_b031",
+      "text_es": "Corregido un error por el que el ataque predeterminado con dos mazas mostraba el doble de su daño por segundo real en el menú de habilidades."
+    },
+    {
+      "id": "s54_b032",
+      "text_es": "Corregido un problema por el que las habilidades de desplazamiento rápido podían no desplazarte o no golpear al apuntar a enemigos muy grandes."
+    },
+    {
+      "id": "s54_b033",
+      "text_es": "Corregido un error por el que {{Flame_Breath|Aliento de llamas}} y {{Charged_Staff|Báculo cargado}} se veían afectados por los modificadores de daño cuerpo a cuerpo, a pesar de no ser ataques cuerpo a cuerpo."
+    },
+    {
+      "id": "s54_b034",
+      "text_es": "Corregido un error por el que la {{kw_Mark|Señal}} del depredador no se veía afectada por los modificadores de límite."
+    },
+    {
+      "id": "s54_b035",
+      "text_es": "Corregido un error por el que los modificadores multiplicativos de duración de los efectos de las habilidades no se aplicaban a la duración de la penalización {{kw_Parried|Parado}}."
+    },
+    {
+      "id": "s54_b036",
+      "text_es": "Corregido un error por el que {{Dark_Effigy|Efigie oscura}} no seleccionaba enemigos lejanos como objetivo a menos que también estuviera seleccionando enemigos más cercanos."
+    },
+    {
+      "id": "s54_b037",
+      "text_es": "Corregido un error por el que la bonificación de {{kw_Armour|Armadura}} de hielo aplicada por los magos esqueléticos de escarcha no hacía que los objetivos afectados se consideraran en estado {{kw_Frozen|Congelado}} a efectos de otras interacciones."
+    },
+    {
+      "id": "s54_b038",
+      "text_es": "Corregido un error por el que {{Ferocious_Roar|Rugido feroz}} consumía varias {{kw_Charges|Cargas}} para omitir su tiempo de recarga cuando se usaba con un grito de guerra engarzado."
+    },
+    {
+      "id": "s54_b039",
+      "text_es": "Corregidos varios efectos persistentes de habilidades que no se clasificaban correctamente como bonificaciones (es decir, con un borde verde)."
+    },
+    {
+      "id": "s54_b040",
+      "text_es": "Corregido un error por el que los ataques potenciados por {{Mantra_of_Destruction|Mantra de destrucción}} no podían otorgar combo a otras habilidades."
+    },
+    {
+      "id": "s54_b041",
+      "text_es": "Corregido un error por el que {{Tempest_Bell|Campana de tempestad}} no explotaba al recibir {{Gathering_Storm|Tormenta inminente}} si usabas la habilidad pasiva de piedra angular {{kw_Hollow_Palm_Technique|Técnica de la palma hueca}}."
+    },
+    {
+      "id": "s54_b042",
+      "text_es": "Corregido un error por el que el coste de {{Animus_Splinters|Astillas de ánima}} a veces no se actualizaba cuando cambiaba el coste de una habilidad engarzada."
+    },
+    {
+      "id": "s54_b043",
+      "text_es": "Corregido un error por el que la probabilidad excedente de disparar proyectiles adicionales no se aplicaba a los proyectiles disparados por {{Freezing_Shards|Esquirlas heladas}}."
+    },
+    {
+      "id": "s54_b044",
+      "text_es": "Corregido un problema por el que los {{kw_Hazards|Peligros}} no se activaban a la distancia correcta de los enemigos más grandes."
+    },
+    {
+      "id": "s54_b045",
+      "text_es": "Corregido un error por el que {{Mirage_Archer|Arquero ilusorio}} y {{Mirage_Deadeye|Tirador ilusorio}} solo usaban {{Rain_of_Arrows|Lluvia de flechas}} una vez y después no hacían nada durante el resto de su duración. Ahora volverán a usar la habilidad cuando hayan caído todas las flechas del uso anterior."
+    },
+    {
+      "id": "s54_b046",
+      "text_es": "Corregido un error por el que los esbirros invocados por el {{kw_Rogue_Exile|Exiliado renegado}} Vasa, de la Akhara de la Muerte, podían volver a aplicarse a sí mismos el {{Contagion|Contagio}} del jugador."
+    },
+    {
+      "id": "s54_b047",
+      "text_es": "Corregido un error por el que {{Shield_Charge|Carga con escudo}} y {{Resonating_Shield|Escudo resonante}} podían cancelar otras habilidades de forma similar a Bloqueo con escudo."
+    },
+    {
+      "id": "s54_b048",
+      "text_es": "Corregido un error por el que {{Spearfield|Campo de lanzas}} podía crear lanzas sin textura si se iniciaba desde una forma transformada."
+    },
+    {
+      "id": "s54_b049",
+      "text_es": "Corregido un error por el que {{Conductive_Runes|Runas conductoras}} no se veía afectada por el modificador de duración de los peligros de la asistencia {{Delayed_Reaction|Reacción tardía}}."
+    },
+    {
+      "id": "s54_b050",
+      "text_es": "Corregido un problema por el que cambiar de armas podía hacer que el temporizador de Momento de necesidad avanzara extremadamente despacio."
+    },
+    {
+      "id": "s54_b051",
+      "text_es": "Corregido un error por el que los {{kw_Companions|Compañeros}} de habilidades vinculadas a un conjunto de armas específico podían no aparecer."
+    },
+    {
+      "id": "s54_b052",
+      "text_es": "Corregido un error por el que las nubes de gas superpuestas que explotaban al mismo tiempo a veces golpeaban varias veces al mismo objetivo."
+    },
+    {
+      "id": "s54_b053",
+      "text_es": "Corregido un error por el que algunas habilidades persistentes podían activarse a pesar de tener {{kw_Spirit|Espíritu}} insuficiente."
+    },
+    {
+      "id": "s54_b054",
+      "text_es": "Corregido un error por el que {{Twister|Torbellino}} podía cancelarse cerca del inicio de la animación y aun así crear proyectiles si se hacía en el momento preciso."
+    },
+    {
+      "id": "s54_b055",
+      "text_es": "Corregido un error que te impedía usar otras habilidades si mantenías pulsada una habilidad que estaba en tiempo de recarga."
+    },
+    {
+      "id": "s54_b056",
+      "text_es": "Corregido un error por el que {{Elemental_Conflux|Confluencia elemental}} eliminaba las bonificaciones de las gemas de asistencia al cambiar de elemento."
+    },
+    {
+      "id": "s54_b057",
+      "text_es": "Corregido un error por el que el efecto aumentado de los {{kw_Remnants|Remanentes}} no modificaba el porcentaje de vida máxima de los esbirros almacenado en los {{kw_Remnants|Remanentes}} creados por {{Grim_Feast|Festín sombrío}}."
+    },
+    {
+      "id": "s54_b058",
+      "text_es": "Corregido un error por el que {{Rapid_Assault|Asalto rápido}} no se veía afectado por los modificadores de límite."
+    },
+    {
+      "id": "s54_b059",
+      "text_es": "Corregido un error por el que la descripción de {{Flicker_Strike|Golpe repentino}} indicaba que sus golpes adicionales tenían un 285% más de velocidad de ataque, cuando en realidad tenían un 185% más de velocidad de ataque. Este cambio solo afecta a la descripción."
+    },
+    {
+      "id": "s54_b060",
+      "text_es": "Corregido un error por el que {{Leap_Slam|Salto con impacto}} no podía saltar por encima de objetos creados por otras habilidades."
+    },
+    {
+      "id": "s54_b061",
+      "text_es": "Corregido un error por el que algunas habilidades canalizadas podían engarzarse en {{Animus_Splinters|Astillas de ánima}}, a pesar de que su descripción indicaba que era incompatible con habilidades canalizadas."
+    },
+    {
+      "id": "s55_b001",
+      "text_es": "Corregido un error por el que los enemigos con aturdimiento ligero podían considerarse en estado {{kw_Immobilised|Inmovilizado}} en algunas circunstancias."
+    },
+    {
+      "id": "s55_b002",
+      "text_es": "Corregido un error visual por el que los golpes que atravesaban las barreras rojas de las arenas de los jefes creaban efectos de impacto a pesar de no infligir daño."
+    },
+    {
+      "id": "s55_b003",
+      "text_es": "Corregido un error por el que los serafines pálidos nunca usaban su ataque de combo cuerpo a cuerpo."
+    },
+    {
+      "id": "s56_b001",
+      "text_es": "Corregido un error por el que las asistencias de Piedra escurridiza no copiaban correctamente el nivel de la gema de origen."
+    },
+    {
+      "id": "s56_b002",
+      "text_es": "Corregido un error por el que engarzar en las {{Skill_Gems|Gemas de habilidad}} muchas asistencias que hacen que las habilidades asistidas generen {{kw_Charges|Cargas}} no permitía engarzar después otras {{kw_Support_Gems|Gemas de asistencia}} que asisten habilidades que generan {{kw_Charges|Cargas}}."
+    },
+    {
+      "id": "s56_b003",
+      "text_es": "Corregidos varios errores que podían hacer que algunas habilidades activadas de forma inherente por gemas de asistencia no se consideraran activadas."
+    },
+    {
+      "id": "s56_b004",
+      "text_es": "Corregido un error por el que varias habilidades que tenían duración no podían recibir asistencia de gemas de asistencia que exigían que la habilidad tuviera duración."
+    },
+    {
+      "id": "s56_b005",
+      "text_es": "Corregido un error por el que Culminación podía asistir las habilidades de los esbirros a pesar de indicar que no podía hacerlo."
+    },
+    {
+      "id": "s56_b006",
+      "text_es": "Corregido un error por el que se ignoraba la reserva adicional de {{kw_Spirit|Espíritu}} que las gemas de asistencia aplicaban a la habilidad asistida cuando se engarzaban en una habilidad de Pureza."
+    },
+    {
+      "id": "s56_b007",
+      "text_es": "Corregido un error por el que el modificador «Las habilidades asistidas infligen un 8% más de daño con golpes por cada {{kw_Poison|Veneno}} en el enemigo, hasta un 40%» de Lujuria de Arakaali tenía un límite de 40 venenos en lugar de un 40% más de daño."
+    },
+    {
+      "id": "s56_b008",
+      "text_es": "Corregido un error por el que las instancias activadas de maldiciones asistidas por {{Hayoxis_Fulmination|Fulminación de Hayoxi}} se saltaban el retraso previsto."
+    },
+    {
+      "id": "s57_b001",
+      "text_es": "Corregido un error por el que la habilidad {{Void_Illusion|Ilusión de vacío}} del Acólito de Chayula no se veía afectada por los modificadores de daño de área."
+    },
+    {
+      "id": "s57_b002",
+      "text_es": "Corregido un error por el que la habilidad {{Sorcery_Ward|Barrera mágica}} del Cazador de brujas podía no actualizar la cantidad máxima de barrera en circunstancias excepcionales."
+    },
+    {
+      "id": "s57_b003",
+      "text_es": "Corregido un error por el que los modificadores de las bonificaciones obtenidas de objetos específicos (como {{Instruments_of_Power|Instrumentos de poder}} del Discípulo de Varashta) no se aplicaban a las bonificaciones de los aumentos engarzados en esos objetos."
+    },
+    {
+      "id": "s57_b004",
+      "text_es": "Corregido un error por el que algunas habilidades detonadoras no podían detonar Marca de Ruzhan."
+    },
+    {
+      "id": "s57_b005",
+      "text_es": "Corregido un error por el que la habilidad {{Temporal_Rift|Grieta temporal}} de la Cronomante no tenía efecto si se usaba con valores extremos de velocidad de lanzamiento de hechizos."
+    },
+    {
+      "id": "s57_b006",
+      "text_es": "Corregido un error por el que el escuadrón de artillería de la habilidad pasiva de ascendencia Desatar el infierno del Táctico podía perder vida."
+    },
+    {
+      "id": "s57_b007",
+      "text_es": "Corregido un error por el que la velocidad de ataque durante el efecto de los frascos de vida que {{Alchemists_Boon|Bendición del alquimista}} otorgaba a un {{Gemling_Legionnaire|Legionario gemita}} con {{Advanced_Thaumaturgy|Taumaturgia avanzada}} no funcionaba con los frascos cuyos efectos no se eliminaban al alcanzar la vida máxima."
+    },
+    {
+      "id": "s57_b008",
+      "text_es": "Corregido un error por el que la habilidad {{Align_Fate|Alinear el destino}} de la Oráculo podía mostrar temporalmente información engañosa en su descripción avanzada."
+    },
+    {
+      "id": "s57_b009",
+      "text_es": "Corregido un error por el que el aura de la tortuga espiritual ancestral invocada por la habilidad {{Ancestral_Spirits|Espíritus ancestrales}} del Heraldo de la guerra no se veía afectada por los modificadores de área de efecto."
+    },
+    {
+      "id": "s57_b010",
+      "text_es": "Corregido un error por el que la duración de las bonificaciones otorgadas por los esbirros de la habilidad {{Ancestral_Spirits|Espíritus ancestrales}} del Heraldo de la guerra no se veía afectada por los modificadores de duración de los efectos de las habilidades."
+    },
+    {
+      "id": "s58_b001",
+      "text_es": "Corregido un error por el que la habilidad pasiva notable {{Agonising_Calamity|Calamidad agonizante}} no otorgaba {{kw_Chaos_Damage|Daño de caos}} aumentado mientras estabas afectado por {{Herald_of_Plague|Heraldo de plaga}}."
+    },
+    {
+      "id": "s58_b002",
+      "text_es": "Corregido un error por el que las habilidades pasivas notables {{Casting_Cascade|Cascada de hechizos}} y {{Effervescent|Efervescente}} no otorgaban velocidad de lanzamiento de hechizos aumentada."
+    },
+    {
+      "id": "s58_b003",
+      "text_es": "Corregido un error por el que muchas propiedades destinadas a beneficiar a los ataques en estado {{kw_Empowered|Potenciado}} se aplicaban en realidad a los hechizos en estado {{kw_Empowered|Potenciado}}."
+    },
+    {
+      "id": "s59_b001",
+      "text_es": "Corregido un error por el que la santificación modificaba los valores de los objetos hasta situarlos entre el 80% y el 120% del valor de cada modificador, en lugar del intervalo previsto del 78%–122%."
+    },
+    {
+      "id": "s59_b002",
+      "text_es": "Corregido un error por el que no funcionaba el modificador de cinturón que otorgaba {{kw_Lightning_Damage|Daño de rayo}} aumentado si habías recogido una {{Infusion|Infusion}} de rayo en los últimos 8 segundos."
+    },
+    {
+      "id": "s59_b003",
+      "text_es": "Corregido un error por el que la maza única {{Twisted_Empyrean|Empíreo retorcido}} solo convertía parcialmente el daño de fuego de las habilidades de maza en daño de hielo, en lugar de convertirlo por completo."
+    },
+    {
+      "id": "s59_b004",
+      "text_es": "Corregido un error por el que corromper un objeto podía volver a generar los valores de propiedades no escalables."
+    },
+    {
+      "id": "s59_b005",
+      "text_es": "Corregido un error por el que {{The_Taming|El domador}} no podía aplicar su daño elemental extra a las habilidades activadas."
+    },
+    {
+      "id": "s59_b006",
+      "text_es": "Corregido un problema por el que la {{kw_Aftershocks|Réplicas}} adicional causada por la maza única {{Hrimnors_Hymn|Himno de Hrimnor}} no se acumulaba con las propiedades que otorgaban una probabilidad de causar una {{kw_Aftershocks|Réplicas}} adicional."
+    },
+    {
+      "id": "s59_b007",
+      "text_es": "Corregido un error por el que el efecto «Las plantas tienen un 25% de probabilidad de sobrecrecer inmediatamente cuando entran en tu {{kw_Presence|Presencia}} por primera vez» del {{kw_Soul_Core|Núcleo de alma}} {{Idol_of_Yeena|Ídolo de Yeena}} no hacía sobrecrecer las raíces de Enredar ni el {{kw_Thorny_Ground|Suelo espinoso}} creado por {{Briarpatch|Remiendos de espino}}."
+    },
+    {
+      "id": "s59_b008",
+      "text_es": "Corregido un error por el que los modificadores de velocidad de recarga aumentada de las ballestas aplicaban el doble del beneficio previsto."
+    },
+    {
+      "id": "s59_b009",
+      "text_es": "Corregido un error por el que al foco único {{Serpents_Lesson|Lección de la serpiente}} le faltaba su modelo 3D único."
+    }
+  ]
+}

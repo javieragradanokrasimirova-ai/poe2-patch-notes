@@ -1,0 +1,1113 @@
+{
+  "chunkId": "chunk_07",
+  "sections": [
+    {
+      "id": "s18",
+      "title_en": "Deadeye"
+    },
+    {
+      "id": "s19",
+      "title_en": "Pathfinder"
+    },
+    {
+      "id": "s20",
+      "title_en": "Spirit Walker"
+    },
+    {
+      "id": "s21",
+      "title_en": "Ritualist"
+    },
+    {
+      "id": "s22",
+      "title_en": "Blood Mage"
+    },
+    {
+      "id": "s23",
+      "title_en": "Infernalist"
+    },
+    {
+      "id": "s24",
+      "title_en": "Lich"
+    },
+    {
+      "id": "s25",
+      "title_en": "Abyssal Lich"
+    },
+    {
+      "id": "s26",
+      "title_en": "Disciple of Varashta"
+    },
+    {
+      "id": "s27",
+      "title_en": "Acolyte of Chayula"
+    },
+    {
+      "id": "s28",
+      "title_en": "Martial Artist"
+    },
+    {
+      "id": "s29",
+      "title_en": "Invoker"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "...and Scatter Them to the Winds",
+      "es": "...y espárcelos en el viento",
+      "slug": "...and_Scatter_Them_to_the_Winds",
+      "category": "passive"
+    },
+    {
+      "en": "Chetza, the Feathered Plague",
+      "es": "Chetza, la Plaga emplumada",
+      "slug": "Chetza%2C_the_Feathered_Plague",
+      "category": "monster"
+    },
+    {
+      "en": "...and Protect me from Harm",
+      "es": "...y protégeme de todo mal",
+      "slug": "...and_Protect_me_from_Harm",
+      "category": "passive"
+    },
+    {
+      "en": "Energy Shield Recharge Rate",
+      "es": "Velocidad de recarga del escudo de energía",
+      "slug": "kw_Energy_Shield_Recharge_Rate",
+      "category": "keyword"
+    },
+    {
+      "en": "Karash, The Dune Dweller",
+      "es": "Karash, el morador de las dunas",
+      "slug": "Karash%2C_The_Dune_Dweller",
+      "category": "monster"
+    },
+    {
+      "en": "Akthi, the Final Sting",
+      "es": "Akthi, el Último aguijón",
+      "slug": "Akthi%2C_the_Final_Sting",
+      "category": "monster"
+    },
+    {
+      "en": "Ashar, the Sand Mother",
+      "es": "Ashar, la Madre de las arenas",
+      "slug": "Ashar%2C_the_Sand_Mother",
+      "category": "monster"
+    },
+    {
+      "en": "Energy Shield Recharge",
+      "es": "Recarga del escudo de energía",
+      "slug": "kw_Energy_Shield_Recharge",
+      "category": "keyword"
+    },
+    {
+      "en": "Extra Lightning Damage",
+      "es": "Daño de rayo extra",
+      "slug": "kw_Extra_Lightning_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Fulminating Concoction",
+      "es": "Sustancia fulminante",
+      "slug": "Fulminating_Concoction",
+      "category": "skill"
+    },
+    {
+      "en": "Hollow Form Technique",
+      "es": "Técnica de la palma hueca",
+      "slug": "Hollow_Form_Technique",
+      "category": "passive"
+    },
+    {
+      "en": "Shattering Concoction",
+      "es": "Sustancia fragmentadora",
+      "slug": "Shattering_Concoction",
+      "category": "skill"
+    },
+    {
+      "en": "Sustainable Practices",
+      "es": "Prácticas sostenibles",
+      "slug": "Sustainable_Practices",
+      "category": "passive"
+    },
+    {
+      "en": "Disciple of Varashta",
+      "es": "Discípula de Varashta",
+      "slug": "Disciple_of_Varashta",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Elemental Expression",
+      "es": "Expresión elemental",
+      "slug": "Elemental_Expression",
+      "category": "skill"
+    },
+    {
+      "en": "Explosive Concoction",
+      "es": "Sustancia explosiva",
+      "slug": "Explosive_Concoction",
+      "category": "skill"
+    },
+    {
+      "en": "I am the Blizzard...",
+      "es": "Soy la ventisca...",
+      "slug": "I_am_the_Blizzard...",
+      "category": "passive"
+    },
+    {
+      "en": "Kelari's Malediction",
+      "es": "Maldición de Kelari",
+      "slug": "Kelaris_Malediction",
+      "category": "skill"
+    },
+    {
+      "en": "Scourge of the Skies",
+      "es": "Azote de los cielos",
+      "slug": "Scourge_of_the_Skies",
+      "category": "monster"
+    },
+    {
+      "en": "...and I Shall Rage",
+      "es": "...y me enfureceré",
+      "slug": "...and_I_Shall_Rage",
+      "category": "passive"
+    },
+    {
+      "en": "Bleeding Concoction",
+      "es": "Sustancia sangrienta",
+      "slug": "Bleeding_Concoction",
+      "category": "skill"
+    },
+    {
+      "en": "Corrupted Lifeforce",
+      "es": "Fuerza vital corrupta",
+      "slug": "Corrupted_Lifeforce",
+      "category": "passive"
+    },
+    {
+      "en": "Grinning Immolation",
+      "es": "Inmolación sonriente",
+      "slug": "Grinning_Immolation",
+      "category": "passive"
+    },
+    {
+      "en": "I am the Thunder...",
+      "es": "Soy el trueno...",
+      "slug": "I_am_the_Thunder...",
+      "category": "passive"
+    },
+    {
+      "en": "Olroth's Conviction",
+      "es": "Convicción de Olroth",
+      "slug": "Olroths_Conviction",
+      "category": "support"
+    },
+    {
+      "en": "Acolyte of Chayula",
+      "es": "Acólito de Chayula",
+      "slug": "Acolyte_of_Chayula",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Archon of Chayula",
+      "es": "Arconte de Chayula",
+      "slug": "Archon_of_Chayula",
+      "category": "skill"
+    },
+    {
+      "en": "Extra Cold Damage",
+      "es": "Daño de hielo extra",
+      "slug": "kw_Extra_Cold_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Extra Fire Damage",
+      "es": "Daño de fuego extra",
+      "slug": "kw_Extra_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Grasp of the Void",
+      "es": "Comprensión del vacío",
+      "slug": "Grasp_of_the_Void",
+      "category": "passive"
+    },
+    {
+      "en": "The Natural Order",
+      "es": "El orden natural",
+      "slug": "The_Natural_Order",
+      "category": "passive"
+    },
+    {
+      "en": "Bringer of Flame",
+      "es": "Portadora de la llama",
+      "slug": "Bringer_of_Flame",
+      "category": "passive"
+    },
+    {
+      "en": "Empowered Skills",
+      "es": "Habilidades potenciadas",
+      "slug": "kw_Empowered_Skills",
+      "category": "keyword"
+    },
+    {
+      "en": "Corrupted Blood",
+      "es": "Sangre corrupta",
+      "slug": "kw_Corrupted_Blood",
+      "category": "keyword"
+    },
+    {
+      "en": "Gathering Winds",
+      "es": "Vientos confluyentes",
+      "slug": "Gathering_Winds",
+      "category": "passive"
+    },
+    {
+      "en": "Loyal Hellhound",
+      "es": "Cancerbero leal",
+      "slug": "Loyal_Hellhound",
+      "category": "passive"
+    },
+    {
+      "en": "Physical Damage",
+      "es": "Daño físico",
+      "slug": "kw_Physical_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Pyromantic Pact",
+      "es": "Pyromantic Pact",
+      "slug": "Pyromantic_Pact",
+      "category": "skill"
+    },
+    {
+      "en": "Running Assault",
+      "es": "Asalto a la carrera",
+      "slug": "Running_Assault",
+      "category": "passive"
+    },
+    {
+      "en": "Vitality Siphon",
+      "es": "Drenaje de vitalidad",
+      "slug": "Vitality_Siphon",
+      "category": "passive"
+    },
+    {
+      "en": "Chayula's Gift",
+      "es": "Regalo de Chayula",
+      "slug": "Chayulas_Gift",
+      "category": "passive"
+    },
+    {
+      "en": "Martial Artist",
+      "es": "Artista marcial",
+      "slug": "Martial_Artist",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Price of Power",
+      "es": "El precio del poder",
+      "slug": "Price_of_Power",
+      "category": "passive"
+    },
+    {
+      "en": "Sanguine Tides",
+      "es": "Mareas sanguinas",
+      "slug": "Sanguine_Tides",
+      "category": "passive"
+    },
+    {
+      "en": "Unbound Avatar",
+      "es": "Avatar desatado",
+      "slug": "Unbound_Avatar",
+      "category": "skill"
+    },
+    {
+      "en": "Altered Flesh",
+      "es": "Carne alterada",
+      "slug": "Altered_Flesh",
+      "category": "passive"
+    },
+    {
+      "en": "Beidat's Gaze",
+      "es": "Beidat's Gaze",
+      "slug": "Beidats_Gaze",
+      "category": "passive"
+    },
+    {
+      "en": "Beidat's Hand",
+      "es": "Beidat's Hand",
+      "slug": "Beidats_Hand",
+      "category": "passive"
+    },
+    {
+      "en": "Beidat's Will",
+      "es": "Beidat's Will",
+      "slug": "Beidats_Will",
+      "category": "passive"
+    },
+    {
+      "en": "Energy Shield",
+      "es": "Escudo de energía",
+      "slug": "kw_Energy_Shield",
+      "category": "keyword"
+    },
+    {
+      "en": "Inner Turmoil",
+      "es": "Tormento interno",
+      "slug": "Inner_Turmoil",
+      "category": "passive"
+    },
+    {
+      "en": "Primal Bounty",
+      "es": "Profusión primitiva",
+      "slug": "Primal_Bounty",
+      "category": "skill"
+    },
+    {
+      "en": "Ruzhan's Trap",
+      "es": "Trampa de Ruzhan",
+      "slug": "Ruzhans_Trap",
+      "category": "skill"
+    },
+    {
+      "en": "Seething Body",
+      "es": "Cuerpo hirviente",
+      "slug": "Seething_Body",
+      "category": "passive"
+    },
+    {
+      "en": "Spirit Walker",
+      "es": "Caminante espiritual",
+      "slug": "Spirit_Walker",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Void Illusion",
+      "es": "Ilusión de vacío",
+      "slug": "Void_Illusion",
+      "category": "skill"
+    },
+    {
+      "en": "Abyssal Lich",
+      "es": "Liche abisal",
+      "slug": "Abyssal_Lich",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Chaos Damage",
+      "es": "Daño de caos",
+      "slug": "kw_Chaos_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Exsanguinate",
+      "es": "Desangrar",
+      "slug": "Exsanguinate",
+      "category": "skill"
+    },
+    {
+      "en": "Flammability",
+      "es": "Inflamabilidad",
+      "slug": "kw_Flammability",
+      "category": "keyword"
+    },
+    {
+      "en": "Umbral Souls",
+      "es": "Almas de la umbra",
+      "slug": "kw_Umbral_Souls",
+      "category": "keyword"
+    },
+    {
+      "en": "Waking Dream",
+      "es": "Soñar despierto",
+      "slug": "Waking_Dream",
+      "category": "passive"
+    },
+    {
+      "en": "Blood Barbs",
+      "es": "Púas sangrientas",
+      "slug": "Blood_Barbs",
+      "category": "passive"
+    },
+    {
+      "en": "Channelling",
+      "es": "Canalización",
+      "slug": "kw_Channelling",
+      "category": "keyword"
+    },
+    {
+      "en": "Demon Magus",
+      "es": "Demon Magus",
+      "slug": "Demon_Magus",
+      "category": "skill"
+    },
+    {
+      "en": "Fire Damage",
+      "es": "Daño de fuego",
+      "slug": "kw_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Hollow Form",
+      "es": "Forma hueca",
+      "slug": "Hollow_Form",
+      "category": "skill"
+    },
+    {
+      "en": "Infernalist",
+      "es": "Infernalista",
+      "slug": "Infernalist",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Reservation",
+      "es": "Reserva",
+      "slug": "kw_Reservation",
+      "category": "keyword"
+    },
+    {
+      "en": "Skill Speed",
+      "es": "Velocidad de habilidades",
+      "slug": "kw_Skill_Speed",
+      "category": "keyword"
+    },
+    {
+      "en": "Unravelling",
+      "es": "Descontrol",
+      "slug": "kw_Unravelling",
+      "category": "keyword"
+    },
+    {
+      "en": "Blood Boil",
+      "es": "Forúnculo sangriento",
+      "slug": "Blood_Boil",
+      "category": "skill"
+    },
+    {
+      "en": "Blood Mage",
+      "es": "Maga de sangre",
+      "slug": "Blood_Mage",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Gore Spike",
+      "es": "Estaca sangrienta",
+      "slug": "Gore_Spike",
+      "category": "passive"
+    },
+    {
+      "en": "Pathfinder",
+      "es": "Rastreadora",
+      "slug": "Pathfinder",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Projectile",
+      "es": "Proyectil",
+      "slug": "kw_Projectile",
+      "category": "keyword"
+    },
+    {
+      "en": "Ritualist",
+      "es": "Ritualista",
+      "slug": "Ritualist",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Exposure",
+      "es": "Exposición",
+      "slug": "kw_Exposure",
+      "category": "keyword"
+    },
+    {
+      "en": "Tailwind",
+      "es": "Viento a favor",
+      "slug": "kw_Tailwind",
+      "category": "keyword"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Deadeye",
+      "es": "Tiradora",
+      "slug": "Deadeye",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Evasion",
+      "es": "Evasion",
+      "slug": "kw_Evasion",
+      "category": "keyword"
+    },
+    {
+      "en": "Invoker",
+      "es": "Invocador",
+      "slug": "Invoker",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Minions",
+      "es": "Esbirros",
+      "slug": "kw_Minions",
+      "category": "keyword"
+    },
+    {
+      "en": "Freeze",
+      "es": "Congelamiento",
+      "slug": "kw_Freeze",
+      "category": "keyword"
+    },
+    {
+      "en": "Gloves",
+      "es": "Guantes",
+      "slug": "Gloves",
+      "category": "base"
+    },
+    {
+      "en": "Ignite",
+      "es": "Quemadura",
+      "slug": "kw_Ignite",
+      "category": "keyword"
+    },
+    {
+      "en": "Impale",
+      "es": "Empalamiento",
+      "slug": "kw_Impale",
+      "category": "keyword"
+    },
+    {
+      "en": "Pierce",
+      "es": "Perforar",
+      "slug": "kw_Pierce",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Chill",
+      "es": "Escarchamiento",
+      "slug": "kw_Chill",
+      "category": "keyword"
+    },
+    {
+      "en": "Decay",
+      "es": "Decaimiento",
+      "slug": "Decay",
+      "category": "skill"
+    },
+    {
+      "en": "Leech",
+      "es": "Absorción",
+      "slug": "kw_Leech",
+      "category": "keyword"
+    },
+    {
+      "en": "Melee",
+      "es": "Cuerpo a cuerpo",
+      "slug": "kw_Melee",
+      "category": "keyword"
+    },
+    {
+      "en": "Power",
+      "es": "Energía",
+      "slug": "kw_Power",
+      "category": "keyword"
+    },
+    {
+      "en": "Shock",
+      "es": "Electrocución",
+      "slug": "kw_Shock",
+      "category": "keyword"
+    },
+    {
+      "en": "Lich",
+      "es": "Liche",
+      "slug": "Lich",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Pack",
+      "es": "Grupo",
+      "slug": "kw_Pack",
+      "category": "keyword"
+    },
+    {
+      "en": "Stun",
+      "es": "Aturdimiento",
+      "slug": "kw_Stun",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s18_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Gathering Winds Ascendancy Passive Skill no longer mentions that you lose all Tailwind on Hit. This is purely a descriptional change, as this is the default behaviour of Tailwind."
+    },
+    {
+      "id": "s19_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Running Assault Ascendancy Passive Skill now grants 40% less Movement Speed Penalty from using Skills while moving (previously 30%)."
+    },
+    {
+      "id": "s19_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Sustainable Practices Ascendancy Passive Skill now grants 60% of Evasion Rating also grants Elemental Damage reduction (previously 50%)."
+    },
+    {
+      "id": "s19_b003",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Shattering Concoction: Now has 90-281% Added Attack Damage effectiveness (previously 70-185%)."
+    },
+    {
+      "id": "s19_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Shattering Concoction: Now has 12% Critical Hit Chance (previously 11%)."
+    },
+    {
+      "id": "s19_b005",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Shattering Concoction: Now grants 20% increased Freeze Duration."
+    },
+    {
+      "id": "s19_b006",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Shattering Concoction: Quality now grants 30% increased Exposure Effect (previously 20% increased Freeze Duration)."
+    },
+    {
+      "id": "s19_b007",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fulminating Concoction: Now has 90-281% Added Attack Damage effectiveness (previously 70-185%)."
+    },
+    {
+      "id": "s19_b008",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fulminating Concoction: Now has 9% Critical Hit Chance (previously 8%)."
+    },
+    {
+      "id": "s19_b009",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Fulminating Concoction: Quality now grants 30% more Magnitude of Shock inflicted (previously 40% more chance to Shock)."
+    },
+    {
+      "id": "s19_b010",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Explosive Concoction: Now deals 17 to 25 Fire Damage at Gem level 1 (previously 14-21), scaling up to 461 to 691 damage at Gem level 20 (previously 384 to 576)."
+    },
+    {
+      "id": "s19_b011",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Explosive Concoction: Now has 100-408% Added Attack Damage effectiveness (previously 70-185%)."
+    },
+    {
+      "id": "s19_b012",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Explosive Concoction Mini Flasks: now has 80-327% Added Attack Damage Effectiveness (previously 50-145%)."
+    },
+    {
+      "id": "s19_b013",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Explosive Concoction: Explosion Radius is now 2 metres (previously 1.8 metres)."
+    },
+    {
+      "id": "s19_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Explosive Concoction Mini Flasks: Explosion Radius is now 1.4 metres (previously 1.2 metres)."
+    },
+    {
+      "id": "s19_b015",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Bleeding Concoction: Now has 70-218% Added Attack Damage effectiveness (previously 70-185%)."
+    },
+    {
+      "id": "s20_b001",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "A number of Unique Beasts that can be Tamed after allocating The Natural Order Ascendancy Passive Skill have been updated:"
+    },
+    {
+      "id": "s20_b001_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "The Tamed Ashar, the Sand Mother now deals added Chaos Damage instead of inflicting Impale."
+    },
+    {
+      "id": "s20_b001_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "The Tamed Akthi, the Final Sting now deals added Chaos Damage instead of inflicting Impale."
+    },
+    {
+      "id": "s20_b001_c03",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "The Tamed Chetza, the Feathered Plague now deals more Physical Damage instead of inflicting Corrupted Blood."
+    },
+    {
+      "id": "s20_b001_c04",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "The Tamed Karash, The Dune Dweller now deals added Chaos Damage instead of inflicting Impale."
+    },
+    {
+      "id": "s20_b001_c05",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "The Tamed Scourge of the Skies now deals more Physical Damage instead of inflicting Corrupted Blood."
+    },
+    {
+      "id": "s20_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added two new Unique Tamed Beast companions that can be Tamed after allocating The Natural Order Ascendancy Passive Skill: The Vermin Lord, and Siro, the Tortured Beast."
+    },
+    {
+      "id": "s20_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Primal Bounty Skill (granted by the Ascendancy Passive Skill of the same name) now grants Empowered Skills 20% - 25% increased Projectile Speed at Gem levels 1-20 (previously 30% - 68%). It now additionally grants Empowered Skills 5% - 8% of Damage as Extra Cold Damage at Gem levels 1-20. Quality now grants 20% increased Projectile Speed at 20% quality (previously 30%)."
+    },
+    {
+      "id": "s20_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Primal Bounty now interacts more favourably with the Olroth's Conviction Lineage Support when the Mhacha's Gift passive skill is allocated. It now tracks the number of skill empowerments remaining separately for each owl feather you spend, rather than always removing the buff after three empowerments."
+    },
+    {
+      "id": "s20_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Spirit Walker had mixed up two aspects of the Goddess, but the Spirit set her straight. Updated the names on two Spirit Walker Ascendancy Passive Skills to The Catha's Guidance and The Mórrigan's Balance, to reflect this new wisdom."
+    },
+    {
+      "id": "s21_b001",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Blood Boil skill granted by the Corrupted Lifeforce Ascendancy Passive Skill has been reworked. Applying Blood Boils now cause targets to take 0.2-0.3% of their Corrupted Blood as Physical Damage over 1 second per Blood Boil, and Blood Boil pops when targets die now inflict Corrupted Blood on surrounding enemies equal to 2% of the slain target's maximum Life."
+    },
+    {
+      "id": "s22_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new Ascendancy Passive Skill, Dominion of Blood, which grants the Dominate Skill. This Curses all targets in an area after a short delay, summoning any slain monsters under your control for a short duration."
+    },
+    {
+      "id": "s22_b002",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Blood Barbs Ascendancy Passive Skill has been reworked, now granting the Exsanguinate Skill. This Skill expels your own blood as Chaining blood tendrils in a cone in front of you. Enemies Hit by the tendrils take Physical damage and are inflicted with Corrupted Blood."
+    },
+    {
+      "id": "s22_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Sanguine Tides Ascendancy Passive Skill has been reworked. It now requires the Vitality Siphon Passive Skill, and grants the Blood Reservoir Skill. While active, this skill stores blood equal to a percentage of the life you recover from Leech. Using this Skill violently expels the stored blood, damaging enemies around you for a short duration."
+    },
+    {
+      "id": "s22_b004",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Gore Spike Ascendancy Passive Skill has been removed."
+    },
+    {
+      "id": "s23_b001",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Pyromantic Pact Ascendancy Passive Skill has been reworked, it now grants the Pyromantic Pact Skill, and Gain 5% of Damage as Extra Fire Damage. The Skill causes your Non-Channelling Spells to cost additional Mana based on your maximum Mana and deal extra Fire damage based on your current Mana, both doubled while you have High Mana."
+    },
+    {
+      "id": "s23_b002",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Summoned Infernal Hound granted by the Loyal Hellhound Ascendancy Passive Skill is no longer considered a Companion, and now has a Command Skill to Command the Minion to charge at a target and explode dealing Fire damage."
+    },
+    {
+      "id": "s23_b003",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new Ascendancy Passive Skill, Loyal Pack, which grants Summon 2 additional Infernal Hounds. This requires Loyal Hellhound to allocate."
+    },
+    {
+      "id": "s23_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new Ascendancy Passive Skill, Vassal of K'Tash, which grants the Summon Demon Magus Skill. This Skill Summons a Reviving Demon Magus which casts socketed Spells."
+    },
+    {
+      "id": "s23_b005",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new multi-choice Ascendancy Passive Skill, Infernal Covenant. These Covenant Skills are area Buffs which consume a percentage of a resource to Buff you and Allies in the area. The available choices are:"
+    },
+    {
+      "id": "s23_b005_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Grants Skill: Covenant of Beidat. Forms a Covenant of Beidat, draining your Mana while active and sacrificing all your Undead Minions on Cast to grant you Tribute of Beidat. You and Allies deal more Spell Damage and recover Mana on Kill while within the Covenant."
+    },
+    {
+      "id": "s23_b005_c02",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Grants Skill: Covenant of Ghorr. Forms a Covenant of Ghorr that drains your Life while active to create a Swarm of Withering Bloatflies every few seconds. You and Allies deal more Damage over Time and recover Life on Kill while within the Covenant."
+    },
+    {
+      "id": "s23_b005_c03",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Grants Skill: Covenant of K'Tash. Forms a Covenant of K'Tash that drains your Energy Shield and interrupts Energy Shield Recharge while it is active. You and Allies have more Minion Damage and recover Energy Shield on Kill while within the Covenant. All Allied Minions within the Covenant gain a Soul when any Ally within the Covenant Kills."
+    },
+    {
+      "id": "s23_b006",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Beidat's Gaze, Beidat's Hand, and Beidat's Will Ascendancy Passive Skills each now reserve 33% of Maximum Life (previously 25%)."
+    },
+    {
+      "id": "s23_b007",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Altered Flesh Ascendancy Passive Skill now grants 15% of Physical Damage is taken as Fire Damage (previously 20% of Physical Damage is taken as Chaos Damage)."
+    },
+    {
+      "id": "s23_b008",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Bringer of Flame, Grinning Immolation and Seething Body Ascendancy Passive Skills have been removed."
+    },
+    {
+      "id": "s24_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Price of Power Ascendancy Passive Skill now specifies that it cannot add additional Power Charge consumption or add damage to Spells that already consume Power Charges, now stating Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage. This is not a functional change."
+    },
+    {
+      "id": "s25_b001",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Umbral Souls granted by the Umbral Well Ascendancy Passive Skill have had their bonuses adjusted:"
+    },
+    {
+      "id": "s25_b001_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Skeletal Warriors now grant 10% increased Block chance (previously 15% increased Attack Damage)."
+    },
+    {
+      "id": "s25_b001_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Skeletal Snipers now grant 25% chance to Pierce (previously 15% increased Projectile Speed)."
+    },
+    {
+      "id": "s25_b001_c03",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Skeletal Clerics now grant 15% increased maximum Energy Shield previously 30% increased Energy Shield Recharge Rate)."
+    },
+    {
+      "id": "s25_b001_c04",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Skeletal Arsonists now grant 20% increased Ignite Magnitude (previously 15% increased Area of Effect)."
+    },
+    {
+      "id": "s25_b001_c05",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Skeletal Storm Mages now grant 20% increased Mana Regeneration Rate (previously 25% increased Spell Damage)."
+    },
+    {
+      "id": "s25_b001_c06",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Skeletal Frost Mages now grant 10% of Damage Gained as Extra Cold Damage (previously 35% increased maximum Energy Shield)."
+    },
+    {
+      "id": "s25_b001_c07",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Skeletal Brutes now grant 25% increased Immobilisation buildup (previously 60% increased Stun buildup)."
+    },
+    {
+      "id": "s25_b002",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Skeletal Reavers now grant 20% increased Impale Magnitude (previously 6% increased Skill Speed)."
+    },
+    {
+      "id": "s26_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Kelari's Malediction Skill granted by the Kelari's Malediction Ascendancy Passive Skill no longer scales its beetle spawning frequency negatively with increased Skill Effect Duration. It instead now scales with Cooldown Recovery Speed."
+    },
+    {
+      "id": "s26_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The Ruzhan's Trap Ascendancy Passive Skill and the Skill it grants have been renamed to \"Ruzhan's Gambit\"."
+    },
+    {
+      "id": "s27_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new Ascendancy Passive Skill, Order of the Keepers. This grants you a Companion, a Keeper of the Flame. The Keeper will use socketed Quarterstaff Attacks."
+    },
+    {
+      "id": "s27_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new Ascendancy Passive Skill, Shared Teachings. This grants the Dreamer's Path Skill, which allows you to take the position of your Keeper of the Flame, exploding the body you left behind. You or your Keepers Melee Hits grant the other Flame Training, Gaining Extra Chaos damage with Attacks per stack."
+    },
+    {
+      "id": "s27_b003",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Added a new Ascendancy Passive Skill, Herald of the Dreamer. This grants the Herald of Chayula Reservation Skill, which makes non-Herald Attack Hits inflict Decay, and creates explosions of Chaos Damage when Consuming Decay via Killing Blows on afflicted enemies. Also grants the Active Skill Dreamer's Wrath, which can be used to cause these Herald explosions on living targets that have Decay."
+    },
+    {
+      "id": "s27_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Unravelling Ascendancy Passive Skill now requires Waking Dream, and is now a multi-choice Passive with 4 options available. One of these options grants the previous benefits from Unravelling, with the other 3 being:"
+    },
+    {
+      "id": "s27_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Your Chaos Damage also contributes to Freeze Buildup."
+    },
+    {
+      "id": "s27_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Your Chaos Damage also contributes to Flammability and Ignite Magnitudes."
+    },
+    {
+      "id": "s27_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Your Chaos Damage also contributes to Shock Chance."
+    },
+    {
+      "id": "s27_b008",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Chayula's Gift Ascendancy Passive Skill now also grants 20% of Physical Damage taken as Chaos Damage."
+    },
+    {
+      "id": "s27_b009",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Inner Turmoil Ascendancy Passive Skill has been removed."
+    },
+    {
+      "id": "s27_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "The illusion created by the Void Illusion skill (granted by the Grasp of the Void Ascendancy Passive Skill) is now a Shade. Its behaviour is otherwise unchanged."
+    },
+    {
+      "id": "s27_b011",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Archon of Chayula: Now has the Sustained tag."
+    },
+    {
+      "id": "s28_b001",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Hollow Form Skill granted by the Hollow Form Technique Ascendancy Skill now has You cannot gain Power Charges while using this Skill."
+    },
+    {
+      "id": "s28_b002",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Fist of Stone Gloves Modifiers from the Way of the Stone Ascendancy Passive Skill have been adjusted:"
+    },
+    {
+      "id": "s28_b003",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Base Critical Hit Chance Modifier now grants up to +2% to Critical Hit Chance (previously +3%)."
+    },
+    {
+      "id": "s28_b004",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Area of Effect for Attacks Modifier now grants up to 22% increased Area of Effect for Attacks (previously 32%)."
+    },
+    {
+      "id": "s28_b005",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The faster start of Energy Shield Recharge Modifier now grants up to 33% faster start of Energy Shield Recharge (previously 55%)."
+    },
+    {
+      "id": "s28_b006",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Explicit and Implicit Modifiers that were per 1 Player level are now Per 2 Player Levels, for example +1 to Maximum Energy Shield Per 2 Player Levels."
+    },
+    {
+      "id": "s29_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The I am the Blizzard... Ascendancy Passive Skill now grants 15% of Damage as Extra Cold Damage (previously 10%)."
+    },
+    {
+      "id": "s29_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The I am the Thunder... Ascendancy Passive Skill now grants 15% of Damage as Extra Lightning Damage (previously 10%)."
+    },
+    {
+      "id": "s29_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Unbound Avatar Skill granted by the ...and I Shall Rage Ascendancy Passive Skill now grants 50% more Elemental Damage while Unbound (previously 40%) and causes all damage dealt to contribute to Shock, Ignite, Chill and Freeze. It no longer grants more chance or buildup for elemental ailments."
+    },
+    {
+      "id": "s29_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The ...and Protect me from Harm Ascendancy Passive Skill now grants 25% less Evasion Rating (previously 35%)."
+    },
+    {
+      "id": "s29_b005",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Elemental Expression Skill granted by the ...and Scatter Them to the Winds Ascendancy Passive Skill is now an attack. The Fiery Explosion converts 100% of Physical damage to Fire damage and deals 95–296% base damage at levels 1-20. The Arcing Bolt converts 100% of Physical damage to Lightning damage and deals 85–265% base damage at levels 1-20. The Icy Wave converts 100% of Physical damage to Cold damage and deals 75–234% base damage at levels 1-20."
+    }
+  ]
+}

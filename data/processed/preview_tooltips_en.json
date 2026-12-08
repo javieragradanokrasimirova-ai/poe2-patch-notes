@@ -1,0 +1,2423 @@
+{
+  "Arcane_Parry": {
+    "slug": "Arcane_Parry",
+    "nameEn": "Arcane Parry",
+    "nameEs": "Arcane Parry",
+    "typeLineEs": "Buff",
+    "properties": [
+      "Attack, Persistent, AoE, Melee, Trigger, Physical, Duration",
+      "Level: {{v|13}}",
+      "Reservation: {{v|30 Spirit}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|Dex 51}}, {{v|Int 51}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Fully imbues your Parry in 4 seconds",
+      "+4 metres to Parry Range while fully Imbued"
+    ],
+    "description": "While active, imbues your Parry with Arcane Force over time. When fully imbued, your next successful Parry will Trigger an Arcane Wave, applying the Parried Debuff to all enemies Hit and enhancing your weapons with Mana Leech for a short duration."
+  },
+  "Blade_Conduit": {
+    "slug": "Blade_Conduit",
+    "nameEn": "Blade Conduit",
+    "nameEs": "Blade Conduit",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Lightning, Duration, Nova",
+      "Tier: {{v|9}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|54 Mana}}",
+      "Cooldown Time: {{v|6.00s}}",
+      "Attack Speed: {{v|65% of base}}",
+      "Attack Damage: {{v|288%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Str}}, {{v|51 Dex}}",
+      "Requiere: {{v|One Hand Sword, Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Converts 100% of Physical damage to Lightning damage",
+      "Explosion and Shocked Ground radius are 3 metres",
+      "Shocked Ground duration is 4 seconds"
+    ],
+    "description": "Use your Sword as a conduit for Lightning, calling down a surging Nova around you, leaving behind Shocked Ground."
+  },
+  "Blade_Plunge": {
+    "slug": "Blade_Plunge",
+    "nameEn": "Blade Plunge",
+    "nameEs": "Blade Plunge",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Trigger, Sustained, Physical, Duration, Channelling",
+      "Tier: {{v|5}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|27.9 Mana per second}}",
+      "Attack Speed: {{v|150% of base}}",
+      "Attack Damage: {{v|155%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Str}}, {{v|51 Dex}}",
+      "Requiere: {{v|Single Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Creates 3 fissures",
+      "Maximum Channelling time is 4 seconds",
+      "Modifiers to Attack speed also affect this Skill's cost",
+      "Plunge damage radius is 1.1 metres",
+      "Fissure branches do not create a Blade",
+      "Triggers Buried Blade at fissure end location",
+      "Explosion radius is 1.7 metres",
+      "Primed blade explosions deal 100% more damage",
+      "Primed blade explosions have +0.6 metres to radius",
+      "Inflicts Bleeding on Hit if used from Blood Stance",
+      "Charged Blade explosions Convert 60% of Physical damage to Lightning damage and fire lightning bolts at nearby enemies",
+      "Converts 100% of Physical damage to Lightning damage",
+      "Chains 2 times",
+      "Zaps target within 3.5 metre radius",
+      "Zaps 5 targets",
+      "Deals 144.4 Physical damage per second",
+      "Maximum Channelling time is 4 seconds",
+      "Blood Ground radius is 2 metres",
+      "Blood Ground duration after Channelling ends is 4 seconds",
+      "Disks Hit every 0.15 seconds",
+      "Disks gain up to 100% more area of effect over 0.15 seconds",
+      "Disk radius is 2 metres",
+      "Eruption radius is 1 metre",
+      "Blade duration is 8 seconds",
+      "Limit 10 active Blades",
+      "Blades charge for 4 seconds when Hit by Lightning beams",
+      "Converts 100% of Physical damage to Lightning damage",
+      "Zaps every 0.6 seconds",
+      "Zaps targets within 3.5 metre radius",
+      "Zaps 3 targets"
+    ],
+    "description": "A blade erupts from the ground, damaging nearby enemies and persisting for a duration. Blades can be charged by Chaining Lightning beams, causing them to fire their own Chain Lightning at nearvy targets."
+  },
+  "Bloodied_Blade": {
+    "slug": "Bloodied_Blade",
+    "nameEn": "Bloodied Blade",
+    "nameEs": "Bloodied Blade",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Melee|Melee}}, {{kw:kw_Strike|Strike}}, {{kw:kw_Physical_Damage|Physical}}, {{kw:kw_Channelling|Channelling}}",
+      "Tier: {{v|1}}",
+      "Level: {{v|20 (Max)}}",
+      "Cost: {{v|62 Mana}}",
+      "[AddedAttackTime|Added Attack Time]: {{v|+0.50s}}",
+      "Attack Damage: {{v|187%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 90}}, {{kw:kw_Strength|Str}}{{v|86}}, {{kw:kw_Dexterity|Dex}}{{v|86}}",
+      "Requiere: {{kw:kw_Swords|One Hand Sword}}, {{kw:kw_Swords|Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+0.8 metres to {{kw:kw_Melee|Melee}} {{kw:kw_Strike|Strike}} Range",
+      "Performs an additional main hand {{kw:kw_Hit_Damage|Hit}} while {{kw:kw_Dual_Wielding|Dual Wielding}}",
+      "Inflicts {{kw:kw_Bleeding|Bleeding}}",
+      "Explosion radius is 1.5 metres"
+    ],
+    "description": "{{kw:kw_Channelling|Channel}} to maintain a readied stance that causes many {{kw:kw_Swords|Sword}} Skills to have stronger effects. Most Skills end {{kw:kw_Ready_Stance|Ready Stance}} when used, but {{kw:kw_Warcries|Warcries}} and {{kw:kw_Mark|Marks}} can be used while maintaining {{kw:kw_Ready_Stance|Ready Stance}}."
+  },
+  "Charged_Slash": {
+    "slug": "Charged_Slash",
+    "nameEn": "Charged Slash",
+    "nameEs": "Charged Slash",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Strike, Projectile, Lightning",
+      "Tier: {{v|1}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|18 Mana}}",
+      "Attack Damage: {{v|144%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Str}}, {{v|51 Dex}}",
+      "Requiere: {{v|One Hand Sword, Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+0.5 metres to Melee Strike Range",
+      "Converts 75% of Physical damage to Lightning damage",
+      "325% more chance to Shock",
+      "While Dual Wielding, both weapons Hit separately with 30% less damage",
+      "+0.5 metres to Melee Strike Range",
+      "Converts 75% of Physical damage to Lightning damage",
+      "Performs 2 additional Hits while Dual Wielding",
+      "20% less damage while Dual Wielding",
+      "Cannot Shock",
+      "Converts 100% Physical damage to Lightning damage",
+      "Fires 5 Projectiles",
+      "Cannot Shock",
+      "Chains 3 times"
+    ],
+    "description": "Slash in front of you, dealing Shocking Hits. If used from Ready Stance, instead perform a spinning slash that creates Chaining Projectiles of electricity. Charges Buried Blades on Hit."
+  },
+  "Cyclone": {
+    "slug": "Cyclone",
+    "nameEn": "Cyclone",
+    "nameEs": "Cyclone",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Melee|Melee}}, {{kw:kw_Strike|Strike}}, {{kw:kw_Sustained_Skills|Sustained}}, {{kw:kw_Channelling|Channelling}}, {{kw:kw_Wind_Skills|Wind}}",
+      "Tier: {{v|7}}",
+      "Level: {{v|20 (Max)}}",
+      "Cost: {{v|49.3 Mana per second}}",
+      "Attack Speed: {{v|330% of base}}",
+      "Attack Damage: {{v|78%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 90}}, {{kw:kw_Strength|Str}}{{v|86}}, {{kw:kw_Dexterity|Dex}}{{v|86}}",
+      "Requiere: {{kw:kw_Swords|Dual Swords}}{{kw:kw_Swords|Two Hand Sword}}{{v|,}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "While {{kw:kw_Dual_Wielding|Dual Wielding}}, 35% less attack speed and both weapons {{kw:kw_Hit_Damage|Hit}} separately\nOther modifiers to {{kw:kw_Attacks|Attack}} speed also affect this Skill's cost",
+      "Blood and Sand enhancements last 8 seconds",
+      "Cannot be {{kw:kw_Knockback|Knocked Back}} while {{kw:kw_Channelling|Channelling}}",
+      "Elemental cyclones {{kw:kw_Damage_Gained_as_extra_X|Gain}} 50% of damage as damage of the corresponding {{kw:kw_Elemental_Damage_Types|Type}}",
+      "While {{kw:kw_Dual_Wielding|Dual Wielding}}, 35% less attack speed and both weapons {{kw:kw_Hit_Damage|Hit}} separately",
+      "Disks {{kw:kw_Hit_Damage|Hit}} every 0.15 seconds",
+      "Disks gain up to 150% more area of effect over 1.20 seconds",
+      "Disk radius is 0.9 metres",
+      "Sends out 1 Disk every 0.33 seconds",
+      "Inflicts {{kw:kw_Bleeding|Bleeding}}",
+      "While {{kw:kw_Dual_Wielding|Dual Wielding}}, 35% less attack speed and both weapons {{kw:kw_Hit_Damage|Hit}} separately",
+      "Wave radius is 1.5 metres",
+      "Sends out 5 waves every 3.1 seconds in a spiral",
+      "Modifiers to Attack Speed also apply to wave creation rate"
+    ],
+    "description": "{{kw:kw_Channelling|Channel}} to spin rapidly, damaging targets around you and moving forward. Overlapping an {{kw:kw_Elemental_Ground_Surfaces|Elemental Ground Surface}} takes on that {{kw:kw_Elemental_Damage_Types|Element}}, applying the {{kw:kw_Elemental_Ground_Surfaces|Elemental Ground Surface}}'s {{kw:kw_Debuffs|Debuff}} to enemies {{kw:kw_Hit_Damage|Hit}}. Using this Skill from {{kw:kw_Ready_Stance|Blood or Sand Stances}} causes blood waves or sand disks to fly out for the first few seconds of {{kw:kw_Channelling|Channelling}}."
+  },
+  "Earthrend": {
+    "slug": "Earthrend",
+    "nameEn": "Earthrend",
+    "nameEs": "Earthrend",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Trigger, Sustained, Duration",
+      "Tier: {{v|3}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|19 Mana}}",
+      "Attack Damage: {{v|66%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Str}}, {{v|51 Dex}}",
+      "Requiere: {{v|One Hand Sword, Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Triggers Buried Blade at fissure end location",
+      "Eruption radius is 1 metre",
+      "Blade duration is 8 seconds",
+      "Limit 10 active Blades",
+      "Blades charge for 4 seconds when Hit by Lightning Beams",
+      "Converts 100% of Physical damage to Lightning damage",
+      "Zaps every 0.6 seconds",
+      "Zaps targets within 3.5 metre radius",
+      "Zaps 3 targets"
+    ],
+    "description": "A blade erupts from the ground, damaging nearby enemies and persisting for a duration. Blades can be charged by Chaining Lightning beams, causing them to fire their own Chain Lightning at nearby targets."
+  },
+  "Echoing_Strikes": {
+    "slug": "Echoing_Strikes",
+    "nameEn": "Echoing Strikes",
+    "nameEs": "Echoing Strikes",
+    "typeLineEs": "Spell",
+    "properties": [
+      "Buff, Duration",
+      "Tier: {{v|9}}",
+      "Level: {{v|1}}",
+      "Cost: {{v|18 Mana}}",
+      "Cooldown Time: {{v|12.80s}}",
+      "Cast Time: {{v|0.80s}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|One Hand Sword, Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Empower duration is 10 seconds",
+      "50% less damage with Afterimages",
+      "Creates 2 afterimages and 1 additional afterimage per Frenzy Charge Consumed"
+    ],
+    "description": "Become swift and deadly, Consuming your Frenzy Charges on use to Empower your next Strike to create afteriimages that use that same Strike in additional locations."
+  },
+  "Engage": {
+    "slug": "Engage",
+    "nameEn": "Engage",
+    "nameEs": "Engage",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Strike",
+      "Tier: {{v|1}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|38 Mana}}",
+      "Attack Damage: {{v|144%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Str}}, {{v|51 Dex}}",
+      "Requiere: {{v|One Hand Sword, Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+0.8 metres to Melee Strike Range",
+      "100% more Stun buildup",
+      "200% more Knockback Distance",
+      "Consumes Parried on Hit to grant 1 Frenzy Charge",
+      "While Dual Wielding, both weapons Hit separately with 30% less damage",
+      "Knocks Back Enemies",
+      "100% more Stun buildup",
+      "200% more Knockback Distance",
+      "Explosion radius is 2 metres"
+    ],
+    "description": "Stab forward with your weapon, causing Knockback and Stun buildup. Hitting an enemy that has been Parried Consumes the Debuff to cause an explosion around them and grant you a Frenzy Charge. This Skill can be used while using other Skills to interrupt them."
+  },
+  "Haemorrhage": {
+    "slug": "Haemorrhage",
+    "nameEn": "Haemorrhage",
+    "nameEs": "Haemorrhage",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Melee|Melee}}, {{kw:kw_Strike|Strike}}, {{kw:kw_Physical_Damage|Physical}}, {{kw:kw_Payoff_Skills|Payoff}}",
+      "Tier: {{v|3}}",
+      "Level: {{v|20 (Max)}}",
+      "Cost: {{v|30 Mana}}",
+      "Attack Speed: {{v|125% of base}}",
+      "Attack Damage: {{v|103%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 90}}, {{kw:kw_Strength|Str}}{{v|86}}, {{kw:kw_Dexterity|Dex}}{{v|86}}",
+      "Requiere: {{kw:kw_Swords|One Hand Sword}}, {{kw:kw_Swords|Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{{kw:kw_Hit_Damage|Hitting}} a {{kw:kw_Bleeding|Bleeding}} target [Rupture|Ruptures] {{kw:kw_Bleeding|Bleeding}} equal to 200% of {{kw:kw_Physical_Damage|Physical}} {{kw:kw_Hit_Damage|Hit}} damage dealt",
+      "+2.5 metres to {{kw:kw_Melee|Melee}} {{kw:kw_Strike|Strike}} Range",
+      "First {{kw:kw_Attacks|Attack}} {{kw:kw_Hit_Damage|Hits}} separately with\nboth weapons while {{kw:kw_Dual_Wielding|Dual Wielding}}",
+      "20% less damage while {{kw:kw_Dual_Wielding|Dual Wielding}}",
+      "{{kw:kw_Hit_Damage|Hitting}} a {{kw:kw_Bleeding|Bleeding}} target [Rupture|Ruptures] {{kw:kw_Bleeding|Bleeding}} equal to 400% of {{kw:kw_Physical_Damage|Physical}} {{kw:kw_Hit_Damage|Hit}} damage dealt",
+      "25% less {{kw:kw_Attacks|Attack}} Speed",
+      "+4.8 metres to {{kw:kw_Melee|Melee}} {{kw:kw_Strike|Strike}} Range",
+      "While {{kw:kw_Dual_Wielding|Dual Wielding}}, both weapons {{kw:kw_Hit_Damage|Hit}} separately with 20%\nless damage",
+      "20% less damage while {{kw:kw_Dual_Wielding|Dual Wielding}}",
+      "Explosion radius is 1.4 metres"
+    ],
+    "description": "Perform a series of three extended slashes that open wounds in your target. {{kw:kw_Bleeding|Bleeding}} targets {{kw:kw_Hit_Damage|Hit}} have their {{kw:kw_Bleeding|Bleeding}} [Rupture|Ruptured], causing the {{kw:kw_Bleeding|Bleeding}} damage to be dealt more quickly. The {{kw:kw_Final_Strike|Final Strike}} has a longer range, [Rupture|Ruptures] more {{kw:kw_Bleeding|Bleeding}}, and is performed immediately if you use this Skill from {{kw:kw_Ready_Stance|Ready Stance}}. {{kw:kw_Hit_Damage|Hitting}} a {{kw:kw_Bleeding|Bleeding}} target causes its blood to erupt in an explosion of gore."
+  },
+  "Perforate": {
+    "slug": "Perforate",
+    "nameEn": "Perforate",
+    "nameEs": "Perforate",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Melee|Melee}}, {{kw:kw_Strike|Strike}}, {{kw:kw_Sustained_Skills|Sustained}}, {{kw:kw_Physical_Damage|Physical}}",
+      "Tier: {{v|5}}",
+      "Level: {{v|20 (Max)}}",
+      "Cost: {{v|29 Mana}}",
+      "Attack Speed: {{v|130% of base}}",
+      "Attack Damage: {{v|140%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 90}}, {{kw:kw_Strength|Str}}{{v|86}}, {{kw:kw_Dexterity|Dex}}{{v|86}}",
+      "Requiere: {{kw:kw_Swords|One Hand Sword}}, {{kw:kw_Swords|Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+0.5 metres to {{kw:kw_Melee|Melee}} {{kw:kw_Strike|Strike}} Range",
+      "Second and third {{kw:kw_Attacks|Attack}} {{kw:kw_Hit_Damage|Hit}} separately with\nboth weapons while {{kw:kw_Dual_Wielding|Dual Wielding}}",
+      "20% less damage while {{kw:kw_Dual_Wielding|Dual Wielding}}",
+      "400% more {{kw:kw_Buff_Debuff_Magnitude|Magnitude}} of {{kw:kw_Bleeding|Bleeding}} inflicted",
+      "Inflicts {{kw:kw_Bleeding|Bleeding}} on {{kw:kw_Hit_Damage|Hit}}",
+      "20% less damage while {{kw:kw_Dual_Wielding|Dual Wielding}}",
+      "Drill Length is 3.2 metres",
+      "100% more Area of Effect with {{kw:kw_Two-Handed|Two-Handed Weapons}}",
+      "Drill {{kw:kw_Hit_Damage|Hits}} every 0.15 seconds",
+      "Inflicts {{kw:kw_Bleeding|Bleeding}}",
+      "While {{kw:kw_Dual_Wielding|Dual Wielding}}, both weapons {{kw:kw_Hit_Damage|Hit}} separately with 20%\nless damage",
+      "Wave radius is 1 metre",
+      "Sends out 5 waves in a nova",
+      "While {{kw:kw_Dual_Wielding|Dual Wielding}}, both weapons {{kw:kw_Hit_Damage|Hit}} separately with 20%\nless damage",
+      "Disks {{kw:kw_Hit_Damage|Hit}} every 0.15 seconds",
+      "Disks gain up to 150% more area of effect over 0.40 seconds",
+      "Disk radius is 0.5 metres",
+      "Sends out 1 Disk per side"
+    ],
+    "description": "Stab forward three times in rapid succession. The {{kw:kw_Final_Strike|Final Strike}} in the sequence drills forward, causing rapid additional {{kw:kw_Hit_Damage|Hits}} that inflict {{kw:kw_Bleeding|Bleeding}}. Using this Skill from {{kw:kw_Ready_Stance|Ready Stance}} immediately performs the {{kw:kw_Final_Strike|Final Strike}}, and additionally causes the drill's first {{kw:kw_Hit_Damage|Hit}} against each enemy to release a Blood Nova if you are in {{kw:kw_Ready_Stance|Blood Stance}} or Sand Disks if you are in {{kw:kw_Ready_Stance|Sand Stance}}."
+  },
+  "Rain_of_Steel": {
+    "slug": "Rain_of_Steel",
+    "nameEn": "Rain of Steel",
+    "nameEs": "Rain of Steel",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Projectile, Trigger, Sustained, Duration, Conditional",
+      "Tier: {{v|13}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|41 Mana}}",
+      "Attack Speed: {{v|50% of base}}",
+      "Attack Damage: {{v|282%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Dex}}, {{v|51 Int}}",
+      "Requiere: {{v|One Hand Sword, Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Requires 40 {{kw:kw_Glory|Glory}} to use",
+      "This skill generates 200% of {{kw:kw_Monster_Power|Monster Power}} as {{kw:kw_Glory|Glory}} when you Heavy Stun a target",
+      "Fires 18 Projectiles which {{kw:kw_Triggered_Skills|Trigger}} Buried Blade on impact",
+      "+10 to {{kw:kw_Limit|Limit}} for Buried Blade Triggered this way",
+      "Storm length is 9 metres",
+      "Storm width is 3 metres",
+      "Impact radius is 0.8 metres"
+    ],
+    "description": "Build {{kw:kw_Glory|Glory}} by {{kw:kw_Heavy_Stun|Heavy Stunning}} enemies. When you have maximum {{kw:kw_Glory|Glory}}, you can call forth a hail of swords at the target location. Each sword damages enemies as it lands and leaves behind a Buried Blade."
+  },
+  "Rending_Dash": {
+    "slug": "Rending_Dash",
+    "nameEn": "Rending Dash",
+    "nameEs": "Rending Dash",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Physical, Travel, Payoff",
+      "Tier: {{v|5}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|44 Mana}}",
+      "Cooldown Time: {{v|4.5s}}",
+      "Attack Speed: {{v|90% of base}}",
+      "Attack Damage: {{v|141%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Str}}, {{v|51 Dex}}",
+      "Requiere: {{v|One Hand Sword, Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Wind Blades on targets Hit immediately Activate, dealing 50% more damage",
+      "Consumes the target's Blood Loss to cause it to Lose Life equal to 70% of consumed Blood Loss at a rate of 10% of maximum Life per second",
+      "Dash width is 1.2 metres"
+    ],
+    "description": "Dash through an enemy or target location, dealing damage as you travel. Wind Blades on enemies Hit activate immediately and deal extra damage, and enemies suffering from Blood Loss lose extra life. Can be used in {{kw:kw_Ready_Stance|Ready Stance}} without breaking the stance."
+  },
+  "Sand_Scour": {
+    "slug": "Sand_Scour",
+    "nameEn": "Sand Scour",
+    "nameEs": "Sand Scour",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Melee|Melee}}, {{kw:kw_Strike|Strike}}, {{kw:kw_Sustained_Skills|Sustained}}, {{kw:kw_Channelling|Channelling}}",
+      "Tier: {{v|1}}",
+      "Level: {{v|20 (Max)}}",
+      "Cost: {{v|54 Mana}}",
+      "[AddedAttackTime|Added Attack Time]: {{v|+0.25s}}",
+      "Attack Damage: {{v|218%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 90}}, {{kw:kw_Strength|Str}}{{v|86}}, {{kw:kw_Dexterity|Dex}}{{v|86}}",
+      "Requiere: {{kw:kw_Swords|One Hand Sword}}, {{kw:kw_Swords|Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{{kw:kw_Blind|Blind}} enemies on {{kw:kw_Hit_Damage|Hit}}",
+      "+1.9 metres to {{kw:kw_Melee|Melee}} {{kw:kw_Strike|Strike}} Range",
+      "While {{kw:kw_Dual_Wielding|Dual Wielding}}, both weapons {{kw:kw_Hit_Damage|Hit}} separately with 35%\nless damage",
+      "Sends out 3 Disks",
+      "Disks {{kw:kw_Hit_Damage|Hit}} every 0.15 seconds",
+      "Disks gain up to 150% more area of effect over 1.40 seconds",
+      "Disk radius is 0.7 metres"
+    ],
+    "description": "{{kw:kw_Channelling|Channel}} to maintain a readied stance that causes many {{kw:kw_Swords|Sword}} Skills to have stronger effects. Most Skills end {{kw:kw_Ready_Stance|Ready Stance}} when used, but {{kw:kw_Warcries|Warcries}} and {{kw:kw_Mark|Marks}} can be used while maintaining {{kw:kw_Ready_Stance|Ready Stance}}."
+  },
+  "Seething_Metal": {
+    "slug": "Seething_Metal",
+    "nameEn": "Seething Metal",
+    "nameEs": "Seething Metal",
+    "typeLineEs": "Attack",
+    "properties": [
+      "Buff, Persistent, AoE, Projectile, Trigger Duration",
+      "Tier: {{v|4}}",
+      "Level: {{v|1}}",
+      "Reservation: {{v|30 Spirit}}"
+    ],
+    "requirements": [],
+    "implicits": [],
+    "explicits": [
+      "Liquefies a Buried Blade every 2 seconds",
+      "Modifiers to Cooldown Recovery Rate also apply to Buried Blade Liquefying frequency",
+      "Modifiers to the number of Projectiles instead grants 50% Surpassing chance to gain an additional Floating Sword",
+      "Can have up to 6 floating swords"
+    ],
+    "description": "While active, Buried Blades in your Presence liquefy and reform as floating swords that travel with you. Using a Skill from Ready Stance fires the accumulated swords at targets in front of you."
+  },
+  "Slicing_Winds": {
+    "slug": "Slicing_Winds",
+    "nameEn": "Slicing Winds",
+    "nameEs": "Slicing Winds",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Strike, Physical, Wind",
+      "Level: {{v|5}}",
+      "Cost: {{v|8 Mana}}",
+      "Attack Speed: {{v|110% of base}}",
+      "Attack Damage: {{v|100%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 14}}, {{v|17 Str}}, {{v|17 Dex}}",
+      "Requiere: {{v|One Hand Sword, Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Inflicts Wind Blades on Hit",
+      "Both weapons Hit separately while Dual Wilding",
+      "Slash length is 5 metres"
+    ],
+    "description": "Perform a series of slashes forward that project solid wind, dealing damage and applying Wind Blades to enemies Hit."
+  },
+  "Worldcutter": {
+    "slug": "Worldcutter",
+    "nameEn": "Worldcutter",
+    "nameEs": "Worldcutter",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Strike, Duration, Channelling, Staged",
+      "Tier: {{v|11}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|15 Mana}}",
+      "Attack Time: {{v|2.67s}}",
+      "Attack Damage: {{v|282%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Str}}, {{v|51 Dex}}",
+      "Requiere: {{v|Two Hand Sword}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+1.3 metres to Melee Strike Range",
+      "Maximum 3 Stages",
+      "Channelling ends 1 second after reaching maximum Stages",
+      "200% more Damage per additional Stage",
+      "Deals 72.2 Physical damage per second",
+      "+1.3 metres to Melee Strike Range",
+      "200% more damage per stage",
+      "{{kw:kw_Blood_Ground|Blood Ground}} duration is 8 seconds",
+      "+1.3 metres to Melee Strike Range",
+      "200% more damage per stage",
+      "Sandstorm duration is 1.2 seconds",
+      "Sandstorm hits every 0.15 seconds"
+    ],
+    "description": "Channel to encase your sword with power and release to cleave the world in twain. Each {{kw:kw_Stage-Gaining_Skills|Stage}} increases the area and damage of Strike. This Skill has its own Attack time."
+  },
+  "Blade_of_Night": {
+    "slug": "Blade_of_Night",
+    "nameEn": "Blade of Night",
+    "nameEs": "Blade of Night",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Strike, Trigger, Duration, Remnant",
+      "Tier: {{v|3}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|23 Mana}}",
+      "Attack Speed: {{v|80% of base}}",
+      "Attack Damage: {{v|144%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Dex}}, {{v|51 Int}}",
+      "Requiere: {{v|Dagger}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+0.5 metres to Melee Strike Range",
+      "30% more attack speed while Dual Wielding",
+      "Attack Damage: 94%",
+      "Applies Engulfed in Darkness, which explodes for Attack damage if the target dies or is Immobilised while Engulfed",
+      "The explosion leaves a Remnant that grants 5 Darkness",
+      "Inflicting Impale on an enemy Engulfed in Darkness also grants 1 Darkness",
+      "Remnant lasts 12 seconds",
+      "Explosion radius is 1.8 metres",
+      "Engulfed in Darkness lasts 6 seconds",
+      "40% more Attack Speed",
+      "+0.5 metres to Melee Strike Range",
+      "While Dual Wielding, both weapons Hit separately, with 35% less Damage"
+    ],
+    "description": "Cleave with your dagger, Trigger Engulf in {{kw:kw_Darkness|Darkness}} on enemies Hit. When {{kw:kw_Ambushing|Ambushing}}, dash to your target and Hit all enemies within a wide swathe."
+  },
+  "Blade_Vortex": {
+    "slug": "Blade_Vortex",
+    "nameEn": "Blade Vortex",
+    "nameEs": "Blade Vortex",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Sustained, Physical, Duration, Channelling",
+      "Tier: {{v|11}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|15.3 Mana per second}}",
+      "Attack Speed: {{v|160% of base}}",
+      "Attack Damage: {{v|25%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Dex}}, {{v|51 Int}}",
+      "Requiere: {{v|Dagger}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Hits one Impaled target per Attack time to create a blade",
+      "Removes an Impale from a Corpse instead if no target was Hit",
+      "Cannot Impale",
+      "40% more attack speed while Dual Wielding",
+      "Other modifiers to Attack speed also affect this Skill's cost",
+      "Extraction radius is 6 metres",
+      "Modifiers to number of Impales Extracted also apply to number of Impales removed from Corpses",
+      "Cannot inflict or Extract Impale",
+      "Blade radius is 0.7 metres",
+      "Blade orbit radius is 1.5 metres",
+      "Blades orbit you every 0.67 seconds",
+      "Maximum 50 non-weapon blades",
+      "Non-weapon blades disintegrate after 5 Hits",
+      "Blades Extracted from Poisoned targets Poison on Hit, with 500% more Magnitude",
+      "Spectral blades Gain 100% of damage as Chaos damage",
+      "Electrified blades Gain 50% of damage as Lightning damage, and their Lightning damage Contributes to Electrocution Buildup",
+      "Blades deal 100% more damage for each additional Impale Extracted to create them"
+    ],
+    "description": "Channel to periodically Extract Impales from targets in a large radius around you, creating blades that are pulled into orbit around you. These blades disintegrate after Hitting enemies a fixed number of times, but continue orbiting if you stop Channelling. Your weapon also orbits you as a blade while Channelling, but returns to your hand when you stop."
+  },
+  "Cloak_of_Darkness": {
+    "slug": "Cloak_of_Darkness",
+    "nameEn": "Cloak of Darkness",
+    "nameEs": "Cloak of Darkness",
+    "typeLineEs": "Buff",
+    "properties": [
+      "Persistent",
+      "Level: {{v|14}}",
+      "Reservation: {{v|60 Spirit}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 58}}, {{v|Dex 57}}, {{v|Int 57}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Gain 10 Guard per Darkness consumed",
+      "Guard duration is 4 seconds"
+    ],
+    "description": "Coalesce the shadows around you to protect you from harm While active, any Darkness that you consume will be converted into Guard."
+  },
+  "Cluster_Trap": {
+    "slug": "Cluster_Trap",
+    "nameEn": "Cluster Trap",
+    "nameEs": "Cluster Trap",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Traps|Trap}}, Projectile, Trigger, Physical, Hazard",
+      "Tier: {{v|13}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|60 Mana}}",
+      "Cooldown Time: {{v|8.00s}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{kw:kw_Dexterity|Dex}}{{v|51}}, {{kw:kw_Intelligence|Int}}{{v|51}}",
+      "Requiere: {{kw:kw_Traps|Trap}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "250% more Impale Magnitude",
+      "Impales 3 times on Hit",
+      "Explosion radius is 2.4 metres",
+      "Detonation time is 2 seconds",
+      "Number of Projectiles cannot be modified",
+      "Fires 15 projectiles",
+      "250% more Impale Magnitude",
+      "Impale on Hit",
+      "Projectiles cannot Fork",
+      "Fires Projectiles in a circle",
+      "Explosion radius is 1.2 metres"
+    ],
+    "description": "Throw a {{kw:kw_Traps|Trap}} that fires a mass of small bomb Projectiles when Triggered. The bombs explode after a delay, or when Detonated. Both the Trap and the bombs Impale enemies with shrapnel when they explode."
+  },
+  "Concussive_Trap": {
+    "slug": "Concussive_Trap",
+    "nameEn": "Concussive Trap",
+    "nameEs": "Concussive Trap",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Traps|Trap}}, {{kw:kw_Triggered_Skills|Trigger}}, {{kw:kw_Duration_Skills|Duration}}, {{kw:kw_Payoff_Skills|Payoff}}, {{kw:kw_Hazards|Hazard}}, {{kw:kw_Wind_Skills|Wind}}",
+      "Tier: {{v|3}}",
+      "Level: {{v|20 (Max)}}",
+      "Cost: {{v|60 Mana}}",
+      "Cooldown Time: {{v|6.00s (3 uses)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 90}}, {{kw:kw_Dexterity|Dex}}{{v|86}}, {{kw:kw_Intelligence|Int}}{{v|86}}",
+      "Requiere: {{kw:kw_Traps|Trap}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "500% more {{kw:kw_Stun|Stun}} buildup",
+      "{{kw:kw_Knockback|Knocks Back}} Enemies",
+      "Shockwave radius is 3.2 metres",
+      "Gas clouds in area gain 50% more area of effect",
+      "{{kw:kw_Damage_Conversion|Converts}} 100% of {{kw:kw_Physical_Damage|Physical}} damage to {{kw:kw_Cold_Damage|Cold}} damage",
+      "Blast radius is 2 metres",
+      "{{kw:kw_Damage_Conversion|Converts}} 100% of {{kw:kw_Physical_Damage|Physical}} damage to {{kw:kw_Fire_Damage|Fire}} damage",
+      "{{kw:kw_Ignited_Ground|Ignited Ground}} radius is 1.5 metres",
+      "{{kw:kw_Ignited_Ground|Ignited Ground}} duration is 4 seconds"
+    ],
+    "description": "Throw a {{kw:kw_Traps|Trap}} that emits a forceful blast wave when {{kw:kw_Triggered_Skills|Triggered}}, causing significant {{kw:kw_Heavy_Stun|Heavy Stun}} buildup. {{kw:kw_Frozen|Frozen}} targets {{kw:kw_Hit_Damage|Hit}} have their icy coating shattered into an explosion, {{kw:kw_Ignite|Ignited}} targets release a cone of embers that {{kw:kw_Spreading_Ailments|Spread}} the {{kw:kw_Ignite|Ignite}} as {{kw:kw_Ignited_Ground|Ignited Ground}}, and any gas clouds in the area are expanded."
+  },
+  "Contingency_Plan": {
+    "slug": "Contingency_Plan",
+    "nameEn": "Contingency Plan",
+    "nameEs": "Contingency Plan",
+    "typeLineEs": "Buff",
+    "properties": [
+      "Tier: {{v|11}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|57 Mana}}",
+      "Cooldown Time: {{v|50.00s}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Dex}}, {{v|51 Int}}",
+      "Requiere: {{v|Dagger}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "36% increased Cooldown Recovery Speed",
+      "Empowered Traps deal 22% increased Damage"
+    ],
+    "description": "Refresh all your Traps' cooldowns, and Empower the next few Traps you throw to deal more damage. Does not break Stealth."
+  },
+  "Detonate": {
+    "slug": "Detonate",
+    "nameEn": "Detonate",
+    "nameEs": "Detonate",
+    "typeLineEs": "Detonator",
+    "properties": [
+      "Tier: {{v|9}}",
+      "Level: {{v|9}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 31}}, {{v|32 Dex}}, {{v|32 Int}}",
+      "Requiere: {{v|Trap}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Has no Sockets",
+      "Traps Triggered have 26% more area of effect"
+    ],
+    "description": "Trigger all of your placed Traps, causing them to detonate in the order in which you placed them with more damage and area of effect. If you use this Skill from {{kw:kw_Stealth|Stealth}}, all of the detonations count as {{kw:kw_Ambushing|Ambushing}}, and gain damage from your {{kw:kw_Darkness|Darkness}}."
+  },
+  "Duplicity": {
+    "slug": "Duplicity",
+    "nameEn": "Duplicity",
+    "nameEs": "Duplicity",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Trigger, Duration, Channelling, Remnant",
+      "Tier: {{v|9}}",
+      "Level: {{v|9}}",
+      "Attack Damage: {{v|125%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 31}}, {{v|32 Dex}}, {{v|32 Int}}",
+      "Requiere: {{v|Dagger & Parrying Shield, Dual Daggers}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Can Block Damage from enemies within 2 metres",
+      "Can Block Projectile Damage from enemies within 4 metres",
+      "{{kw:kw_Shade|Shades}} have 327 maximum Life",
+      "Engulf targets within 2.5 metre radius",
+      "Attack Damage: 94%",
+      "Applies Engulfed in Darkness, which explodes for Attack damage if the target dies or is Immobilised while Engulfed",
+      "The explosion leaves a Remnant that grants 5 Darkness",
+      "Inflicting Impale on an enemy Engulfed in Darkness also grants 1 Darkness",
+      "Remnant lasts 12 seconds",
+      "Explosion radius is 1.8 metres",
+      "Engulfed in Darkness lasts 6 seconds"
+    ],
+    "description": "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in {{kw:kw_Darkness|Darkness}} on them and other enemies in the vicinity, and teleport behind them in {{kw:kw_Stealth|Stealth}}, leaving a {{kw:kw_Shade|Shade}} in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you."
+  },
+  "Eclipse": {
+    "slug": "Eclipse",
+    "nameEn": "Eclipse",
+    "nameEs": "Eclipse",
+    "typeLineEs": "Spell",
+    "properties": [
+      "Buff, Conditional",
+      "Tier: {{v|13}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|57 Mana}}",
+      "Cast Time: {{v|0.75s}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Dex}}, {{v|51 Int}}",
+      "Requiere: {{v|Any Martial Weapon, Unarmed}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Requires 100 {{kw:kw_Glory|Glory}} to use",
+      "Attacks count as being used from {{kw:kw_Stealth|Stealth}} and expending maximum {{kw:kw_Darkness|Darkness}}",
+      "Shades' durations are paused",
+      "After the first 4 seconds, drains 6 {{kw:kw_Darkness|Darkness}} per second, increasing by 40% each second"
+    ],
+    "description": "Build Glory by gaining {{kw:kw_Darkness|Darkness}}, When you have maximum {{kw:kw_Glory|Glory}}, you may entreat Prospero for aid, binding your {{kw:kw_Shade|Shades}} to your will. While the Skill lasts, every Attack you make counts as being used from {{kw:kw_Stealth|Stealth}} and your Shades cannot expire. However, your {{kw:kw_Darkness|Darkness}} drains at an accelerating rate, and the Skill ends when you run out."
+  },
+  "Electrocution_Trap": {
+    "slug": "Electrocution_Trap",
+    "nameEn": "Electrocution Trap",
+    "nameEs": "Electrocution Trap",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Trap, Trigger, Lightning, Hazard",
+      "Tier: {{v|9}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|31 Mana}}",
+      "Cooldown Time: {{v|4.00s (3 uses)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{kw:kw_Dexterity|Dex}}{{v|51}}, {{kw:kw_Intelligence|Int}}{{v|51}}",
+      "Requiere: {{kw:kw_Traps|Trap}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{{kw:kw_Damage_Conversion|Converts}} 100% of {{kw:kw_Physical_Damage|Physical}} damage to Lightning damage",
+      "Lightning damage from this skill Contributes to Electroction Buildup",
+      "100% more Electrocution buildup",
+      "Cannot Shock",
+      "Blast radius is 2.4 metres"
+    ],
+    "description": "Throw a Trap that discharges a blast of electricity when Triggered, Electrocuting targets caught in the blast. Any Impale on targets Hits is Electrified, causing it to deal extra Lightning damage and also Electrocute when Extracted."
+  },
+  "Ethereal_Knives": {
+    "slug": "Ethereal_Knives",
+    "nameEn": "Ethereal Knives",
+    "nameEs": "Ethereal Knives",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Projectile|Projectile}}, {{kw:kw_Physical_Damage|Physical}}, {{kw:kw_Chaos_Damage|Chaos}}",
+      "Tier: {{v|1}}",
+      "Level: {{v|20 (Max)}}",
+      "Cost: {{v|35 Mana}}",
+      "Attack Speed: {{v|75% of base}}",
+      "Attack Damage: {{v|94%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 90}}, {{kw:kw_Dexterity|Dex}}{{v|86}}, {{kw:kw_Intelligence|Int}}{{v|86}}",
+      "Requiere: {{kw:kw_Daggers|Dagger}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Fires 12 {{kw:kw_Projectile|Projectiles}}",
+      "Fires 35% more {{kw:kw_Projectile|Projectiles}} while {{kw:kw_Dual_Wielding|Dual Wielding}}",
+      "250% more {{kw:kw_Impale|Impale}} {{kw:kw_Buff_Debuff_Magnitude|Magnitude}}",
+      "{{kw:kw_Impale|Impales}} on {{kw:kw_Hit_Damage|Hit}}",
+      "Fires 12 {{kw:kw_Projectile|Projectiles}}",
+      "Fires 35% more {{kw:kw_Projectile|Projectiles}} while {{kw:kw_Dual_Wielding|Dual Wielding}}",
+      "35% more {{kw:kw_Projectile|Projectile}} Speed",
+      "125% more {{kw:kw_Impale|Impale}} {{kw:kw_Buff_Debuff_Magnitude|Magnitude}}",
+      "{{kw:kw_Impale|Impales}} inflicted are [SpectralImpale|Spectral]",
+      "Does not {{kw:kw_Hit_Damage|Hit}}, but {{kw:kw_Impale|Impales}} targets as though {{kw:kw_Hit_Damage|Hitting}}"
+    ],
+    "description": "Flip backwards and throw a fan of daggers, multiple of which can {{kw:kw_Hit_Damage|Hit}} the same target, damaging and {{kw:kw_Impale|Impaling}} them. Using this Skill from {{kw:kw_Stealth|Stealth}} does not break {{kw:kw_Stealth|Stealth}} or backflip, and throws spectral knives in a tighter spread. The spectral knives do not {{kw:kw_Hit_Damage|Hit}} targets or deal damage, but inflict powerful [SpectralImpale|Spectral Impales]."
+  },
+  "Fire_Trap": {
+    "slug": "Fire_Trap",
+    "nameEn": "Fire Trap",
+    "nameEs": "Fire Trap",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Traps|Trap}}, {{kw:kw_Triggered_Skills|Trigger}}, {{kw:kw_Fire_Damage|Fire}}, Detonator, Hazard",
+      "Tier: {{v|5}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|38 Mana}}",
+      "Cooldown Time: {{v|6.00s (2 uses)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{kw:kw_Dexterity|Dex}}{{v|51}}, {{kw:kw_Intelligence|Int}}{{v|51}}",
+      "Requiere: {{kw:kw_Traps|Trap}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{{kw:kw_Damage_Conversion|Converts}} 100% of {{kw:kw_Physical_Damage|Physical}} damage to {{kw:kw_Fire_Damage|Fire}} damage",
+      "Inflicts 400% more Flammability Magnitude",
+      "100% more Ignite Magnitude",
+      "Explosion radius is 2.4 metres"
+    ],
+    "description": "Throw a {{kw:kw_Traps|Trap}} that deals Fire damage when Triggered and is particularly effective at Igniting targets."
+  },
+  "Freezing_Trap": {
+    "slug": "Freezing_Trap",
+    "nameEn": "Freezing Trap",
+    "nameEs": "Freezing Trap",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Traps|Trap}}, {{kw:kw_Projectile|Projectile}}, {{kw:kw_Triggered_Skills|Trigger}}, {{kw:kw_Cold_Damage|Cold}}, {{kw:kw_Hazards|Hazard}}, [Fragment]",
+      "Tier: {{v|1}}",
+      "Level: {{v|20 (Max)}}",
+      "Cost: {{v|47 Mana}}",
+      "Cooldown Time: {{v|6.00s (2 uses)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 90}}, {{kw:kw_Dexterity|Dex}}{{v|86}}, {{kw:kw_Intelligence|Int}}{{v|86}}",
+      "Requiere: {{kw:kw_Traps|Trap}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{{kw:kw_Damage_Conversion|Converts}} 100% of {{kw:kw_Physical_Damage|Physical}} damage to {{kw:kw_Cold_Damage|Cold}} damage",
+      "250% more {{kw:kw_Freeze|Freeze}} Buildup",
+      "{{kw:kw_Impale|Extracts}} an additional {{kw:kw_Impale|Impale}} on {{kw:kw_Hit_Damage|Hit}}",
+      "Explosion radius is 2 metres",
+      "Creates 8 small explosions",
+      "{{kw:kw_Damage_Conversion|Converts}} 100% of {{kw:kw_Physical_Damage|Physical}} damage to {{kw:kw_Cold_Damage|Cold}} damage",
+      "250% more {{kw:kw_Freeze|Freeze}} Buildup",
+      "Explosion radius is 1 metre",
+      "{{kw:kw_Detonation_Time|Detonation Time}} is 2.5 seconds",
+      "{{kw:kw_Damage_Conversion|Converts}} 100% of {{kw:kw_Physical_Damage|Physical}} damage to {{kw:kw_Cold_Damage|Cold}} damage",
+      "60% more {{kw:kw_Projectile|Projectile}} Speed",
+      "Explosion radius is 1.8 metres"
+    ],
+    "description": "Projectiles which explode to deal {{kw:kw_Attacks|Attack}} {{kw:kw_Cold_Damage|Cold}} Damage in an area after a short delay."
+  },
+  "Grim_Bargain": {
+    "slug": "Grim_Bargain",
+    "nameEn": "Grim Bargain",
+    "nameEs": "Grim Bargain",
+    "typeLineEs": "Buff",
+    "properties": [
+      "Persistent",
+      "Level: {{v|8}}",
+      "Reservation: {{v|60 Spirit}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 26}}, {{v|28 Dex}}, {{v|28 Int}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Gain 5 {{kw:kw_Darkness|Darkness}} on Critical Hit",
+      "Skills that consume {{kw:kw_Darkness|Darkness}} coount as consuming 10% increased amount of {{kw:kw_Darkness|Darkness}}"
+    ],
+    "description": "You've made a dark deal with Prospero. While active, you gain {{kw:kw_Darkness|Darkness}} on Critical Hit and your {{kw:kw_Darkness|Darkness}} is more powerful."
+  },
+  "Nightmare": {
+    "slug": "Nightmare",
+    "nameEn": "Nightmare",
+    "nameEs": "Nightmare",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Strike, Duration, Conditional",
+      "Level: {{v|13}}",
+      "Cost: {{v|68 Mana}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Dex}}, {{v|51 Int}}",
+      "Requiere: {{v|Dagger}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Generate 13 {{kw:kw_Glory|Glory}} for each {{kw:kw_Shade|Shade}} you create",
+      "Requires 100 {{kw:kw_Glory|Glory}} to use",
+      "Demon {{kw:kw_Shade|Shade}} duration is 20 seconds"
+    ],
+    "description": "Build {{kw:kw_Glory|Glory}} by creating {{kw:kw_Shade|Shades}}. When you have maximum {{kw:kw_Glory|Glory}}, invoke unspeakable powers to create a new {{kw:kw_Shade|Shade}}, then transform all of your {{kw:kw_Shade|Shades}} into invulnerable creates of nightmare. These demonic shades act on their own and no longer copy your Skills, but can move and Attack freely until the energy animating them expires."
+  },
+  "Null_Trap": {
+    "slug": "Null_Trap",
+    "nameEn": "Null Trap",
+    "nameEs": "Null Trap",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Traps|Trap}}, {{kw:kw_Triggered_Skills|Trigger}}, {{kw:kw_Chaos_Damage|Chaos}}, {{kw:kw_Duration_Skills|Duration}}, {{kw:kw_Hazards|Hazard}}",
+      "Tier: {{v|11}}",
+      "Level: {{v|20 (Max)}}",
+      "Cost: {{v|51 Mana}}",
+      "Cooldown Time: {{v|5.00s}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 90}}, {{kw:kw_Dexterity|Dex}}{{v|86}}, {{kw:kw_Intelligence|Int}}{{v|86}}",
+      "Requiere: {{kw:kw_Traps|Trap}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{{kw:kw_Damage_Conversion|Converts}} 100% of {{kw:kw_Physical_Damage|Physical}} damage to {{kw:kw_Chaos_Damage|Chaos}} damage",
+      "Explosion radius is 3.2 metres",
+      "{{kw:kw_Remnants|Remnants}} last for 12 seconds",
+      "Explosion radius is 1.8 metres",
+      "Engulfed in {{kw:kw_Darkness|Darkness}} duration is 6 seconds"
+    ],
+    "description": "Inflicts the [EngulfedInDarkness|Engulfed in Darkness] {{kw:kw_Debuffs|Debuff}}. Explodes, dealing {{kw:kw_Attacks|Attack}} damage if the target dies, or is {{kw:kw_Immobilised|Immobilised}} while Engulfed. The explosion leaves behind a {{kw:kw_Remnants|Remnant}} that grants 5 {{kw:kw_Darkness|Darkness}} when collected. {{kw:kw_Impale|Impaling}} an Engulfed enemy also grants 1 {{kw:kw_Darkness|Darkness}}."
+  },
+  "Pestilent_Volley": {
+    "slug": "Pestilent_Volley",
+    "nameEn": "Pestilent Volley",
+    "nameEs": "Pestilent Volley",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Projectile, Chaos, Duration, Payoff",
+      "Tier: {{v|3}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|38 Mana}}",
+      "Attack Speed: {{v|75% of base}}",
+      "Attack Damage: {{v|44%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Dex}}, {{v|51 Int}}",
+      "Requiere: {{v|Dagger}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Detonation Time is 0.6 seconds",
+      "Fires 6 Projectiles",
+      "Cannot Chain",
+      "Explosion radius is 0.6 metres, +1 metre if lodged in a Poisoned target",
+      "Cannot Chain",
+      "Does not Hit, but inflicts Gaseous Poison on targets as though Hitting them",
+      "Radius grows by 20% every second, up to 80%",
+      "Converts 100% of Physical damage to Fire",
+      "Cannot Chain"
+    ],
+    "description": "Jump back and throw multiple knives, which stick into their target or terrain and explode after a short delay. Knives lodged in a Poisoned enemy create a Gas Cloud in the same area, Spreading the largest active Poison affecting the enemy the knife lodged in. The cloud will detonate if hit by a Detonator skill or Ignited Ground, creating a fiery explosion."
+  },
+  "Poison_Trap": {
+    "slug": "Poison_Trap",
+    "nameEn": "Poison Trap",
+    "nameEs": "Poison Trap",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Traps|Trap}}, {{kw:kw_Triggered_Skills|Trigger}}, {{kw:kw_Fire_Damage|Fire}}, Chaos, Detonator, Hazard",
+      "Tier: {{v|7}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|24 Mana}}",
+      "Cooldown Time: {{v|3.00s (3 uses)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}",
+      "Requiere: {{kw:kw_Traps|Trap}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Does not Hit, but inflicts {{kw:kw_Gaseous_Poison|Necrotic Poison}} on targets as though Hitting them",
+      "Gains 10% more radius per second, up to a maximum of 40%",
+      "Cloud radius is 1.6 metres",
+      "Cloud duration is 8 seconds"
+    ],
+    "description": "Throw a {{kw:kw_Traps|Trap}} that spews Poisonous gas when Triggered. The cloud will detonate if hit by a Detonator skill or Ignited Ground, creating a fiery explosion."
+  },
+  "Scrap_Collector": {
+    "slug": "Scrap_Collector",
+    "nameEn": "Scrap Collector",
+    "nameEs": "Scrap Collector",
+    "typeLineEs": "Buff",
+    "properties": [
+      "Persistent, Remnant",
+      "Level: {{v|12}}",
+      "Reservation: {{v|30 Spirit}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 46}}, {{v|46 Dex}}, {{v|46 Int}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "58% Surpassing Chance to spawn a Scrap Part Remnant when one of your Grenades or Traps Detonates",
+      "Scrap Remnants last for 8 seconds",
+      "Gain an Ordnance after collecting 4 Scrap Parts",
+      "Ordnance can be used to bypass the cooldown of Grenade and Trap Skills",
+      "Maximum 3 Ordnance"
+    ],
+    "description": "Scavenge the battlefield for scrap parts to use as explosives. While active, your Traps and Grenades leave behind Scrap Remnants when they detonate. Collecting Scraps will let you gain Ordnance which allow extra uses of your Trap and Grenade cooldowns."
+  },
+  "Shadow_Assault": {
+    "slug": "Shadow_Assault",
+    "nameEn": "Shadow Assault",
+    "nameEs": "Shadow Assault",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Strike",
+      "Tier: {{v|5}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|17 Mana}}",
+      "Attack Speed: {{v|110% of base}}",
+      "Attack Damage: {{v|78%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Dex}}, {{v|51 Int}}",
+      "Requiere: {{v|Dagger}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "First and third Attack Hit separately with both weapons while Dual Wielding",
+      "{{kw:kw_Shade|Shades}} have 641 maximum Life",
+      "Attack Speed: 90% of base",
+      "Attack Damage: 177%",
+      "Hits with both weapons while Dual Wielding"
+    ],
+    "description": "Strike rapidly three times, with the Final Strike creating a {{kw:kw_Shade|Shade}} that dashes through enemies, and causing any other {{kw:kw_Shade|Shades}} you have to teleport to the target and repeat the dash. When {{kw:kw_Ambushing|Ambushing}}, dash to target and immediately perform the Final Strike."
+  },
+  "Shadow_Extraction": {
+    "slug": "Shadow_Extraction",
+    "nameEn": "Shadow Extraction",
+    "nameEs": "Shadow Extraction",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Strike",
+      "Tier: {{v|7}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|46 Mana}}",
+      "Attack Speed: {{v|55% of base}}",
+      "Attack Damage: {{v|122%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Dex}}, {{v|51 Int}}",
+      "Requiere: {{v|Dagger}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Performs an additional main hand Hit while Dual Wielding",
+      "{{kw:kw_Shade|Shades}} have 64% of your maximum Life",
+      "Attack Damage: 177%",
+      "While Dual Wielding, both weapons Hit separately, with 35% less Damage"
+    ],
+    "description": "Spin forward, Hitting targets around you twice. Hitting an enemies that is Engulfed in {{kw:kw_Darkness|Darkness}} Consumes the Debuff, manifesting a {{kw:kw_Shade|Shade}} that backstabs the enemy."
+  },
+  "Shroud": {
+    "slug": "Shroud",
+    "nameEn": "Shroud",
+    "nameEs": "Shroud",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Melee|Melee}}, {{kw:kw_Triggered_Skills|Trigger}}, {{kw:kw_Duration_Skills|Duration}}, {{kw:kw_Travel_Skills|Travel}}",
+      "Tier: {{v|1}}",
+      "Level: {{v|20 (Max)}}",
+      "Cost: {{v|81 Mana}}",
+      "Cooldown Time: {{v|7.00s}}",
+      "Attack Speed: {{v|80% of base}}",
+      "Attack Damage: {{v|94%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 90}}, {{kw:kw_Dexterity|Dex}}{{v|86}}, {{kw:kw_Intelligence|Int}}{{v|86}}",
+      "Requiere: {{kw:kw_Daggers|Dagger}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Can't be {{kw:kw_Evasion|Evaded}}",
+      "300% more {{kw:kw_Stun|Stun}} buildup",
+      "Explosion radius is 2.5 metres",
+      "{{kw:kw_Blind|Blinds}} {{kw:kw_Rarity|Unique}} monsters within 8 metre radius",
+      "While not in {{kw:kw_Stealth|Stealth}}, killing an enemy\nresets this Skill's Cooldown",
+      "{{kw:kw_Shade|Shades}} have 97% of your maximum Life"
+    ],
+    "description": "Cloak yourself in shadow, dash in the target direction and enter {{kw:kw_Stealth|Stealth}}, {{kw:kw_Triggered_Skills|Triggering}} a {{kw:kw_Shade|Shade}} to appear at your previous location. Targets near the {{kw:kw_Shade|Shade}} take minor damage and are {{kw:kw_Blind|Blinded}}, and {{kw:kw_Rarity|Unique}} monsters are {{kw:kw_Blind|Blinded}} in a much larger radius. This Skill can be used while using other Skills to interrupt them."
+  },
+  "Viper_Strike": {
+    "slug": "Viper_Strike",
+    "nameEn": "Viper Strike",
+    "nameEs": "Viper Strike",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Strike, Trigger, Chaos",
+      "Tier: {{v|1}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|22 Mana}}",
+      "Attack Speed: {{v|85% of base}}",
+      "Attack Damage: {{v|164%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Dex}}, {{v|51 Int}}",
+      "Requiere: {{v|Dagger}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+0.3 metres to Melee Strike Range",
+      "Hits inflict Poison",
+      "100% more Magnitude of Poison inflicted",
+      "While Dual Wielding, both weapons Hit separately, with 25% less Damage",
+      "Targets can be affected by +1 Poisons from this skill at the same time while Dual Wielding",
+      "Ambushing an enemy Empowers your next 3 Melee",
+      "Attacks to Trigger Virulent Burst on Hit",
+      "Hits inflict Poison",
+      "200% more Magnitude of Poison Inflicted",
+      "Explosion radius is 1.4 metres"
+    ],
+    "description": "Explodes in an area, applying Poison on Hit."
+  },
+  "Whirling_Blades": {
+    "slug": "Whirling_Blades",
+    "nameEn": "Whirling Blades",
+    "nameEs": "Whirling Blades",
+    "typeLineEs": "Attack",
+    "properties": [
+      "Projectile, Physical",
+      "Tier: {{v|7}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|40 Mana}}",
+      "Added Attack Time: {{v|+0.60s}}",
+      "Attack Damage: {{v|65%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Dex}}, {{v|51 Int}}",
+      "Requiere: {{v|Dagger}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Fires 20 projectiles",
+      "Fires 1 additional projectile for each Darkness spent when Ambushing",
+      "Fires 35% more projectiles while Dual Wielding",
+      "250% more magnitude of Impale",
+      "Inflicts Impale on Hit"
+    ],
+    "description": "Spin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When {{kw:kw_Ambushing|Ambushing}}, throws additional knives based on the amount of {{kw:kw_Darkness|Darkness}} expended."
+  },
+  "Whispers_of_the_Damned": {
+    "slug": "Whispers_of_the_Damned",
+    "nameEn": "Whispers of the Damned",
+    "nameEs": "Whispers of the Damned",
+    "typeLineEs": "Warcry",
+    "properties": [
+      "AoE, Chaos, Duration, Spread",
+      "Tier: {{v|5}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|56 Mana}}",
+      "Cooldown Time: {{v|6.00s}}",
+      "Cast Time: {{v|0.8s}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Dex}}, {{v|51 Int}}",
+      "Requiere: {{v|Dagger}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Warcry radius is 6 metres",
+      "Links enemies' fates for 8 seconds",
+      "Empowers 1 Attack for every 10 Power of enemies in range, counting up to 50 Power",
+      "Empowered Attacks gain 42% of their damage as extra Chaos damage"
+    ],
+    "description": "Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to the Chaos damage dealt. Also Empowers your subsequent Attacks to deal extra Chaos damage. Does not break {{kw:kw_Stealth|Stealth}}"
+  },
+  "Molten_Forge": {
+    "slug": "Molten_Forge",
+    "nameEn": "Molten Forge",
+    "nameEs": "Molten Forge",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Slam, Trigger, Sustained, Duration",
+      "Level: {{v|1}}",
+      "Cost: {{v|14 Mana}}",
+      "Cooldown Time: {{v|6.00s}}",
+      "Attack Damage: {{v|90%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|One Hand Mace, Two Hand Mace}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Impact radius is 2.4 metres",
+      "Anvil fall delay is 1 second"
+    ],
+    "description": "Call down an Anvil from the sky, Slamming into the ground after a delay. Striking the Anvil creates a damaging shockwave, and builds up Forged in Flame on your Weapon, causing your Slam Skills to deal bonus Fire damage. When Ignited, the Anvil's shockwaves have increased area of effect and extra Fire Damage."
+  },
+  "Blood_Rage": {
+    "slug": "Blood_Rage",
+    "nameEn": "Blood Rage",
+    "nameEs": "Blood Rage",
+    "typeLineEs": "Buff",
+    "properties": [
+      "Conditional",
+      "Tier: {{v|9}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|19 Life}}",
+      "Cooldown Time: {{v|8.70s}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Str}}, {{v|51 Dex}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Consumes all Rage on use",
+      "5% Surpassing Chance to gain a Frenzy Charge per Rage Consumed"
+    ],
+    "description": "Overcome the fury of battle to consume all your current Rage to gain Frenzy Charges."
+  },
+  "Soul_Extraction": {
+    "slug": "Soul_Extraction",
+    "nameEn": "Soul Extraction",
+    "nameEs": "Soul Extraction",
+    "typeLineEs": "Spell",
+    "properties": [
+      "AoE, Sustained, Chaos, Duration, Channelling",
+      "Level: {{v|9}}",
+      "Cost: {{v|18.8 Mana per second}}",
+      "Cast Time: {{v|0.25}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 31}}, {{v|57 Int}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Cone Length is 3.8 metres",
+      "Deals 18.1 Chaos damage per second",
+      "Deals +334.5 Chaos damage per second if target has Decay",
+      "Removes 334.5 Decay from targets per second"
+    ],
+    "description": "Reach forward your hand and tear the souls of enemies in front of you, dealing Chaos Damage. Removes Decay on the enemy in order to do massively increased Damage."
+  },
+  "Abyssus": {
+    "slug": "Abyssus",
+    "nameEn": "Abyssus",
+    "nameEs": "Abyssus",
+    "typeLineEs": "Goliath Greathelm",
+    "properties": [
+      "Helmet",
+      "{{kw:kw_Armour|Armour}}: {{v|1026}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 58}}, {{kw:kw_Strength|Str}}{{v|82}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "250% increased {{kw:kw_Armour|Armour}}",
+      "50% increased {{kw:kw_Critical_Hits|Critical Hit}} Chance",
+      "+15 to all {{kw:kw_Attributes|Attributes}}",
+      "Every {{kw:kw_Rage|Rage}} also grants 2 to 3 Added Physical Damage to {{kw:kw_Melee|Melee}} {{kw:kw_Attacks|Attacks}}",
+      "Every {{kw:kw_Rage|Rage}} also grants 1% increased Damage Taken",
+      "Every {{kw:kw_Rage|Rage}} also grants 1 Life gained per enemy killed",
+      "Extra gore"
+    ],
+    "description": null
+  },
+  "Agnar": {
+    "slug": "Agnar",
+    "nameEn": "Agnar",
+    "nameEs": "Agnar",
+    "typeLineEs": "Vampiric Longsword",
+    "properties": [
+      "{{kw:kw_Swords|Two Hand Sword}}",
+      "{{kw:kw_Physical_Damage|Physical}} Damage: {{v|15-25}}",
+      "{{kw:kw_Critical_Hits|Critical Hit}} Chance: {{v|10.01%}}",
+      "Attacks per Second: {{v|1.25}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 9}}, {{kw:kw_Strength|Str}}{{v|14}}, {{kw:kw_Dexterity|Dex}}{{v|11}}"
+    ],
+    "implicits": [
+      "{{kw:kw_Life_Leech|Leeches}} 8.08% of {{kw:kw_Physical_Damage|Physical}} Damage as Life"
+    ],
+    "explicits": [
+      "{{kw:kw_Hit_Damage|Hits}} with this {{kw:kw_Martial_Weapons|Weapon}} have 3 to 5 Added {{kw:kw_Cold_Damage|Cold}} Damage per Player Level",
+      "+5.01% to {{kw:kw_Critical_Hits|Critical Hit}} Chance",
+      "+10% to {{kw:kw_Critical_Damage_Bonus|Critical Damage Bonus}}",
+      "{{kw:kw_Hit_Damage|Hits}} with this Weapon Penetrate 50% Cold Resistance against Frozen Enemies",
+      "62% increased {{kw:kw_Immobilised|Immobilisation}} Buildup",
+      "{{kw:kw_Life_Leech|Life Leech}} recovers based on your {{kw:kw_Cold_Damage|Cold}} damage as well as {{kw:kw_Physical_Damage|Physical}} damage"
+    ],
+    "description": null
+  },
+  "Ashcaller": {
+    "slug": "Ashcaller",
+    "nameEn": "Ashcaller",
+    "nameEs": "Ashcaller",
+    "typeLineEs": "Searing Wand",
+    "properties": [
+      "Wand"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 45}}, {{v|80 Int}}"
+    ],
+    "implicits": [
+      "Grants Skill: Level 14 Burning Effigy",
+      "Grants Skill: Level 14 Spirits of Ngamahu"
+    ],
+    "explicits": [
+      "Gain 50% of Damage as Extra Fire Damage",
+      "118% increased Fire Damage",
+      "The next 3 Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted",
+      "Ancestral Boost has 20% increased effect on your skills per summoned Spirit of Ngamahu",
+      "+1 to maximum Fire Infusions"
+    ],
+    "description": null
+  },
+  "Benevolence": {
+    "slug": "Benevolence",
+    "nameEn": "Benevolence",
+    "nameEs": "Benevolence",
+    "typeLineEs": "Commander Sword",
+    "properties": [
+      "{{kw:kw_Swords|One Hand Sword}}",
+      "{{kw:kw_Physical_Damage|Physical}} Damage: {{v|40-54}}",
+      "{{kw:kw_Chaos_Damage|Chaos}} Damage: 144-295",
+      "{{kw:kw_Critical_Hits|Critical Hit}} Chance: {{v|15.74%}}",
+      "Attacks per Second: {{v|1.45}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 54}}, {{kw:kw_Strength|Str}}{{v|44}}, {{kw:kw_Dexterity|Dex}}{{v|62}}"
+    ],
+    "implicits": [
+      "[RallyAura|Rallies] for 11% of Weapon Damage"
+    ],
+    "explicits": [
+      "+10.74% to {{kw:kw_Critical_Hits|Critical Hit}} Chance",
+      "Adds 144 to 295 {{kw:kw_Chaos_Damage|Chaos}} damage",
+      "212% increased {{kw:kw_Buff_Debuff_Magnitude|Magnitude}} of {{kw:kw_Ignite|Ignite}} inflicted with this weapon",
+      "[KeystoneChaosIncarnate|Chaos Incarnate]"
+    ],
+    "description": null
+  },
+  "Elysium": {
+    "slug": "Elysium",
+    "nameEn": "Elysium",
+    "nameEs": "Elysium",
+    "typeLineEs": "Sickle Sword",
+    "properties": [
+      "{{kw:kw_Swords|One Hand Sword}}",
+      "{{kw:kw_Physical_Damage|Physical}} Damage: {{v|46-77}}",
+      "{{kw:kw_Critical_Hits|Critical Hit}} Chance: {{v|7.00%}}",
+      "Attacks per Second: {{v|1.60}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 27}}, {{kw:kw_Strength|Str}}{{v|24}}, {{kw:kw_Dexterity|Dex}}{{v|33}}"
+    ],
+    "implicits": [
+      "25% increased {{kw:kw_Melee|Melee}} {{kw:kw_Strike|Strike}} Range with this weapon"
+    ],
+    "explicits": [
+      "Adds 29 to 41 {{kw:kw_Physical_Damage|Physical}} Damage",
+      "+239 to {{kw:kw_Accuracy|Accuracy}} Rating",
+      "14% increased {{kw:kw_Attacks|Attack}} Speed",
+      "23% increased Area of Effect",
+      "Gain [SandIngrained|Sand-Ingrained] after using a Skill from {{kw:kw_Ready_Stance|Ready Stance}}",
+      "Hits {{kw:kw_Armour_Break|Break}} 102 {{kw:kw_Armour|Armour}}"
+    ],
+    "description": null
+  },
+  "Hand_of_Weeping_Black": {
+    "slug": "Hand_of_Weeping_Black",
+    "nameEn": "Hand of Weeping Black",
+    "nameEs": "Hand of Weeping Black",
+    "typeLineEs": "Rattling Sceptre",
+    "properties": [
+      "{{kw:kw_Sceptres|Sceptre}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 26}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Has No Spirit",
+      "{{kw:kw_Allies|Allies}} in your {{kw:kw_Presence|Presence}} deal 10 to 14 added {{kw:kw_Attacks|Attack}} {{kw:kw_Physical_Damage|Physical}} Damage",
+      "Raise Zombie does not {{kw:kw_Effect_Consumption|Consume}} a {{kw:kw_Corpses|Corpse}} or {{kw:kw_Charges|Power Charge}}",
+      "Take {{kw:kw_Physical_Damage|Physical}} Damage equal to 20% of your maximum Life plus maximum Energy Shield when you Raise a Zombie",
+      "Raised Zombies are always empowered",
+      "Raised Zombies have infinite Duration"
+    ],
+    "description": null
+  },
+  "Hiltless": {
+    "slug": "Hiltless",
+    "nameEn": "Hiltless",
+    "nameEs": "Hiltless",
+    "typeLineEs": "Arced Blade",
+    "properties": [
+      "{{kw:kw_Swords|Two Hand Sword}}",
+      "Physical Damage: {{v|60-109}}",
+      "{{kw:kw_Critical_Hits|Critical Hit}} Chance: {{v|5.00%}}",
+      "Attacks per Second: {{v|1.46}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 27}}, {{kw:kw_Strength|Str}}{{v|33}}, {{kw:kw_Dexterity|Dex}}{{v|24}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "99% increased Physical Damage",
+      "12% increased Attack Speed",
+      "You are Blood-Soaked",
+      "Skill that consume Blood-Soaked deal 4 to 8 Added Physical Damage per 10 {{kw:kw_Blood_Loss|Blood Loss}} you have",
+      "Take Physical Damage equal to 8% of your maximum Life when you use an Attack",
+      "Physical damage taken this way causes {{kw:kw_Blood_Loss|Blood Loss}}"
+    ],
+    "description": null
+  },
+  "Kaoms_Roots": {
+    "slug": "Kaoms_Roots",
+    "nameEn": "Kaom's Roots",
+    "nameEs": "Kaom's Roots",
+    "typeLineEs": "Monument Greaves",
+    "properties": [
+      "Boots",
+      "{{kw:kw_Armour|Armour}}: {{v|206}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 54}}, {{kw:kw_Strength|Str}}{{v|72}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+302 to maximum Life",
+      "Cannot be Knocked Back",
+      "Cannot be {{kw:kw_Light_Stun|Light Stunned}}",
+      "Your speed is unaffected by {{kw:kw_Slow|Slows}}",
+      "Gain 1 Crushing Pressure every 0.25 seconds while stationary, up to a maximum of 10",
+      "Consume 1 Crushing Pressure to {{kw:kw_Triggered_Skills|Trigger}} Mountain's Wake every 0.20 seconds while moving"
+    ],
+    "description": null
+  },
+  "Oros_Sacrifice": {
+    "slug": "Oros_Sacrifice",
+    "nameEn": "Oro's Sacrifice",
+    "nameEs": "Oro's Sacrifice",
+    "typeLineEs": "Twilight Longsword",
+    "properties": [
+      "{{kw:kw_Swords|Two Hand Sword}}",
+      "Fire Damage: 248-384",
+      "{{kw:kw_Critical_Hits|Critical Hit}} Chance: {{v|5.00%}}",
+      "Attacks per Second: {{v|1.51}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 54}}, {{kw:kw_Strength|Str}}{{v|62}}, {{kw:kw_Dexterity|Dex}}{{v|44}}"
+    ],
+    "implicits": [
+      "{{kw:kw_Bejewelled|Bejewelled}}"
+    ],
+    "explicits": [
+      "No {{kw:kw_Physical_Damage|Physical}} Damage",
+      "Adds 248 to 384 {{kw:kw_Fire_Damage|Fire}} Damage",
+      "21% increased {{kw:kw_Attacks|Attack}} Speed",
+      "{{kw:kw_Hit_Damage|Hits}} with this {{kw:kw_Martial_Weapons|Weapon}} always {{kw:kw_Ignite|Ignite}} targets that are on Full Life",
+      "{{kw:kw_Damage_Gained_as_extra_X|Gain}} 12% of Damage as {{kw:kw_Damage_Gained_as_extra_X|Extra}} {{kw:kw_Fire_Damage|Fire}} Damage per [SacrificialFlame|Sacrificial Flame]",
+      "Gain 1 {{kw:kw_Charges|Frenzy Charge}} every 1 second while at maximum [SacrificialFlame|Sacrificial Flame]"
+    ],
+    "description": null
+  },
+  "Riptide": {
+    "slug": "Riptide",
+    "nameEn": "Riptide",
+    "nameEs": "Riptide",
+    "typeLineEs": "Seaglass Spear",
+    "properties": [
+      "{{kw:kw_Spears|Spear}}",
+      "{{kw:kw_Physical_Damage|Physical}} Damage: {{v|29-54}}",
+      "Cold Damage: 121-237",
+      "{{kw:kw_Critical_Hits|Critical Hit}} Chance: {{v|13.38%}}",
+      "Attacks per Second: {{v|1.55}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 51}}, {{kw:kw_Strength|Str}}{{v|29}}, {{kw:kw_Dexterity|Dex}}{{v|71}}, {{kw:kw_Intelligence|Int}}{{v|50}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Adds 121 to 237 {{kw:kw_Cold_Damage|Cold}} Damage",
+      "{{kw:kw_Damage_Gained_as_extra_X|Gain}} 25% of Damage as {{kw:kw_Damage_Gained_as_extra_X|Extra}} {{kw:kw_Cold_Damage|Cold}} Damage against {{kw:kw_Freeze|Frozen}} targets",
+      "+5.88% to {{kw:kw_Critical_Hits|Critical Hit}} Chance",
+      "+26 to {{kw:kw_Dexterity|Dexterity}}",
+      "246% increased {{kw:kw_Freeze|Freeze}} Buildup inflicted on {{kw:kw_Parried|Parried}} targets"
+    ],
+    "description": null
+  },
+  "Siegebreaker": {
+    "slug": "Siegebreaker",
+    "nameEn": "Siegebreaker",
+    "nameEs": "Siegebreaker",
+    "typeLineEs": "Ornate Belt",
+    "properties": [
+      "Belt"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 50}}"
+    ],
+    "implicits": [
+      "Grants Skill: Level 14 Bunkerbuster",
+      "Has (1-3) {{kw:kw_Charms|Charm}} Slot",
+      "(10—15)% reduced Charm Charges used"
+    ],
+    "explicits": [
+      "+84 to maximum Life",
+      "+28 to Strength",
+      "Minions have 25% increased maximum Life",
+      "Minions Regenerate 1.2% of maximum Life per second",
+      "-1.5 seconds to Minion Revival timer when you cast Bunkerbuster"
+    ],
+    "description": null
+  },
+  "The_Leviathan": {
+    "slug": "The_Leviathan",
+    "nameEn": "The Leviathan",
+    "nameEs": "The Leviathan",
+    "typeLineEs": "Chieftain Cuirass",
+    "properties": [
+      "Body Armour",
+      "{{kw:kw_Armour|Armour}}: {{v|1287}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 50}}, {{kw:kw_Strength|Str}}{{v|80}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "230% increased {{kw:kw_Armour|Armour}}",
+      "+30 to {{kw:kw_Spirit|Spirit}}",
+      "+43% to Fire and Cold Resistances",
+      "Gain 1 [LeviathanScales|Leviathan Scale] every 4 seconds",
+      "Gain 3 [LeviathanScales|Leviathan Scales] for each {{kw:kw_Charges|Endurance Charge}} you consume",
+      "You have no Lightning Resistance"
+    ],
+    "description": null
+  },
+  "The_Watcher_in_the_Dark": {
+    "slug": "The_Watcher_in_the_Dark",
+    "nameEn": "The Watcher in the Dark",
+    "nameEs": "The Watcher in the Dark",
+    "typeLineEs": "Rotwood Oar",
+    "properties": [
+      "{{kw:kw_Staves|Staff}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 65}}, {{kw:kw_Intelligence|Int}}{{v|114}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+133 to {{kw:kw_Spirit|Spirit}}",
+      "+1 to Level of all {{kw:kw_Minions|Minion}} Skills",
+      "18% reduced Cast Speed",
+      "{{kw:kw_Minions|Minions}} deal 112% increased Damage",
+      "{{kw:kw_Minions|Minions}} explode on death, dealing 11% of their maximum\nlife as {{kw:kw_Physical_Damage|Physical}} {{kw:kw_Hit_Damage|Damage}} to enemies within 2 metres"
+    ],
+    "description": null
+  },
+  "Windripper": {
+    "slug": "Windripper",
+    "nameEn": "Windripper",
+    "nameEs": "Windripper",
+    "typeLineEs": "Greatbow",
+    "properties": [
+      "{{kw:kw_Bows|Bow}}",
+      "{{kw:kw_Physical_Damage|Physical}} Damage: {{v|74-156}}",
+      "{{kw:kw_Critical_Hits|Critical Hit}} Chance: {{v|6.50%}}",
+      "Attacks per Second: {{v|1.29}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 54}}, {{kw:kw_Strength|Str}}{{v|62}}, {{kw:kw_Dexterity|Dex}}{{v|62}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "100% increased {{kw:kw_Physical_Damage|Physical}} Damage",
+      "{{kw:kw_Damage_Gained_as_extra_X|Gain}} 30% of Damage as Extra {{kw:kw_Lightning_Damage|Lightning}} Damage",
+      "{{kw:kw_Damage_Gained_as_extra_X|Gain}} 30% of Damage as Extra {{kw:kw_Cold_Damage|Cold}} Damage",
+      "12% increased {{kw:kw_Attacks|Attack}} Speed",
+      "{{kw:kw_Hit_Damage|Hits}} with this weapon {{kw:kw_Resistance_Penetration|Penetrate}} infinite {{kw:kw_Lightning_Damage|Lightning}} {{kw:kw_Resistances|Resistance}} of {{kw:kw_Shock|Shocked}} monsters",
+      "{{kw:kw_Hit_Damage|Hits}} with this weapon {{kw:kw_Resistance_Penetration|Penetrate}} infinite {{kw:kw_Cold_Damage|Cold}} {{kw:kw_Resistances|Resistance}} of {{kw:kw_Chill|Chilled}} monsters",
+      "43% increased {{kw:kw_Buff_Debuff_Magnitude|Magnitude}} of {{kw:kw_Non-Damaging_Ailments|Non-Damaging Ailments}} you inflict"
+    ],
+    "description": null
+  },
+  "Alphas_Howl": {
+    "slug": "Alphas_Howl",
+    "nameEn": "Alpha's Howl",
+    "nameEs": "Alpha's Howl",
+    "typeLineEs": "Plumed Cap",
+    "properties": [
+      "Helmet",
+      "{{kw:kw_Evasion|Evasion Rating}}: {{v|538}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 61}}, {{kw:kw_Dexterity|Dex}}{{v|86}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(80-100)% increased {{kw:kw_Evasion|Evasion}} Rating",
+      "+60 to {{kw:kw_Spirit|Spirit}}",
+      "+(50-75)% to {{kw:kw_Resistances|Cold Resistance}}",
+      "{{kw:kw_Presence|Presence}} Radius is doubled",
+      "[Packleader]"
+    ],
+    "description": null
+  },
+  "Werewolf_Pack": {
+    "slug": "Werewolf_Pack",
+    "nameEn": "Werewolf Pack",
+    "nameEs": "Werewolf Pack",
+    "typeLineEs": "Minion",
+    "properties": [
+      "{{kw:kw_Companions|Companion}}, {{kw:kw_Persistent_Skills|Persistent}}, {{kw:kw_Physical_Damage|Physical}}",
+      "Level: {{v|19}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 84}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Summons 4 Werewolves"
+    ],
+    "description": "Activate to summon a [PackCompanion|Pack] of Werewolf {{kw:kw_Companions|Companions}}. Werewolves explode dealing {{kw:kw_Cold_Damage|Cold}} Damage on death. Werewolves can be {{kw:kw_Buffs|Buffed}} by Lunar Blessing."
+  },
+  "Apron_of_Emiran": {
+    "slug": "Apron_of_Emiran",
+    "nameEn": "Apron of Emiran",
+    "nameEs": "Apron of Emiran",
+    "typeLineEs": "Hermit Garb",
+    "properties": [
+      "Body Armours",
+      "{{kw:kw_Quality|Quality}}: {{v|+20%}}",
+      "{{kw:kw_Evasion|Evasion Rating}}: {{v|(24-28)}}",
+      "{{kw:kw_Energy_Shield|Energy Shield}}: {{v|(24-28)}}",
+      "Base Movement Speed: {{v|-0.03}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 1}}"
+    ],
+    "implicits": [
+      "Grants Skill: Level 4 Guillotine"
+    ],
+    "explicits": [
+      "131% increased {{kw:kw_Evasion|Evasion}} and {{kw:kw_Energy_Shield|Energy Shield}}",
+      "+56 to maximum Life",
+      "{{v|+(10—20)}} to {{kw:kw_Dexterity|Dexterity}}",
+      "{{kw:kw_Bleeding|Bleeding}} you inflict is {{kw:kw_Aggravated_Bleeding|Aggravated}}"
+    ],
+    "description": null
+  },
+  "Guillotine": {
+    "slug": "Guillotine",
+    "nameEn": "Guillotine",
+    "nameEs": "Guillotine",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Melee, Slam, Physical, Duration",
+      "Level: {{v|13}}",
+      "Cooldown Time: {{v|10.00s}}",
+      "Attack Speed: {{v|50% of base}}",
+      "Attack Damage: {{v|423%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|92 Str}}",
+      "Requiere: {{v|Any Martial Weapon}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Culling Strike",
+      "Can't be Evaded",
+      "Inflicts Bleeding on Hit",
+      "Impact radius is 2.2 metres",
+      "5% chance per enemy Power to gain Executioner for 20 seconds on Killing Blow",
+      "Guillotine fall delay is 2.5 seconds"
+    ],
+    "description": "Manifest the Executioner's guillotine to Slam your target after a shofr delay, dealing immense Bleeding damage and Culling enemies if their life is low enough. Enemies around you that can be Culled will be highlighted."
+  },
+  "Beetlebite": {
+    "slug": "Beetlebite",
+    "nameEn": "Beetlebite",
+    "nameEs": "Beetlebite",
+    "typeLineEs": "Threaded Shoes",
+    "properties": [
+      "Boots",
+      "{{kw:kw_Evasion|Evasion Rating}}: {{v|76}}",
+      "{{kw:kw_Energy_Shield|Energy Shield}}: {{v|32}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 16}}, {{kw:kw_Dexterity|Dex}}{{v|14}}, {{kw:kw_Intelligence|Int}}{{v|14}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "16% increased Movement Speed",
+      "(60-120)% increased {{kw:kw_Evasion|Evasion}} and {{kw:kw_Energy_Shield|Energy Shield}}",
+      "Adds 6 to 12 {{kw:kw_Physical_Damage|Physical}} Damage to {{kw:kw_Attacks|Attacks}}",
+      "{{kw:kw_Aggravated_Bleeding|Aggravate}} {{kw:kw_Bleeding|Bleeding}} on Enemies when they Enter your {{kw:kw_Presence|Presence}}",
+      "50% chance to {{kw:kw_Knockback|Knock Back}} {{kw:kw_Bleeding|Bleeding}} Enemies with {{kw:kw_Hit_Damage|Hits}}"
+    ],
+    "description": null
+  },
+  "Beetle_Swarm": {
+    "slug": "Beetle_Swarm",
+    "nameEn": "Beetle Swarm",
+    "nameEs": "Beetle Swarm",
+    "typeLineEs": "Minion",
+    "properties": [
+      "{{kw:kw_Persistent_Skills|Persistent}}, {{kw:kw_Minion_Commands|Command}}, {{kw:kw_Duration_Skills|Duration}}",
+      "Level: {{v|19}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 84}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Maximum 10 Beetles",
+      "2 second duration between summoning Beetles",
+      "0.9 second duration between {{kw:kw_Corpses|Corpse}} consumptions",
+      "Summons 2 Beetles per {{kw:kw_Corpses|Corpse}} consumed",
+      "Modifiers to Cooldown Recovery Rate also apply to\nBeetle summoning and {{kw:kw_Corpses|Corpse}} Consumption frequency"
+    ],
+    "description": "Harness Kelari's power to passively summon Beetle {{kw:kw_Minions|Minions}} to your aid and {{kw:kw_Effect_Consumption|Consume}} {{kw:kw_Corpses|Corpses}} in your {{kw:kw_Presence|Presence}} to cause even more to burst forth. The Beetles rush towards enemies and explode, {{kw:kw_Armour_Break|Breaking}} their {{kw:kw_Armour|Armour}}."
+  },
+  "Frostflame": {
+    "slug": "Frostflame",
+    "nameEn": "Frostflame",
+    "nameEs": "Frostflame",
+    "typeLineEs": "Spell",
+    "properties": [
+      "{{kw:kw_Buffs|Buff}}, {{kw:kw_Persistent_Skills|Persistent}}, {{kw:kw_Triggered_Skills|Trigger}}, {{kw:kw_Cold_Damage|Cold}}, {{kw:kw_Fire_Damage|Fire}}, {{kw:kw_Duration_Skills|Duration}}",
+      "Level: {{v|19}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 84}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{{kw:kw_Triggered_Skills|Trigger}} Volatile Ice on Enemies when you {{kw:kw_Ignite|Ignite}} them",
+      "Deals 70 to 105 {{kw:kw_Cold_Damage|Cold}} Damage",
+      "5% more {{kw:kw_Freeze|Freeze}} Buildup for each 1% of enemy's {{kw:kw_Elemental_Ailment_Threshold|Ailment Threshold}} dealt by the affected {{kw:kw_Ignite|Ignite}} per second",
+      "{{kw:kw_Hit_Damage|Hits}} enemies every 0.5 seconds until affected {{kw:kw_Ignite|Ignite}} expires"
+    ],
+    "description": "While active, ice latches onto enemies you {{kw:kw_Ignite|Ignite}}, rapidly {{kw:kw_Freeze|Freezing}} them but preventing them from being {{kw:kw_Ignite|Ignited}} further until the {{kw:kw_Ignite|Ignite}} expires."
+  },
+  "Deathblow": {
+    "slug": "Deathblow",
+    "nameEn": "Deathblow",
+    "nameEs": "Deathblow",
+    "typeLineEs": "Doubled Gauntlets",
+    "properties": [
+      "Ezomyte Gloves",
+      "{{kw:kw_Armour|Armour}}: {{v|120}}",
+      "{{kw:kw_Evasion|Evasion Rating}}: {{v|105}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 33}}, {{kw:kw_Strength|Str}}{{v|24}}, {{kw:kw_Dexterity|Dex}}{{v|24}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(100-150)% increased {{kw:kw_Armour|Armour}} and {{kw:kw_Evasion|Evasion}}",
+      "(5-10)% increased {{kw:kw_Attacks|Attack}} Speed",
+      "Gain (20-30) Life per enemy killed",
+      "Gain (20-30) Mana per enemy killed",
+      "Gain 1 [ReapersTouch|Reaper's Touch] per {{kw:kw_Monster_Power|Power}} of Slain {{kw:kw_Monster_Rarity|Rare}} or {{kw:kw_Monster_Rarity|Unique}} Enemies",
+      "{{kw:kw_Culling_Strike|Culling Strike}}"
+    ],
+    "description": null
+  },
+  "Blessing_of_Lunaris": {
+    "slug": "Blessing_of_Lunaris",
+    "nameEn": "Blessing of Lunaris",
+    "nameEs": "Blessing of Lunaris",
+    "typeLineEs": "Spell",
+    "properties": [
+      "{{kw:kw_Buffs|Buff}}, {{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Triggered_Skills|Trigger}}, {{kw:kw_Cold_Damage|Cold}}, {{kw:kw_Duration_Skills|Duration}}",
+      "Level: {{v|19}}",
+      "Cost: {{v|240 Energy Shield}}",
+      "Cooldown Time: {{v|20.00s}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 84}}, {{kw:kw_Strength|Str}}{{v|80}}, {{kw:kw_Intelligence|Int}}{{v|80}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{{kw:kw_Buffs|Buff}} grants 51% of {{kw:kw_Spells|Spell}} damage {{kw:kw_Damage_Gained_as_extra_X|Gained}} as extra {{kw:kw_Cold_Damage|Cold}} damage",
+      "{{kw:kw_Buffs|Buff}} duration is 10 seconds",
+      "Deals 273 to 409 {{kw:kw_Cold_Damage|Cold}} Damage",
+      "100% more {{kw:kw_Freeze|Freeze}} Buildup",
+      "Impact radius is 2.4 metres",
+      "Calls down a Moonbeam on the target {{kw:kw_Hit_Damage|Hit}} and up to 4 other targets within 6 metres"
+    ],
+    "description": "Offer your {{kw:kw_Energy_Shield|Energy Shield}} to Lunaris to receive a blessing, gaining bonus {{kw:kw_Cold_Damage|Cold}} damage for yourself. While the {{kw:kw_Buffs|Buff}} is active, your {{kw:kw_Cold_Damage|Cold}} {{kw:kw_Spells|Spells}} call down Moonbeams on {{kw:kw_Hit_Damage|Hit}}."
+  },
+  "Keelhaul": {
+    "slug": "Keelhaul",
+    "nameEn": "Keelhaul",
+    "nameEs": "Keelhaul",
+    "typeLineEs": "Linen Belt",
+    "properties": [
+      "Belt"
+    ],
+    "requirements": [],
+    "implicits": [
+      "Has (1-3) {{kw:kw_Charms|Charm}} Slot",
+      "38% increased Mana Recovery from {{kw:kw_Flasks|Flasks}}"
+    ],
+    "explicits": [
+      "50% reduced {{kw:kw_Flasks|Flask}} Life Recovery rate",
+      "50% reduced {{kw:kw_Flasks|Flask}} Mana Recovery rate",
+      "Life {{kw:kw_Flasks|Flasks}} gain 1.7 charges per Second",
+      "Mana {{kw:kw_Flasks|Flasks}} gain 1.72 charges per Second",
+      "{{kw:kw_Triggered_Skills|Trigger}} Geyser Skill when you use a {{kw:kw_Flasks|Flask}}"
+    ],
+    "description": null
+  },
+  "Geyser": {
+    "slug": "Geyser",
+    "nameEn": "Geyser",
+    "nameEs": "Geyser",
+    "typeLineEs": "Spell",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Triggered_Skills|Trigger}}, {{kw:kw_Sustained_Skills|Sustained}}, {{kw:kw_Cold_Damage|Cold}}, {{kw:kw_Duration_Skills|Duration}}",
+      "Level: {{v|19}}",
+      "Cast Time: {{v|0.80s}}",
+      "{{kw:kw_Critical_Hits|Critical Hit}} Chance: {{v|13.00%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 84}}, {{kw:kw_Intelligence|Int}}{{v|147}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Deals 35 to 52 {{kw:kw_Cold_Damage|Cold}} Damage",
+      "Pulses every 0.15 seconds",
+      "100% more {{kw:kw_Buff_Debuff_Magnitude|Magnitude}} of {{kw:kw_Chill|Chill}} inflicted",
+      "100% more {{kw:kw_Freeze|Freeze}} Buildup",
+      "Geyser radius is 1.2 metres",
+      "Geyser duration is 6 seconds"
+    ],
+    "description": "Create a geyser of water out of the ground that rapidly hits enemies with freezing {{kw:kw_Cold_Damage|Cold}} damage."
+  },
+  "Radiant_Grief": {
+    "slug": "Radiant_Grief",
+    "nameEn": "Radiant Grief",
+    "nameEs": "Radiant Grief",
+    "typeLineEs": "Lace Hood",
+    "properties": [
+      "Helmets",
+      "{{kw:kw_Quality|Quality}}: {{v|+20%}}",
+      "{{kw:kw_Evasion|Evasion Rating}}: {{v|(181-201)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 16}}, {{v|25 Dex}}"
+    ],
+    "implicits": [
+      "Grants Skill: Level 19 Radiance"
+    ],
+    "explicits": [
+      "{{v|(80—100)}}% increased {{kw:kw_Evasion|Evasion}} Rating",
+      "+45 to maximum Life",
+      "{{v|+(15—25)}}% to {{kw:kw_Resistances|Fire Resistance}}",
+      "{{v|30}}% increased {{kw:kw_Light_Radius|Light Radius}}",
+      "Increases and Reductions to Light Radius also apply to Ignite Magnitude"
+    ],
+    "description": null
+  },
+  "Thunderstep": {
+    "slug": "Thunderstep",
+    "nameEn": "Thunderstep",
+    "nameEs": "Thunderstep",
+    "typeLineEs": "Studded Boots",
+    "properties": [
+      "Boots",
+      "{{kw:kw_Evasion|Evasion Rating}}: {{v|194}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 28}}, {{kw:kw_Dexterity|Dex}}{{v|39}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(10-20)% increased Movement Speed",
+      "90% increased {{kw:kw_Evasion|Evasion}} Rating",
+      "+12 to {{kw:kw_Dexterity|Dexterity}}",
+      "+(30-50)% to {{kw:kw_Resistances|Lightning Resistance}}",
+      "Skills which leap into the air {{kw:kw_Triggered_Skills|Trigger}} Thunderous Impact when you land"
+    ],
+    "description": null
+  },
+  "Thunderous_Impact": {
+    "slug": "Thunderous_Impact",
+    "nameEn": "Thunderous Impact",
+    "nameEs": "Thunderous Impact",
+    "typeLineEs": "Attack",
+    "properties": [
+      "{{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Melee|Melee}}, {{kw:kw_Slams|Slam}}, {{kw:kw_Triggered_Skills|Trigger}}, {{kw:kw_Lightning_Damage|Lightning}}, {{kw:kw_Duration_Skills|Duration}}",
+      "Level: {{v|19}}",
+      "{{kw:kw_Critical_Hits|Critical Hit}} Chance: {{v|9.00%}}",
+      "Attack Damage: {{v|443%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 84}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "35 to 659 base {{kw:kw_Lightning_Damage|Lightning}} Damage",
+      "139 to 208 base {{kw:kw_Physical_Damage|Physical}} Damage",
+      "This Skill is Triggered by a Unique Item",
+      "Impact radius is 2.2 metres",
+      "{{kw:kw_Shocked_Ground|Shocked Ground}} duration is 8 seconds",
+      "68% more Area of Effect if you've sprinted {{kw:kw_Recently|Recently}}",
+      "Causes 2 additional {{kw:kw_Aftershocks|Aftershocks}} if you've sprinted {{kw:kw_Recently|Recently}}"
+    ],
+    "description": "{{kw:kw_Slams|Slam}} the ground with thunderous force, dealing attack damage which isn't based on your equipped weapon, and leaving {{kw:kw_Shocked_Ground|Shocked Ground}} in the area."
+  },
+  "Xophs_Blood": {
+    "slug": "Xophs_Blood",
+    "nameEn": "Xoph's Blood",
+    "nameEs": "Xoph's Blood",
+    "typeLineEs": "Amber Amulet",
+    "properties": [
+      "Amulets",
+      "{{kw:kw_Quality|Quality}}: {{v|+20%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}"
+    ],
+    "implicits": [
+      "{{v|+(10—15)}} to {{kw:kw_Strength|Strength}}"
+    ],
+    "explicits": [
+      "{{v|(10—20)}}% increased maximum Life",
+      "{{v|+(50—100)}}% to {{kw:kw_Resistances|Fire Resistance}}",
+      "20% of Non Damage is taken as Fire damage",
+      "Enemies in your {{kw:kw_Presence|Presence}} have {{v|-25}}% to Fire Resistance",
+      "Avatar of Fire"
+    ],
+    "description": null
+  },
+  "Edyrns_Tusks": {
+    "slug": "Edyrns_Tusks",
+    "nameEn": "Edyrn's Tusks",
+    "nameEs": "Edyrn's Tusks",
+    "typeLineEs": "Iron Cuirass",
+    "properties": [
+      "Ezomyte Body Armours",
+      "{{kw:kw_Quality|Quality}}: {{v|+20%}}",
+      "{{kw:kw_Armour|Armour}}: {{v|(303-358)}}",
+      "Base Movement Speed: {{v|-0.05}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 11}}, {{v|21 Str}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{{v|(120—160)}}% increased {{kw:kw_Armour|Armour}}",
+      "Cannot be Heavy Stunned while Sprinting",
+      "Possessed by Spirit Of The Boar",
+      "{{v|(15—20)}} to {{v|(25—30)}} {{kw:kw_Physical_Damage|Physical}} {{kw:kw_Thorns|Thorns}} damage"
+    ],
+    "description": null
+  },
+  "Ezomyte_Peak": {
+    "slug": "Ezomyte_Peak",
+    "nameEn": "Ezomyte Peak",
+    "nameEs": "Ezomyte Peak",
+    "typeLineEs": "Soldier Greathelm",
+    "properties": [
+      "Ezomyte Helmet",
+      "Armour: {{v|137}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 12}}, {{v|Str 19}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(50—100)% increased Armour",
+      "+(50—80) to maximum Life",
+      "(3—6) Life Regeneration per second",
+      "+(100-160) to Stun Threshold",
+      "(15—25)% increased Area of Effect",
+      "{{kw:kw_Unwavering_Stance|Unwavering Stance}}"
+    ],
+    "description": null
+  },
+  "Pyromantic_Pact": {
+    "slug": "Pyromantic_Pact",
+    "nameEn": "Pyromantic Pact",
+    "nameEs": "Pyromantic Pact",
+    "typeLineEs": "Buff",
+    "properties": [
+      "Persistent, Fire",
+      "Level: {{v|13}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Non-Channelling Spells Gain 4% of Damage as extra Fire damage for each 100 current Mana you have",
+      "Non-Channelling Spells cost an additional 6.8% of your maximum Mana",
+      "Effects are Doubled while you have High Mana"
+    ],
+    "description": "Causes your Non-Channelling Spells to cost additional mana based on your maximum Mana and deal extra Fire damage based on your current Mana, both doubled while you have High Mana."
+  },
+  "Demon_Magus": {
+    "slug": "Demon_Magus",
+    "nameEn": "Demon Magus",
+    "nameEs": "Demon Magus",
+    "typeLineEs": "Minion",
+    "properties": [
+      "Companion, Persistent, Meta",
+      "Level: {{v|20 (Max)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 90}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Cost of Spells cast by Minion are paid by you",
+      "Spells cast by Minion cost 50% less",
+      "Minion deals 15% more Damage per different socketed Skill"
+    ],
+    "description": "Summon a Reviving Demon Magus which casts socketed Spells."
+  },
+  "Living_Lightning": {
+    "slug": "Living_Lightning",
+    "nameEn": "Living Lightning",
+    "nameEs": "Living Lightning",
+    "typeLineEs": "Support",
+    "properties": [
+      "Spell, Attack, Melee, Trigger, Lightning, Duration, Chaining",
+      "Category: {{v|Living Lightning}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: +5 Int"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Trigger Living Lightning on dealing Lightning Damage with Supported Skill"
+    ],
+    "description": "Supports Skills which Hit. Living Lightning bundles are created when dealing Lightning damage with Supported Skills - bundles of living electricity that target nearby enemies with Chaining bolts. Enemies will not directly engage these bundles of lightning, and can pass through them. Cannot Support Skills used by Minions."
+  },
+  "Explosive_Grenade": {
+    "slug": "Explosive_Grenade",
+    "nameEn": "Explosive Grenade",
+    "nameEs": "Explosive Grenade",
+    "typeLineEs": "Attack",
+    "properties": [
+      "AoE, Projectile, Grenade, Fire, Detonator",
+      "Tier: {{v|1}}",
+      "Level: {{v|13}}",
+      "Cost: {{v|38 Mana}}",
+      "Cooldown Time: {{v|5.00 s (3 Times)}}",
+      "Attack Speed: {{v|75% of base}}",
+      "Attack Damage: {{v|535%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Level 52}}, {{v|51 Str}}, {{v|51 Dex}}",
+      "Requiere: {{v|Crossbow}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Detonation Time is 3 seconds",
+      "Converts 80% of Physical damage to Fire damage",
+      "Consumes 5 Heat if possible to",
+      "Gain 50% of damage as Fire damage",
+      "If firing multiple Projectiles, uses cooldown once for each",
+      "Projectiles cannot Fork",
+      "Explosion radius is 2.3 metres"
+    ],
+    "description": "Fire a bouncing Grenade that unleashes a devastating fiery blast when its fuse expires"
+  },
+  "Amplification": {
+    "slug": "Amplification",
+    "nameEn": "Amplification",
+    "nameEs": "Amplification",
+    "typeLineEs": "Support",
+    "properties": [
+      "Lightning",
+      "Category: {{v|Overcharge}}",
+      "Cost Multiplier: {{v|120%}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: {{v|+5 Dex}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "30% increased Magnitude of Shocks inflicted with Supported Skills"
+    ],
+    "description": "Supports any skill that Hits enemies, making its Shocks more effective."
+  },
+  "From_the_Icy_Brink": {
+    "slug": "From_the_Icy_Brink",
+    "nameEn": "From the Icy Brink",
+    "nameEs": "From the Icy Brink",
+    "typeLineEs": "Support",
+    "properties": [
+      "{{kw:kw_Minions|Minion}}, {{kw:kw_Persistent_Skills|Persistent}}",
+      "{{kw:kw_Support_Gem_Categories|Category}}: {{v|Crazed Minions}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: {{kw:kw_Intelligence|Int}}{{v|+5 (5)}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Supported {{kw:kw_Minions|Minions}} cause 200% more {{kw:kw_Freeze|Freeze}} Buildup if they have {{kw:kw_Reviving_Minions|Revived}} {{kw:kw_Recently|Recently}}",
+      "Supported {{kw:kw_Minions|Minions}} {{kw:kw_Damage_Conversion|Convert}} 100% of {{kw:kw_Physical_Damage|Physical}} Damage to {{kw:kw_Cold_Damage|Cold}} Damage if they have {{kw:kw_Reviving_Minions|Revived}} {{kw:kw_Recently|Recently}}",
+      "Supported {{kw:kw_Minions|Minions}} {{kw:kw_Damage_Gained_as_extra_X|Gain}} 40% of Damage as Extra {{kw:kw_Cold_Damage|Cold}} Damage if they have {{kw:kw_Reviving_Minions|Revived}} {{kw:kw_Recently|Recently}}"
+    ],
+    "description": "Supports {{kw:kw_Minions|Minion}} Skills which summon {{kw:kw_Reviving_Minions|Reviving}} {{kw:kw_Minions|Minions}}. Supported {{kw:kw_Minions|Minions}} which have {{kw:kw_Reviving_Minions|Revived}} {{kw:kw_Recently|Recently}} are empowered by the icy cold of death."
+  },
+  "Gouge": {
+    "slug": "Gouge",
+    "nameEn": "Gouge",
+    "nameEs": "Gouge",
+    "typeLineEs": "Support",
+    "properties": [
+      "Fragment, Attack, AoE, Projectile, Trigger, Physical",
+      "Category: {{v|Gouge}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: {{v|+5 Str}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Supported Skills Trigger Flesh Chunks when they inflict Bleeding"
+    ],
+    "description": "Supports Attacks you use yourself, causing them to carve Flesh Chunks from targets when inflicting Bleeding."
+  },
+  "Impaling_Blade_II": {
+    "slug": "Impaling_Blade_II",
+    "nameEn": "Impaling Blade II",
+    "nameEs": "Impaling Blade II",
+    "typeLineEs": "Support",
+    "properties": [
+      "Level: {{v|Copies parent gem level}}",
+      "Cooldown Time: {{v|5.00s}}",
+      "Attack Damage: {{v|343%}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: {{v|+5 Dex (5)}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Impales on Hit",
+      "Blade length is 4 metres"
+    ],
+    "description": "Supports Strikes you use yourself, causing a gigantic sword to periodically erupt from the earth on Hitting a target in front of you, impaling them."
+  },
+  "Infernal_Empowerment": {
+    "slug": "Infernal_Empowerment",
+    "nameEn": "Infernal Empowerment",
+    "nameEs": "Infernal Empowerment",
+    "typeLineEs": "Support",
+    "properties": [
+      "{{kw:kw_Attacks|Attack}}, {{kw:kw_Area_of_Effect_Skills|AoE}}, {{kw:kw_Triggered_Skills|Trigger}}, {{kw:kw_Fire_Damage|Fire}}",
+      "{{kw:kw_Support_Gem_Categories|Category}}: {{v|Infernal Empowerment}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: {{kw:kw_Strength|Str}}{{v|+5 (5)}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{{kw:kw_Melee|Melee}} {{kw:kw_Attacks|Attacks}} {{kw:kw_Empowered_Skills|Empowered}} by Supported Skills Trigger Combust on {{kw:kw_Killing_Blow|Killing Blow}}",
+      "{{kw:kw_Damage_Conversion|Converts}} 100% of {{kw:kw_Physical_Damage|Physical}} damage to {{kw:kw_Fire_Damage|Fire}} damage",
+      "Deals 10% more {{kw:kw_Fire_Damage|Fire}} Damage per 1 {{kw:kw_Monster_Power|Power}} of exploding {{kw:kw_Corpses|Corpse}}",
+      "Explosion radius is 1.6 metres"
+    ],
+    "description": "The enemy's {{kw:kw_Corpses|Corpse}} violently explodes, dealing {{kw:kw_Fire_Damage|Fire}} damage in an area around it."
+  },
+  "Open_Wound": {
+    "slug": "Open_Wound",
+    "nameEn": "Open Wound",
+    "nameEs": "Open Wound",
+    "typeLineEs": "Support",
+    "properties": [
+      "Physical",
+      "{{kw:kw_Support_Gem_Categories|Category}}: {{v|Open Wound}}",
+      "Cost Multiplier: {{v|120%}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: +5 Str"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Targets take 15% increased Physical Damage while they are Bleeding from Supported Skills"
+    ],
+    "description": "Supports Attacks that Hit, causing targets to take increased Physical damage from all sources while inflicted with Bleeding from those skills."
+  },
+  "Open_Wound_II": {
+    "slug": "Open_Wound_II",
+    "nameEn": "Open Wound II",
+    "nameEs": "Open Wound II",
+    "typeLineEs": "Support",
+    "properties": [
+      "Physical",
+      "{{kw:kw_Support_Gem_Categories|Category}}: {{v|Open Wound}}",
+      "Cost Multiplier: {{v|120%}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: +5 Str"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Supported Attacks have 15% increased Bleeding duration",
+      "Targets take 15% increased Physical Damage while they are Bleeding from Supported Skills"
+    ],
+    "description": "Supports Attacks that Hit, increasing the duration of Bleeding they inflict and making targets take increased Physical damage from all sources for as long as that Bleed lasts."
+  },
+  "Overchannel": {
+    "slug": "Overchannel",
+    "nameEn": "Overchannel",
+    "nameEs": "Overchannel",
+    "typeLineEs": "Support",
+    "properties": [
+      "Trigger, Channelling",
+      "{{kw:kw_Support_Gem_Categories|Category}}: {{v|Overchannel}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: {{v|+5 Dex (5)}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Gain Overchannel after Channelling Supported Skills for 1.5 seconds",
+      "Overchannell grants Skills 15% more damage"
+    ],
+    "description": "Supports Channelling Skills. Channelling a Supported Skill for long enough causes it to deal more damage. Using a non-Channelling Skill immediately after you finish Channelling Empowers that Skill with the same bonus."
+  },
+  "Quench": {
+    "slug": "Quench",
+    "nameEn": "Quench",
+    "nameEs": "Quench",
+    "typeLineEs": "Support",
+    "properties": [
+      "AoE, Cold, Duration",
+      "{{kw:kw_Support_Gem_Categories|Category}}: {{v|Quench}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: +5 Dex"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Supported Skills Gain 20% of Damage as Extra Cold Damage if a Frenzy Charge was Consumed",
+      "Chilled Ground gains 50% More Radius per second, up to a maximum of 200%",
+      "Chilled Ground radius is 1.4 metres",
+      "Supported Skills Consume a Frenzy Charge if able to create Chilled Ground around its Buried Blades"
+    ],
+    "description": "Supports any Skill that creates Buried Blades, causing that Skill to consume a Frenzy Charge if possible to Gain Cold damage and create Chilled Ground around its Buried Blades. Cannot Support Skills that already consume Frenzy Charges"
+  },
+  "Shattering_Parry": {
+    "slug": "Shattering_Parry",
+    "nameEn": "Shattering Parry",
+    "nameEs": "Shattering Parry",
+    "typeLineEs": "Support",
+    "properties": [
+      "Physical",
+      "Level: {{v|1}}",
+      "{{v|Will copy the level of the Gem it is Socketed into}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: {{v|+5 Dex}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Break 50 Armour on applying the Parried Debuff with Supported Skills"
+    ],
+    "description": "Supports Skills which apply Parried, causing you to Break Armour on applying the Parried Debuff."
+  },
+  "Vampirism": {
+    "slug": "Vampirism",
+    "nameEn": "Vampirism",
+    "nameEs": "Vampirism",
+    "typeLineEs": "Support",
+    "properties": [
+      "Attack, Melee, Strike",
+      "{{kw:kw_Support_Gem_Categories|Category}}: {{v|Vampirism}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: +5 Dex"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Supported Skills are {{kw:kw_Vampirically_Boosted|Vampirically Boosted}} once every 6 seconds"
+    ],
+    "description": "Supports Strikes you use yourself, providing a powerful Vampiric Boost every few seconds. Cannot Support Skills used by Minions."
+  },
+  "Volatile_Shades": {
+    "slug": "Volatile_Shades",
+    "nameEn": "Volatile Shades",
+    "nameEs": "Volatile Shades",
+    "typeLineEs": "Support",
+    "properties": [
+      "Level: {{v|Copies parent gem level}}",
+      "Attack Damage: {{v|125%}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: {{v|+5 Int (5)}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Explosion radius is 1.6 metres",
+      "Modifiers to {{kw:kw_Shade|Shade}} Damage also apply to explosion Damage"
+    ],
+    "description": "Supports Skills which create {{kw:kw_Shade|Shades}}, causing them to Trigger an explosion on death."
+  },
+  "Wind_Blades": {
+    "slug": "Wind_Blades",
+    "nameEn": "Wind Blades",
+    "nameEs": "Wind Blades",
+    "typeLineEs": "Support",
+    "properties": [
+      "Attack, Melee, Physical",
+      "{{kw:kw_Support_Gem_Categories|Category}}: {{v|Wind Blades}}",
+      "Cost Multiplier: {{v|120%}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: +5 Dex"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Hits from Supported Skills inflict 1 Wind Blade"
+    ],
+    "description": "Supports Melee Attacks that Hit and are made with Bladed weapons, causing them to inflict Wind Blades on Hit."
+  },
+  "Malignant_Growth": {
+    "slug": "Malignant_Growth",
+    "nameEn": "Malignant Growth",
+    "nameEs": "Malignant Growth",
+    "typeLineEs": "Support",
+    "properties": [
+      "Spell, Attack, AoE, Trigger, Plant",
+      "{{kw:kw_Support_Gem_Categories|Category}}: {{v|Accelerated Growth}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: {{v|+5 Int (5)}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "194 to 292 base Physical Damage",
+      "Explosion radius is 2.5 metres",
+      "Explosion occurs after 3 seconds"
+    ],
+    "description": "Spawn a verdant flower that grows and explodes for Physical Attack damage which is not based on your Weapon's damage"
+  },
+  "Find_Weakness": {
+    "slug": "Find_Weakness",
+    "nameEn": "Find Weakness",
+    "nameEs": "Find Weakness",
+    "typeLineEs": "Support",
+    "properties": [
+      "{{kw:kw_Support_Gem_Categories|Category}}: {{v|Ambush}}",
+      "Cost & Reservation Multiplier: {{v|120%}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: +5 Int"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Supported Skills inflicts 10 Critical Weakness on Hit against Enemies on Full Life"
+    ],
+    "description": "Supports any Skill that Hits, causing them to apply Critical Weakness to targets on full life."
+  },
+  "Surprise_Attack": {
+    "slug": "Surprise_Attack",
+    "nameEn": "Surprise Attack",
+    "nameEs": "Surprise Attack",
+    "typeLineEs": "Support",
+    "properties": [
+      "Category: {{v|Blind}}",
+      "Cost Multiplier: {{v|110%}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: {{v|+5 Dex}}"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Supported Skills Blind full life Enemies on Hit"
+    ],
+    "description": "Supports any skill that Hits enemies, causing it to Blind on Hit against enemies on full life."
+  },
+  "Ancestral_Crescendo": {
+    "slug": "Ancestral_Crescendo",
+    "nameEn": "Ancestral Crescendo",
+    "nameEs": "Ancestral Crescendo",
+    "typeLineEs": "Support",
+    "properties": [
+      "Attack, Melee, Strike",
+      "{{kw:kw_Support_Gem_Categories|Category}}: {{v|Crescendo}}",
+      "Cost Multiplier: {{v|120%}}"
+    ],
+    "requirements": [
+      "{{kw:kw_Support_Gem_Requirements|Requisitos de la asistencia}}: +5 Int"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Final Strike of Supported Skill is Ancestrally Boosted"
+    ],
+    "description": "Supports Strikes that perform a Final Strike at the end of a combination of attacks, causing the Final Strike to be Ancestrally Boosted."
+  }
+}

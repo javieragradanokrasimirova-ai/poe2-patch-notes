@@ -1,0 +1,2455 @@
+{
+  "chunkId": "chunk_11",
+  "sections": [
+    {
+      "id": "s43",
+      "title_en": "Support Gem Changes"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Increased Area of Effect",
+      "es": "Área de efecto aumentada",
+      "slug": "kw_Increased_Area_of_Effect",
+      "category": "keyword"
+    },
+    {
+      "en": "Prolonged Electrocution",
+      "es": "Prolonged Electrocution",
+      "slug": "Prolonged_Electrocution",
+      "category": "support"
+    },
+    {
+      "en": "Controlled Destruction",
+      "es": "Destrucción controlada",
+      "slug": "Controlled_Destruction",
+      "category": "support"
+    },
+    {
+      "en": "Elemental Armament III",
+      "es": "Armamento elemental III",
+      "slug": "Elemental_Armament_III",
+      "category": "support"
+    },
+    {
+      "en": "Accelerated Growth II",
+      "es": "Crecimiento acelerado II",
+      "slug": "Accelerated_Growth_II",
+      "category": "support"
+    },
+    {
+      "en": "Ammo Conservation III",
+      "es": "Conservación de munición III",
+      "slug": "Ammo_Conservation_III",
+      "category": "support"
+    },
+    {
+      "en": "Default Attack Damage",
+      "es": "Daño del ataque básico",
+      "slug": "kw_Default_Attack_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Elemental Penetration",
+      "es": "Elemental Penetration",
+      "slug": "Elemental_Penetration",
+      "category": "skill"
+    },
+    {
+      "en": "Galvanising Blades II",
+      "es": "Galvanising Blades II",
+      "slug": "Galvanising_Blades_II",
+      "category": "support"
+    },
+    {
+      "en": "Abundant Remnants II",
+      "es": "Abundant Remnants II",
+      "slug": "Abundant_Remnants_II",
+      "category": "support"
+    },
+    {
+      "en": "Adhesive Grenades II",
+      "es": "Granadas adhesivas II",
+      "slug": "Adhesive_Grenades_II",
+      "category": "support"
+    },
+    {
+      "en": "Cooldown Recovery II",
+      "es": "Recuperación de enfriamiento II",
+      "slug": "Cooldown_Recovery_II",
+      "category": "support"
+    },
+    {
+      "en": "Galvanising Blades I",
+      "es": "Galvanising Blades I",
+      "slug": "Galvanising_Blades_I",
+      "category": "support"
+    },
+    {
+      "en": "Infernal Empowerment",
+      "es": "Infernal Empowerment",
+      "slug": "Infernal_Empowerment",
+      "category": "skill"
+    },
+    {
+      "en": "Spectral Staggershot",
+      "es": "Spectral Staggershot",
+      "slug": "Spectral_Staggershot",
+      "category": "support"
+    },
+    {
+      "en": "Abundant Remnants I",
+      "es": "Abundant Remnants I",
+      "slug": "Abundant_Remnants_I",
+      "category": "skill"
+    },
+    {
+      "en": "Adhesive Grenades I",
+      "es": "Granadas adhesivas I",
+      "slug": "Adhesive_Grenades_I",
+      "category": "support"
+    },
+    {
+      "en": "Ancestral Advantage",
+      "es": "Ancestral Advantage",
+      "slug": "Ancestral_Advantage",
+      "category": "support"
+    },
+    {
+      "en": "Ancestral Crescendo",
+      "es": "Ancestral Crescendo",
+      "slug": "Ancestral_Crescendo",
+      "category": "skill"
+    },
+    {
+      "en": "Bhatair's Vengeance",
+      "es": "La venganza de Bhatair",
+      "slug": "Bhatairs_Vengeance",
+      "category": "support"
+    },
+    {
+      "en": "Catalysing Elements",
+      "es": "Elementos catalizadores",
+      "slug": "Catalysing_Elements",
+      "category": "support"
+    },
+    {
+      "en": "Cooldown Recovery I",
+      "es": "Recuperación de enfriamiento I",
+      "slug": "Cooldown_Recovery_I",
+      "category": "support"
+    },
+    {
+      "en": "Elemental Discharge",
+      "es": "Descarga elemental",
+      "slug": "Elemental_Discharge",
+      "category": "support"
+    },
+    {
+      "en": "Empowered Sparks II",
+      "es": "Chispas potenciadas II",
+      "slug": "Empowered_Sparks_II",
+      "category": "support"
+    },
+    {
+      "en": "Extra Energy Shield",
+      "es": "Escudo de energía adicional",
+      "slug": "kw_Extra_Energy_Shield",
+      "category": "keyword"
+    },
+    {
+      "en": "Fire Penetration II",
+      "es": "Penetración de fuego II",
+      "slug": "Fire_Penetration_II",
+      "category": "support"
+    },
+    {
+      "en": "Lightning Inhibitor",
+      "es": "Lightning Inhibitor",
+      "slug": "Lightning_Inhibitor",
+      "category": "support"
+    },
+    {
+      "en": "Living Lightning II",
+      "es": "Rayo viviente II",
+      "slug": "Living_Lightning_II",
+      "category": "support"
+    },
+    {
+      "en": "Resilient Shades II",
+      "es": "Resilient Shades II",
+      "slug": "Resilient_Shades_II",
+      "category": "support"
+    },
+    {
+      "en": "Accelerated Growth",
+      "es": "Crecimiento acelerado",
+      "slug": "Accelerated_Growth",
+      "category": "support"
+    },
+    {
+      "en": "Catha's Brilliance",
+      "es": "Genio de Catha",
+      "slug": "Cathas_Brilliance",
+      "category": "support"
+    },
+    {
+      "en": "Elemental Ailments",
+      "es": "Estados alterados elementales",
+      "slug": "kw_Elemental_Ailments",
+      "category": "keyword"
+    },
+    {
+      "en": "Empowered Sparks I",
+      "es": "Chispas potenciadas I",
+      "slug": "Empowered_Sparks_I",
+      "category": "support"
+    },
+    {
+      "en": "Encroaching Ground",
+      "es": "Suelo expansivo",
+      "slug": "Encroaching_Ground",
+      "category": "support"
+    },
+    {
+      "en": "Enduring Impact II",
+      "es": "Impacto duradero II",
+      "slug": "Enduring_Impact_II",
+      "category": "support"
+    },
+    {
+      "en": "From the Icy Brink",
+      "es": "From the Icy Brink",
+      "slug": "From_the_Icy_Brink",
+      "category": "skill"
+    },
+    {
+      "en": "Impaling Blade III",
+      "es": "Impaling Blade III",
+      "slug": "Impaling_Blade_III",
+      "category": "support"
+    },
+    {
+      "en": "Infusion Inhibitor",
+      "es": "Infusion Inhibitor",
+      "slug": "Infusion_Inhibitor",
+      "category": "support"
+    },
+    {
+      "en": "Resilient Shades I",
+      "es": "Resilient Shades I",
+      "slug": "Resilient_Shades_I",
+      "category": "support"
+    },
+    {
+      "en": "Thrill of the Kill",
+      "es": "Emoción asesina",
+      "slug": "Thrill_of_the_Kill",
+      "category": "support"
+    },
+    {
+      "en": "Ancestral Inferno",
+      "es": "Ancestral Inferno",
+      "slug": "Ancestral_Inferno",
+      "category": "support"
+    },
+    {
+      "en": "Astral Projection",
+      "es": "Proyección astral",
+      "slug": "Astral_Projection",
+      "category": "support"
+    },
+    {
+      "en": "Combo Finisher II",
+      "es": "Finalizador de combo II",
+      "slug": "Combo_Finisher_II",
+      "category": "support"
+    },
+    {
+      "en": "Crackling Barrier",
+      "es": "Barrera electrificada",
+      "slug": "Crackling_Barrier",
+      "category": "support"
+    },
+    {
+      "en": "Critical Weakness",
+      "es": "Debilidad crítica",
+      "slug": "kw_Critical_Weakness",
+      "category": "keyword"
+    },
+    {
+      "en": "Double Barrel III",
+      "es": "Cañón doble III",
+      "slug": "Double_Barrel_III",
+      "category": "support"
+    },
+    {
+      "en": "Elemental Conflux",
+      "es": "Confluencia elemental",
+      "slug": "Elemental_Conflux",
+      "category": "skill"
+    },
+    {
+      "en": "Enduring Impact I",
+      "es": "Impacto duradero I",
+      "slug": "Enduring_Impact_I",
+      "category": "support"
+    },
+    {
+      "en": "Escalating Totems",
+      "es": "Escalating Totems",
+      "slug": "Escalating_Totems",
+      "category": "support"
+    },
+    {
+      "en": "Eternal Flame III",
+      "es": "Llama eterna III",
+      "slug": "Eternal_Flame_III",
+      "category": "support"
+    },
+    {
+      "en": "Explosive Retreat",
+      "es": "Explosive Retreat",
+      "slug": "Explosive_Retreat",
+      "category": "support"
+    },
+    {
+      "en": "Feeding Frenzy II",
+      "es": "Frenesí voraz II",
+      "slug": "Feeding_Frenzy_II",
+      "category": "support"
+    },
+    {
+      "en": "Impaling Blade II",
+      "es": "Impaling Blade II",
+      "slug": "Impaling_Blade_II",
+      "category": "skill"
+    },
+    {
+      "en": "Lunar Bombardment",
+      "es": "Lunar Bombardment",
+      "slug": "Lunar_Bombardment",
+      "category": "support"
+    },
+    {
+      "en": "Overpowering Fury",
+      "es": "Overpowering Fury",
+      "slug": "Overpowering_Fury",
+      "category": "support"
+    },
+    {
+      "en": "Searing Flame III",
+      "es": "Searing Flame III",
+      "slug": "Searing_Flame_III",
+      "category": "support"
+    },
+    {
+      "en": "Spectral Twinshot",
+      "es": "Spectral Twinshot",
+      "slug": "Spectral_Twinshot",
+      "category": "support"
+    },
+    {
+      "en": "Armour Explosion",
+      "es": "Explosión de armadura",
+      "slug": "Armour_Explosion",
+      "category": "support"
+    },
+    {
+      "en": "Armour Implosion",
+      "es": "Armour Implosion",
+      "slug": "Armour_Implosion",
+      "category": "support"
+    },
+    {
+      "en": "Atmospheric Mana",
+      "es": "Atmospheric Mana",
+      "slug": "Atmospheric_Mana",
+      "category": "support"
+    },
+    {
+      "en": "Beguiling Shades",
+      "es": "Beguiling Shades",
+      "slug": "Beguiling_Shades",
+      "category": "support"
+    },
+    {
+      "en": "Chaos Attunement",
+      "es": "Adaptación al caos",
+      "slug": "Chaos_Attunement",
+      "category": "support"
+    },
+    {
+      "en": "Cold Penetration",
+      "es": "Penetración de hielo",
+      "slug": "Cold_Penetration",
+      "category": "support"
+    },
+    {
+      "en": "Combo Finisher I",
+      "es": "Finalizador de combo I",
+      "slug": "Combo_Finisher_I",
+      "category": "support"
+    },
+    {
+      "en": "Coursing Current",
+      "es": "Flujo de corriente",
+      "slug": "Coursing_Current",
+      "category": "support"
+    },
+    {
+      "en": "Defensive Stance",
+      "es": "Postura defensiva",
+      "slug": "Defensive_Stance",
+      "category": "passive"
+    },
+    {
+      "en": "Delayed Reaction",
+      "es": "Reacción tardía",
+      "slug": "Delayed_Reaction",
+      "category": "support"
+    },
+    {
+      "en": "Electromagnetism",
+      "es": "Electromagnetismo",
+      "slug": "Electromagnetism",
+      "category": "support"
+    },
+    {
+      "en": "Exploit Weakness",
+      "es": "Explotar debilidad",
+      "slug": "Exploit_Weakness",
+      "category": "support"
+    },
+    {
+      "en": "Frenzied Riposte",
+      "es": "Respuesta frenética",
+      "slug": "Frenzied_Riposte",
+      "category": "support"
+    },
+    {
+      "en": "Glorious Carnage",
+      "es": "Glorious Carnage",
+      "slug": "Glorious_Carnage",
+      "category": "skill"
+    },
+    {
+      "en": "Impaling Blade I",
+      "es": "Impaling Blade I",
+      "slug": "Impaling_Blade_I",
+      "category": "support"
+    },
+    {
+      "en": "Lightning Damage",
+      "es": "Daño de rayo",
+      "slug": "kw_Lightning_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Living Lightning",
+      "es": "Living Lightning",
+      "slug": "Living_Lightning",
+      "category": "support"
+    },
+    {
+      "en": "Malignant Growth",
+      "es": "Malignant Growth",
+      "slug": "Malignant_Growth",
+      "category": "skill"
+    },
+    {
+      "en": "Puppet Master II",
+      "es": "Puppet Master II",
+      "slug": "Puppet_Master_II",
+      "category": "support"
+    },
+    {
+      "en": "Searing Flame II",
+      "es": "Llama abrasadora II",
+      "slug": "Searing_Flame_II",
+      "category": "support"
+    },
+    {
+      "en": "Sharpened Blades",
+      "es": "Sharpened Blades",
+      "slug": "Sharpened_Blades",
+      "category": "support"
+    },
+    {
+      "en": "Shattering Parry",
+      "es": "Shattering Parry",
+      "slug": "Shattering_Parry",
+      "category": "skill"
+    },
+    {
+      "en": "Ailith's Chimes",
+      "es": "Campanas de Ailith",
+      "slug": "Ailiths_Chimes",
+      "category": "support"
+    },
+    {
+      "en": "Amanamu's Tithe",
+      "es": "Diezmo de Amanamu",
+      "slug": "Amanamus_Tithe",
+      "category": "support"
+    },
+    {
+      "en": "Arbiter's Reach",
+      "es": "Alcance del árbitro",
+      "slug": "Arbiters_Reach",
+      "category": "support"
+    },
+    {
+      "en": "Atziri's Allure",
+      "es": "Atracción de Atziri",
+      "slug": "Atziris_Allure",
+      "category": "support"
+    },
+    {
+      "en": "Biting Frost II",
+      "es": "Escarcha cortante II",
+      "slug": "Biting_Frost_II",
+      "category": "support"
+    },
+    {
+      "en": "Break Endurance",
+      "es": "Quebrar aguante",
+      "slug": "Break_Endurance",
+      "category": "support"
+    },
+    {
+      "en": "Cleaving Stance",
+      "es": "Cleaving Stance",
+      "slug": "Cleaving_Stance",
+      "category": "support"
+    },
+    {
+      "en": "Corrupted Blood",
+      "es": "Sangre corrupta",
+      "slug": "kw_Corrupted_Blood",
+      "category": "keyword"
+    },
+    {
+      "en": "Double Barrel I",
+      "es": "Cañón doble I",
+      "slug": "Double_Barrel_I",
+      "category": "support"
+    },
+    {
+      "en": "Dreamer's Knell",
+      "es": "Proclama del Soñador",
+      "slug": "Dreamers_Knell",
+      "category": "support"
+    },
+    {
+      "en": "Eonyr's Thunder",
+      "es": "Trueno de Eonyr",
+      "slug": "Eonyrs_Thunder",
+      "category": "support"
+    },
+    {
+      "en": "Eternal Flame I",
+      "es": "Llama eterna I",
+      "slug": "Eternal_Flame_I",
+      "category": "support"
+    },
+    {
+      "en": "Fist of War III",
+      "es": "Puño de guerra III",
+      "slug": "Fist_of_War_III",
+      "category": "support"
+    },
+    {
+      "en": "Physical Damage",
+      "es": "Daño físico",
+      "slug": "kw_Physical_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Puppet Master I",
+      "es": "Puppet Master I",
+      "slug": "Puppet_Master_I",
+      "category": "support"
+    },
+    {
+      "en": "Searing Flame I",
+      "es": "Llama abrasadora I",
+      "slug": "Searing_Flame_I",
+      "category": "support"
+    },
+    {
+      "en": "Splintering Ice",
+      "es": "Splintering Ice",
+      "slug": "Splintering_Ice",
+      "category": "support"
+    },
+    {
+      "en": "Surprise Attack",
+      "es": "Surprise Attack",
+      "slug": "Surprise_Attack",
+      "category": "skill"
+    },
+    {
+      "en": "Unstable Ground",
+      "es": "Unstable Ground",
+      "slug": "Unstable_Ground",
+      "category": "support"
+    },
+    {
+      "en": "Volatile Shades",
+      "es": "Volatile Shades",
+      "slug": "Volatile_Shades",
+      "category": "skill"
+    },
+    {
+      "en": "Armour Break I",
+      "es": "Rotura de armadura I",
+      "slug": "Armour_Break_I",
+      "category": "support"
+    },
+    {
+      "en": "Biting Frost I",
+      "es": "Escarcha cortante I",
+      "slug": "Biting_Frost_I",
+      "category": "support"
+    },
+    {
+      "en": "Blade Eruption",
+      "es": "Blade Eruption",
+      "slug": "Blade_Eruption",
+      "category": "support"
+    },
+    {
+      "en": "Brittle Armour",
+      "es": "Armadura frágil",
+      "slug": "Brittle_Armour",
+      "category": "support"
+    },
+    {
+      "en": "Cold Inhibitor",
+      "es": "Cold Inhibitor",
+      "slug": "Cold_Inhibitor",
+      "category": "support"
+    },
+    {
+      "en": "Crazed Minions",
+      "es": "Esbirros enloquecidos",
+      "slug": "Crazed_Minions",
+      "category": "support"
+    },
+    {
+      "en": "Creeping Chill",
+      "es": "Escalofrío",
+      "slug": "Creeping_Chill",
+      "category": "support"
+    },
+    {
+      "en": "Deadly Resolve",
+      "es": "Resolución letal",
+      "slug": "Deadly_Resolve",
+      "category": "support"
+    },
+    {
+      "en": "Fan the Flames",
+      "es": "Avivar las llamas",
+      "slug": "Fan_the_Flames",
+      "category": "passive"
+    },
+    {
+      "en": "Fire Inhibitor",
+      "es": "Fire Inhibitor",
+      "slug": "Fire_Inhibitor",
+      "category": "support"
+    },
+    {
+      "en": "Grenade Skills",
+      "es": "Habilidades de granadas",
+      "slug": "kw_Grenade_Skills",
+      "category": "keyword"
+    },
+    {
+      "en": "Amplification",
+      "es": "Amplification",
+      "slug": "Amplification",
+      "category": "skill"
+    },
+    {
+      "en": "Bone Shrapnel",
+      "es": "Metralla de hueso",
+      "slug": "Bone_Shrapnel",
+      "category": "support"
+    },
+    {
+      "en": "Break Posture",
+      "es": "Romper postura",
+      "slug": "Break_Posture",
+      "category": "support"
+    },
+    {
+      "en": "Breaks Armour",
+      "es": "Rompe la armadura",
+      "slug": "kw_Breaks_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Brutality III",
+      "es": "Brutalidad III",
+      "slug": "Brutality_III",
+      "category": "support"
+    },
+    {
+      "en": "Brutus' Brain",
+      "es": "El Cerebro de Brutus",
+      "slug": "Brutus_Brain",
+      "category": "support"
+    },
+    {
+      "en": "Cold Exposure",
+      "es": "Exposición al hielo",
+      "slug": "Cold_Exposure",
+      "category": "support"
+    },
+    {
+      "en": "Crescendo III",
+      "es": "Crescendo III",
+      "slug": "Crescendo_III",
+      "category": "support"
+    },
+    {
+      "en": "Culmination I",
+      "es": "Culminación I",
+      "slug": "Culmination_I",
+      "category": "support"
+    },
+    {
+      "en": "Durability II",
+      "es": "Durability II",
+      "slug": "Durability_II",
+      "category": "support"
+    },
+    {
+      "en": "Electrocution",
+      "es": "Parálisis",
+      "slug": "kw_Electrocution",
+      "category": "keyword"
+    },
+    {
+      "en": "Energy Shield",
+      "es": "Escudo de energía",
+      "slug": "kw_Energy_Shield",
+      "category": "keyword"
+    },
+    {
+      "en": "Eroding Sands",
+      "es": "Eroding Sands",
+      "slug": "Eroding_Sands",
+      "category": "skill"
+    },
+    {
+      "en": "Find Weakness",
+      "es": "Find Weakness",
+      "slug": "Find_Weakness",
+      "category": "skill"
+    },
+    {
+      "en": "Font of Anger",
+      "es": "Font of Anger",
+      "slug": "Font_of_Anger",
+      "category": "support"
+    },
+    {
+      "en": "Fresh Clip II",
+      "es": "Peine recargado II",
+      "slug": "Fresh_Clip_II",
+      "category": "support"
+    },
+    {
+      "en": "Grounding Rod",
+      "es": "Grounding Rod",
+      "slug": "Grounding_Rod",
+      "category": "support"
+    },
+    {
+      "en": "Growing Storm",
+      "es": "Growing Storm",
+      "slug": "Growing_Storm",
+      "category": "support"
+    },
+    {
+      "en": "Imminent Doom",
+      "es": "Imminent Doom",
+      "slug": "Imminent_Doom",
+      "category": "support"
+    },
+    {
+      "en": "Open Wound II",
+      "es": "Open Wound II",
+      "slug": "Open_Wound_II",
+      "category": "skill"
+    },
+    {
+      "en": "Static Shocks",
+      "es": "Choques electrostáticos",
+      "slug": "Static_Shocks",
+      "category": "support"
+    },
+    {
+      "en": "Arcane Surge",
+      "es": "Sobrecarga arcana",
+      "slug": "kw_Arcane_Surge",
+      "category": "keyword"
+    },
+    {
+      "en": "Armour Break",
+      "es": "Rotura de armadura",
+      "slug": "kw_Armour_Break",
+      "category": "keyword"
+    },
+    {
+      "en": "Breaking Pin",
+      "es": "Breaking Pin",
+      "slug": "Breaking_Pin",
+      "category": "support"
+    },
+    {
+      "en": "Brutality II",
+      "es": "Brutalidad II",
+      "slug": "Brutality_II",
+      "category": "support"
+    },
+    {
+      "en": "Chaos Damage",
+      "es": "Daño de caos",
+      "slug": "kw_Chaos_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Crescendo II",
+      "es": "Crescendo II",
+      "slug": "Crescendo_II",
+      "category": "support"
+    },
+    {
+      "en": "Decaying Hex",
+      "es": "Maleficio de decaimiento",
+      "slug": "Decaying_Hex",
+      "category": "support"
+    },
+    {
+      "en": "Dismember II",
+      "es": "Dismember II",
+      "slug": "Dismember_II",
+      "category": "support"
+    },
+    {
+      "en": "Flammability",
+      "es": "Inflamabilidad",
+      "slug": "kw_Flammability",
+      "category": "keyword"
+    },
+    {
+      "en": "Fresh Clip I",
+      "es": "Peine recargado I",
+      "slug": "Fresh_Clip_I",
+      "category": "support"
+    },
+    {
+      "en": "Frozen Spite",
+      "es": "Rencor helado",
+      "slug": "Frozen_Spite",
+      "category": "support"
+    },
+    {
+      "en": "Intelligence",
+      "es": "Inteligencia",
+      "slug": "kw_Intelligence",
+      "category": "keyword"
+    },
+    {
+      "en": "Planned Fuse",
+      "es": "Planned Fuse",
+      "slug": "Planned_Fuse",
+      "category": "support"
+    },
+    {
+      "en": "Sitting Duck",
+      "es": "Blanco fácil",
+      "slug": "Sitting_Duck",
+      "category": "passive"
+    },
+    {
+      "en": "Support Gems",
+      "es": "Gemas de asistencia",
+      "slug": "kw_Support_Gems",
+      "category": "keyword"
+    },
+    {
+      "en": "Alignment I",
+      "es": "Alineación I",
+      "slug": "Alignment_I",
+      "category": "support"
+    },
+    {
+      "en": "Battershout",
+      "es": "Grito vapuleador",
+      "slug": "Battershout",
+      "category": "support"
+    },
+    {
+      "en": "Bidding III",
+      "es": "Comando III",
+      "slug": "Bidding_III",
+      "category": "support"
+    },
+    {
+      "en": "Blood Reave",
+      "es": "Blood Reave",
+      "slug": "Blood_Reave",
+      "category": "support"
+    },
+    {
+      "en": "Bloodthirst",
+      "es": "Bloodthirst",
+      "slug": "Bloodthirst",
+      "category": "support"
+    },
+    {
+      "en": "Brambleslam",
+      "es": "Embate de matorral",
+      "slug": "Brambleslam",
+      "category": "support"
+    },
+    {
+      "en": "Brutality I",
+      "es": "Brutalidad I",
+      "slug": "Brutality_I",
+      "category": "support"
+    },
+    {
+      "en": "Cold Damage",
+      "es": "Daño de hielo",
+      "slug": "kw_Cold_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Commiserate",
+      "es": "Compadecimiento",
+      "slug": "Commiserate",
+      "category": "support"
+    },
+    {
+      "en": "Dismember I",
+      "es": "Dismember I",
+      "slug": "Dismember_I",
+      "category": "support"
+    },
+    {
+      "en": "Electrocute",
+      "es": "Paralizar",
+      "slug": "Electrocute",
+      "category": "support"
+    },
+    {
+      "en": "Fortress II",
+      "es": "Fortaleza II",
+      "slug": "Fortress_II",
+      "category": "support"
+    },
+    {
+      "en": "Fulmination",
+      "es": "Fulminación",
+      "slug": "Fulmination",
+      "category": "skill"
+    },
+    {
+      "en": "Hollow Form",
+      "es": "Forma hueca",
+      "slug": "Hollow_Form",
+      "category": "skill"
+    },
+    {
+      "en": "Overchannel",
+      "es": "Overchannel",
+      "slug": "Overchannel",
+      "category": "skill"
+    },
+    {
+      "en": "Skitterbots",
+      "es": "Robots escurridizos",
+      "slug": "Skitterbots",
+      "category": "support"
+    },
+    {
+      "en": "Wind Blades",
+      "es": "Wind Blades",
+      "slug": "Wind_Blades",
+      "category": "skill"
+    },
+    {
+      "en": "Combustion",
+      "es": "Combustion",
+      "slug": "Combustion",
+      "category": "support"
+    },
+    {
+      "en": "Hit Damage",
+      "es": "Daño de impactos",
+      "slug": "kw_Hit_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Mana Flare",
+      "es": "Destello de maná",
+      "slug": "Mana_Flare",
+      "category": "support"
+    },
+    {
+      "en": "Open Wound",
+      "es": "Open Wound",
+      "slug": "Open_Wound",
+      "category": "skill"
+    },
+    {
+      "en": "Admixture",
+      "es": "Mixtura",
+      "slug": "Admixture",
+      "category": "support"
+    },
+    {
+      "en": "Barbs III",
+      "es": "Púas III",
+      "slug": "Barbs_III",
+      "category": "support"
+    },
+    {
+      "en": "Blindside",
+      "es": "Punto ciego",
+      "slug": "Blindside",
+      "category": "support"
+    },
+    {
+      "en": "Bounty II",
+      "es": "Botín II",
+      "slug": "Bounty_II",
+      "category": "support"
+    },
+    {
+      "en": "Catharsis",
+      "es": "Catarsis",
+      "slug": "Catharsis",
+      "category": "support"
+    },
+    {
+      "en": "Chain III",
+      "es": "Encadenamiento III",
+      "slug": "Chain_III",
+      "category": "support"
+    },
+    {
+      "en": "Corrosion",
+      "es": "Corrosion",
+      "slug": "Corrosion",
+      "category": "support"
+    },
+    {
+      "en": "Empowered",
+      "es": "Potenciado",
+      "slug": "kw_Empowered",
+      "category": "keyword"
+    },
+    {
+      "en": "Inhibitor",
+      "es": "Inhibidor",
+      "slug": "Inhibitor",
+      "category": "support"
+    },
+    {
+      "en": "Innervate",
+      "es": "Irrigar",
+      "slug": "Innervate",
+      "category": "support"
+    },
+    {
+      "en": "Multitrap",
+      "es": "Multitrap",
+      "slug": "Multitrap",
+      "category": "support"
+    },
+    {
+      "en": "Sandstorm",
+      "es": "Sandstorm",
+      "slug": "Sandstorm",
+      "category": "skill"
+    },
+    {
+      "en": "Vampirism",
+      "es": "Vampirism",
+      "slug": "Vampirism",
+      "category": "skill"
+    },
+    {
+      "en": "Acrimony",
+      "es": "Acritud",
+      "slug": "Acrimony",
+      "category": "support"
+    },
+    {
+      "en": "Behead I",
+      "es": "Decapitación I",
+      "slug": "Behead_I",
+      "category": "support"
+    },
+    {
+      "en": "Blind II",
+      "es": "Cegar II",
+      "slug": "Blind_II",
+      "category": "support"
+    },
+    {
+      "en": "Caltrops",
+      "es": "Abrojos",
+      "slug": "Caltrops",
+      "category": "support"
+    },
+    {
+      "en": "Chain II",
+      "es": "Encadenamiento II",
+      "slug": "Chain_II",
+      "category": "support"
+    },
+    {
+      "en": "Embitter",
+      "es": "Amargar",
+      "slug": "Embitter",
+      "category": "support"
+    },
+    {
+      "en": "Excision",
+      "es": "Excision",
+      "slug": "Excision",
+      "category": "support"
+    },
+    {
+      "en": "Execrate",
+      "es": "Execrar",
+      "slug": "Execrate",
+      "category": "support"
+    },
+    {
+      "en": "Exposure",
+      "es": "Exposición",
+      "slug": "kw_Exposure",
+      "category": "keyword"
+    },
+    {
+      "en": "Presence",
+      "es": "Presencia",
+      "slug": "kw_Presence",
+      "category": "keyword"
+    },
+    {
+      "en": "Recently",
+      "es": "Recientemente",
+      "slug": "kw_Recently",
+      "category": "keyword"
+    },
+    {
+      "en": "Remnants",
+      "es": "Remanentes",
+      "slug": "kw_Remnants",
+      "category": "keyword"
+    },
+    {
+      "en": "Reprieve",
+      "es": "Reprieve",
+      "slug": "Reprieve",
+      "category": "support"
+    },
+    {
+      "en": "Bleed I",
+      "es": "Sangrado I",
+      "slug": "Bleed_I",
+      "category": "support"
+    },
+    {
+      "en": "Blind I",
+      "es": "Cegar I",
+      "slug": "Blind_I",
+      "category": "support"
+    },
+    {
+      "en": "Chain I",
+      "es": "Encadenamiento I",
+      "slug": "Chain_I",
+      "category": "support"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Conceal",
+      "es": "Conceal",
+      "slug": "Conceal",
+      "category": "skill"
+    },
+    {
+      "en": "Derange",
+      "es": "Enloquecer",
+      "slug": "Derange",
+      "category": "support"
+    },
+    {
+      "en": "Expanse",
+      "es": "Extensión",
+      "slug": "Expanse",
+      "category": "support"
+    },
+    {
+      "en": "Hazards",
+      "es": "Peligros",
+      "slug": "kw_Hazards",
+      "category": "keyword"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Minions",
+      "es": "Esbirros",
+      "slug": "kw_Minions",
+      "category": "keyword"
+    },
+    {
+      "en": "Parried",
+      "es": "Parado",
+      "slug": "kw_Parried",
+      "category": "keyword"
+    },
+    {
+      "en": "Ambush",
+      "es": "Emboscada",
+      "slug": "Ambush",
+      "category": "support"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Crater",
+      "es": "Crater",
+      "slug": "Crater",
+      "category": "support"
+    },
+    {
+      "en": "Excise",
+      "es": "Extirpación",
+      "slug": "Excise",
+      "category": "support"
+    },
+    {
+      "en": "Freeze",
+      "es": "Congelamiento",
+      "slug": "kw_Freeze",
+      "category": "keyword"
+    },
+    {
+      "en": "Frozen",
+      "es": "Congelado",
+      "slug": "kw_Frozen",
+      "category": "keyword"
+    },
+    {
+      "en": "Ignite",
+      "es": "Quemadura",
+      "slug": "kw_Ignite",
+      "category": "keyword"
+    },
+    {
+      "en": "Malice",
+      "es": "Malicia",
+      "slug": "Malice",
+      "category": "skill"
+    },
+    {
+      "en": "Pinned",
+      "es": "Retenido",
+      "slug": "kw_Pinned",
+      "category": "keyword"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Quench",
+      "es": "Quench",
+      "slug": "Quench",
+      "category": "support"
+    },
+    {
+      "en": "Strike",
+      "es": "Golpe",
+      "slug": "kw_Strike",
+      "category": "keyword"
+    },
+    {
+      "en": "Totems",
+      "es": "Totems",
+      "slug": "kw_Totems",
+      "category": "keyword"
+    },
+    {
+      "en": "Blind",
+      "es": "Ceguera",
+      "slug": "kw_Blind",
+      "category": "keyword"
+    },
+    {
+      "en": "Chain",
+      "es": "Encadenar",
+      "slug": "kw_Chain",
+      "category": "keyword"
+    },
+    {
+      "en": "Combo",
+      "es": "Combo",
+      "slug": "kw_Combo",
+      "category": "keyword"
+    },
+    {
+      "en": "Decay",
+      "es": "Decaimiento",
+      "slug": "Decay",
+      "category": "skill"
+    },
+    {
+      "en": "Gouge",
+      "es": "Gouge",
+      "slug": "Gouge",
+      "category": "skill"
+    },
+    {
+      "en": "Guard",
+      "es": "Protección",
+      "slug": "kw_Guard",
+      "category": "keyword"
+    },
+    {
+      "en": "Power",
+      "es": "Energía",
+      "slug": "kw_Power",
+      "category": "keyword"
+    },
+    {
+      "en": "Shock",
+      "es": "Electrocución",
+      "slug": "kw_Shock",
+      "category": "keyword"
+    },
+    {
+      "en": "Stun",
+      "es": "Aturdimiento",
+      "slug": "kw_Stun",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s43_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Lineage Support: Darktongue's Reproach."
+    },
+    {
+      "id": "s43_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Lineage Support: Greatwolf's Bane."
+    },
+    {
+      "id": "s43_b003",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Lineage Support: Hyrri's Draw."
+    },
+    {
+      "id": "s43_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Lineage Support: Innocence's Ambition."
+    },
+    {
+      "id": "s43_b005",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Lineage Support: Lundara's Gale."
+    },
+    {
+      "id": "s43_b006",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Lineage Support: Meginord's Pride."
+    },
+    {
+      "id": "s43_b007",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Lineage Support: Ngamahu's Fire."
+    },
+    {
+      "id": "s43_b008",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Lineage Support: Sevira's Devotion."
+    },
+    {
+      "id": "s43_b009",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Lineage Support: Sevira's Malice."
+    },
+    {
+      "id": "s43_b010",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Lineage Support: Silas' Hunger."
+    },
+    {
+      "id": "s43_b011",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Lineage Support: Solerai's Spite."
+    },
+    {
+      "id": "s43_b012",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Lineage Support: Viridi's Lead."
+    },
+    {
+      "id": "s43_b013",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Abundant Remnants I."
+    },
+    {
+      "id": "s43_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Abundant Remnants II."
+    },
+    {
+      "id": "s43_b015",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Amplification."
+    },
+    {
+      "id": "s43_b016",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Ancestral Advantage."
+    },
+    {
+      "id": "s43_b017",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Ancestral Inferno."
+    },
+    {
+      "id": "s43_b018",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Armour Implosion."
+    },
+    {
+      "id": "s43_b019",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Atmospheric Mana."
+    },
+    {
+      "id": "s43_b020",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Beguiling Shades."
+    },
+    {
+      "id": "s43_b021",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Blade Eruption."
+    },
+    {
+      "id": "s43_b022",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Blood Reave."
+    },
+    {
+      "id": "s43_b023",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Bloodthirst."
+    },
+    {
+      "id": "s43_b024",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Breaking Pin."
+    },
+    {
+      "id": "s43_b025",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Cleaving Stance."
+    },
+    {
+      "id": "s43_b026",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Cold Inhibitor."
+    },
+    {
+      "id": "s43_b027",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Combustion."
+    },
+    {
+      "id": "s43_b028",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Conceal."
+    },
+    {
+      "id": "s43_b029",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Decay."
+    },
+    {
+      "id": "s43_b030",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Defensive Stance."
+    },
+    {
+      "id": "s43_b031",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Dismember I."
+    },
+    {
+      "id": "s43_b032",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Dismember II."
+    },
+    {
+      "id": "s43_b033",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Durability II."
+    },
+    {
+      "id": "s43_b034",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Elemental Penetration."
+    },
+    {
+      "id": "s43_b035",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Eroding Sands."
+    },
+    {
+      "id": "s43_b036",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Escalating Totems."
+    },
+    {
+      "id": "s43_b037",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Excision."
+    },
+    {
+      "id": "s43_b038",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Explosive Retreat."
+    },
+    {
+      "id": "s43_b039",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Fire Inhibitor."
+    },
+    {
+      "id": "s43_b040",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Font of Anger."
+    },
+    {
+      "id": "s43_b041",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: From the Icy Brink."
+    },
+    {
+      "id": "s43_b042",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Galvanising Blades I."
+    },
+    {
+      "id": "s43_b043",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Galvanising Blades II."
+    },
+    {
+      "id": "s43_b044",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Glorious Carnage."
+    },
+    {
+      "id": "s43_b045",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Gouge."
+    },
+    {
+      "id": "s43_b046",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Grounding Rod."
+    },
+    {
+      "id": "s43_b047",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Growing Storm."
+    },
+    {
+      "id": "s43_b048",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Imminent Doom."
+    },
+    {
+      "id": "s43_b049",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Impaling Blade I."
+    },
+    {
+      "id": "s43_b050",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Impaling Blade II."
+    },
+    {
+      "id": "s43_b051",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Impaling Blade III."
+    },
+    {
+      "id": "s43_b052",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Infernal Empowerment."
+    },
+    {
+      "id": "s43_b053",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Infusion Inhibitor."
+    },
+    {
+      "id": "s43_b054",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Lightning Inhibitor."
+    },
+    {
+      "id": "s43_b055",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Lunar Bombardment."
+    },
+    {
+      "id": "s43_b056",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Multitrap."
+    },
+    {
+      "id": "s43_b057",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Open Wound."
+    },
+    {
+      "id": "s43_b058",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Open Wound II."
+    },
+    {
+      "id": "s43_b059",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Overchannel."
+    },
+    {
+      "id": "s43_b060",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Overpowering Fury."
+    },
+    {
+      "id": "s43_b061",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Pinned."
+    },
+    {
+      "id": "s43_b062",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Planned Fuse."
+    },
+    {
+      "id": "s43_b063",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Prolonged Electrocution."
+    },
+    {
+      "id": "s43_b064",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Puppet Master I."
+    },
+    {
+      "id": "s43_b065",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Puppet Master II."
+    },
+    {
+      "id": "s43_b066",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Quench."
+    },
+    {
+      "id": "s43_b067",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Reprieve."
+    },
+    {
+      "id": "s43_b068",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Resilient Shades I."
+    },
+    {
+      "id": "s43_b069",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Resilient Shades II."
+    },
+    {
+      "id": "s43_b070",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Sandstorm."
+    },
+    {
+      "id": "s43_b071",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Searing Flame III."
+    },
+    {
+      "id": "s43_b072",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Sharpened Blades."
+    },
+    {
+      "id": "s43_b073",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Shattering Parry."
+    },
+    {
+      "id": "s43_b074",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Sitting Duck."
+    },
+    {
+      "id": "s43_b075",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Skitterbots."
+    },
+    {
+      "id": "s43_b076",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Spectral Staggershot."
+    },
+    {
+      "id": "s43_b077",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Spectral Twinshot."
+    },
+    {
+      "id": "s43_b078",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Splintering Ice."
+    },
+    {
+      "id": "s43_b079",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Unstable Ground."
+    },
+    {
+      "id": "s43_b080",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Vampirism."
+    },
+    {
+      "id": "s43_b081",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Volatile Shades."
+    },
+    {
+      "id": "s43_b082",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Support: Wind Blades."
+    },
+    {
+      "id": "s43_b083",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Support Gem Effects with a trigger that dealt Attack or Spell Damage are now able to be socketed into Spells and Attacks to deal Spell or Attack Damage, matching the skill it is supporting. This change affects the following existing Support Gems: Accelerated Growth, Accelerated Growth II, Catalysing Elements, Electromagnetism, Fan the Flames I, Fan the Flames II, Mana Flare, Living Lightning I, Living Lightning II, and Static Shocks."
+    },
+    {
+      "id": "s43_b084",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Support gems no longer assume that attacks hit enemies, meaning that attacks that do not hit (currently Hollow Form and throwing a Trap) will no longer be supported by many support gems. These gems will still support skills socketed into Hollow Form or the Trap's triggered skill if possible. The main effect of this change is to prevent misleading socketing of support gems that cannot support the damaging skill, which could previously be socketed into Hollow Form despite having no useful effect. Many support gems that support attacks have had their descriptions adjusted to reflect this change."
+    },
+    {
+      "id": "s43_b085",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "A number of Support Gems that required you to Shock an enemy now also function when Electrocuting an enemy. This includes Coursing Current, Electromagnetism, Thrill of the Kill and Static Shocks."
+    },
+    {
+      "id": "s43_b086",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Updated the descriptions of Innervate, Bone Shrapnel and Frozen Spite to clarify that they require Killing Blows. This is not a functional change."
+    },
+    {
+      "id": "s43_b087",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Accelerated Growth I: The triggered explosion now deals 3 to 5 Physical Damage at level 1, scaling up to 150 to 225 at level 20 (previously 4 to 6, scaling up to 111 to 167)."
+    },
+    {
+      "id": "s43_b088",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Accelerated Growth II: Has been renamed to Malignant Growth. The triggered explosion no longer Blind Enemies on hit, now has an explosion radius of 2.5 metres (previously 1.8 metres), and the explosion now occurs after 3 seconds (previously 1.2). It now deals 5 to 7 Physical Damage at level 1, scaling up to 225 to 338 at level 20 (previously 4 to 6, scaling up to 111 to 167)."
+    },
+    {
+      "id": "s43_b089",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Acrimony: Now has a Cost Multiplier of 120% (previously 110%). It now grants Enemies affected by non-Ailment Damage over time from Supported Skills have 100% reduced Life regeneration rate (previously 50%), and Supported Skills deal 20% more non-Ailment Damage over Time."
+    },
+    {
+      "id": "s43_b090",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Admixture: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b091",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Adhesive Grenades I: No longer has Supported Grenade Skills deal 10% Less Damage."
+    },
+    {
+      "id": "s43_b092",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Adhesive Grenades II: Now additionally grants Grenades fired by Supported Skills deal 10% more Damage for each Second they've been stationary, up to a maximum of 40%."
+    },
+    {
+      "id": "s43_b093",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Ailith's Chimes: Now grants a Power Charge when expending Combo (previously 25% Surpassing Chance per Combo expended)."
+    },
+    {
+      "id": "s43_b094",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Alignment I, II, and III: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b095",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Amanamu's Tithe: No longer has a 50% chance to grant an Abyssal Modifier when a minion from supported skills dies. Now instead grants an Abyssal Modifier for 20 seconds when you cull and enemy with supported skills. Maximum 1 Abyssal Monster Modifier Gained this Way (previously 3). Now requires level 65 (previously 25)."
+    },
+    {
+      "id": "s43_b096",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Ambush Support: Has been renamed to Find Weakness. No longer grants Supported Skill has 100% more Critical Hit Chance against Enemies that are on Full Life. It now has Supported Skill inflicts 5 Critical Weakness on Hit against Enemies on Full Life."
+    },
+    {
+      "id": "s43_b097",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Ammo Conservation III: Has been renamed to Measured Ammo Conservation, and now grants Bolts Fired by Supported Crossbow Attacks have 35% chance to not expend Ammunition (previously 25%)."
+    },
+    {
+      "id": "s43_b098",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Arbiter's Reach: Now grants Allies in your Presence gain Guard equal to 10% of your Maximum Life for 6 Seconds (previously 4), every 6 Seconds while a Supported Skill is Active."
+    },
+    {
+      "id": "s43_b099",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Armour Break I, II, III: Can no longer be obtained. Existing gems now grant the same benefit as Break Endurance, and now have the same family as Break Endurance."
+    },
+    {
+      "id": "s43_b100",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Armour Demolish I and II: Now Supports Skills that hit."
+    },
+    {
+      "id": "s43_b101",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Arcane Surge: Now grants you Arcane Surge after spending 40% of your maximum Mana on Supported Skills (previously 100% of your maximum Mana). It also now grants you Arcane Surge for the default duration of 8 seconds (previously 10)."
+    },
+    {
+      "id": "s43_b102",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Armour Explosion: Now deals 75-365% Attack Damage at levels 1-20, copying its parent Gem level (previously 30% of default Attack Damage), and now has an Explosion radius of 1.6 metres (previously 1.4)."
+    },
+    {
+      "id": "s43_b103",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Astral Projection: No longer has Supported Skills have 25% Less Area of Effect."
+    },
+    {
+      "id": "s43_b104",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Atziri's Allure: No longer has Supported Skills have 20% Less Curse Effect."
+    },
+    {
+      "id": "s43_b105",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Battershout: Now also has a flat Physical Damage component that scales with the level of the socketed Skill gem, dealing 215 to 322 Physical Damage at level 20. Now has a Critical Hit Chance of 5% (previously none)."
+    },
+    {
+      "id": "s43_b106",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Barbs III: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b107",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Behead I: Now grants Killing Blows from Supported Strike Skills against Rare Monsters grant one of their Modifiers for 30 seconds (previously 20)."
+    },
+    {
+      "id": "s43_b108",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Bhatair's Vengeance: Can now support Skills you use or Trigger yourself (previously only those you use yourself)."
+    },
+    {
+      "id": "s43_b109",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Bidding III: Has been renamed to Master's Will."
+    },
+    {
+      "id": "s43_b110",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Biting Frost I: No longer has Supported Skills deal 20% more damage to Frozen Unique Enemies."
+    },
+    {
+      "id": "s43_b111",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Biting Frost II: No longer has Supported Skills deal 20% more damage to Frozen Unique Enemies."
+    },
+    {
+      "id": "s43_b112",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Bleed I, II, III, and IV: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b113",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Blind I: Has been renamed to Surprise Attack, and now grants Supported Skills Blind full life Enemies on Hit (previously Supported Skills Blind Enemies on Hit)."
+    },
+    {
+      "id": "s43_b114",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Blind II: Has been renamed to Blinding Potency. It no longer has Supported Skills Blind Enemies on Hit, and now has Blind inflicted with Supported Skills has 40% Increased Effect (previously 20%)."
+    },
+    {
+      "id": "s43_b115",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Blindside: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b116",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Bounty: Has been reworked, it now grants Gain 5 Life Flask, Mana Flask and Charm Charges when you kill an enemy with Supported Skills, and Gain 10 Life Flask, Mana Flask and Charm Charges 4 seconds after you kill an enemy with Supported Skills."
+    },
+    {
+      "id": "s43_b117",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Bounty II: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b118",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Brambleslam: The Triggered Skill no longer has Attack Damage of this skill is 35% of Default Attack Damage, instead now scaling with the level of the Supported Skill, dealing 50-109% Weapon Damage at level 20."
+    },
+    {
+      "id": "s43_b119",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Branching Fissures: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b120",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Break Endurance: Has been re-enabled. It now grants 10% Surpassing Chance to gain an Endurance Charge per Power of enemies Fully Armour Broken by Supported Skills."
+    },
+    {
+      "id": "s43_b121",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Break Posture: Can once again be obtained."
+    },
+    {
+      "id": "s43_b122",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Brittle Armour: Now also has Fully Broken Armour you inflict with Supported Skill also increases Cold Damage Taken from Hits."
+    },
+    {
+      "id": "s43_b123",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Brutality I: Now grants Gain 25% of Damage as Extra Physical Damage, and Deal 50% less Elemental Damage (previously Deal 25% More Physical Damage, Deal no Elemental Damage, and Deal no Chaos Damage)."
+    },
+    {
+      "id": "s43_b124",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Brutality II: Now grants Gain 30% of Damage as Extra Physical Damage, and Deal 50% less Elemental Damage (previously Deal 30% More Physical Damage, Deal no Elemental Damage, and Deal no Chaos Damage)."
+    },
+    {
+      "id": "s43_b125",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Brutality III: Has been renamed to Pure Brutality. It no longer grants Hits with Supported Skills have 20% chance to ignore Enemy Physical Damage reduction."
+    },
+    {
+      "id": "s43_b126",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Brutus' Brain: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b127",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Caltrops: The Triggered Skill no longer has Attack Damage of this skill is 75% of Default Attack Damage, instead now scaling with the level of the Supported Skill, dealing 75-234% of Weapon Damage at level 20."
+    },
+    {
+      "id": "s43_b128",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Catalysing Elements: Triggered skill now has a cooldown of 0.5 seconds at all levels (previously 1 second), and now deals 25% more damage at level 1 and has greater damage growth at subsequent levels."
+    },
+    {
+      "id": "s43_b129",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Catha's Brilliance: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b130",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Catharsis: Can no longer be obtained, existing versions of this gem will be deleted upon logging in."
+    },
+    {
+      "id": "s43_b131",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Chain I, Chain II and Chain III: The Damage penalty now does not apply to the first hit, only the chains."
+    },
+    {
+      "id": "s43_b132",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Chaos Attunement: No longer grants Supported Skills deal 50% less non-Chaos Damage. It now grants Supported Skills Gain 20% of Damage as extra Chaos Damage (previously 25%)."
+    },
+    {
+      "id": "s43_b133",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Cold Exposure: Now grants Supported Skills inflict Exposure for 8 seconds on inflicting Freeze (previously on Critical Hit with Cold Damage)."
+    },
+    {
+      "id": "s43_b134",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Cold Penetration: Can no longer be obtained, existing items have been converted into the new Elemental Penetration Support."
+    },
+    {
+      "id": "s43_b135",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Combo Finisher I: Now grants Supported Skills lose Combo if they generate no Combo for 6 seconds (previously 4), Supported Skills deal 40% More Damage (previously 25%), and Supported Skills Require 6 Combo to use (previously 3)."
+    },
+    {
+      "id": "s43_b136",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Combo Finisher II: Now grants Supported Skills deal 50% More Damage (previously 40%), and Supported Skills Require 8 Combo to use (previously 5)."
+    },
+    {
+      "id": "s43_b137",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Commiserate: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b138",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Controlled Destruction: Now grants Supported Spells deal 30% More Hit Damage (previously 25%)."
+    },
+    {
+      "id": "s43_b139",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Cooldown Recovery I: Now grants Supported Skills have 30% Increased Cooldown Recovery rate (previously 25%)."
+    },
+    {
+      "id": "s43_b140",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Cooldown Recovery II: Now grants Supported Skills have 40% Increased Cooldown Recovery rate (previously 30%)."
+    },
+    {
+      "id": "s43_b141",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Corrosion: Now Breaks Armour equal to 30% of Poison Damage (previously 80%)."
+    },
+    {
+      "id": "s43_b142",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Corrupting Cry: Has been reworked to function with the new Corrupted Blood mechanics. It now Inflicts 21-1033 Corrupted Blood (scaling with parent gem level). It now also has Inflicts 50% more Corrupted Blood on Unique enemies."
+    },
+    {
+      "id": "s43_b143",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Crackling Barrier: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b144",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Crater: The Triggered Skill no longer has Attack Damage of this skill is 35% of Default Attack Damage, instead now scaling with the level of the Supported Skill, dealing 50-109% Weapon Damage at level 20. Fissures now last for 10 seconds (previously 6)."
+    },
+    {
+      "id": "s43_b145",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Crazed Minions: Now grants Supported Minions deal 40% More Damage if they have revived Recently (previously 30%), and now has a Cost Multiplier of 100% (previously 115%)."
+    },
+    {
+      "id": "s43_b146",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Creeping Chill: Now deals Cold damage per second based on the level of the supported skill, dealing 9.7-469.6 Cold Damage per second at gem levels 1-20."
+    },
+    {
+      "id": "s43_b147",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Crescendo II: Now grants Attacks with Supported Skills that are not Final Strikes have 25% increased Attack Speed (previously 15% more Attack Speed)."
+    },
+    {
+      "id": "s43_b148",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Crescendo III: Has been renamed to Ancestral Crescendo."
+    },
+    {
+      "id": "s43_b149",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Culmination I and II: Now Support Skills you use yourself."
+    },
+    {
+      "id": "s43_b150",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Deadly Resolve: Now has 90-438% Attack Damage at gem levels 1-20 (previously 90-367%)."
+    },
+    {
+      "id": "s43_b151",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Decaying Hex: Profane Decay now instead applies a non-damaging Debuff that inflicts Decay over Time (previously dealt Chaos Damage over Time)."
+    },
+    {
+      "id": "s43_b152",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Delayed Reaction: Now grants Hazards with no duration a Base Duration of 2 seconds."
+    },
+    {
+      "id": "s43_b153",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Derange: No longer has Supported Skills gain an Energy Shield cost equal to your Intelligence, or Supported Skills deal 8% more non-Ailment Damage over time per 100 Intelligence. It now has Supported Skills Gain 100% of Mana Cost as Extra Energy Shield Cost, and Supported Skills deal 30% more non-Ailment Damage over time. It can now also support Channelled Skills."
+    },
+    {
+      "id": "s43_b154",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Double Barrel I and II: Now have a Cost Multiplier of 100% (previously 110%)."
+    },
+    {
+      "id": "s43_b155",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Double Barrel III: Now has a Cost Multiplier of 100% (previously 110%). No longer has Supported Skills Reload automatically when Heavy Stunning an Enemy with them, or Supported Skills have 20% Less Reload Speed."
+    },
+    {
+      "id": "s43_b156",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Dreamer's Knell: The Triggered Skill no longer has Attack Damage of this skill is 40% of Default Attack Damage, instead now scaling with the level of the Supported Skill, dealing 40-125% of Weapon Damage at level 20."
+    },
+    {
+      "id": "s43_b157",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Electrocute: No longer has Supported Skills cannot inflict Shock."
+    },
+    {
+      "id": "s43_b158",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Elemental Armament III: Has been reworked, and renamed to Elemental Conflux. It now grants Supported Skills 20% deal more Elemental Attack damage, Cannot inflict Elemental Ailments, and Deal 5% more Attack Damage for each Elemental Ailment on Enemies they Hit."
+    },
+    {
+      "id": "s43_b159",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Elemental Discharge: No longer deals Damage based off a percentage of your Intelligence, it now has Spell Damage scaling based on the level of the gem it supports."
+    },
+    {
+      "id": "s43_b160",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Embitter: Now has a Cost Multiplier of 100% (previously 120%)."
+    },
+    {
+      "id": "s43_b161",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Empowered Sparks I: Has been renamed to Charged Sparks. Generating a Power Charge with Supported Skills now provides a buff that causes your next 3 Spell casts to Trigger Charged Sparks (previously Empowered 3 Attacks). It can no longer consume Cold-Infusions to Infuse Charged Sparks."
+    },
+    {
+      "id": "s43_b162",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Empowered Sparks II: Has been renamed to Polar Sparks, and been reworked. Generating a Power Charge with Supported Skills now provides a buff that causes your next 3 Spell casts to Trigger Polar Sparks."
+    },
+    {
+      "id": "s43_b163",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Encroaching Ground support now grants 10% more radius per second up to a maximum of 50% (previously 20% increased area of effect up to a maximum of 100%)."
+    },
+    {
+      "id": "s43_b164",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Enduring Impact I: Has been reworked, it now grants +10% Surpassing Chance to gain an Endurance Charge per enemy Power on Heavily Stunning with Supported Skills."
+    },
+    {
+      "id": "s43_b165",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Enduring Impact II: Has been reworked, it now grants +15% Surpassing Chance to gain an Endurance Charge per enemy Power on Heavily Stunning with Supported Skills."
+    },
+    {
+      "id": "s43_b166",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Eonyr's Thunder: The triggered Explosion Voltaic Fulmination no longer has a cooldown, and no longer scales with the level of the parent gem. It now also mentions that it cannot Contribute to Electrocution Buildup, as this was previously not explicitly described. Now deals Lightning Damage equal to 15% of Corpse's Maximum Life (previously 5-14%), and has an Explosion radius of 2 metres (previously 1.5-2.1)."
+    },
+    {
+      "id": "s43_b167",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Eternal Flame I: No longer has 25% less Flammability Magnitude. It now has 75% increased duration of Ignites on Enemies (previously 100%)."
+    },
+    {
+      "id": "s43_b168",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Eternal Flame III: Has been renamed to Inferno, and no longer shares the same Support gem category as Eternal Flame."
+    },
+    {
+      "id": "s43_b169",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Excise: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b170",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Execrate: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b171",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Expanse: Now has Supported Skills have 100% increased Area of Effect (previously 50%). Additionally it now has the Increased Area of Effect Support Family. Existing characters may need to adjust their Support Gems if another Support in the Increased Area of Effect Family is socketed, due to it being an invalid Support Gem combination as result of this change."
+    },
+    {
+      "id": "s43_b172",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Exploit Weakness: Now has a Cost Multiplier of 120% (previously 130%)."
+    },
+    {
+      "id": "s43_b173",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fan the Flames: Now has 10 cooldown charges (previously 5), and gains a cooldown charge every 0.2 seconds (previously 0.5)."
+    },
+    {
+      "id": "s43_b174",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Feeding Frenzy II: Now grants Minions from Supported Skills deal 35% more Damage (previously 30%), and Minions from Supported Skills take 30% more Damage (previously 15%)."
+    },
+    {
+      "id": "s43_b175",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Fire Penetration: Can no longer be obtained, existing items have been converted into the new Elemental Penetration Support."
+    },
+    {
+      "id": "s43_b176",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fire Penetration II: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b177",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fist of War III: Now grants Attacks with Supported Skill are Ancestrally Boosted, no more than once every 10 seconds (previously 14)."
+    },
+    {
+      "id": "s43_b178",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fortress II: No longer has Supported Skills have 20% Less Area of Effect."
+    },
+    {
+      "id": "s43_b179",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Frenzied Riposte: Now has Supported Skills cannot apply Parried."
+    },
+    {
+      "id": "s43_b180",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fresh Clip I: Has been renamed to Fresh Clip. It now grants Supported Crossbow Skills deal 1% more Damage for each bolt Reloaded by that skill in the past 8 seconds (previously 6 seconds)."
+    },
+    {
+      "id": "s43_b181",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Fresh Clip II: Has been renamed to Rapid Clip. It now grants Supported Crossbow Skills deal 2% more Damage for each bolt Reloaded by that skill in the past 4 seconds (previously Supported Crossbow Skills deal 1% more Damage for each bolt Reloaded by that skill in the past 8 seconds)."
+    }
+  ]
+}

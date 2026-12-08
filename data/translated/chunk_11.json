@@ -1,0 +1,735 @@
+{
+  "chunkId": "chunk_11",
+  "sections": [
+    {
+      "id": "s43",
+      "title_es": "Cambios en las gemas de asistencia"
+    }
+  ],
+  "items": [
+    {
+      "id": "s43_b001",
+      "text_es": "Nueva asistencia de linaje: Darktongue's Reproach."
+    },
+    {
+      "id": "s43_b002",
+      "text_es": "Nueva asistencia de linaje: Greatwolf's Bane."
+    },
+    {
+      "id": "s43_b003",
+      "text_es": "Nueva asistencia de linaje: Hyrri's Draw."
+    },
+    {
+      "id": "s43_b004",
+      "text_es": "Nueva asistencia de linaje: Innocence's Ambition."
+    },
+    {
+      "id": "s43_b005",
+      "text_es": "Nueva asistencia de linaje: Lundara's Gale."
+    },
+    {
+      "id": "s43_b006",
+      "text_es": "Nueva asistencia de linaje: Meginord's Pride."
+    },
+    {
+      "id": "s43_b007",
+      "text_es": "Nueva asistencia de linaje: Ngamahu's Fire."
+    },
+    {
+      "id": "s43_b008",
+      "text_es": "Nueva asistencia de linaje: Sevira's Devotion."
+    },
+    {
+      "id": "s43_b009",
+      "text_es": "Nueva asistencia de linaje: Sevira's {{Malice|Malicia}}."
+    },
+    {
+      "id": "s43_b010",
+      "text_es": "Nueva asistencia de linaje: Silas' Hunger."
+    },
+    {
+      "id": "s43_b011",
+      "text_es": "Nueva asistencia de linaje: Solerai's Spite."
+    },
+    {
+      "id": "s43_b012",
+      "text_es": "Nueva asistencia de linaje: Viridi's Lead."
+    },
+    {
+      "id": "s43_b013",
+      "text_es": "Nueva asistencia: {{Abundant_Remnants_I|Abundant Remnants I}}."
+    },
+    {
+      "id": "s43_b014",
+      "text_es": "Nueva asistencia: {{Abundant_Remnants_II|Abundant Remnants II}}."
+    },
+    {
+      "id": "s43_b015",
+      "text_es": "Nueva asistencia: {{Amplification|Amplification}}."
+    },
+    {
+      "id": "s43_b016",
+      "text_es": "Nueva asistencia: {{Ancestral_Advantage|Ancestral Advantage}}."
+    },
+    {
+      "id": "s43_b017",
+      "text_es": "Nueva asistencia: {{Ancestral_Inferno|Ancestral Inferno}}."
+    },
+    {
+      "id": "s43_b018",
+      "text_es": "Nueva asistencia: {{Armour_Implosion|Armour Implosion}}."
+    },
+    {
+      "id": "s43_b019",
+      "text_es": "Nueva asistencia: {{Atmospheric_Mana|Atmospheric Mana}}."
+    },
+    {
+      "id": "s43_b020",
+      "text_es": "Nueva asistencia: {{Beguiling_Shades|Beguiling Shades}}."
+    },
+    {
+      "id": "s43_b021",
+      "text_es": "Nueva asistencia: {{Blade_Eruption|Blade Eruption}}."
+    },
+    {
+      "id": "s43_b022",
+      "text_es": "Nueva asistencia: {{Blood_Reave|Blood Reave}}."
+    },
+    {
+      "id": "s43_b023",
+      "text_es": "Nueva asistencia: {{Bloodthirst|Bloodthirst}}."
+    },
+    {
+      "id": "s43_b024",
+      "text_es": "Nueva asistencia: {{Breaking_Pin|Breaking Pin}}."
+    },
+    {
+      "id": "s43_b025",
+      "text_es": "Nueva asistencia: {{Cleaving_Stance|Cleaving Stance}}."
+    },
+    {
+      "id": "s43_b026",
+      "text_es": "Nueva asistencia: {{Cold_Inhibitor|Cold Inhibitor}}."
+    },
+    {
+      "id": "s43_b027",
+      "text_es": "Nueva asistencia: {{Combustion|Combustion}}."
+    },
+    {
+      "id": "s43_b028",
+      "text_es": "Nueva asistencia: {{Conceal|Conceal}}."
+    },
+    {
+      "id": "s43_b029",
+      "text_es": "Nueva asistencia: {{Decay|Decaimiento}}."
+    },
+    {
+      "id": "s43_b030",
+      "text_es": "Nueva asistencia: {{Defensive_Stance|Postura defensiva}}."
+    },
+    {
+      "id": "s43_b031",
+      "text_es": "Nueva asistencia: {{Dismember_I|Dismember I}}."
+    },
+    {
+      "id": "s43_b032",
+      "text_es": "Nueva asistencia: {{Dismember_II|Dismember II}}."
+    },
+    {
+      "id": "s43_b033",
+      "text_es": "Nueva asistencia: {{Durability_II|Durability II}}."
+    },
+    {
+      "id": "s43_b034",
+      "text_es": "Nueva asistencia: {{Elemental_Penetration|Elemental Penetration}}."
+    },
+    {
+      "id": "s43_b035",
+      "text_es": "Nueva asistencia: {{Eroding_Sands|Eroding Sands}}."
+    },
+    {
+      "id": "s43_b036",
+      "text_es": "Nueva asistencia: {{Escalating_Totems|Escalating Totems}}."
+    },
+    {
+      "id": "s43_b037",
+      "text_es": "Nueva asistencia: {{Excision|Excision}}."
+    },
+    {
+      "id": "s43_b038",
+      "text_es": "Nueva asistencia: {{Explosive_Retreat|Explosive Retreat}}."
+    },
+    {
+      "id": "s43_b039",
+      "text_es": "Nueva asistencia: {{Fire_Inhibitor|Fire Inhibitor}}."
+    },
+    {
+      "id": "s43_b040",
+      "text_es": "Nueva asistencia: {{Font_of_Anger|Font of Anger}}."
+    },
+    {
+      "id": "s43_b041",
+      "text_es": "Nueva asistencia: {{From_the_Icy_Brink|From the Icy Brink}}."
+    },
+    {
+      "id": "s43_b042",
+      "text_es": "Nueva asistencia: {{Galvanising_Blades_I|Galvanising Blades I}}."
+    },
+    {
+      "id": "s43_b043",
+      "text_es": "Nueva asistencia: {{Galvanising_Blades_II|Galvanising Blades II}}."
+    },
+    {
+      "id": "s43_b044",
+      "text_es": "Nueva asistencia: {{Glorious_Carnage|Glorious Carnage}}."
+    },
+    {
+      "id": "s43_b045",
+      "text_es": "Nueva asistencia: {{Gouge|Gouge}}."
+    },
+    {
+      "id": "s43_b046",
+      "text_es": "Nueva asistencia: {{Grounding_Rod|Grounding Rod}}."
+    },
+    {
+      "id": "s43_b047",
+      "text_es": "Nueva asistencia: {{Growing_Storm|Growing Storm}}."
+    },
+    {
+      "id": "s43_b048",
+      "text_es": "Nueva asistencia: {{Imminent_Doom|Imminent Doom}}."
+    },
+    {
+      "id": "s43_b049",
+      "text_es": "Nueva asistencia: {{Impaling_Blade_I|Impaling Blade I}}."
+    },
+    {
+      "id": "s43_b050",
+      "text_es": "Nueva asistencia: {{Impaling_Blade_II|Impaling Blade II}}."
+    },
+    {
+      "id": "s43_b051",
+      "text_es": "Nueva asistencia: {{Impaling_Blade_III|Impaling Blade III}}."
+    },
+    {
+      "id": "s43_b052",
+      "text_es": "Nueva asistencia: {{Infernal_Empowerment|Infernal Empowerment}}."
+    },
+    {
+      "id": "s43_b053",
+      "text_es": "Nueva asistencia: {{Infusion_Inhibitor|Infusion Inhibitor}}."
+    },
+    {
+      "id": "s43_b054",
+      "text_es": "Nueva asistencia: {{Lightning_Inhibitor|Lightning Inhibitor}}."
+    },
+    {
+      "id": "s43_b055",
+      "text_es": "Nueva asistencia: {{Lunar_Bombardment|Lunar Bombardment}}."
+    },
+    {
+      "id": "s43_b056",
+      "text_es": "Nueva asistencia: {{Multitrap|Multitrap}}."
+    },
+    {
+      "id": "s43_b057",
+      "text_es": "Nueva asistencia: {{Open_Wound|Open Wound}}."
+    },
+    {
+      "id": "s43_b058",
+      "text_es": "Nueva asistencia: {{Open_Wound_II|Open Wound II}}."
+    },
+    {
+      "id": "s43_b059",
+      "text_es": "Nueva asistencia: {{Overchannel|Overchannel}}."
+    },
+    {
+      "id": "s43_b060",
+      "text_es": "Nueva asistencia: {{Overpowering_Fury|Overpowering Fury}}."
+    },
+    {
+      "id": "s43_b061",
+      "text_es": "Nueva asistencia: {{kw_Pinned|Retenido}}."
+    },
+    {
+      "id": "s43_b062",
+      "text_es": "Nueva asistencia: {{Planned_Fuse|Planned Fuse}}."
+    },
+    {
+      "id": "s43_b063",
+      "text_es": "Nueva asistencia: {{Prolonged_Electrocution|Prolonged Electrocution}}."
+    },
+    {
+      "id": "s43_b064",
+      "text_es": "Nueva asistencia: {{Puppet_Master_I|Puppet Master I}}."
+    },
+    {
+      "id": "s43_b065",
+      "text_es": "Nueva asistencia: {{Puppet_Master_II|Puppet Master II}}."
+    },
+    {
+      "id": "s43_b066",
+      "text_es": "Nueva asistencia: {{Quench|Quench}}."
+    },
+    {
+      "id": "s43_b067",
+      "text_es": "Nueva asistencia: {{Reprieve|Reprieve}}."
+    },
+    {
+      "id": "s43_b068",
+      "text_es": "Nueva asistencia: {{Resilient_Shades_I|Resilient Shades I}}."
+    },
+    {
+      "id": "s43_b069",
+      "text_es": "Nueva asistencia: {{Resilient_Shades_II|Resilient Shades II}}."
+    },
+    {
+      "id": "s43_b070",
+      "text_es": "Nueva asistencia: {{Sandstorm|Sandstorm}}."
+    },
+    {
+      "id": "s43_b071",
+      "text_es": "Nueva asistencia: {{Searing_Flame_III|Searing Flame III}}."
+    },
+    {
+      "id": "s43_b072",
+      "text_es": "Nueva asistencia: {{Sharpened_Blades|Sharpened Blades}}."
+    },
+    {
+      "id": "s43_b073",
+      "text_es": "Nueva asistencia: {{Shattering_Parry|Shattering Parry}}."
+    },
+    {
+      "id": "s43_b074",
+      "text_es": "Nueva asistencia: {{Sitting_Duck|Blanco fácil}}."
+    },
+    {
+      "id": "s43_b075",
+      "text_es": "Nueva asistencia: {{Skitterbots|Robots escurridizos}}."
+    },
+    {
+      "id": "s43_b076",
+      "text_es": "Nueva asistencia: {{Spectral_Staggershot|Spectral Staggershot}}."
+    },
+    {
+      "id": "s43_b077",
+      "text_es": "Nueva asistencia: {{Spectral_Twinshot|Spectral Twinshot}}."
+    },
+    {
+      "id": "s43_b078",
+      "text_es": "Nueva asistencia: {{Splintering_Ice|Splintering Ice}}."
+    },
+    {
+      "id": "s43_b079",
+      "text_es": "Nueva asistencia: {{Unstable_Ground|Unstable Ground}}."
+    },
+    {
+      "id": "s43_b080",
+      "text_es": "Nueva asistencia: {{Vampirism|Vampirism}}."
+    },
+    {
+      "id": "s43_b081",
+      "text_es": "Nueva asistencia: {{Volatile_Shades|Volatile Shades}}."
+    },
+    {
+      "id": "s43_b082",
+      "text_es": "Nueva asistencia: {{Wind_Blades|Wind Blades}}."
+    },
+    {
+      "id": "s43_b083",
+      "text_es": "Los efectos de las gemas de asistencia con una activación que infligía daño de ataques o de hechizos ahora se pueden engarzar en hechizos y ataques para infligir daño de hechizos o de ataques, según la habilidad que asistan. Este cambio afecta a las siguientes gemas de asistencia existentes: {{Accelerated_Growth|Crecimiento acelerado}}, {{Accelerated_Growth_II|Crecimiento acelerado II}}, {{Catalysing_Elements|Elementos catalizadores}}, {{Electromagnetism|Electromagnetismo}}, {{Fan_the_Flames|Avivar las llamas}} I, {{Fan_the_Flames|Avivar las llamas}} II, {{Mana_Flare|Destello de maná}}, {{Living_Lightning|Living Lightning}} I, {{Living_Lightning_II|Rayo viviente II}} y {{Static_Shocks|Choques electrostáticos}}."
+    },
+    {
+      "id": "s43_b084",
+      "text_es": "Las gemas de asistencia ya no dan por hecho que los ataques golpean a los enemigos, por lo que los ataques que no golpean (actualmente {{Hollow_Form|Forma hueca}} y lanzar una trampa) ya no serán asistidos por muchas gemas de asistencia. Estas gemas seguirán asistiendo a las habilidades engarzadas en {{Hollow_Form|Forma hueca}} o a la habilidad activada de la trampa cuando sea posible. El principal efecto de este cambio es evitar el engarzado engañoso de gemas de asistencia que no pueden asistir a la habilidad que inflige daño y que antes se podían engarzar en {{Hollow_Form|Forma hueca}} sin tener ningún efecto útil. Se han ajustado las descripciones de muchas gemas de asistencia que asisten a ataques para reflejar este cambio."
+    },
+    {
+      "id": "s43_b085",
+      "text_es": "Varias gemas de asistencia que requerían electrocutar a un enemigo ahora también funcionan al provocarle electrocución. Entre ellas se incluyen {{Coursing_Current|Flujo de corriente}}, {{Electromagnetism|Electromagnetismo}}, {{Thrill_of_the_Kill|Emoción asesina}} y {{Static_Shocks|Choques electrostáticos}}."
+    },
+    {
+      "id": "s43_b086",
+      "text_es": "Se han actualizado las descripciones de {{Innervate|Irrigar}}, {{Bone_Shrapnel|Metralla de hueso}} y {{Frozen_Spite|Rencor helado}} para aclarar que requieren golpes mortales. No cambia su funcionamiento."
+    },
+    {
+      "id": "s43_b087",
+      "text_es": "{{Accelerated_Growth|Crecimiento acelerado}} I: La explosión activada ahora inflige de 3 a 5 de {{kw_Physical_Damage|Daño físico}} en el nivel 1, que aumenta hasta de 150 a 225 en el nivel 20 (antes de 4 a 6, que aumentaba hasta de 111 a 167)."
+    },
+    {
+      "id": "s43_b088",
+      "text_es": "{{Accelerated_Growth_II|Crecimiento acelerado II}}: Ahora se llama {{Malignant_Growth|Malignant Growth}}. La explosión activada ya no ciega a los enemigos al golpear, ahora tiene un radio de explosión de 2.5 metros (antes 1.8 metros) y ahora se produce después de 3 segundos (antes 1.2). Ahora inflige de 5 a 7 de {{kw_Physical_Damage|Daño físico}} en el nivel 1, que aumenta hasta de 225 a 338 en el nivel 20 (antes de 4 a 6, que aumentaba hasta de 111 a 167)."
+    },
+    {
+      "id": "s43_b089",
+      "text_es": "{{Acrimony|Acritud}}: Ahora tiene un Multiplicador de costo del 120% (antes 110%). Ahora otorga a los enemigos afectados por daño degenerativo que no provenga de estados alterados de las habilidades asistidas una velocidad de regeneración de vida reducida un 100% (antes 50%), y las habilidades asistidas infligen un 20% más de daño degenerativo que no proviene de estados alterados."
+    },
+    {
+      "id": "s43_b090",
+      "text_es": "{{Admixture|Mixtura}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b091",
+      "text_es": "{{Adhesive_Grenades_I|Granadas adhesivas I}}: Las habilidades de granadas asistidas ya no infligen un 10% menos de daño."
+    },
+    {
+      "id": "s43_b092",
+      "text_es": "{{Adhesive_Grenades_II|Granadas adhesivas II}}: Ahora también otorga a las granadas disparadas por las habilidades asistidas un 10% más de daño por cada segundo que hayan permanecido inmóviles, hasta un máximo del 40%."
+    },
+    {
+      "id": "s43_b093",
+      "text_es": "{{Ailiths_Chimes|Campanas de Ailith}}: Ahora otorga una carga de poder al consumir combo (antes un 25% de probabilidad excedente por cada combo consumido)."
+    },
+    {
+      "id": "s43_b094",
+      "text_es": "{{Alignment_I|Alineación I}}, II y III: Ya no se pueden obtener."
+    },
+    {
+      "id": "s43_b095",
+      "text_es": "{{Amanamus_Tithe|Diezmo de Amanamu}}: Ya no tiene un 50% de probabilidad de otorgar un modificador abisal cuando muere un esbirro de las habilidades asistidas. Ahora otorga un modificador abisal durante 20 segundos cuando ejecutas a un enemigo con las habilidades asistidas. Máximo de 1 modificador de monstruo abisal obtenido de esta forma (antes 3). Ahora requiere nivel 65 (antes 25)."
+    },
+    {
+      "id": "s43_b096",
+      "text_es": "Asistencia de {{Ambush|Emboscada}}: Ahora se llama {{Find_Weakness|Find Weakness}}. Ya no otorga a la habilidad asistida un 100% más de probabilidad de impacto crítico contra enemigos con la vida llena. Ahora la habilidad asistida inflige 5 de {{kw_Critical_Weakness|Debilidad crítica}} al golpear a enemigos con la vida llena."
+    },
+    {
+      "id": "s43_b097",
+      "text_es": "{{Ammo_Conservation_III|Conservación de munición III}}: Ahora se llama Measured Ammo Conservation, y los virotes disparados por los ataques de ballesta asistidos tienen un 35% de probabilidad de no consumir munición (antes 25%)."
+    },
+    {
+      "id": "s43_b098",
+      "text_es": "{{Arbiters_Reach|Alcance del árbitro}}: Ahora otorga a los aliados en tu presencia una guardia equivalente al 10% de tu vida máxima durante 6 segundos (antes 4), cada 6 segundos mientras haya una habilidad asistida activa."
+    },
+    {
+      "id": "s43_b099",
+      "text_es": "{{Armour_Break_I|Rotura de armadura I}}, II, III: Ya no se pueden obtener. Las gemas existentes ahora otorgan el mismo beneficio que {{Break_Endurance|Quebrar aguante}} y pertenecen a la misma familia que {{Break_Endurance|Quebrar aguante}}."
+    },
+    {
+      "id": "s43_b100",
+      "text_es": "{{kw_Armour|Armadura}} Demolish I y II: Ahora asisten a habilidades que golpean."
+    },
+    {
+      "id": "s43_b101",
+      "text_es": "{{kw_Arcane_Surge|Sobrecarga arcana}}: Ahora te otorga {{kw_Arcane_Surge|Sobrecarga arcana}} tras gastar el 40% de tu maná máximo en las habilidades asistidas (antes el 100% de tu maná máximo). Además, ahora te otorga {{kw_Arcane_Surge|Sobrecarga arcana}} durante la duración predeterminada de 8 segundos (antes 10)."
+    },
+    {
+      "id": "s43_b102",
+      "text_es": "{{Armour_Explosion|Explosión de armadura}}: Ahora inflige un 75-365% de daño de ataques en los niveles 1-20, copiando el nivel de su gema principal (antes el 30% del {{kw_Default_Attack_Damage|Daño del ataque básico}}), y ahora tiene un radio de explosión de 1.6 metros (antes 1.4)."
+    },
+    {
+      "id": "s43_b103",
+      "text_es": "{{Astral_Projection|Proyección astral}}: Las habilidades asistidas ya no tienen un 25% menos de área de efecto."
+    },
+    {
+      "id": "s43_b104",
+      "text_es": "{{Atziris_Allure|Atracción de Atziri}}: Las habilidades asistidas ya no tienen un 20% menos de efecto de las maldiciones."
+    },
+    {
+      "id": "s43_b105",
+      "text_es": "{{Battershout|Grito vapuleador}}: Ahora también tiene un componente de {{kw_Physical_Damage|Daño físico}} fijo que aumenta con el nivel de la gema de habilidad engarzada e inflige de 215 a 322 de {{kw_Physical_Damage|Daño físico}} en el nivel 20. Ahora tiene una probabilidad de impacto crítico del 5% (antes ninguna)."
+    },
+    {
+      "id": "s43_b106",
+      "text_es": "{{Barbs_III|Púas III}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b107",
+      "text_es": "{{Behead_I|Decapitación I}}: Ahora los golpes mortales de las habilidades de golpe asistidas contra monstruos raros otorgan uno de sus modificadores durante 30 segundos (antes 20)."
+    },
+    {
+      "id": "s43_b108",
+      "text_es": "{{Bhatairs_Vengeance|La venganza de Bhatair}}: Ahora puede asistir a habilidades que uses o actives tú mismo (antes solo las que usabas tú mismo)."
+    },
+    {
+      "id": "s43_b109",
+      "text_es": "{{Bidding_III|Comando III}}: Ahora se llama Master's Will."
+    },
+    {
+      "id": "s43_b110",
+      "text_es": "{{Biting_Frost_I|Escarcha cortante I}}: Las habilidades asistidas ya no infligen un 20% más de daño a los enemigos únicos congelados."
+    },
+    {
+      "id": "s43_b111",
+      "text_es": "{{Biting_Frost_II|Escarcha cortante II}}: Las habilidades asistidas ya no infligen un 20% más de daño a los enemigos únicos congelados."
+    },
+    {
+      "id": "s43_b112",
+      "text_es": "{{Bleed_I|Sangrado I}}, II, III y IV: Ya no se pueden obtener."
+    },
+    {
+      "id": "s43_b113",
+      "text_es": "{{Blind_I|Cegar I}}: Ahora se llama {{Surprise_Attack|Surprise Attack}}, y las habilidades asistidas ciegan al golpear a enemigos con la vida llena (antes las habilidades asistidas cegaban a los enemigos al golpear)."
+    },
+    {
+      "id": "s43_b114",
+      "text_es": "{{Blind_II|Cegar II}}: Ahora se llama Blinding Potency. Las habilidades asistidas ya no ciegan a los enemigos al golpear, y la ceguera infligida con las habilidades asistidas ahora tiene el efecto aumentado un 40% (antes 20%)."
+    },
+    {
+      "id": "s43_b115",
+      "text_es": "{{Blindside|Punto ciego}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b116",
+      "text_es": "Bounty: Se ha rediseñado. Ahora otorga 5 cargas de frascos de vida, frascos de maná y amuletos cuando matas a un enemigo con las habilidades asistidas, y 10 cargas de frascos de vida, frascos de maná y amuletos 4 segundos después de matar a un enemigo con las habilidades asistidas."
+    },
+    {
+      "id": "s43_b117",
+      "text_es": "{{Bounty_II|Botín II}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b118",
+      "text_es": "{{Brambleslam|Embate de matorral}}: La habilidad activada ya no tiene un daño de ataques equivalente al 35% del {{kw_Default_Attack_Damage|Daño del ataque básico}}; ahora aumenta con el nivel de la habilidad asistida e inflige un 50-109% de daño de arma en el nivel 20."
+    },
+    {
+      "id": "s43_b119",
+      "text_es": "Branching Fissures: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b120",
+      "text_es": "{{Break_Endurance|Quebrar aguante}}: Se ha vuelto a habilitar. Ahora otorga un 10% de probabilidad excedente de obtener una carga de aguante por cada punto de poder de los enemigos cuya armadura rompan completamente las habilidades asistidas."
+    },
+    {
+      "id": "s43_b121",
+      "text_es": "{{Break_Posture|Romper postura}}: Se puede volver a obtener."
+    },
+    {
+      "id": "s43_b122",
+      "text_es": "{{Brittle_Armour|Armadura frágil}}: Ahora la rotura completa de armadura que infliges con la habilidad asistida también aumenta el daño de hielo recibido de los golpes."
+    },
+    {
+      "id": "s43_b123",
+      "text_es": "{{Brutality_I|Brutalidad I}}: Ahora otorga un 25% del daño como {{kw_Physical_Damage|Daño físico}} extra e inflige un 50% menos de daño elemental (antes infligía un 25% más de {{kw_Physical_Damage|Daño físico}}, no infligía daño elemental y no infligía daño de caos)."
+    },
+    {
+      "id": "s43_b124",
+      "text_es": "{{Brutality_II|Brutalidad II}}: Ahora otorga un 30% del daño como {{kw_Physical_Damage|Daño físico}} extra e inflige un 50% menos de daño elemental (antes infligía un 30% más de {{kw_Physical_Damage|Daño físico}}, no infligía daño elemental y no infligía daño de caos)."
+    },
+    {
+      "id": "s43_b125",
+      "text_es": "{{Brutality_III|Brutalidad III}}: Ahora se llama Pure Brutality. Ya no otorga a los golpes con las habilidades asistidas un 20% de probabilidad de ignorar la reducción de {{kw_Physical_Damage|Daño físico}} del enemigo."
+    },
+    {
+      "id": "s43_b126",
+      "text_es": "{{Brutus_Brain|El Cerebro de Brutus}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b127",
+      "text_es": "{{Caltrops|Abrojos}}: La habilidad activada ya no tiene un daño de ataques equivalente al 75% del {{kw_Default_Attack_Damage|Daño del ataque básico}}; ahora aumenta con el nivel de la habilidad asistida e inflige un 75-234% de daño de arma en el nivel 20."
+    },
+    {
+      "id": "s43_b128",
+      "text_es": "{{Catalysing_Elements|Elementos catalizadores}}: La habilidad activada ahora tiene un tiempo de recarga de 0.5 segundos en todos los niveles (antes 1 segundo), y ahora inflige un 25% más de daño en el nivel 1 y su daño aumenta más en los niveles posteriores."
+    },
+    {
+      "id": "s43_b129",
+      "text_es": "{{Cathas_Brilliance|Genio de Catha}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b130",
+      "text_es": "{{Catharsis|Catarsis}}: Ya no se puede obtener. Las versiones existentes de esta gema se eliminarán al iniciar sesión."
+    },
+    {
+      "id": "s43_b131",
+      "text_es": "{{Chain_I|Encadenamiento I}}, {{Chain_II|Encadenamiento II}} y {{Chain_III|Encadenamiento III}}: La penalización de daño ahora no se aplica al primer golpe, solo a los encadenamientos."
+    },
+    {
+      "id": "s43_b132",
+      "text_es": "{{Chaos_Attunement|Adaptación al caos}}: Las habilidades asistidas ya no infligen un 50% menos de daño que no sea de caos. Ahora las habilidades asistidas obtienen un 20% del daño como daño de caos extra (antes 25%)."
+    },
+    {
+      "id": "s43_b133",
+      "text_es": "{{Cold_Exposure|Exposición al hielo}}: Ahora las habilidades asistidas infligen exposición durante 8 segundos al congelar (antes al asestar un impacto crítico con daño de hielo)."
+    },
+    {
+      "id": "s43_b134",
+      "text_es": "{{Cold_Penetration|Penetración de hielo}}: Ya no se puede obtener. Los objetos existentes se han convertido en la nueva asistencia de {{Elemental_Penetration|Elemental Penetration}}."
+    },
+    {
+      "id": "s43_b135",
+      "text_es": "{{Combo_Finisher_I|Finalizador de combo I}}: Ahora las habilidades asistidas pierden el combo si no generan combo durante 6 segundos (antes 4), infligen un 40% más de daño (antes 25%) y requieren 6 de combo para usarse (antes 3)."
+    },
+    {
+      "id": "s43_b136",
+      "text_es": "{{Combo_Finisher_II|Finalizador de combo II}}: Ahora las habilidades asistidas infligen un 50% más de daño (antes 40%) y requieren 8 de combo para usarse (antes 5)."
+    },
+    {
+      "id": "s43_b137",
+      "text_es": "{{Commiserate|Compadecimiento}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b138",
+      "text_es": "{{Controlled_Destruction|Destrucción controlada}}: Ahora los hechizos asistidos infligen un 30% más de daño de golpes (antes 25%)."
+    },
+    {
+      "id": "s43_b139",
+      "text_es": "{{Cooldown_Recovery_I|Recuperación de enfriamiento I}}: Ahora las habilidades asistidas tienen la velocidad de recuperación del tiempo de recarga aumentada un 30% (antes 25%)."
+    },
+    {
+      "id": "s43_b140",
+      "text_es": "{{Cooldown_Recovery_II|Recuperación de enfriamiento II}}: Ahora las habilidades asistidas tienen la velocidad de recuperación del tiempo de recarga aumentada un 40% (antes 30%)."
+    },
+    {
+      "id": "s43_b141",
+      "text_es": "{{Corrosion|Corrosion}}: Ahora rompe una cantidad de armadura equivalente al 30% del daño de veneno (antes 80%)."
+    },
+    {
+      "id": "s43_b142",
+      "text_es": "Corrupting Cry: Se ha rediseñado para funcionar con las nuevas mecánicas de {{kw_Corrupted_Blood|Sangre corrupta}}. Ahora inflige 21-1033 de {{kw_Corrupted_Blood|Sangre corrupta}} (que aumenta con el nivel de la gema principal). Ahora también inflige un 50% más de {{kw_Corrupted_Blood|Sangre corrupta}} a los enemigos únicos."
+    },
+    {
+      "id": "s43_b143",
+      "text_es": "{{Crackling_Barrier|Barrera electrificada}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b144",
+      "text_es": "{{Crater|Crater}}: La habilidad activada ya no tiene un daño de ataques equivalente al 35% del {{kw_Default_Attack_Damage|Daño del ataque básico}}; ahora aumenta con el nivel de la habilidad asistida e inflige un 50-109% de daño de arma en el nivel 20. Las fisuras ahora duran 10 segundos (antes 6)."
+    },
+    {
+      "id": "s43_b145",
+      "text_es": "{{Crazed_Minions|Esbirros enloquecidos}}: Ahora los esbirros asistidos infligen un 40% más de daño si han revivido recientemente (antes 30%), y ahora tiene un Multiplicador de costo del 100% (antes 115%)."
+    },
+    {
+      "id": "s43_b146",
+      "text_es": "{{Creeping_Chill|Escalofrío}}: Ahora inflige daño de hielo por segundo según el nivel de la habilidad asistida, de 9.7-469.6 de daño de hielo por segundo en los niveles de gema 1-20."
+    },
+    {
+      "id": "s43_b147",
+      "text_es": "{{Crescendo_II|Crescendo II}}: Ahora los ataques con las habilidades asistidas que no sean golpes finales tienen la velocidad de ataque aumentada un 25% (antes un 15% más de velocidad de ataque)."
+    },
+    {
+      "id": "s43_b148",
+      "text_es": "{{Crescendo_III|Crescendo III}}: Ahora se llama {{Ancestral_Crescendo|Ancestral Crescendo}}."
+    },
+    {
+      "id": "s43_b149",
+      "text_es": "{{Culmination_I|Culminación I}} y II: Ahora asisten a habilidades que uses tú mismo."
+    },
+    {
+      "id": "s43_b150",
+      "text_es": "{{Deadly_Resolve|Resolución letal}}: Ahora tiene un 90-438% de daño de ataques en los niveles de gema 1-20 (antes 90-367%)."
+    },
+    {
+      "id": "s43_b151",
+      "text_es": "{{Decaying_Hex|Maleficio de decaimiento}}: Profane {{Decay|Decaimiento}} ahora aplica una penalización que no inflige daño y que inflige {{Decay|Decaimiento}} a lo largo del tiempo (antes infligía daño de caos degenerativo)."
+    },
+    {
+      "id": "s43_b152",
+      "text_es": "{{Delayed_Reaction|Reacción tardía}}: Ahora otorga a los peligros sin duración una duración base de 2 segundos."
+    },
+    {
+      "id": "s43_b153",
+      "text_es": "{{Derange|Enloquecer}}: Las habilidades asistidas ya no obtienen un costo de escudo de energía equivalente a tu inteligencia, ni infligen un 8% más de daño degenerativo que no proviene de estados alterados por cada 100 de inteligencia. Ahora las habilidades asistidas obtienen el 100% del costo de maná como costo de escudo de energía extra e infligen un 30% más de daño degenerativo que no proviene de estados alterados. Ahora también puede asistir a habilidades de canalización."
+    },
+    {
+      "id": "s43_b154",
+      "text_es": "{{Double_Barrel_I|Cañón doble I}} y II: Ahora tienen un Multiplicador de costo del 100% (antes 110%)."
+    },
+    {
+      "id": "s43_b155",
+      "text_es": "{{Double_Barrel_III|Cañón doble III}}: Ahora tiene un Multiplicador de costo del 100% (antes 110%). Las habilidades asistidas ya no recargan automáticamente al aturdir de forma severa a un enemigo con ellas, ni tienen un 20% menos de velocidad de recarga."
+    },
+    {
+      "id": "s43_b156",
+      "text_es": "{{Dreamers_Knell|Proclama del Soñador}}: La habilidad activada ya no tiene un daño de ataques equivalente al 40% del {{kw_Default_Attack_Damage|Daño del ataque básico}}; ahora aumenta con el nivel de la habilidad asistida e inflige un 40-125% de daño de arma en el nivel 20."
+    },
+    {
+      "id": "s43_b157",
+      "text_es": "{{Electrocute|Paralizar}}: Las habilidades asistidas ya no tienen la restricción de no poder electrocutar."
+    },
+    {
+      "id": "s43_b158",
+      "text_es": "{{Elemental_Armament_III|Armamento elemental III}}: Se ha rediseñado y ahora se llama {{Elemental_Conflux|Confluencia elemental}}. Ahora las habilidades asistidas infligen un 20% más de daño elemental de ataques, no pueden infligir {{kw_Elemental_Ailments|Estados alterados elementales}} e infligen un 5% más de daño de ataques por cada estado alterado elemental que tengan los enemigos a los que golpean."
+    },
+    {
+      "id": "s43_b159",
+      "text_es": "{{Elemental_Discharge|Descarga elemental}}: Ya no inflige daño basado en un porcentaje de tu inteligencia; ahora su daño de hechizos aumenta según el nivel de la gema a la que asiste."
+    },
+    {
+      "id": "s43_b160",
+      "text_es": "{{Embitter|Amargar}}: Ahora tiene un Multiplicador de costo del 100% (antes 120%)."
+    },
+    {
+      "id": "s43_b161",
+      "text_es": "{{Empowered_Sparks_I|Chispas potenciadas I}}: Ahora se llama Charged Sparks. Generar una carga de poder con las habilidades asistidas ahora otorga un beneficio que hace que tus siguientes 3 lanzamientos de hechizos activen Charged Sparks (antes potenciaba 3 ataques). Ya no puede consumir infusiones de hielo para imbuir Charged Sparks."
+    },
+    {
+      "id": "s43_b162",
+      "text_es": "{{Empowered_Sparks_II|Chispas potenciadas II}}: Ahora se llama Polar Sparks y se ha rediseñado. Generar una carga de poder con las habilidades asistidas ahora otorga un beneficio que hace que tus siguientes 3 lanzamientos de hechizos activen Polar Sparks."
+    },
+    {
+      "id": "s43_b163",
+      "text_es": "La asistencia de {{Encroaching_Ground|Suelo expansivo}} ahora otorga un 10% más de radio por segundo, hasta un máximo del 50% (antes el área de efecto aumentada un 20%, hasta un máximo del 100%)."
+    },
+    {
+      "id": "s43_b164",
+      "text_es": "{{Enduring_Impact_I|Impacto duradero I}}: Se ha rediseñado. Ahora otorga +10% de probabilidad excedente de obtener una carga de aguante por cada punto de poder del enemigo al aturdir de forma severa con las habilidades asistidas."
+    },
+    {
+      "id": "s43_b165",
+      "text_es": "{{Enduring_Impact_II|Impacto duradero II}}: Se ha rediseñado. Ahora otorga +15% de probabilidad excedente de obtener una carga de aguante por cada punto de poder del enemigo al aturdir de forma severa con las habilidades asistidas."
+    },
+    {
+      "id": "s43_b166",
+      "text_es": "{{Eonyrs_Thunder|Trueno de Eonyr}}: La explosión activada Voltaic {{Fulmination|Fulminación}} ya no tiene tiempo de recarga ni aumenta con el nivel de la gema principal. Ahora también indica que no puede contribuir a la acumulación de electrocución, ya que antes no se describía explícitamente. Ahora inflige {{kw_Lightning_Damage|Daño de rayo}} equivalente al 15% de la vida máxima del cadáver (antes 5-14%) y tiene un radio de explosión de 2 metros (antes 1.5-2.1)."
+    },
+    {
+      "id": "s43_b167",
+      "text_es": "{{Eternal_Flame_I|Llama eterna I}}: Ya no tiene un 25% menos de magnitud de inflamabilidad. Ahora tiene la duración de las quemaduras sobre los enemigos aumentada un 75% (antes 100%)."
+    },
+    {
+      "id": "s43_b168",
+      "text_es": "{{Eternal_Flame_III|Llama eterna III}}: Ahora se llama Inferno y ya no comparte la misma categoría de gemas de asistencia que Eternal Flame."
+    },
+    {
+      "id": "s43_b169",
+      "text_es": "{{Excise|Extirpación}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b170",
+      "text_es": "{{Execrate|Execrar}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b171",
+      "text_es": "{{Expanse|Extensión}}: Ahora las habilidades asistidas tienen el área de efecto aumentada un 100% (antes 50%). Además, ahora pertenece a la familia de asistencias de {{kw_Increased_Area_of_Effect|Área de efecto aumentada}}. Puede que los personajes existentes deban ajustar sus gemas de asistencia si tienen engarzada otra asistencia de la familia de {{kw_Increased_Area_of_Effect|Área de efecto aumentada}}, ya que este cambio hace que esa combinación de gemas de asistencia no sea válida."
+    },
+    {
+      "id": "s43_b172",
+      "text_es": "{{Exploit_Weakness|Explotar debilidad}}: Ahora tiene un Multiplicador de costo del 120% (antes 130%)."
+    },
+    {
+      "id": "s43_b173",
+      "text_es": "{{Fan_the_Flames|Avivar las llamas}}: Ahora tiene 10 cargas de tiempo de recarga (antes 5) y obtiene una carga de tiempo de recarga cada 0.2 segundos (antes 0.5)."
+    },
+    {
+      "id": "s43_b174",
+      "text_es": "{{Feeding_Frenzy_II|Frenesí voraz II}}: Ahora los esbirros de las habilidades asistidas infligen un 35% más de daño (antes 30%) y reciben un 30% más de daño (antes 15%)."
+    },
+    {
+      "id": "s43_b175",
+      "text_es": "Fire Penetration: Ya no se puede obtener. Los objetos existentes se han convertido en la nueva asistencia de {{Elemental_Penetration|Elemental Penetration}}."
+    },
+    {
+      "id": "s43_b176",
+      "text_es": "{{Fire_Penetration_II|Penetración de fuego II}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b177",
+      "text_es": "{{Fist_of_War_III|Puño de guerra III}}: Ahora los ataques con la habilidad asistida reciben un refuerzo ancestral como máximo una vez cada 10 segundos (antes 14)."
+    },
+    {
+      "id": "s43_b178",
+      "text_es": "{{Fortress_II|Fortaleza II}}: Las habilidades asistidas ya no tienen un 20% menos de área de efecto."
+    },
+    {
+      "id": "s43_b179",
+      "text_es": "{{Frenzied_Riposte|Respuesta frenética}}: Ahora las habilidades asistidas no pueden aplicar el estado de parada."
+    },
+    {
+      "id": "s43_b180",
+      "text_es": "{{Fresh_Clip_I|Peine recargado I}}: Ahora se llama Fresh Clip. Ahora las habilidades de ballesta asistidas infligen un 1% más de daño por cada virote que esa habilidad haya recargado en los últimos 8 segundos (antes 6 segundos)."
+    },
+    {
+      "id": "s43_b181",
+      "text_es": "{{Fresh_Clip_II|Peine recargado II}}: Ahora se llama Rapid Clip. Ahora las habilidades de ballesta asistidas infligen un 2% más de daño por cada virote que esa habilidad haya recargado en los últimos 4 segundos (antes las habilidades de ballesta asistidas infligían un 1% más de daño por cada virote que esa habilidad hubiera recargado en los últimos 8 segundos)."
+    }
+  ]
+}

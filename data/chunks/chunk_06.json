@@ -1,0 +1,1433 @@
+{
+  "chunkId": "chunk_06",
+  "sections": [
+    {
+      "id": "s10",
+      "title_en": "Ascendancy Changes"
+    },
+    {
+      "id": "s11",
+      "title_en": "Warbringer"
+    },
+    {
+      "id": "s12",
+      "title_en": "Smith of Kitava"
+    },
+    {
+      "id": "s13",
+      "title_en": "Titan"
+    },
+    {
+      "id": "s14",
+      "title_en": "Oracle"
+    },
+    {
+      "id": "s15",
+      "title_en": "Tactician"
+    },
+    {
+      "id": "s16",
+      "title_en": "Witch Hunter"
+    },
+    {
+      "id": "s17",
+      "title_en": "Gemling Legionnaire"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Inevitable Critical Hits",
+      "es": "Impactos críticos inevitables",
+      "slug": "kw_Inevitable_Critical_Hits",
+      "category": "keyword"
+    },
+    {
+      "en": "Ancestral Warrior Totem",
+      "es": "Tótem de guerrero ancestral",
+      "slug": "Ancestral_Warrior_Totem",
+      "category": "skill"
+    },
+    {
+      "en": "Cooldown Recovery Rate",
+      "es": "Velocidad de recuperación del enfriamiento",
+      "slug": "kw_Cooldown_Recovery_Rate",
+      "category": "keyword"
+    },
+    {
+      "en": "Critical Damage Bonus",
+      "es": "Bonificación de daño crítico",
+      "slug": "kw_Critical_Damage_Bonus",
+      "category": "keyword"
+    },
+    {
+      "en": "Advanced Thaumaturgy",
+      "es": "Taumaturgia avanzada",
+      "slug": "Advanced_Thaumaturgy",
+      "category": "passive"
+    },
+    {
+      "en": "Fury of the Mountain",
+      "es": "Furia de la montaña",
+      "slug": "Fury_of_the_Mountain",
+      "category": "skill"
+    },
+    {
+      "en": "Gemling Legionnaire",
+      "es": "Legionario gemita",
+      "slug": "Gemling_Legionnaire",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Skeletal Storm Mage",
+      "es": "Mago de tormentas esqueleto",
+      "slug": "Skeletal_Storm_Mage",
+      "category": "skill"
+    },
+    {
+      "en": "Hammer of the Gods",
+      "es": "Martillo de los dioses",
+      "slug": "Hammer_of_the_Gods",
+      "category": "skill"
+    },
+    {
+      "en": "Ancestral Spirits",
+      "es": "Espíritus ancestrales",
+      "slug": "Ancestral_Spirits",
+      "category": "skill"
+    },
+    {
+      "en": "Damaging Ailments",
+      "es": "Estados alterados dañinos",
+      "slug": "kw_Damaging_Ailments",
+      "category": "keyword"
+    },
+    {
+      "en": "Extra Fire Damage",
+      "es": "Daño de fuego extra",
+      "slug": "kw_Extra_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Fire Spell on Hit",
+      "es": "Hechizo de fuego al impactar",
+      "slug": "Fire_Spell_on_Hit",
+      "category": "skill"
+    },
+    {
+      "en": "Heat of the Forge",
+      "es": "Calor de la forja",
+      "slug": "Heat_of_the_Forge",
+      "category": "passive"
+    },
+    {
+      "en": "Lightning Conduit",
+      "es": "Conducto de rayo",
+      "slug": "Lightning_Conduit",
+      "category": "skill"
+    },
+    {
+      "en": "Obsessive Rituals",
+      "es": "Rituales obsesivos",
+      "slug": "Obsessive_Rituals",
+      "category": "passive"
+    },
+    {
+      "en": "Supercharged Slam",
+      "es": "Embate sobrecargado",
+      "slug": "Supercharged_Slam",
+      "category": "skill"
+    },
+    {
+      "en": "Whoever Pays Best",
+      "es": "Quien pague mejor",
+      "slug": "Whoever_Pays_Best",
+      "category": "passive"
+    },
+    {
+      "en": "Cast on Critical",
+      "es": "Lanzar al infligir impactos críticos",
+      "slug": "Cast_on_Critical",
+      "category": "skill"
+    },
+    {
+      "en": "Conductive Runes",
+      "es": "Runas conductoras",
+      "slug": "Conductive_Runes",
+      "category": "skill"
+    },
+    {
+      "en": "Feral Invocation",
+      "es": "Conjuración salvaje",
+      "slug": "Feral_Invocation",
+      "category": "skill"
+    },
+    {
+      "en": "Hailstorm Rounds",
+      "es": "Saetas de granizo",
+      "slug": "Hailstorm_Rounds",
+      "category": "skill"
+    },
+    {
+      "en": "Lightning Damage",
+      "es": "Daño de rayo",
+      "slug": "kw_Lightning_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Shockchain Arrow",
+      "es": "Flecha de cadena electrocutante",
+      "slug": "Shockchain_Arrow",
+      "category": "skill"
+    },
+    {
+      "en": "Walking Calamity",
+      "es": "Calamidad andante",
+      "slug": "Walking_Calamity",
+      "category": "skill"
+    },
+    {
+      "en": "Cluster Grenade",
+      "es": "Granada de racimo",
+      "slug": "Cluster_Grenade",
+      "category": "skill"
+    },
+    {
+      "en": "Detonate Living",
+      "es": "Detonar vivos",
+      "slug": "Detonate_Living",
+      "category": "skill"
+    },
+    {
+      "en": "Detonation Time",
+      "es": "Tiempo de detonación",
+      "slug": "kw_Detonation_Time",
+      "category": "keyword"
+    },
+    {
+      "en": "Ember Fusillade",
+      "es": "Ráfaga de brasas",
+      "slug": "Ember_Fusillade",
+      "category": "skill"
+    },
+    {
+      "en": "Explosive Spear",
+      "es": "Lanza explosiva",
+      "slug": "Explosive_Spear",
+      "category": "skill"
+    },
+    {
+      "en": "Falling Thunder",
+      "es": "Rayo atronador",
+      "slug": "Falling_Thunder",
+      "category": "skill"
+    },
+    {
+      "en": "Frostflame Nova",
+      "es": "Nova de llamas heladas",
+      "slug": "Frostflame_Nova",
+      "category": "skill"
+    },
+    {
+      "en": "Glacial Cascade",
+      "es": "Cascada glacial",
+      "slug": "Glacial_Cascade",
+      "category": "skill"
+    },
+    {
+      "en": "Hand of Chayula",
+      "es": "Mano de Chayula",
+      "slug": "Hand_of_Chayula",
+      "category": "skill"
+    },
+    {
+      "en": "Herald of Blood",
+      "es": "Heraldo de sangre",
+      "slug": "Herald_of_Blood",
+      "category": "skill"
+    },
+    {
+      "en": "Lightning Spear",
+      "es": "Lanza de rayos",
+      "slug": "Lightning_Spear",
+      "category": "skill"
+    },
+    {
+      "en": "Manifest Weapon",
+      "es": "Manifestar arma",
+      "slug": "Manifest_Weapon",
+      "category": "skill"
+    },
+    {
+      "en": "Physical Damage",
+      "es": "Daño físico",
+      "slug": "kw_Physical_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Skeletal Cleric",
+      "es": "Clérigo esqueleto",
+      "slug": "Skeletal_Cleric",
+      "category": "skill"
+    },
+    {
+      "en": "Skeletal Reaver",
+      "es": "Desgarrador esqueleto",
+      "slug": "Skeletal_Reaver",
+      "category": "skill"
+    },
+    {
+      "en": "Smith of Kitava",
+      "es": "Herrero de Kitava",
+      "slug": "Smith_of_Kitava",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Sundered Armour",
+      "es": "Armadura fisurada",
+      "slug": "kw_Sundered_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "The Unseen Path",
+      "es": "El camino oculto",
+      "slug": "The_Unseen_Path",
+      "category": "passive"
+    },
+    {
+      "en": "Thunderous Leap",
+      "es": "Salto atronador",
+      "slug": "Thunderous_Leap",
+      "category": "skill"
+    },
+    {
+      "en": "Whirlwind Lance",
+      "es": "Lanzada de remolino",
+      "slug": "Whirlwind_Lance",
+      "category": "skill"
+    },
+    {
+      "en": "Ball Lightning",
+      "es": "Bola de rayos",
+      "slug": "Ball_Lightning",
+      "category": "skill"
+    },
+    {
+      "en": "Flicker Strike",
+      "es": "Golpe repentino",
+      "slug": "Flicker_Strike",
+      "category": "skill"
+    },
+    {
+      "en": "Forced Outcome",
+      "es": "Resultado forzado",
+      "slug": "Forced_Outcome",
+      "category": "passive"
+    },
+    {
+      "en": "Harmony Within",
+      "es": "Armonía interior",
+      "slug": "Harmony_Within",
+      "category": "passive"
+    },
+    {
+      "en": "Lightning Warp",
+      "es": "Teletransporte de rayo",
+      "slug": "Lightning_Warp",
+      "category": "skill"
+    },
+    {
+      "en": "Perfect Strike",
+      "es": "Golpe perfecto",
+      "slug": "Perfect_Strike",
+      "category": "skill"
+    },
+    {
+      "en": "Whirling Slash",
+      "es": "Corte giratorio",
+      "slug": "Whirling_Slash",
+      "category": "skill"
+    },
+    {
+      "en": "Answered Call",
+      "es": "Acudir a la llamada",
+      "slug": "Answered_Call",
+      "category": "passive"
+    },
+    {
+      "en": "Arctic Armour",
+      "es": "Armadura ártica",
+      "slug": "Arctic_Armour",
+      "category": "skill"
+    },
+    {
+      "en": "Cast on Dodge",
+      "es": "Lanzar al esquivar rodando",
+      "slug": "Cast_on_Dodge",
+      "category": "skill"
+    },
+    {
+      "en": "Charged Staff",
+      "es": "Báculo cargado",
+      "slug": "Charged_Staff",
+      "category": "skill"
+    },
+    {
+      "en": "Eye of Winter",
+      "es": "Ojo del invierno",
+      "slug": "Eye_of_Winter",
+      "category": "skill"
+    },
+    {
+      "en": "Freezing Mark",
+      "es": "Señal congelante",
+      "slug": "Freezing_Mark",
+      "category": "skill"
+    },
+    {
+      "en": "Glacial Lance",
+      "es": "Lanzada glacial",
+      "slug": "Glacial_Lance",
+      "category": "skill"
+    },
+    {
+      "en": "Lightning Rod",
+      "es": "Pararrayos",
+      "slug": "Lightning_Rod",
+      "category": "skill"
+    },
+    {
+      "en": "Living Weapon",
+      "es": "Arma viviente",
+      "slug": "Living_Weapon",
+      "category": "passive"
+    },
+    {
+      "en": "Lunar Assault",
+      "es": "Asalto lunar",
+      "slug": "Lunar_Assault",
+      "category": "skill"
+    },
+    {
+      "en": "Mirage Archer",
+      "es": "Arquero ilusorio",
+      "slug": "Mirage_Archer",
+      "category": "skill"
+    },
+    {
+      "en": "Spiral Volley",
+      "es": "Salva espiralada",
+      "slug": "Spiral_Volley",
+      "category": "skill"
+    },
+    {
+      "en": "Vulnerability",
+      "es": "Vulnerabilidad",
+      "slug": "kw_Vulnerability",
+      "category": "keyword"
+    },
+    {
+      "en": "Wave of Frost",
+      "es": "Ola de escarcha",
+      "slug": "Wave_of_Frost",
+      "category": "skill"
+    },
+    {
+      "en": "Earthbreaker",
+      "es": "Rompesuelos",
+      "slug": "Earthbreaker",
+      "category": "passive"
+    },
+    {
+      "en": "Glacial Bolt",
+      "es": "Saeta glacial",
+      "slug": "Glacial_Bolt",
+      "category": "skill"
+    },
+    {
+      "en": "Infernal Cry",
+      "es": "Grito infernal",
+      "slug": "Infernal_Cry",
+      "category": "skill"
+    },
+    {
+      "en": "Rolling Slam",
+      "es": "Embate rodante",
+      "slug": "Rolling_Slam",
+      "category": "skill"
+    },
+    {
+      "en": "Sorcery Ward",
+      "es": "Barrera mágica",
+      "slug": "Sorcery_Ward",
+      "category": "skill"
+    },
+    {
+      "en": "Tempest Bell",
+      "es": "Campana de tempestad",
+      "slug": "Tempest_Bell",
+      "category": "skill"
+    },
+    {
+      "en": "Turtle Charm",
+      "es": "Amuleto de tortuga",
+      "slug": "Turtle_Charm",
+      "category": "passive"
+    },
+    {
+      "en": "Voltaic Mark",
+      "es": "Señal voltaica",
+      "slug": "Voltaic_Mark",
+      "category": "skill"
+    },
+    {
+      "en": "Aftershocks",
+      "es": "Réplicas",
+      "slug": "kw_Aftershocks",
+      "category": "keyword"
+    },
+    {
+      "en": "Boneshatter",
+      "es": "Destrozahuesos",
+      "slug": "Boneshatter",
+      "category": "skill"
+    },
+    {
+      "en": "Cold Damage",
+      "es": "Daño de hielo",
+      "slug": "kw_Cold_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "First Sting",
+      "es": "Primera picadura",
+      "slug": "First_Sting",
+      "category": "passive"
+    },
+    {
+      "en": "Frost Darts",
+      "es": "Dardos de escarcha",
+      "slug": "Frost_Darts",
+      "category": "skill"
+    },
+    {
+      "en": "Oil Barrage",
+      "es": "Aluvión de aceite",
+      "slug": "Oil_Barrage",
+      "category": "skill"
+    },
+    {
+      "en": "Reservation",
+      "es": "Reserva",
+      "slug": "kw_Reservation",
+      "category": "keyword"
+    },
+    {
+      "en": "Wind Dancer",
+      "es": "Bailarín del viento",
+      "slug": "Wind_Dancer",
+      "category": "skill"
+    },
+    {
+      "en": "Wooden Wall",
+      "es": "Muro de madera",
+      "slug": "Wooden_Wall",
+      "category": "passive"
+    },
+    {
+      "en": "Briarpatch",
+      "es": "Remiendos de espino",
+      "slug": "Briarpatch",
+      "category": "unique"
+    },
+    {
+      "en": "Efficiency",
+      "es": "Eficiencia",
+      "slug": "kw_Efficiency",
+      "category": "keyword"
+    },
+    {
+      "en": "Flameblast",
+      "es": "Explosión de llamas",
+      "slug": "Flameblast",
+      "category": "skill"
+    },
+    {
+      "en": "Frost Wall",
+      "es": "Muro de hielo",
+      "slug": "Frost_Wall",
+      "category": "skill"
+    },
+    {
+      "en": "Projectile",
+      "es": "Proyectil",
+      "slug": "kw_Projectile",
+      "category": "keyword"
+    },
+    {
+      "en": "Rapid Shot",
+      "es": "Disparo rápido",
+      "slug": "Rapid_Shot",
+      "category": "skill"
+    },
+    {
+      "en": "Spearfield",
+      "es": "Campo de lanzas",
+      "slug": "Spearfield",
+      "category": "skill"
+    },
+    {
+      "en": "Storm Wave",
+      "es": "Ola de tormenta",
+      "slug": "Storm_Wave",
+      "category": "skill"
+    },
+    {
+      "en": "Warbringer",
+      "es": "Adalid de guerra",
+      "slug": "Warbringer",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Whirlwinds",
+      "es": "Remolinos",
+      "slug": "kw_Whirlwinds",
+      "category": "keyword"
+    },
+    {
+      "en": "Wind Blast",
+      "es": "Golpe de viento",
+      "slug": "Wind_Blast",
+      "category": "skill"
+    },
+    {
+      "en": "Bone Cage",
+      "es": "Jaula de huesos",
+      "slug": "Bone_Cage",
+      "category": "skill"
+    },
+    {
+      "en": "Bonestorm",
+      "es": "Tormenta de huesos",
+      "slug": "Bonestorm",
+      "category": "skill"
+    },
+    {
+      "en": "Contagion",
+      "es": "Contagio",
+      "slug": "Contagion",
+      "category": "skill"
+    },
+    {
+      "en": "Frostbolt",
+      "es": "Descarga de escarcha",
+      "slug": "Frostbolt",
+      "category": "skill"
+    },
+    {
+      "en": "Tactician",
+      "es": "Estratega",
+      "slug": "Tactician",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Bleeding",
+      "es": "Sangrado",
+      "slug": "kw_Bleeding",
+      "category": "keyword"
+    },
+    {
+      "en": "Enfeeble",
+      "es": "Debilitar",
+      "slug": "kw_Enfeeble",
+      "category": "keyword"
+    },
+    {
+      "en": "Ice Nova",
+      "es": "Nova de hielo",
+      "slug": "Ice_Nova",
+      "category": "skill"
+    },
+    {
+      "en": "Ice Shot",
+      "es": "Disparo de hielo",
+      "slug": "Ice_Shot",
+      "category": "skill"
+    },
+    {
+      "en": "Leylines",
+      "es": "Líneas ley",
+      "slug": "Leylines",
+      "category": "skill"
+    },
+    {
+      "en": "Barrage",
+      "es": "Aluvión",
+      "slug": "Barrage",
+      "category": "skill"
+    },
+    {
+      "en": "Berserk",
+      "es": "Barbarie",
+      "slug": "Berserk",
+      "category": "skill"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Despair",
+      "es": "Desesperación",
+      "slug": "kw_Despair",
+      "category": "keyword"
+    },
+    {
+      "en": "Evasion",
+      "es": "Evasion",
+      "slug": "kw_Evasion",
+      "category": "keyword"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Minions",
+      "es": "Esbirros",
+      "slug": "kw_Minions",
+      "category": "keyword"
+    },
+    {
+      "en": "Skyfall",
+      "es": "Caída del cielo",
+      "slug": "Skyfall",
+      "category": "skill"
+    },
+    {
+      "en": "Tornado",
+      "es": "Tornado",
+      "slug": "Tornado",
+      "category": "skill"
+    },
+    {
+      "en": "Twister",
+      "es": "Torbellino",
+      "slug": "Twister",
+      "category": "skill"
+    },
+    {
+      "en": "Unearth",
+      "es": "Exhumar",
+      "slug": "Unearth",
+      "category": "skill"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Freeze",
+      "es": "Congelamiento",
+      "slug": "kw_Freeze",
+      "category": "keyword"
+    },
+    {
+      "en": "Frozen",
+      "es": "Congelado",
+      "slug": "kw_Frozen",
+      "category": "keyword"
+    },
+    {
+      "en": "Impale",
+      "es": "Empalamiento",
+      "slug": "kw_Impale",
+      "category": "keyword"
+    },
+    {
+      "en": "Oracle",
+      "es": "Oráculo",
+      "slug": "Oracle",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Sunder",
+      "es": "Fisurar",
+      "slug": "Sunder",
+      "category": "skill"
+    },
+    {
+      "en": "Totems",
+      "es": "Totems",
+      "slug": "kw_Totems",
+      "category": "keyword"
+    },
+    {
+      "en": "Chain",
+      "es": "Encadenar",
+      "slug": "kw_Chain",
+      "category": "keyword"
+    },
+    {
+      "en": "Glory",
+      "es": "Gloria",
+      "slug": "kw_Glory",
+      "category": "keyword"
+    },
+    {
+      "en": "Limit",
+      "es": "Límite",
+      "slug": "kw_Limit",
+      "category": "keyword"
+    },
+    {
+      "en": "Spark",
+      "es": "Chispa",
+      "slug": "Spark",
+      "category": "skill"
+    },
+    {
+      "en": "Titan",
+      "es": "Titan",
+      "slug": "Titan",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Witch",
+      "es": "Bruja",
+      "slug": "Witch",
+      "category": "character"
+    },
+    {
+      "en": "Heat",
+      "es": "Calor",
+      "slug": "kw_Heat",
+      "category": "keyword"
+    },
+    {
+      "en": "Jade",
+      "es": "Jade",
+      "slug": "kw_Jade",
+      "category": "keyword"
+    },
+    {
+      "en": "Rage",
+      "es": "Furia",
+      "slug": "kw_Rage",
+      "category": "keyword"
+    },
+    {
+      "en": "Snap",
+      "es": "Ruptura",
+      "slug": "Snap",
+      "category": "skill"
+    },
+    {
+      "en": "Stun",
+      "es": "Aturdimiento",
+      "slug": "kw_Stun",
+      "category": "keyword"
+    },
+    {
+      "en": "Arc",
+      "es": "Arco eléctrico",
+      "slug": "Arc",
+      "category": "skill"
+    }
+  ],
+  "items": [
+    {
+      "id": "s10_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Existing multi-choice nodes on Ascendancy Classes have been updated to display as a list instead of the previous radial options. Existing characters with these nodes will need to reselect their choices."
+    },
+    {
+      "id": "s11_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Turtle Charm Ascendancy Passive Skill now causes you to take 15% of Damage from Blocked Hits (previously 20%)."
+    },
+    {
+      "id": "s11_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Wooden Wall Ascendancy Passive Skill now causes 30% of Damage from Hits to be taken from your nearest Totem's Life before you (previously 20%)."
+    },
+    {
+      "id": "s11_b003",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Ancestral Spirits Skill granted by the Answered Call Ascendancy Passive Skill now have additional effects."
+    },
+    {
+      "id": "s11_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Ancestral Jadecaster now causes enemies it pins to take 20% increased Physical damage."
+    },
+    {
+      "id": "s11_b005",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Ancestral Jade Hulk now also grants 25% surpassing chance for slams to cause Aftershocks to allies buffed by its warcry."
+    },
+    {
+      "id": "s11_b006",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Ancestral Warhorn now causes allies it buffs to deal splash damage with Strikes."
+    },
+    {
+      "id": "s11_b007",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Ancestral Spirit Turtle now causes you to gain an Endurance Charge every 6 seconds while inside its aura."
+    },
+    {
+      "id": "s11_b008",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The small Passive Skills providing increased Block Chance now have values of 8% (previously 6%)."
+    },
+    {
+      "id": "s12_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Fire Spell on Hit Skill granted by Heat of the Forge Ascendancy Passive Skill now grants socketed skills 20–400% increased Damage at levels 1-20. Quality now grants 0-30% increased Energy gained (previously 0-15%)."
+    },
+    {
+      "id": "s12_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Weapons manifested by Manifest Weapon from the Living Weapon Ascendancy Passive Skill have been forged anew, and now deal 50% more damage."
+    },
+    {
+      "id": "s13_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Earthbreaker Ascendancy Passive Skill now grants 35% Surpassing chance for Slam Skills you use yourself to cause an additional Aftershock (previously 25%)."
+    },
+    {
+      "id": "s14_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Harmony Within Ascendancy Passive Skill now also grants 50% increased Cost Efficiency of Skills used by Totems."
+    },
+    {
+      "id": "s14_b002",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Inevitable Critical Hits granted by the Forced Outcome Notable now have 50% less Critical Damage Bonus per missed Critical Hit (previously 30%)."
+    },
+    {
+      "id": "s14_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The First Sting Notable Passive Skill revealed by The Unseen Path now grants 50% chance to Poison against non-Poisoned enemies (previously 30%), and now grants 30% increased Magnitude of Poison you inflict on targets that are not poisoned (previously 80%)."
+    },
+    {
+      "id": "s15_b001",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Whoever Pays Best Ascendancy Passive Skill now grants Skills can store up to double their maximum Glory. It no longer grants There is no Limit to the number of Banners you can place, as this is now standard behaviour."
+    },
+    {
+      "id": "s16_b001",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Sorcery Ward Skill granted by the Obsessive Rituals Ascendancy Passive Skill now has Barrier can take Elemental Damage equal to 30% of your Armour and Evasion Rating, up to a maximum of 5,000 (previously 32,000)."
+    },
+    {
+      "id": "s17_b001",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The additional Quality effects granted by the Advanced Thaumaturgy Ascendancy Passive Skill have been updated for the following skills (values listed at 20 quality):"
+    },
+    {
+      "id": "s17_b001_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Ancestral Warrior Totem: Now has 6% increased Attack Speed per Active Totem (previously 50% increased Totem Life)."
+    },
+    {
+      "id": "s17_b001_c02",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Arc: Projectiles deal 2% more Damage with Hits for each remaining Chain (previously 3%)."
+    },
+    {
+      "id": "s17_b001_c03",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Arctic Armour: Now has 5% increased Armour per Stage (previously 20%)."
+    },
+    {
+      "id": "s17_b001_c04",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Ball Lightning: Now has +10% chance to fire 8 additional Projectiles in a circle (previously 30% less Projectile Speed)."
+    },
+    {
+      "id": "s17_b001_c05",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Barrage: Now has 10% Chance to not Remove Charges on use (previously 20%)."
+    },
+    {
+      "id": "s17_b001_c06",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Berserk: Now has +5 to Maximum Rage (previously +8)."
+    },
+    {
+      "id": "s17_b001_c07",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Bone Cage: Now has 20% more Area of Effect (previously 40% more magnitude of Bleeding inflicted)."
+    },
+    {
+      "id": "s17_b001_c08",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Boneshatter: Now has 20% more Area of Effect (previously +2m to Radius)."
+    },
+    {
+      "id": "s17_b001_c09",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Bonestorm: Now has 60% more Impale Magnitude (previously 20% chance to not remove Charges on use)."
+    },
+    {
+      "id": "s17_b001_c10",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Briarpatch: Now has 20% more Area of Effect (previously +0.6m to Radius)."
+    },
+    {
+      "id": "s17_b001_c11",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Cast on Critical: Now has Buff grants 10% Increased Critical Hit Chance (previously 20%)."
+    },
+    {
+      "id": "s17_b001_c12",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Cast on Dodge: Now has Buff grants 0.5 metres to Dodge Roll Distance (previously 1 metre)."
+    },
+    {
+      "id": "s17_b001_c13",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Charged Staff: Now has 10% Chance to not Remove Charges on use (previously 20%)."
+    },
+    {
+      "id": "s17_b001_c14",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Cluster Grenade: Now has Gains 10% of damage as Cold damage and Gains 10% of Damage as Lightning damage (previously 40% reduced Detonation Time)."
+    },
+    {
+      "id": "s17_b001_c15",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Conductive Runes: Now has 20% more Area of Effect (previously +0.6m to Radius)."
+    },
+    {
+      "id": "s17_b001_c16",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Contagion: Now has 20% more Area of Effect (previously 50%)."
+    },
+    {
+      "id": "s17_b001_c17",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Despair: Now has 20% more Area of Effect (previously 50% reduced mana cost)."
+    },
+    {
+      "id": "s17_b001_c18",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Detonate Living: Now has 20% more Area of Effect (previously +0.4m to Radius)."
+    },
+    {
+      "id": "s17_b001_c19",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Ember Fusillade: Now has 40% less Duration and 25% less Damage (previously 40% reduced Duration and 20% less Cast Speed)."
+    },
+    {
+      "id": "s17_b001_c20",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Enfeeble: Now has 20% more Area of Effect (previously 50% reduced mana cost)."
+    },
+    {
+      "id": "s17_b001_c21",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Explosive Spear: Now has Gain 25% of damage as Extra Fire Damage (previously 20% chance to not remove Charges on use)."
+    },
+    {
+      "id": "s17_b001_c22",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Eye of Winter: Now has Projectiles have 20% chance to return to you (previously 50%)."
+    },
+    {
+      "id": "s17_b001_c23",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Falling Thunder: Now has 20% increased Magnitude of Shocks inflicted (previously 20% chance to not consume a charge)."
+    },
+    {
+      "id": "s17_b001_c24",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Feral Invocation: Now has 20% increased Reservation Efficiency (previously 40%)."
+    },
+    {
+      "id": "s17_b001_c25",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Flameblast: Now has 10% more Magnitude of Damaging Ailments per Stage (previously 40%)."
+    },
+    {
+      "id": "s17_b001_c26",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Flicker Strike: Now has 30% more damage against Enemies on Full Life (previously 20% chance to not remove Charges on use)"
+    },
+    {
+      "id": "s17_b001_c27",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Freezing Mark: Now has Buff grants +10% of damage Gained as Cold damage (previously 50% reduced mana cost)."
+    },
+    {
+      "id": "s17_b001_c28",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Frostbolt: Now has +10% chance to fire 8 additional Projectiles in a circle (previously 40% more Projectile Speed)."
+    },
+    {
+      "id": "s17_b001_c29",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Frost Darts: Now has Forks 1 Additional Time (previously Forks 2 Additional Times)."
+    },
+    {
+      "id": "s17_b001_c30",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Frostflame Nova: Now has 40% increased damage against Frozen Enemies (previously 20%)."
+    },
+    {
+      "id": "s17_b001_c31",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Frost Wall: Now has 100% increased Ice Crystal Life (previously 400%)."
+    },
+    {
+      "id": "s17_b001_c32",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Fury of the Mountain: Now has +3 to Fissure Limit (previously 20% more Attack Speed)."
+    },
+    {
+      "id": "s17_b001_c33",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Glacial Bolt: Now has 20% more Area of Effect (previously +1m to Radius)."
+    },
+    {
+      "id": "s17_b001_c34",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Glacial Cascade: Now has 20% more Area of Effect (previously 20% more Attack Speed)."
+    },
+    {
+      "id": "s17_b001_c35",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Glacial Lance: Now has Gains 25% of damage as extra Cold Damage (previously 20% chance to not remove Charges on use)."
+    },
+    {
+      "id": "s17_b001_c36",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Hailstorm Rounds: Now has 40% more duration of Freeze (previously Penetrates 60% Cold Resistance)."
+    },
+    {
+      "id": "s17_b001_c37",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Hammer of the Gods: Now has Skills have a 20% Chance to not consume Glory (previously 50%)."
+    },
+    {
+      "id": "s17_b001_c38",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Hand of Chayula: Now has gains 20% of damage as Chaos damage (previously 50% reduced mana cost)."
+    },
+    {
+      "id": "s17_b001_c39",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Herald of Blood: Now has Buff grants 20% increased Physical damage (previously 15%)."
+    },
+    {
+      "id": "s17_b001_c40",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Ice Nova: Now has 20% chance to not consume Infusions (previously 40%)."
+    },
+    {
+      "id": "s17_b001_c41",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Ice Shot: Now has 20% Reduced Movement Speed Penalty (previously 40%)."
+    },
+    {
+      "id": "s17_b001_c42",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Infernal Cry: Now has 20% more Area of Effect (previously +3m to Radius)."
+    },
+    {
+      "id": "s17_b001_c43",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Leylines: Now has 20% more Area of Effect (previously +1m to Radius)."
+    },
+    {
+      "id": "s17_b001_c44",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Lightning Conduit: Now has +2 additional bolts if a Shocked enemy is in the target area (previously +4)."
+    },
+    {
+      "id": "s17_b001_c45",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Lightning Rod: Now has +2 to Maximum Lightning Rods (previously 20% more Attack Speed)."
+    },
+    {
+      "id": "s17_b001_c46",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Lightning Spear: Now has Benefits from Consuming Charges have 10% chance to be doubled (previously 20%)."
+    },
+    {
+      "id": "s17_b001_c47",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Lightning Warp: Now has 20% more Cast Speed (previously 40%)."
+    },
+    {
+      "id": "s17_b001_c48",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Lunar Assault: Now has 40% more duration of Freeze (previously Penetrates 20% Cold Resistance)."
+    },
+    {
+      "id": "s17_b001_c49",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Mirage Archer, now Projected Mirage: Now has 20% Increased Reservation Efficiency (previously 40%)."
+    },
+    {
+      "id": "s17_b001_c50",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Oil Barrage: Now has Gain 25% of Damage as extra Lightning Damage (previously 20% chance to not remove Charges on use)"
+    },
+    {
+      "id": "s17_b001_c51",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Perfect Strike: Now has 30% more Damage against Heavy Stunned enemies (previously 40% more Attack Speed)."
+    },
+    {
+      "id": "s17_b001_c52",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Rapid Shot: Now has 20% more Attack Speed (previously +30 to Maximum Heat)."
+    },
+    {
+      "id": "s17_b001_c53",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Rolling Slam: Now has 20% more Area of Effect (previously Break Armour equal to 40% of Physical Damage Dealt)."
+    },
+    {
+      "id": "s17_b001_c54",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Shockchain Arrow: Now has 5% more Projectile Damage for each remaining Chain (previously 20% more Attack Speed)."
+    },
+    {
+      "id": "s17_b001_c55",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Skeletal Cleric: Now has Minions take 20% reduced damage (previously 40%)."
+    },
+    {
+      "id": "s17_b001_c56",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Skeletal Reaver: Now has Break Armour equal to 15% of Physical Damage Dealt (previously 30%)."
+    },
+    {
+      "id": "s17_b001_c57",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Skeletal Storm Mage: Now has 20% Increased Minion Cast Speed (previously 30%)."
+    },
+    {
+      "id": "s17_b001_c58",
+      "kind": "subbullet",
+      "tag": "buff",
+      "text_en": "Skyfall: Now has 40% increased damage against Frozen enemies (previously 20%)."
+    },
+    {
+      "id": "s17_b001_c59",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Snap: Now has 20% more Area of Effect (previously 100% increased Cooldown Recovery Rate)."
+    },
+    {
+      "id": "s17_b001_c60",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Spark: Now has Fires +3 Projectiles (previously +4)."
+    },
+    {
+      "id": "s17_b001_c61",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Spearfield: Now has +20 to Maximum active spears (previously 20% more Attack Speed)."
+    },
+    {
+      "id": "s17_b001_c62",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Spiral Volley: Now has Benefits from Consuming Charges have 10% chance to be doubled (previously 20%)."
+    },
+    {
+      "id": "s17_b001_c63",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Storm Wave: Now has 20% more Area of Effect (previously +4m to Radius)."
+    },
+    {
+      "id": "s17_b001_c64",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Sunder: Now has Inflicts Sundered Armour on hitting Fully Armour Broken targets, causing +10% additional increased Physical damage taken. (previously 20% more Attack Speed)."
+    },
+    {
+      "id": "s17_b001_c65",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Supercharged Slam: Now has 100% more Stun Buildup (previously 300%)."
+    },
+    {
+      "id": "s17_b001_c66",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Tempest Bell: Now has Bell is destroyed after +5 Hits (previously +10)."
+    },
+    {
+      "id": "s17_b001_c67",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Thunderous Leap: Now has 20% chance to cause an Aftershock (previously 40%)."
+    },
+    {
+      "id": "s17_b001_c68",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Tornado: Now has +1 to tornado limit (previously +2)."
+    },
+    {
+      "id": "s17_b001_c69",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Twister: Now has 20% more Duration (previously 20% more Projectile Speed)."
+    },
+    {
+      "id": "s17_b001_c70",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Unearth: Now has 30% more Minion Attack Speed (previously 50%)."
+    },
+    {
+      "id": "s17_b001_c71",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Voltaic Mark: Now has Buff grants +10% of damage Gained as Lightning damage (previously 50% reduced mana cost)."
+    },
+    {
+      "id": "s17_b001_c72",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Vulnerability: Now has 20% more Area of Effect (previously 50% reduced mana cost)."
+    },
+    {
+      "id": "s17_b001_c73",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Walking Calamity: Now has 20% Chance to not consume Glory (previously 25%)."
+    },
+    {
+      "id": "s17_b001_c74",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Wave of Frost: Now has Enemies Frozen by this Skill take 20% Increased Damage (previously 40%)."
+    },
+    {
+      "id": "s17_b001_c75",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Whirling Slash: Now has Elemental Whirlwinds Gain +15% of damage as damage of the corresponding Type (previously 10% more Attack Speed)."
+    },
+    {
+      "id": "s17_b001_c76",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Whirlwind Lance: Now has Elemental Whirlwinds Gain +15% of damage as damage of the corresponding Type (previously 50%)."
+    },
+    {
+      "id": "s17_b001_c77",
+      "kind": "subbullet",
+      "tag": "nerf",
+      "text_en": "Wind Blast: Now has Break Armour Equal to 20% of Physical Damage Dealt (previously 40%)."
+    },
+    {
+      "id": "s17_b002",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Wind Dancer: Now has 40% more damage per Stage (previously 50%)."
+    }
+  ]
+}

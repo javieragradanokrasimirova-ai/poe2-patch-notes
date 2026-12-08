@@ -1,0 +1,1766 @@
+{
+  "chunkId": "chunk_12",
+  "sections": [],
+  "glossary": [
+    {
+      "en": "Projectile Acceleration III",
+      "es": "Aceleración de proyectiles III",
+      "slug": "Projectile_Acceleration_III",
+      "category": "support"
+    },
+    {
+      "en": "Projectile Acceleration II",
+      "es": "Aceleración de proyectiles II",
+      "slug": "Projectile_Acceleration_II",
+      "category": "support"
+    },
+    {
+      "en": "Projectile Deceleration II",
+      "es": "Desaceleración de proyectiles II",
+      "slug": "Projectile_Deceleration_II",
+      "category": "support"
+    },
+    {
+      "en": "Projectile Acceleration I",
+      "es": "Aceleración de proyectiles I",
+      "slug": "Projectile_Acceleration_I",
+      "category": "support"
+    },
+    {
+      "en": "Projectile Deceleration I",
+      "es": "Desaceleración de proyectiles I",
+      "slug": "Projectile_Deceleration_I",
+      "category": "support"
+    },
+    {
+      "en": "Window of Opportunity II",
+      "es": "Ventana de oportunidad II",
+      "slug": "Window_of_Opportunity_II",
+      "category": "support"
+    },
+    {
+      "en": "Inexorable Critical II",
+      "es": "Crítico inexorable II",
+      "slug": "Inexorable_Critical_II",
+      "category": "support"
+    },
+    {
+      "en": "Uhtred's Constellation",
+      "es": "Constelación de Uhtred",
+      "slug": "Uhtreds_Constellation",
+      "category": "support"
+    },
+    {
+      "en": "Critical Damage Bonus",
+      "es": "Bonificación de daño crítico",
+      "slug": "kw_Critical_Damage_Bonus",
+      "category": "keyword"
+    },
+    {
+      "en": "Default Attack Damage",
+      "es": "Daño del ataque básico",
+      "slug": "kw_Default_Attack_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Elemental Penetration",
+      "es": "Elemental Penetration",
+      "slug": "Elemental_Penetration",
+      "category": "skill"
+    },
+    {
+      "en": "Inexorable Critical I",
+      "es": "Crítico inexorable I",
+      "slug": "Inexorable_Critical_I",
+      "category": "support"
+    },
+    {
+      "en": "Persistent Ground III",
+      "es": "Suelo persistente III",
+      "slug": "Persistent_Ground_III",
+      "category": "support"
+    },
+    {
+      "en": "Thrill of the Kill II",
+      "es": "Emoción asesina II",
+      "slug": "Thrill_of_the_Kill_II",
+      "category": "support"
+    },
+    {
+      "en": "Harmonic Remnants II",
+      "es": "Remanentes armónicos II",
+      "slug": "Harmonic_Remnants_II",
+      "category": "support"
+    },
+    {
+      "en": "Persistent Ground II",
+      "es": "Suelo persistente II",
+      "slug": "Persistent_Ground_II",
+      "category": "support"
+    },
+    {
+      "en": "Swift Affliction III",
+      "es": "Aflicción veloz III",
+      "slug": "Swift_Affliction_III",
+      "category": "support"
+    },
+    {
+      "en": "Harmonic Remnants I",
+      "es": "Remanentes armónicos I",
+      "slug": "Harmonic_Remnants_I",
+      "category": "support"
+    },
+    {
+      "en": "Nova Projectiles II",
+      "es": "Proyectiles de nova II",
+      "slug": "Nova_Projectiles_II",
+      "category": "support"
+    },
+    {
+      "en": "Olroth's Conviction",
+      "es": "Convicción de Olroth",
+      "slug": "Olroths_Conviction",
+      "category": "support"
+    },
+    {
+      "en": "Persistent Ground I",
+      "es": "Suelo persistente I",
+      "slug": "Persistent_Ground_I",
+      "category": "support"
+    },
+    {
+      "en": "Reinforced Totems I",
+      "es": "Tótems reforzados I",
+      "slug": "Reinforced_Totems_I",
+      "category": "support"
+    },
+    {
+      "en": "Remnant Potency III",
+      "es": "Potencia de remanentes III",
+      "slug": "Remnant_Potency_III",
+      "category": "support"
+    },
+    {
+      "en": "Skittering Stone II",
+      "es": "Roca escurridiza II",
+      "slug": "Skittering_Stone_II",
+      "category": "support"
+    },
+    {
+      "en": "Consecrated Ground",
+      "es": "Suelo consagrado",
+      "slug": "kw_Consecrated_Ground",
+      "category": "keyword"
+    },
+    {
+      "en": "Expected Knockback",
+      "es": "Empuje esperado",
+      "slug": "kw_Expected_Knockback",
+      "category": "keyword"
+    },
+    {
+      "en": "Garukhan's Resolve",
+      "es": "Resolución de Garukhan",
+      "slug": "Garukhans_Resolve",
+      "category": "support"
+    },
+    {
+      "en": "Heightened Charges",
+      "es": "Cargas potenciadas",
+      "slug": "Heightened_Charges",
+      "category": "support"
+    },
+    {
+      "en": "Practical Magic II",
+      "es": "Magia práctica II",
+      "slug": "Practical_Magic_II",
+      "category": "support"
+    },
+    {
+      "en": "Remnant Potency II",
+      "es": "Potencia de remanentes II",
+      "slug": "Remnant_Potency_II",
+      "category": "support"
+    },
+    {
+      "en": "Skittering Stone I",
+      "es": "Roca escurridiza I",
+      "slug": "Skittering_Stone_I",
+      "category": "support"
+    },
+    {
+      "en": "Streamlined Rounds",
+      "es": "Saetas aerodinámicas",
+      "slug": "Streamlined_Rounds",
+      "category": "support"
+    },
+    {
+      "en": "Swift Affliction I",
+      "es": "Aflicción veloz I",
+      "slug": "Swift_Affliction_I",
+      "category": "support"
+    },
+    {
+      "en": "Thrill of the Kill",
+      "es": "Emoción asesina",
+      "slug": "Thrill_of_the_Kill",
+      "category": "support"
+    },
+    {
+      "en": "Mark for Death II",
+      "es": "Señal de muerte II",
+      "slug": "Mark_for_Death_II",
+      "category": "support"
+    },
+    {
+      "en": "Morgana's Tempest",
+      "es": "Tempestad de Morgana",
+      "slug": "Morganas_Tempest",
+      "category": "support"
+    },
+    {
+      "en": "Pinpoint Critical",
+      "es": "Detectar punto crítico",
+      "slug": "Pinpoint_Critical",
+      "category": "support"
+    },
+    {
+      "en": "Practical Magic I",
+      "es": "Magia práctica I",
+      "slug": "Practical_Magic_I",
+      "category": "support"
+    },
+    {
+      "en": "Rapid Attacks III",
+      "es": "Ataques rápidos III",
+      "slug": "Rapid_Attacks_III",
+      "category": "support"
+    },
+    {
+      "en": "Remnant Potency I",
+      "es": "Potencia de remanentes I",
+      "slug": "Remnant_Potency_I",
+      "category": "support"
+    },
+    {
+      "en": "Selfless Remnants",
+      "es": "Remanentes altruistas",
+      "slug": "Selfless_Remnants",
+      "category": "support"
+    },
+    {
+      "en": "Splinter Totem II",
+      "es": "Tótem de astillas II",
+      "slug": "Splinter_Totem_II",
+      "category": "support"
+    },
+    {
+      "en": "Urgent Totems III",
+      "es": "Tótems urgentes III",
+      "slug": "Urgent_Totems_III",
+      "category": "support"
+    },
+    {
+      "en": "Volcanic Eruption",
+      "es": "Erupción volcánica",
+      "slug": "Volcanic_Eruption",
+      "category": "support"
+    },
+    {
+      "en": "Wardbound Minions",
+      "es": "Esbirros de barrera",
+      "slug": "Wardbound_Minions",
+      "category": "skill"
+    },
+    {
+      "en": "Xibaqua's Rending",
+      "es": "Desgarro de Xibaqua",
+      "slug": "Xibaquas_Rending",
+      "category": "support"
+    },
+    {
+      "en": "Heightened Curse",
+      "es": "Maldición mejorada",
+      "slug": "Heightened_Curse",
+      "category": "support"
+    },
+    {
+      "en": "Jagged Ground II",
+      "es": "Suelo irregular II",
+      "slug": "Jagged_Ground_II",
+      "category": "support"
+    },
+    {
+      "en": "Lightning Damage",
+      "es": "Daño de rayo",
+      "slug": "kw_Lightning_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Medved's Felling",
+      "es": "Sentimiento de Medved",
+      "slug": "Medveds_Felling",
+      "category": "support"
+    },
+    {
+      "en": "Rapid Attacks II",
+      "es": "Ataques rápidos II",
+      "slug": "Rapid_Attacks_II",
+      "category": "support"
+    },
+    {
+      "en": "Searing Flame II",
+      "es": "Llama abrasadora II",
+      "slug": "Searing_Flame_II",
+      "category": "support"
+    },
+    {
+      "en": "Splinter Totem I",
+      "es": "Tótem de astillas I",
+      "slug": "Splinter_Totem_I",
+      "category": "support"
+    },
+    {
+      "en": "Styrn's Mountain",
+      "es": "Montaña de Styrn",
+      "slug": "Styrns_Mountain",
+      "category": "support"
+    },
+    {
+      "en": "Tasalio's Rhythm",
+      "es": "Ritmo de Tasalio",
+      "slug": "Tasalios_Rhythm",
+      "category": "support"
+    },
+    {
+      "en": "Triggered Skills",
+      "es": "Habilidades de activación",
+      "slug": "kw_Triggered_Skills",
+      "category": "keyword"
+    },
+    {
+      "en": "Detonation Time",
+      "es": "Tiempo de detonación",
+      "slug": "kw_Detonation_Time",
+      "category": "keyword"
+    },
+    {
+      "en": "Jagged Ground I",
+      "es": "Suelo irregular I",
+      "slug": "Jagged_Ground_I",
+      "category": "support"
+    },
+    {
+      "en": "Potent Exposure",
+      "es": "Exposición potente",
+      "slug": "Potent_Exposure",
+      "category": "support"
+    },
+    {
+      "en": "Practiced Combo",
+      "es": "Combo practicado",
+      "slug": "Practiced_Combo",
+      "category": "support"
+    },
+    {
+      "en": "Ratha's Assault",
+      "es": "Ataque de Ratha",
+      "slug": "Rathas_Assault",
+      "category": "support"
+    },
+    {
+      "en": "Searing Flame I",
+      "es": "Llama abrasadora I",
+      "slug": "Searing_Flame_I",
+      "category": "support"
+    },
+    {
+      "en": "Spectral Volley",
+      "es": "Salva espectral",
+      "slug": "Spectral_Volley",
+      "category": "support"
+    },
+    {
+      "en": "Stomping Ground",
+      "es": "Pisotón",
+      "slug": "Stomping_Ground",
+      "category": "support"
+    },
+    {
+      "en": "Withering Touch",
+      "es": "Toque marchitante",
+      "slug": "Withering_Touch",
+      "category": "support"
+    },
+    {
+      "en": "Impending Doom",
+      "es": "Perdición inminente",
+      "slug": "Impending_Doom",
+      "category": "support"
+    },
+    {
+      "en": "Mark for Death",
+      "es": "Señal de muerte",
+      "slug": "Mark_for_Death",
+      "category": "support"
+    },
+    {
+      "en": "Perfect Timing",
+      "es": "Momento perfecto",
+      "slug": "kw_Perfect_Timing",
+      "category": "keyword"
+    },
+    {
+      "en": "Rakiata's Flow",
+      "es": "Flujo de Rakiata",
+      "slug": "Rakiatas_Flow",
+      "category": "support"
+    },
+    {
+      "en": "Refraction III",
+      "es": "Refracción III",
+      "slug": "Refraction_III",
+      "category": "support"
+    },
+    {
+      "en": "Rising Tempest",
+      "es": "Tempestad creciente",
+      "slug": "Rising_Tempest",
+      "category": "support"
+    },
+    {
+      "en": "Tectonic Slams",
+      "es": "Embates tectónicos",
+      "slug": "Tectonic_Slams",
+      "category": "support"
+    },
+    {
+      "en": "Vorana's Siege",
+      "es": "Asedio de Vorana",
+      "slug": "Voranas_Siege",
+      "category": "support"
+    },
+    {
+      "en": "Breaks Armour",
+      "es": "Rompe la armadura",
+      "slug": "kw_Breaks_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Energy Shield",
+      "es": "Escudo de energía",
+      "slug": "kw_Energy_Shield",
+      "category": "keyword"
+    },
+    {
+      "en": "Haemocrystals",
+      "es": "Hemocristales",
+      "slug": "Haemocrystals",
+      "category": "support"
+    },
+    {
+      "en": "Poison Spores",
+      "es": "Esporas venenosas",
+      "slug": "Poison_Spores",
+      "category": "support"
+    },
+    {
+      "en": "Punch Through",
+      "es": "Golpe contundente",
+      "slug": "Punch_Through",
+      "category": "support"
+    },
+    {
+      "en": "Second Wind I",
+      "es": "Segundo aliento I",
+      "slug": "Second_Wind_I",
+      "category": "support"
+    },
+    {
+      "en": "Supercritical",
+      "es": "Supercrítico",
+      "slug": "Supercritical",
+      "category": "support"
+    },
+    {
+      "en": "Uhtred's Rite",
+      "es": "Rito de Uhtred",
+      "slug": "Uhtreds_Rite",
+      "category": "support"
+    },
+    {
+      "en": "Armour Break",
+      "es": "Rotura de armadura",
+      "slug": "kw_Armour_Break",
+      "category": "keyword"
+    },
+    {
+      "en": "Chaos Damage",
+      "es": "Daño de caos",
+      "slug": "kw_Chaos_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Flammability",
+      "es": "Inflamabilidad",
+      "slug": "kw_Flammability",
+      "category": "keyword"
+    },
+    {
+      "en": "Frozen Spite",
+      "es": "Rencor helado",
+      "slug": "Frozen_Spite",
+      "category": "support"
+    },
+    {
+      "en": "Holy Descent",
+      "es": "Descenso sagrado",
+      "slug": "Holy_Descent",
+      "category": "support"
+    },
+    {
+      "en": "Mysticism II",
+      "es": "Misticismo II",
+      "slug": "Mysticism_II",
+      "category": "support"
+    },
+    {
+      "en": "Profanity II",
+      "es": "Obscenidad II",
+      "slug": "Profanity_II",
+      "category": "support"
+    },
+    {
+      "en": "Rending Apex",
+      "es": "Alfa desgarrador",
+      "slug": "Rending_Apex",
+      "category": "support"
+    },
+    {
+      "en": "Retaliate II",
+      "es": "Represalia II",
+      "slug": "Retaliate_II",
+      "category": "support"
+    },
+    {
+      "en": "Support Gems",
+      "es": "Gemas de asistencia",
+      "slug": "kw_Support_Gems",
+      "category": "keyword"
+    },
+    {
+      "en": "Aftershocks",
+      "es": "Réplicas",
+      "slug": "kw_Aftershocks",
+      "category": "keyword"
+    },
+    {
+      "en": "Cold Damage",
+      "es": "Daño de hielo",
+      "slug": "kw_Cold_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Easy Target",
+      "es": "Objetivo fácil",
+      "slug": "kw_Easy_Target",
+      "category": "keyword"
+    },
+    {
+      "en": "Fire Damage",
+      "es": "Daño de fuego",
+      "slug": "kw_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Ice Bite II",
+      "es": "Mordida de hielo II",
+      "slug": "Ice_Bite_II",
+      "category": "support"
+    },
+    {
+      "en": "Long Fuse I",
+      "es": "Mecha larga I",
+      "slug": "Long_Fuse_I",
+      "category": "support"
+    },
+    {
+      "en": "Mysticism I",
+      "es": "Misticismo I",
+      "slug": "Mysticism_I",
+      "category": "support"
+    },
+    {
+      "en": "Pursuit III",
+      "es": "Persecución III",
+      "slug": "Pursuit_III",
+      "category": "support"
+    },
+    {
+      "en": "Retaliate I",
+      "es": "Represalia I",
+      "slug": "Retaliate_I",
+      "category": "support"
+    },
+    {
+      "en": "Retreat III",
+      "es": "Retirada III",
+      "slug": "Retreat_III",
+      "category": "support"
+    },
+    {
+      "en": "Ricochet II",
+      "es": "Rebote II",
+      "slug": "Ricochet_II",
+      "category": "support"
+    },
+    {
+      "en": "Skill Speed",
+      "es": "Velocidad de habilidades",
+      "slug": "kw_Skill_Speed",
+      "category": "keyword"
+    },
+    {
+      "en": "Stoicism II",
+      "es": "Estoicismo II",
+      "slug": "Stoicism_II",
+      "category": "support"
+    },
+    {
+      "en": "Upheaval II",
+      "es": "Agitación II",
+      "slug": "Upheaval_II",
+      "category": "support"
+    },
+    {
+      "en": "Upwelling I",
+      "es": "Afloramiento I",
+      "slug": "Upwelling_I",
+      "category": "support"
+    },
+    {
+      "en": "Vanguard II",
+      "es": "Vanguardia II",
+      "slug": "Vanguard_II",
+      "category": "support"
+    },
+    {
+      "en": "Efficiency",
+      "es": "Eficiencia",
+      "slug": "kw_Efficiency",
+      "category": "keyword"
+    },
+    {
+      "en": "Gambleshot",
+      "es": "Disparo de azar",
+      "slug": "Gambleshot",
+      "category": "support"
+    },
+    {
+      "en": "Ice Bite I",
+      "es": "Mordida de hielo I",
+      "slug": "Ice_Bite_I",
+      "category": "support"
+    },
+    {
+      "en": "Ignite III",
+      "es": "Quemadura III",
+      "slug": "Ignite_III",
+      "category": "support"
+    },
+    {
+      "en": "Mana Flare",
+      "es": "Destello de maná",
+      "slug": "Mana_Flare",
+      "category": "support"
+    },
+    {
+      "en": "Overcharge",
+      "es": "Sobrecarga",
+      "slug": "Overcharge",
+      "category": "support"
+    },
+    {
+      "en": "Perfection",
+      "es": "Perfección",
+      "slug": "Perfection",
+      "category": "support"
+    },
+    {
+      "en": "Projectile",
+      "es": "Proyectil",
+      "slug": "kw_Projectile",
+      "category": "keyword"
+    },
+    {
+      "en": "Raging Cry",
+      "es": "Grito enfurecedor",
+      "slug": "Raging_Cry",
+      "category": "support"
+    },
+    {
+      "en": "Ricochet I",
+      "es": "Rebote I",
+      "slug": "Ricochet_I",
+      "category": "support"
+    },
+    {
+      "en": "Runic Ward",
+      "es": "Barrera rúnica",
+      "slug": "kw_Runic_Ward",
+      "category": "keyword"
+    },
+    {
+      "en": "Stoicism I",
+      "es": "Estoicismo I",
+      "slug": "Stoicism_I",
+      "category": "support"
+    },
+    {
+      "en": "Vanguard I",
+      "es": "Vanguardia I",
+      "slug": "Vanguard_I",
+      "category": "support"
+    },
+    {
+      "en": "Volatility",
+      "es": "Volatilidad",
+      "slug": "kw_Volatility",
+      "category": "keyword"
+    },
+    {
+      "en": "Frostfire",
+      "es": "Fuego helado",
+      "slug": "Frostfire",
+      "category": "support"
+    },
+    {
+      "en": "Ignite II",
+      "es": "Quemadura II",
+      "slug": "Ignite_II",
+      "category": "support"
+    },
+    {
+      "en": "Inhibitor",
+      "es": "Inhibidor",
+      "slug": "Inhibitor",
+      "category": "support"
+    },
+    {
+      "en": "Innervate",
+      "es": "Irrigar",
+      "slug": "Innervate",
+      "category": "support"
+    },
+    {
+      "en": "Overreach",
+      "es": "Extensión excesiva",
+      "slug": "Overreach",
+      "category": "support"
+    },
+    {
+      "en": "Resonance",
+      "es": "Resonancia",
+      "slug": "kw_Resonance",
+      "category": "keyword"
+    },
+    {
+      "en": "Stormfire",
+      "es": "Fuego eléctrico",
+      "slug": "Stormfire",
+      "category": "support"
+    },
+    {
+      "en": "Bleeding",
+      "es": "Sangrado",
+      "slug": "kw_Bleeding",
+      "category": "keyword"
+    },
+    {
+      "en": "Detonate",
+      "es": "Detonate",
+      "slug": "Detonate",
+      "category": "skill"
+    },
+    {
+      "en": "Exposure",
+      "es": "Exposición",
+      "slug": "kw_Exposure",
+      "category": "keyword"
+    },
+    {
+      "en": "Ignite I",
+      "es": "Quemadura I",
+      "slug": "Ignite_I",
+      "category": "support"
+    },
+    {
+      "en": "Incision",
+      "es": "Incision",
+      "slug": "kw_Incision",
+      "category": "keyword"
+    },
+    {
+      "en": "Isolated",
+      "es": "Aislado",
+      "slug": "kw_Isolated",
+      "category": "keyword"
+    },
+    {
+      "en": "Poison I",
+      "es": "Veneno I",
+      "slug": "Poison_I",
+      "category": "support"
+    },
+    {
+      "en": "Rearm II",
+      "es": "Rearmar II",
+      "slug": "Rearm_II",
+      "category": "support"
+    },
+    {
+      "en": "Recently",
+      "es": "Recientemente",
+      "slug": "kw_Recently",
+      "category": "keyword"
+    },
+    {
+      "en": "Remnants",
+      "es": "Remanentes",
+      "slug": "kw_Remnants",
+      "category": "keyword"
+    },
+    {
+      "en": "Strength",
+      "es": "Fuerza",
+      "slug": "kw_Strength",
+      "category": "keyword"
+    },
+    {
+      "en": "Stun III",
+      "es": "Aturdimiento III",
+      "slug": "Stun_III",
+      "category": "support"
+    },
+    {
+      "en": "Tireless",
+      "es": "Incansable",
+      "slug": "Tireless",
+      "category": "support"
+    },
+    {
+      "en": "Warcries",
+      "es": "Gritos de guerra",
+      "slug": "kw_Warcries",
+      "category": "keyword"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Enraged",
+      "es": "Enfurecido",
+      "slug": "kw_Enraged",
+      "category": "keyword"
+    },
+    {
+      "en": "Evasion",
+      "es": "Evasion",
+      "slug": "kw_Evasion",
+      "category": "keyword"
+    },
+    {
+      "en": "Hazards",
+      "es": "Peligros",
+      "slug": "kw_Hazards",
+      "category": "keyword"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Minions",
+      "es": "Esbirros",
+      "slug": "kw_Minions",
+      "category": "keyword"
+    },
+    {
+      "en": "Phasing",
+      "es": "Traspasar",
+      "slug": "kw_Phasing",
+      "category": "keyword"
+    },
+    {
+      "en": "Pin III",
+      "es": "Retención III",
+      "slug": "Pin_III",
+      "category": "support"
+    },
+    {
+      "en": "Rearm I",
+      "es": "Rearmar I",
+      "slug": "Rearm_I",
+      "category": "support"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Freeze",
+      "es": "Congelamiento",
+      "slug": "kw_Freeze",
+      "category": "keyword"
+    },
+    {
+      "en": "Frozen",
+      "es": "Congelado",
+      "slug": "kw_Frozen",
+      "category": "keyword"
+    },
+    {
+      "en": "Ignite",
+      "es": "Quemadura",
+      "slug": "kw_Ignite",
+      "category": "keyword"
+    },
+    {
+      "en": "Muster",
+      "es": "Congregación",
+      "slug": "Muster",
+      "category": "support"
+    },
+    {
+      "en": "Pierce",
+      "es": "Perforar",
+      "slug": "kw_Pierce",
+      "category": "keyword"
+    },
+    {
+      "en": "Pin II",
+      "es": "Retención II",
+      "slug": "Pin_II",
+      "category": "support"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Syzygy",
+      "es": "Sizigia",
+      "slug": "Syzygy",
+      "category": "support"
+    },
+    {
+      "en": "Totems",
+      "es": "Totems",
+      "slug": "kw_Totems",
+      "category": "keyword"
+    },
+    {
+      "en": "Chain",
+      "es": "Encadenar",
+      "slug": "kw_Chain",
+      "category": "keyword"
+    },
+    {
+      "en": "Combo",
+      "es": "Combo",
+      "slug": "kw_Combo",
+      "category": "keyword"
+    },
+    {
+      "en": "Guard",
+      "es": "Protección",
+      "slug": "kw_Guard",
+      "category": "keyword"
+    },
+    {
+      "en": "Melee",
+      "es": "Cuerpo a cuerpo",
+      "slug": "kw_Melee",
+      "category": "keyword"
+    },
+    {
+      "en": "Pin I",
+      "es": "Retener I",
+      "slug": "Pin_I",
+      "category": "support"
+    },
+    {
+      "en": "Shock",
+      "es": "Electrocución",
+      "slug": "kw_Shock",
+      "category": "keyword"
+    },
+    {
+      "en": "Stuns",
+      "es": "Aturde",
+      "slug": "kw_Stuns",
+      "category": "keyword"
+    },
+    {
+      "en": "Mark",
+      "es": "Señal",
+      "slug": "kw_Mark",
+      "category": "keyword"
+    },
+    {
+      "en": "Rage",
+      "es": "Furia",
+      "slug": "kw_Rage",
+      "category": "keyword"
+    },
+    {
+      "en": "Stun",
+      "es": "Aturdimiento",
+      "slug": "kw_Stun",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s43_b182",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Frostfire: Now consumes all Freeze consumptions on the enemy to deal 25% more Ignite Damage, plus 25% more Ignite Damage per Freeze consumption consumed."
+    },
+    {
+      "id": "s43_b183",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Frozen Spite: Can now Support any Skill that Hits Enemies, instead of only Attacks."
+    },
+    {
+      "id": "s43_b184",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Gambleshot: No longer has Projectiles from Supported Skills deal 15% Less Damage, and now has a 120% Cost Multiplier (previously 100%)."
+    },
+    {
+      "id": "s43_b185",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Garukhan's Resolve: Is now in the Combo Finisher Family. It now requires 12 Combo to use Supported Skills."
+    },
+    {
+      "id": "s43_b186",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Haemocrystals: No longer causes Supported Skills to consume Bleeding, and Triggers the Skill which creates the crystals when hitting a bleeding enemy instead. Is now considered a Fragment Skill and triggered Haemocrystals now behave as a Fragment. Now have a base radius of 1.5 metres (previously 1.0)."
+    },
+    {
+      "id": "s43_b187",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Harmonic Remnants I: Now grants Remnants created by Supported Skills can be collected from 40% further away (previously 35%)."
+    },
+    {
+      "id": "s43_b188",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Harmonic Remnants II: Now grants Remnants created by Supported Skills can be collected from 60% further away (previously 35%), and no longer grants 20% chance for Supported Skills to create an additional Remnant."
+    },
+    {
+      "id": "s43_b189",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Heightened Charges: Now grants Benefits from Consuming Charges for Supported Skill have 25% Chance to be doubled (previously 20%)."
+    },
+    {
+      "id": "s43_b190",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Heightened Curse: Is now a Tier 5 Support Gem."
+    },
+    {
+      "id": "s43_b191",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Hexbloom: Is now a Tier 2 Support Gem."
+    },
+    {
+      "id": "s43_b192",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Holy Descent: Now grants Supported Skills create Consecrated Ground for 8 seconds on landing (previously 4)."
+    },
+    {
+      "id": "s43_b193",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Ice Bite I: Can now support Skills you use or Trigger yourself (previously only those you use yourself). Now has gain 25% of Damage as Cold Damage for 6 seconds on Freezing an Enemy with Supported Skills (previously 5 seconds), and now has 50% more Buff duration when Freezing a Unique Enemy."
+    },
+    {
+      "id": "s43_b194",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Ice Bite II: Can now support Skills you use or Trigger yourself (previously only those you use yourself). Now has 50% more Buff duration when Freezing a Unique Enemy."
+    },
+    {
+      "id": "s43_b195",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Ignite I: Now grants Supported Skills have 30% more Flammability Magnitude (previously 100%), and Ignites from Supported Skills deal Damage 20% faster."
+    },
+    {
+      "id": "s43_b196",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Ignite II: Now grants Supported Skills have 40% more Flammability Magnitude (previously 150%), and Ignites from Supported Skills deal Damage 25% faster."
+    },
+    {
+      "id": "s43_b197",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Ignite III: Now grants Supported Skills have 50% more Flammability Magnitude (previously 200%), and Ignites from Supported Skills deal Damage 30% faster (previously 15%)."
+    },
+    {
+      "id": "s43_b198",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Impending Doom: Now grants Trigger Doom Blast when targets Cursed by Supported Skills are killed, instead of Trigger Doom Blast when Curses from Supported Skills expire."
+    },
+    {
+      "id": "s43_b199",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Incision: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b200",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Inexorable Critical I: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b201",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Inexorable Critical II: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b202",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Inhibitor: Has been reworked, and has been renamed to Charge Inhibitor. It now Supports any Skill you use or Trigger yourself, causing them to deal more Damage if you have a Charge, but prevents them from consuming Charges."
+    },
+    {
+      "id": "s43_b203",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Innervate: Now has Gain 25% of Damage as Lightning Damage for 5 seconds when shocking or electrocuting an enemy with Supported Skills, instead of when killing a shocked enemy."
+    },
+    {
+      "id": "s43_b204",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Jagged Ground I: Now has a Base Duration of 8 seconds (previously 4 seconds)."
+    },
+    {
+      "id": "s43_b205",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Jagged Ground II: Has been renamed to Tectonic Ground."
+    },
+    {
+      "id": "s43_b206",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Lighting Penetration: Can no longer be obtained, existing items have been converted into the new Elemental Penetration Support."
+    },
+    {
+      "id": "s43_b207",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Long Fuse I and II: No longer has the condition that Grenades from Supported Skills cannot explode before the end of their Detonation Time. This means you can detonate them early for bonus damage."
+    },
+    {
+      "id": "s43_b208",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Mana Flare: Now only supports Skills you use yourself."
+    },
+    {
+      "id": "s43_b209",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Mark for Death: Now grants Enemies you Mark with Supported Skills take 30% increased Armour Break (previously Hits against targets Marked by Supported Skills Break Armour equal to 10% of Physical damage dealt)."
+    },
+    {
+      "id": "s43_b210",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Mark for Death II: Now grants Enemies you Mark with Supported Skills take 40% increased Armour Break (previously Hits against targets Marked by Supported Skills Break Armour equal to 15% of Physical damage dealt)."
+    },
+    {
+      "id": "s43_b211",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Medved's Felling: Has been reworked, it now grants Supported Skills gain Medved's Felling if able to pay the cost of 1% of maximum Life per 5 Rage. Medved's Felling grants Supported Skills 20% of maximum Rage on Melee hit, and 5% increased Attack Speed per 5 Rage."
+    },
+    {
+      "id": "s43_b212",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Morgana's Tempest: No longer has Supported Skills have 35% less Damage."
+    },
+    {
+      "id": "s43_b213",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Muster: No longer grants Supported Minions deal 7% more Damage for each different type of Reviving Minion you have summoned. It instead now grants Supported Undead Minions deal 7% more Damage for each different type of Undead Reviving Minion you have summoned."
+    },
+    {
+      "id": "s43_b214",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Mysticism I: Has been reworked, it now grants You have Mysticism while on full Energy Shield while a Supported Skill is active. Mysticism is a buff that grants 15% more Spell Damage and Mana costs are Converted to Energy Shield costs."
+    },
+    {
+      "id": "s43_b215",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Mysticism II: Has been reworked, it now grants You have Mysticism while on full Energy Shield while a Supported Skill is active, and 35% increased effect of Mysticism while a Supported Skill is active."
+    },
+    {
+      "id": "s43_b216",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Nova Projectiles II: Has been renamed Burst Nova, and now adds a 4 second cooldown (previously 8)."
+    },
+    {
+      "id": "s43_b217",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Olroth's Conviction: Now has Supported Skills Cost +500 Runic Ward, instead of Supported Skills Gain 100% of Life and Mana Cost as Extra Runic Ward Cost."
+    },
+    {
+      "id": "s43_b218",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Overcharge: Has been renamed to Overamplification."
+    },
+    {
+      "id": "s43_b219",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Overreach: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b220",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Perfection: The Perfection buff now stacks up to 3 times (previously 4), granting 8% more Damage per stack (previously 5%)."
+    },
+    {
+      "id": "s43_b221",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Persistent Ground I: Is now a Tier 3 Support (previously Tier 2)."
+    },
+    {
+      "id": "s43_b222",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Persistent Ground II: Is now a Tier 5 Support (previously Tier 3)."
+    },
+    {
+      "id": "s43_b223",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Persistent Ground III: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b224",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Pin I: Has been renamed to Pin."
+    },
+    {
+      "id": "s43_b225",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Pin II: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b226",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Pin III: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b227",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Pinpoint Critical: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b228",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Poison I, II, and III: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b229",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Poison Spores: The Pustule Explosion now Deals 38-110% Attack Damage at gem levels 1-20 (previously 38-119%). Now has a Cooldown of 1 second (previously 0.1 second). The Pustule Explosion has been changed to allow for smoother progression when gaining gem levels. Previously the per level poison damage required for the pustules to detonate faster could result in players forgoing levelling up their Poison Spores support as pustules would take too long to Detonate. While this can still occur this has been significantly improved."
+    },
+    {
+      "id": "s43_b230",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Potent Exposure: Now grants 30% increased Effect of Exposure (previously 20%)."
+    },
+    {
+      "id": "s43_b231",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Practical Magic I: Now grants Gain 15% more Spell damage for 8 seconds on Heavy Stunning an enemy with Supported Skills (previously increased spell damage)."
+    },
+    {
+      "id": "s43_b232",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Practical Magic II: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b233",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Practiced Combo: Now grants 50% chance to build an additional Combo on hit (previously 40%)."
+    },
+    {
+      "id": "s43_b234",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Profanity II: Has been renamed to Pervasive Profanity."
+    },
+    {
+      "id": "s43_b235",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Projectile Acceleration I: No longer grants Supported Skills have 40% more Projectile Speed. It instead now grants Supported Skills have 40% increased Projectile Speed."
+    },
+    {
+      "id": "s43_b236",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Projectile Acceleration II: Has been renamed to Phasing. It no longer grants Supported Skills have 40% more Projectile Speed, or Projectiles from Supported Skills have 40% chance to Pierce an Enemy. It instead now grants Supported Skills have 40% increased Projectile Speed, and Projectiles from Supported Skills cannot collide with enemies within 6 metres."
+    },
+    {
+      "id": "s43_b237",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Projectile Acceleration III: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b238",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Projectile Deceleration I: Has been renamed Heavy Projectiles I, and now additionally grants Projectiles from Supported Skills deal 10% more Damage."
+    },
+    {
+      "id": "s43_b239",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Projectile Deceleration II: Has been renamed Heavy Projectiles II, and now additionally grants Projectiles from Supported Skills deal 15% more Damage."
+    },
+    {
+      "id": "s43_b240",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Punch Through: Now applies Easy Target at a magnitude of 15% (previously 3% per metre of Expected Knockback Distance)."
+    },
+    {
+      "id": "s43_b241",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Pursuit III: Now grants Supported Skills deal 35% more Melee Damage if you have Damaged an Enemy with a Projectile Attack Hit Recently. It no longer grants Supported Skills deal 30% more Melee Damage if you have Damaged an Enemy with a Projectile Attack Hit in the last two seconds."
+    },
+    {
+      "id": "s43_b242",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Raging Cry: Is now part of the Enraged Warcry family."
+    },
+    {
+      "id": "s43_b243",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rakiata's Flow: Now only Supports empowered Spells or Attacks (previously Supported any Skill that hit)."
+    },
+    {
+      "id": "s43_b244",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rapid Attacks II: Now grants 20% increased Attack Speed (previously 25%)."
+    },
+    {
+      "id": "s43_b245",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rapid Attacks III: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b246",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Rapid Attacks III: Has been renamed to Frantic Rapid Attacks."
+    },
+    {
+      "id": "s43_b247",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Ratha's Assault: Is no longer in the Rapid Attacks Category, which will allow it to be paired with Rapid Attacks Support Gems. No longer grants 10% increased Attack Speed."
+    },
+    {
+      "id": "s43_b248",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rearm I: Now a Tier 1 Support Gem (previously Tier 3). Now grants 25% Surpassing Chance for Hazards to rearm after they are triggered (previously 20% chance)."
+    },
+    {
+      "id": "s43_b249",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rearm II: Now grants 35% Surpassing Chance for Hazards to rearm after they are triggered (previously 30% chance)."
+    },
+    {
+      "id": "s43_b250",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Refraction III: Has been renamed to Subjugation. It now provides Enemies within radius of Supported Banners have 2% Elemental Exposure per 1000 player Armour, up to a maximum of 50%. It no longer provides Supported Banners apply Refractive Dissolution to Enemies in their radius, or Refractive Dissolution applies 2% Elemental Exposure per 1000 player Armour, up to 80%. The maximum Elemental Exposure applied has been reduced but otherwise functions the same."
+    },
+    {
+      "id": "s43_b251",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Reinforced Totems I and II: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b252",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Remnant Potency I: Now grants 25% increased Remnant Effect (previously 20%), and is now a Tier 3 Support (previously Tier 2)."
+    },
+    {
+      "id": "s43_b253",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Remnant Potency II: Has been renamed to Remnant Resonance Support. Now has 40% increased Remnant Effect occurring after 5 seconds (previously 30% after 4 seconds), and is now a Tier 5 Support (previously Tier 3)."
+    },
+    {
+      "id": "s43_b254",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Remnant Potency III: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b255",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rending Apex: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b256",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Retaliate I: Has been reworked and now grants Supported Skills deal 35% more Attack Damage while you have Stun Buildup (previously Supported Skills deal up to 40% more Attack Damage, scaling up as your Stun Bar increases)."
+    },
+    {
+      "id": "s43_b257",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Retaliate II: Has been reworked and now grants Supported Skills deal 40% more Attack Damage while you have Stun Buildup (previously Supported Skills deal up to 40% more Attack Damage, scaling up as your Stun Bar increases)."
+    },
+    {
+      "id": "s43_b258",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Retreat III: Now provides Supported Skills deal 35% more Projectile Damage if you have Damaged an Enemy with a Melee Hit Recently (previously Supported Skills deal 30% more Projectile Damage if you have Damaged an Enemy with a Melee Hit in the last two seconds)."
+    },
+    {
+      "id": "s43_b259",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Ricochet I: Now grants Projectiles from Supported Skills have 75% chance to Chain an additional time from terrain (previously 40%), and now has a Cost Multiplier of 120% (previously 100%)."
+    },
+    {
+      "id": "s43_b260",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Ricochet II: Now grants Projectiles from Supported Skills have 100% chance to Chain an additional time from terrain (previously 50%), and now has a Cost Multiplier of 120% (previously 100%)."
+    },
+    {
+      "id": "s43_b261",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rip: Now grants Remnants created this way increased Life Regeneration rate by 10% for 8 seconds when collected, up to a maximum of 100% (previously 5 seconds)."
+    },
+    {
+      "id": "s43_b262",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rising Tempest: Now states Supported Skills deal 12% more Elemental Damage for each Elemental Type of Skills used in the past 8 seconds, rather than Supported Skills deal 12% more Elemental Damage for each Skill used Recently of a different Elemental type. The underlying functionality has not changed, but now tracks skill uses for twice as long."
+    },
+    {
+      "id": "s43_b263",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Searing Flame I: Now provides Supported Skills deal 10% less Damage with Hits (previously 25%), and 50% more Magnitude of Ignite inflicted with Supported Skills (previously 75% more)."
+    },
+    {
+      "id": "s43_b264",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Searing Flame II: Now provides Supported Skills deal 20% less Damage with Hits (previously 30%), and 75% more Magnitude of Ignite inflicted with Supported Skills (previously 100% more)."
+    },
+    {
+      "id": "s43_b265",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Second Wind I, II, and III: Now specifies it Supports non-instant Skills you use yourself, instead of stating it cannot Support Meta, instant, or Triggered Skills, or Skills used by Minions. This is purely a description change."
+    },
+    {
+      "id": "s43_b266",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Selfless Remnants: Is now a Tier 5 Support (previously Tier 2)."
+    },
+    {
+      "id": "s43_b267",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Spectral Volley: No longer has Supported Skills deal 60% less Damage when not fired from Spectral Projectiles, and now has Supported Skills deal 20% less Damage when fired from Spectral Projectiles (previously 20% more)."
+    },
+    {
+      "id": "s43_b268",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Splinter Totem I: No longer has Totems created by Supported Skills have 10% less Skill Speed for each time they have splintered, or Totems created by Supported Skills have 20% less maximum Life for each time they have splintered."
+    },
+    {
+      "id": "s43_b269",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Splinter Totem II: No longer has Totems created by Supported Skills have 7% less Skill Speed for each time they have splintered, or Totems created by Supported Skills have 15% less maximum Life for each time they have splintered."
+    },
+    {
+      "id": "s43_b270",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Skittering Stone I: Skittering Stone Minions now have a duration of 20 seconds (previously 10). Each Earthen Formation created by Supported Skills now Triggers Skittering Stones when shattered (previously after killing 5 Enemies). The Minion behaviour has been improved, allowing them to aggro onto enemies more consistently."
+    },
+    {
+      "id": "s43_b271",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Skittering Stone II: Each Earthen Formation created by Supported Skills now Triggers Skittering Stones when shattered (previously after killing 5 Enemies), and Skittering Stone now creates 1 Skittering Stone (previously 2). The Minion behaviour has been improved, allowing them to aggro onto enemies more consistently."
+    },
+    {
+      "id": "s43_b272",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Stoicism I: Now grants 4% more Damage every second (previously 1%)."
+    },
+    {
+      "id": "s43_b273",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Stoicism II: Now grants 5% more Damage every second (previously 2%)."
+    },
+    {
+      "id": "s43_b274",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Stomping Ground: Triggered Shockwaves no longer have Attack Damage of this skill is 50% of Default Attack Damage. It now instead scales with the level of the parent gem, dealing Weapon Damage of 50-156% at levels 1-20."
+    },
+    {
+      "id": "s43_b275",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Stormfire: Now grants Ignite on Targets Shocked by Supported Skills deals 25% of Fire Damage as Additional Lightning Damage (previously 20%)."
+    },
+    {
+      "id": "s43_b276",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Streamlined Rounds: Now grants 50% less Damage (previously 60%), and 30% less Reload Speed (previously 50%)."
+    },
+    {
+      "id": "s43_b277",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Stun III: Has been renamed to Relentless Stun."
+    },
+    {
+      "id": "s43_b278",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Styrn's Mountain: Now grants 25% More Stun Threshold for Heavy Stuns while using Supported skills (previously 50%)."
+    },
+    {
+      "id": "s43_b279",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Supercritical: Now grants Supported Skills have 75% Increased Critical Damage Bonus (previously 100%)."
+    },
+    {
+      "id": "s43_b280",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Swift Affliction I and II: Now grant 30% more Damaging Ailment magnitude in addition to their other effects."
+    },
+    {
+      "id": "s43_b281",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Swift Affliction III: Has been renamed to Acute Affliction."
+    },
+    {
+      "id": "s43_b282",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Syzygy: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b283",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Tasalio's Rhythm: Supported Skills now deal 15% more Damage for each stack of Tasalio's Rhythm (previously 10%), and have a 50% shorter Perfect Timing window for each stack of Tasalio's Rhythm (previously 30%). Now stacks up to 3 times (previously 5)."
+    },
+    {
+      "id": "s43_b284",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Tectonic Slams: Now grants 35% Less damage with Aftershocks (previously 45%)."
+    },
+    {
+      "id": "s43_b285",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Thrill of the Kill: Has been renamed to Thrill of the Kill I, and now grants Gain 25% of Damage as Lightning Damage (previously only for Attacks)."
+    },
+    {
+      "id": "s43_b286",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Thrill of the Kill II: Now grants Gain 25% of Damage as Lightning Damage (previously only for Attacks)."
+    },
+    {
+      "id": "s43_b287",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Tireless: Now supports Skills which Empower a specific number of other Skill uses (previously only Warcries)."
+    },
+    {
+      "id": "s43_b288",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Uhtred's Constellation: Can no longer Support Triggered Gems. Now has a cost multiplier of 150% (previously 100%)."
+    },
+    {
+      "id": "s43_b289",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Uhtred's Rite: Now grants Supported Skills 20% more Damage if you've used a Life Flask in the past 8 seconds (previously during flask effect), and 20% increased Mana Cost Efficiency if you've used a Mana Flask in the past 8 seconds (previously during Flask Effect)."
+    },
+    {
+      "id": "s43_b290",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Upheaval II: Has been renamed to Seismic Upheaval."
+    },
+    {
+      "id": "s43_b291",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Upwelling I and II: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b292",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Urgent Totems III: Can no longer be obtained."
+    },
+    {
+      "id": "s43_b293",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Uul Netol's Embrace: Now Breaks Armour equal to 5% of Chaos Damage dealt by Supported Skills (previously 20%)."
+    },
+    {
+      "id": "s43_b294",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Vanguard I: Now scales with the level of the parent gem. It now grants 10-66 Guard when you Stun an enemy (previously 2 per 10 Strength), and 10-200 Guard when heavy Stunning (previously 4 per 10 Strength)."
+    },
+    {
+      "id": "s43_b295",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Vanguard II: Now scales with the level of the parent gem. It now grants 10-66 Guard when you Stun an enemy (previously 2 per 10 Strength), and 15-300 Guard when heavy Stunning (previously 6 per 10 Strength)."
+    },
+    {
+      "id": "s43_b296",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Volatility: Can no longer be obtained, and existing items will be deleted upon logging in."
+    },
+    {
+      "id": "s43_b297",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Volcanic Eruption: The Triggered Skill no longer has Attack Damage of this skill is 20% of Default Attack Damage, instead now scaling with the level of the Supported Skill, dealing 20-62% of Weapon Damage at level 20."
+    },
+    {
+      "id": "s43_b298",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Volt: Now grants 4 Voltaic Charge per meter Travelled up to a maximum of 40 (previously 2, up to a maximum of 30), and now additionally grants 1 Chain per 40 Voltaic Charge."
+    },
+    {
+      "id": "s43_b299",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Vorana's Siege: Now grants 25% More Damage with Hits against Isolated targets (previously 20%)."
+    },
+    {
+      "id": "s43_b300",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Wardbound Minions: No longer has the Repeatable tag, and now has the Cold tag."
+    },
+    {
+      "id": "s43_b301",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Window of Opportunity II: Now grants 45% more damage when released with Perfect Timing (previously 35%), and no longer grants Deflection Rating equal to 15% of Evasion Rating for 8 seconds."
+    },
+    {
+      "id": "s43_b302",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Withering Touch: No longer has Supported Skills deal 25% less Damage."
+    },
+    {
+      "id": "s43_b303",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Xibaqua's Rending: Explosion deals base Fire Damage equal to 10% of the Corpse's Maximum Life (previously 6%), and now has a radius of 2 metres (previously 1.5)"
+    }
+  ]
+}

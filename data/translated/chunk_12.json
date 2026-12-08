@@ -1,0 +1,494 @@
+{
+  "chunkId": "chunk_12",
+  "sections": [],
+  "items": [
+    {
+      "id": "s43_b182",
+      "text_es": "{{Frostfire|Fuego helado}}: Ahora consume todos los consumos de {{kw_Freeze|Congelamiento}} del enemigo para infligir un 25% más de daño de {{kw_Ignite|Quemadura}}, más un 25% más de daño de {{kw_Ignite|Quemadura}} por cada consumo de {{kw_Freeze|Congelamiento}} consumido."
+    },
+    {
+      "id": "s43_b183",
+      "text_es": "{{Frozen_Spite|Rencor helado}}: Ahora puede asistir a cualquier habilidad que golpee a los enemigos, en lugar de solo a los ataques."
+    },
+    {
+      "id": "s43_b184",
+      "text_es": "{{Gambleshot|Disparo de azar}}: Ya no hace que los proyectiles de las habilidades asistidas inflijan un 15% menos de daño y ahora tiene un Multiplicador de costo del 120% (antes 100%)."
+    },
+    {
+      "id": "s43_b185",
+      "text_es": "{{Garukhans_Resolve|Resolución de Garukhan}}: Ahora pertenece a la familia de remates de {{kw_Combo|Combo}}. Ahora requiere 12 de {{kw_Combo|Combo}} para usar las habilidades asistidas."
+    },
+    {
+      "id": "s43_b186",
+      "text_es": "{{Haemocrystals|Hemocristales}}: Ya no hace que las habilidades asistidas consuman {{kw_Bleeding|Sangrado}}, sino que activa la habilidad que crea los cristales al golpear a un enemigo con {{kw_Bleeding|Sangrado}}. Ahora se considera una habilidad de fragmento y los {{Haemocrystals|Hemocristales}} activados ahora se comportan como un fragmento. Ahora tienen un radio base de 1.5 metros (antes 1.0)."
+    },
+    {
+      "id": "s43_b187",
+      "text_es": "{{Harmonic_Remnants_I|Remanentes armónicos I}}: Ahora permite recoger los {{kw_Remnants|Remanentes}} creados por las habilidades asistidas desde un 40% más lejos (antes 35%)."
+    },
+    {
+      "id": "s43_b188",
+      "text_es": "{{Harmonic_Remnants_II|Remanentes armónicos II}}: Ahora permite recoger los {{kw_Remnants|Remanentes}} creados por las habilidades asistidas desde un 60% más lejos (antes 35%) y ya no otorga un 20% de probabilidad de que las habilidades asistidas creen un remanente adicional."
+    },
+    {
+      "id": "s43_b189",
+      "text_es": "{{Heightened_Charges|Cargas potenciadas}}: Ahora otorga un 25% de probabilidad de duplicar los beneficios de consumir {{kw_Charges|Cargas}} para la habilidad asistida (antes 20%)."
+    },
+    {
+      "id": "s43_b190",
+      "text_es": "{{Heightened_Curse|Maldición mejorada}}: Ahora es una gema de asistencia de grado 5."
+    },
+    {
+      "id": "s43_b191",
+      "text_es": "Floración de maleficios: Ahora es una gema de asistencia de grado 2."
+    },
+    {
+      "id": "s43_b192",
+      "text_es": "{{Holy_Descent|Descenso sagrado}}: Las habilidades asistidas ahora crean {{kw_Consecrated_Ground|Suelo consagrado}} durante 8 segundos al aterrizar (antes 4)."
+    },
+    {
+      "id": "s43_b193",
+      "text_es": "{{Ice_Bite_I|Mordida de hielo I}}: Ahora puede asistir a habilidades que uses o actives tú mismo (antes solo las que usabas tú mismo). Ahora otorga un 25% del daño como {{kw_Cold_Damage|Daño de hielo}} durante 6 segundos al congelar a un enemigo con las habilidades asistidas (antes 5 segundos) y ahora tiene un 50% más de duración del efecto beneficioso al congelar a un enemigo único."
+    },
+    {
+      "id": "s43_b194",
+      "text_es": "{{Ice_Bite_II|Mordida de hielo II}}: Ahora puede asistir a habilidades que uses o actives tú mismo (antes solo las que usabas tú mismo). Ahora tiene un 50% más de duración del efecto beneficioso al congelar a un enemigo único."
+    },
+    {
+      "id": "s43_b195",
+      "text_es": "{{Ignite_I|Quemadura I}}: Las habilidades asistidas ahora tienen un 30% más de magnitud de {{kw_Flammability|Inflamabilidad}} (antes 100%) y las quemaduras de las habilidades asistidas infligen daño un 20% más rápido."
+    },
+    {
+      "id": "s43_b196",
+      "text_es": "{{Ignite_II|Quemadura II}}: Las habilidades asistidas ahora tienen un 40% más de magnitud de {{kw_Flammability|Inflamabilidad}} (antes 150%) y las quemaduras de las habilidades asistidas infligen daño un 25% más rápido."
+    },
+    {
+      "id": "s43_b197",
+      "text_es": "{{Ignite_III|Quemadura III}}: Las habilidades asistidas ahora tienen un 50% más de magnitud de {{kw_Flammability|Inflamabilidad}} (antes 200%) y las quemaduras de las habilidades asistidas infligen daño un 30% más rápido (antes 15%)."
+    },
+    {
+      "id": "s43_b198",
+      "text_es": "{{Impending_Doom|Perdición inminente}}: Ahora activa Explosión de perdición cuando mueren los objetivos malditos por las habilidades asistidas, en lugar de cuando expiran las maldiciones de las habilidades asistidas."
+    },
+    {
+      "id": "s43_b199",
+      "text_es": "{{kw_Incision|Incision}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b200",
+      "text_es": "{{Inexorable_Critical_I|Crítico inexorable I}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b201",
+      "text_es": "{{Inexorable_Critical_II|Crítico inexorable II}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b202",
+      "text_es": "{{Inhibitor|Inhibidor}}: Se ha rediseñado y ahora se llama {{Inhibitor|Inhibidor}} de {{kw_Charges|Cargas}}. Ahora asiste a cualquier habilidad que uses o actives tú mismo y hace que inflija más daño si tienes una carga, pero impide que consuma {{kw_Charges|Cargas}}."
+    },
+    {
+      "id": "s43_b203",
+      "text_es": "{{Innervate|Irrigar}}: Ahora otorga un 25% del daño como {{kw_Lightning_Damage|Daño de rayo}} durante 5 segundos al electrocutar o aplicar {{kw_Shock|Electrocución}} acumulada a un enemigo con las habilidades asistidas, en lugar de al matar a un enemigo electrocutado."
+    },
+    {
+      "id": "s43_b204",
+      "text_es": "{{Jagged_Ground_I|Suelo irregular I}}: Ahora tiene una duración base de 8 segundos (antes 4 segundos)."
+    },
+    {
+      "id": "s43_b205",
+      "text_es": "{{Jagged_Ground_II|Suelo irregular II}}: Ahora se llama Suelo tectónico."
+    },
+    {
+      "id": "s43_b206",
+      "text_es": "Penetración de rayo: Ya no se puede obtener. Los objetos existentes se han convertido en la nueva asistencia {{Elemental_Penetration|Elemental Penetration}}."
+    },
+    {
+      "id": "s43_b207",
+      "text_es": "{{Long_Fuse_I|Mecha larga I}} y II: Ya no tiene la condición que impedía que las granadas de las habilidades asistidas explotaran antes de que terminase su {{kw_Detonation_Time|Tiempo de detonación}}. Esto permite detonarlas antes para obtener daño adicional."
+    },
+    {
+      "id": "s43_b208",
+      "text_es": "{{Mana_Flare|Destello de maná}}: Ahora solo asiste a habilidades que uses tú mismo."
+    },
+    {
+      "id": "s43_b209",
+      "text_es": "{{Mark_for_Death|Señal de muerte}}: Los enemigos a los que aplicas una {{kw_Mark|Señal}} con las habilidades asistidas ahora reciben una {{kw_Armour_Break|Rotura de armadura}} aumentada un 30% (antes los golpes contra los objetivos señalados por las habilidades asistidas rompían una cantidad de {{kw_Armour|Armadura}} equivalente al 10% del daño físico infligido)."
+    },
+    {
+      "id": "s43_b210",
+      "text_es": "{{Mark_for_Death_II|Señal de muerte II}}: Los enemigos a los que aplicas una {{kw_Mark|Señal}} con las habilidades asistidas ahora reciben una {{kw_Armour_Break|Rotura de armadura}} aumentada un 40% (antes los golpes contra los objetivos señalados por las habilidades asistidas rompían una cantidad de {{kw_Armour|Armadura}} equivalente al 15% del daño físico infligido)."
+    },
+    {
+      "id": "s43_b211",
+      "text_es": "{{Medveds_Felling|Sentimiento de Medved}}: Se ha rediseñado. Las habilidades asistidas ahora obtienen {{Medveds_Felling|Sentimiento de Medved}} si pueden pagar el costo del 1% de la vida máxima por cada 5 de {{kw_Rage|Furia}}. {{Medveds_Felling|Sentimiento de Medved}} otorga a las habilidades asistidas un 20% de la {{kw_Rage|Furia}} máxima al golpear {{kw_Melee|Cuerpo a cuerpo}} y una velocidad de ataque aumentada un 5% por cada 5 de {{kw_Rage|Furia}}."
+    },
+    {
+      "id": "s43_b212",
+      "text_es": "{{Morganas_Tempest|Tempestad de Morgana}}: Ya no hace que las habilidades asistidas inflijan un 35% menos de daño."
+    },
+    {
+      "id": "s43_b213",
+      "text_es": "{{Muster|Congregación}}: Ya no hace que los {{kw_Minions|Esbirros}} asistidos inflijan un 7% más de daño por cada tipo diferente de esbirro que revive que hayas invocado. En su lugar, ahora hace que los {{kw_Minions|Esbirros}} no muertos asistidos inflijan un 7% más de daño por cada tipo diferente de esbirro no muerto que revive que hayas invocado."
+    },
+    {
+      "id": "s43_b214",
+      "text_es": "{{Mysticism_I|Misticismo I}}: Se ha rediseñado. Ahora tienes Misticismo mientras tienes el {{kw_Energy_Shield|Escudo de energía}} lleno y una habilidad asistida está activa. Misticismo es un efecto beneficioso que otorga un 15% más de daño de hechizos y convierte los costos de maná en costos de {{kw_Energy_Shield|Escudo de energía}}."
+    },
+    {
+      "id": "s43_b215",
+      "text_es": "{{Mysticism_II|Misticismo II}}: Se ha rediseñado. Ahora tienes Misticismo mientras tienes el {{kw_Energy_Shield|Escudo de energía}} lleno y una habilidad asistida está activa, y el efecto de Misticismo está aumentado un 35% mientras una habilidad asistida está activa."
+    },
+    {
+      "id": "s43_b216",
+      "text_es": "{{Nova_Projectiles_II|Proyectiles de nova II}}: Ahora se llama Nova explosiva y añade un tiempo de recarga de 4 segundos (antes 8)."
+    },
+    {
+      "id": "s43_b217",
+      "text_es": "{{Olroths_Conviction|Convicción de Olroth}}: Las habilidades asistidas ahora cuestan +500 de {{kw_Runic_Ward|Barrera rúnica}}, en lugar de obtener el 100% del costo de vida y maná como costo adicional de {{kw_Runic_Ward|Barrera rúnica}}."
+    },
+    {
+      "id": "s43_b218",
+      "text_es": "{{Overcharge|Sobrecarga}}: Ahora se llama Sobreamplificación."
+    },
+    {
+      "id": "s43_b219",
+      "text_es": "{{Overreach|Extensión excesiva}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b220",
+      "text_es": "{{Perfection|Perfección}}: El efecto beneficioso de {{Perfection|Perfección}} ahora se acumula hasta 3 veces (antes 4) y otorga un 8% más de daño por acumulación (antes 5%)."
+    },
+    {
+      "id": "s43_b221",
+      "text_es": "{{Persistent_Ground_I|Suelo persistente I}}: Ahora es una asistencia de grado 3 (antes grado 2)."
+    },
+    {
+      "id": "s43_b222",
+      "text_es": "{{Persistent_Ground_II|Suelo persistente II}}: Ahora es una asistencia de grado 5 (antes grado 3)."
+    },
+    {
+      "id": "s43_b223",
+      "text_es": "{{Persistent_Ground_III|Suelo persistente III}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b224",
+      "text_es": "{{Pin_I|Retener I}}: Ahora se llama Retención."
+    },
+    {
+      "id": "s43_b225",
+      "text_es": "{{Pin_II|Retención II}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b226",
+      "text_es": "{{Pin_III|Retención III}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b227",
+      "text_es": "{{Pinpoint_Critical|Detectar punto crítico}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b228",
+      "text_es": "{{Poison_I|Veneno I}}, II, y III: Ya no se pueden obtener."
+    },
+    {
+      "id": "s43_b229",
+      "text_es": "{{Poison_Spores|Esporas venenosas}}: La explosión de pústulas ahora inflige un 38-110% de daño de ataque en los niveles de gema 1-20 (antes 38-119%). Ahora tiene un tiempo de recarga de 1 segundo (antes 0.1 segundo). Se ha modificado la explosión de pústulas para permitir una progresión más fluida al subir el nivel de la gema. Antes, el daño de {{kw_Poison|Veneno}} por nivel necesario para que las pústulas detonaran más rápido podía llevar a los jugadores a no subir el nivel de su asistencia {{Poison_Spores|Esporas venenosas}}, porque las pústulas tardaban demasiado en detonar. Aunque esto aún puede ocurrir, se ha mejorado considerablemente."
+    },
+    {
+      "id": "s43_b230",
+      "text_es": "{{Potent_Exposure|Exposición potente}}: Ahora otorga un efecto de {{kw_Exposure|Exposición}} aumentado un 30% (antes 20%)."
+    },
+    {
+      "id": "s43_b231",
+      "text_es": "{{Practical_Magic_I|Magia práctica I}}: Ahora otorga un 15% más de daño de hechizos durante 8 segundos al aturdir fuertemente a un enemigo con las habilidades asistidas (antes daño de hechizos aumentado)."
+    },
+    {
+      "id": "s43_b232",
+      "text_es": "{{Practical_Magic_II|Magia práctica II}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b233",
+      "text_es": "{{Practiced_Combo|Combo practicado}}: Ahora otorga un 50% de probabilidad de generar un {{kw_Combo|Combo}} adicional al golpear (antes 40%)."
+    },
+    {
+      "id": "s43_b234",
+      "text_es": "{{Profanity_II|Obscenidad II}}: Ahora se llama Obscenidad generalizada."
+    },
+    {
+      "id": "s43_b235",
+      "text_es": "{{Projectile_Acceleration_I|Aceleración de proyectiles I}}: Ya no otorga un 40% más de velocidad de proyectiles a las habilidades asistidas. En su lugar, ahora otorga una velocidad de proyectiles aumentada un 40% a las habilidades asistidas."
+    },
+    {
+      "id": "s43_b236",
+      "text_es": "{{Projectile_Acceleration_II|Aceleración de proyectiles II}}: Ahora se llama {{kw_Phasing|Traspasar}}. Ya no otorga un 40% más de velocidad de proyectiles a las habilidades asistidas ni un 40% de probabilidad de que los proyectiles de las habilidades asistidas perforen a un enemigo. En su lugar, ahora otorga una velocidad de proyectiles aumentada un 40% a las habilidades asistidas e impide que los proyectiles de las habilidades asistidas colisionen con enemigos situados a menos de 6 metros."
+    },
+    {
+      "id": "s43_b237",
+      "text_es": "{{Projectile_Acceleration_III|Aceleración de proyectiles III}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b238",
+      "text_es": "{{Projectile_Deceleration_I|Desaceleración de proyectiles I}}: Ahora se llama Proyectiles pesados I y, además, hace que los proyectiles de las habilidades asistidas inflijan un 10% más de daño."
+    },
+    {
+      "id": "s43_b239",
+      "text_es": "{{Projectile_Deceleration_II|Desaceleración de proyectiles II}}: Ahora se llama Proyectiles pesados II y, además, hace que los proyectiles de las habilidades asistidas inflijan un 15% más de daño."
+    },
+    {
+      "id": "s43_b240",
+      "text_es": "{{Punch_Through|Golpe contundente}}: Ahora aplica {{kw_Easy_Target|Objetivo fácil}} con una magnitud del 15% (antes 3% por cada metro de distancia de {{kw_Expected_Knockback|Empuje esperado}})."
+    },
+    {
+      "id": "s43_b241",
+      "text_es": "{{Pursuit_III|Persecución III}}: Las habilidades asistidas ahora infligen un 35% más de daño {{kw_Melee|Cuerpo a cuerpo}} si has dañado a un enemigo con un golpe de ataque de proyectiles {{kw_Recently|Recientemente}}. Ya no hace que las habilidades asistidas inflijan un 30% más de daño {{kw_Melee|Cuerpo a cuerpo}} si has dañado a un enemigo con un golpe de ataque de proyectiles en los últimos dos segundos."
+    },
+    {
+      "id": "s43_b242",
+      "text_es": "{{Raging_Cry|Grito enfurecedor}}: Ahora forma parte de la familia de {{kw_Warcries|Gritos de guerra}} enfurecidos."
+    },
+    {
+      "id": "s43_b243",
+      "text_es": "{{Rakiatas_Flow|Flujo de Rakiata}}: Ahora solo asiste a hechizos o ataques potenciados (antes asistía a cualquier habilidad que golpease)."
+    },
+    {
+      "id": "s43_b244",
+      "text_es": "{{Rapid_Attacks_II|Ataques rápidos II}}: Ahora otorga una velocidad de ataque aumentada un 20% (antes 25%)."
+    },
+    {
+      "id": "s43_b245",
+      "text_es": "{{Rapid_Attacks_III|Ataques rápidos III}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b246",
+      "text_es": "{{Rapid_Attacks_III|Ataques rápidos III}}: Ahora se llama Ataques rápidos frenéticos."
+    },
+    {
+      "id": "s43_b247",
+      "text_es": "{{Rathas_Assault|Ataque de Ratha}}: Ya no pertenece a la categoría de Ataques rápidos, lo que permitirá combinarla con las {{kw_Support_Gems|Gemas de asistencia}} de Ataques rápidos. Ya no otorga una velocidad de ataque aumentada un 10%."
+    },
+    {
+      "id": "s43_b248",
+      "text_es": "{{Rearm_I|Rearmar I}}: Ahora es una gema de asistencia de grado 1 (antes grado 3). Ahora otorga un 25% de probabilidad excedente de que los {{kw_Hazards|Peligros}} se rearmen después de activarse (antes 20% de probabilidad)."
+    },
+    {
+      "id": "s43_b249",
+      "text_es": "{{Rearm_II|Rearmar II}}: Ahora otorga un 35% de probabilidad excedente de que los {{kw_Hazards|Peligros}} se rearmen después de activarse (antes 30% de probabilidad)."
+    },
+    {
+      "id": "s43_b250",
+      "text_es": "{{Refraction_III|Refracción III}}: Ahora se llama Subyugación. Ahora los enemigos dentro del radio de los estandartes asistidos tienen un 2% de {{kw_Exposure|Exposición}} elemental por cada 1000 de {{kw_Armour|Armadura}} del jugador, hasta un {{kw_Maximum|Máximo}} del 50%. Ya no hace que los estandartes asistidos apliquen Disolución refractiva a los enemigos dentro de su radio ni que Disolución refractiva aplique un 2% de {{kw_Exposure|Exposición}} elemental por cada 1000 de {{kw_Armour|Armadura}} del jugador, hasta un 80%. Se ha reducido la {{kw_Exposure|Exposición}} elemental máxima aplicada, pero el resto de su funcionamiento es el mismo."
+    },
+    {
+      "id": "s43_b251",
+      "text_es": "{{Reinforced_Totems_I|Tótems reforzados I}} y II: Ya no se pueden obtener."
+    },
+    {
+      "id": "s43_b252",
+      "text_es": "{{Remnant_Potency_I|Potencia de remanentes I}}: Ahora otorga un efecto de los {{kw_Remnants|Remanentes}} aumentado un 25% (antes 20%) y es una asistencia de grado 3 (antes grado 2)."
+    },
+    {
+      "id": "s43_b253",
+      "text_es": "{{Remnant_Potency_II|Potencia de remanentes II}}: Ahora se llama Asistencia de {{kw_Resonance|Resonancia}} de {{kw_Remnants|Remanentes}}. Ahora tiene un efecto de los {{kw_Remnants|Remanentes}} aumentado un 40% que se produce tras 5 segundos (antes 30% tras 4 segundos) y es una asistencia de grado 5 (antes grado 3)."
+    },
+    {
+      "id": "s43_b254",
+      "text_es": "{{Remnant_Potency_III|Potencia de remanentes III}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b255",
+      "text_es": "{{Rending_Apex|Alfa desgarrador}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b256",
+      "text_es": "{{Retaliate_I|Represalia I}}: Se ha rediseñado. Las habilidades asistidas ahora infligen un 35% más de daño de ataque mientras tienes acumulación de {{kw_Stun|Aturdimiento}} (antes las habilidades asistidas infligían hasta un 40% más de daño de ataque, que aumentaba a medida que se llenaba tu barra de {{kw_Stun|Aturdimiento}})."
+    },
+    {
+      "id": "s43_b257",
+      "text_es": "{{Retaliate_II|Represalia II}}: Se ha rediseñado. Las habilidades asistidas ahora infligen un 40% más de daño de ataque mientras tienes acumulación de {{kw_Stun|Aturdimiento}} (antes las habilidades asistidas infligían hasta un 40% más de daño de ataque, que aumentaba a medida que se llenaba tu barra de {{kw_Stun|Aturdimiento}})."
+    },
+    {
+      "id": "s43_b258",
+      "text_es": "{{Retreat_III|Retirada III}}: Las habilidades asistidas ahora infligen un 35% más de daño de proyectiles si has dañado a un enemigo con un golpe {{kw_Melee|Cuerpo a cuerpo}} {{kw_Recently|Recientemente}} (antes las habilidades asistidas infligían un 30% más de daño de proyectiles si habías dañado a un enemigo con un golpe {{kw_Melee|Cuerpo a cuerpo}} en los últimos dos segundos)."
+    },
+    {
+      "id": "s43_b259",
+      "text_es": "{{Ricochet_I|Rebote I}}: Los proyectiles de las habilidades asistidas ahora tienen un 75% de probabilidad de encadenarse una vez más desde el terreno (antes 40%) y ahora tiene un Multiplicador de costo del 120% (antes 100%)."
+    },
+    {
+      "id": "s43_b260",
+      "text_es": "{{Ricochet_II|Rebote II}}: Los proyectiles de las habilidades asistidas ahora tienen un 100% de probabilidad de encadenarse una vez más desde el terreno (antes 50%) y ahora tiene un Multiplicador de costo del 120% (antes 100%)."
+    },
+    {
+      "id": "s43_b261",
+      "text_es": "Desgarrar: Los {{kw_Remnants|Remanentes}} creados de esta forma ahora otorgan una tasa de regeneración de vida aumentada un 10% durante 8 segundos al recogerlos, hasta un {{kw_Maximum|Máximo}} del 100% (antes 5 segundos)."
+    },
+    {
+      "id": "s43_b262",
+      "text_es": "{{Rising_Tempest|Tempestad creciente}}: Ahora indica que las habilidades asistidas infligen un 12% más de daño elemental por cada tipo elemental de las habilidades usadas en los últimos 8 segundos, en lugar de indicar que las habilidades asistidas infligen un 12% más de daño elemental por cada habilidad de un tipo elemental diferente usada {{kw_Recently|Recientemente}}. El funcionamiento subyacente no ha cambiado, pero ahora registra los usos de habilidades durante el doble de tiempo."
+    },
+    {
+      "id": "s43_b263",
+      "text_es": "{{Searing_Flame_I|Llama abrasadora I}}: Las habilidades asistidas ahora infligen un 10% menos de daño con golpes (antes 25%) y las quemaduras infligidas con las habilidades asistidas tienen un 50% más de magnitud (antes 75% más)."
+    },
+    {
+      "id": "s43_b264",
+      "text_es": "{{Searing_Flame_II|Llama abrasadora II}}: Las habilidades asistidas ahora infligen un 20% menos de daño con golpes (antes 30%) y las quemaduras infligidas con las habilidades asistidas tienen un 75% más de magnitud (antes 100% más)."
+    },
+    {
+      "id": "s43_b265",
+      "text_es": "{{Second_Wind_I|Segundo aliento I}}, II, y III: Ahora especifica que asiste a habilidades no instantáneas que uses tú mismo, en lugar de indicar que no puede asistir a habilidades meta, instantáneas o de activación, ni a habilidades usadas por {{kw_Minions|Esbirros}}. Es únicamente un cambio de descripción."
+    },
+    {
+      "id": "s43_b266",
+      "text_es": "{{Selfless_Remnants|Remanentes altruistas}}: Ahora es una asistencia de grado 5 (antes grado 2)."
+    },
+    {
+      "id": "s43_b267",
+      "text_es": "{{Spectral_Volley|Salva espectral}}: Ya no hace que las habilidades asistidas inflijan un 60% menos de daño cuando no se disparan desde proyectiles espectrales y ahora hace que las habilidades asistidas inflijan un 20% menos de daño cuando se disparan desde proyectiles espectrales (antes 20% más)."
+    },
+    {
+      "id": "s43_b268",
+      "text_es": "{{Splinter_Totem_I|Tótem de astillas I}}: Ya no hace que los tótems creados por las habilidades asistidas tengan un 10% menos de {{kw_Skill_Speed|Velocidad de habilidades}} por cada vez que se hayan dividido ni un 20% menos de vida máxima por cada vez que se hayan dividido."
+    },
+    {
+      "id": "s43_b269",
+      "text_es": "{{Splinter_Totem_II|Tótem de astillas II}}: Ya no hace que los tótems creados por las habilidades asistidas tengan un 7% menos de {{kw_Skill_Speed|Velocidad de habilidades}} por cada vez que se hayan dividido ni un 15% menos de vida máxima por cada vez que se hayan dividido."
+    },
+    {
+      "id": "s43_b270",
+      "text_es": "{{Skittering_Stone_I|Roca escurridiza I}}: Los {{kw_Minions|Esbirros}} de Roca escurridiza ahora duran 20 segundos (antes 10). Cada formación de tierra creada por las habilidades asistidas ahora activa Rocas escurridizas al hacerse añicos (antes tras matar a 5 enemigos). Se ha mejorado el comportamiento de los {{kw_Minions|Esbirros}} para que puedan atraer la agresividad de los enemigos de forma más consistente."
+    },
+    {
+      "id": "s43_b271",
+      "text_es": "{{Skittering_Stone_II|Roca escurridiza II}}: Cada formación de tierra creada por las habilidades asistidas ahora activa Rocas escurridizas al hacerse añicos (antes tras matar a 5 enemigos), y Roca escurridiza ahora crea 1 Roca escurridiza (antes 2). Se ha mejorado el comportamiento de los {{kw_Minions|Esbirros}} para que puedan atraer la agresividad de los enemigos de forma más consistente."
+    },
+    {
+      "id": "s43_b272",
+      "text_es": "{{Stoicism_I|Estoicismo I}}: Ahora otorga un 4% más de daño cada segundo (antes 1%)."
+    },
+    {
+      "id": "s43_b273",
+      "text_es": "{{Stoicism_II|Estoicismo II}}: Ahora otorga un 5% más de daño cada segundo (antes 2%)."
+    },
+    {
+      "id": "s43_b274",
+      "text_es": "{{Stomping_Ground|Pisotón}}: Las ondas de choque activadas ya no tienen un daño de ataque de esta habilidad equivalente al 50% del {{kw_Default_Attack_Damage|Daño del ataque básico}}. En su lugar, ahora escala con el nivel de la gema de origen e inflige un 50-156% de daño de arma en los niveles 1-20."
+    },
+    {
+      "id": "s43_b275",
+      "text_es": "{{Stormfire|Fuego eléctrico}}: Las quemaduras sobre los objetivos electrocutados por las habilidades asistidas ahora infligen un 25% del {{kw_Fire_Damage|Daño de fuego}} como {{kw_Lightning_Damage|Daño de rayo}} adicional (antes 20%)."
+    },
+    {
+      "id": "s43_b276",
+      "text_es": "{{Streamlined_Rounds|Saetas aerodinámicas}}: Ahora otorga un 50% menos de daño (antes 60%) y un 30% menos de velocidad de recarga (antes 50%)."
+    },
+    {
+      "id": "s43_b277",
+      "text_es": "{{Stun_III|Aturdimiento III}}: Ahora se llama {{kw_Stun|Aturdimiento}} implacable."
+    },
+    {
+      "id": "s43_b278",
+      "text_es": "{{Styrns_Mountain|Montaña de Styrn}}: Ahora otorga un 25% más de umbral de {{kw_Stun|Aturdimiento}} para los aturdimientos fuertes mientras usas las habilidades asistidas (antes 50%)."
+    },
+    {
+      "id": "s43_b279",
+      "text_es": "{{Supercritical|Supercrítico}}: Las habilidades asistidas ahora tienen una {{kw_Critical_Damage_Bonus|Bonificación de daño crítico}} aumentada un 75% (antes 100%)."
+    },
+    {
+      "id": "s43_b280",
+      "text_es": "{{Swift_Affliction_I|Aflicción veloz I}} y II: Ahora otorgan un 30% más de magnitud de los estados alterados dañinos, además de sus otros efectos."
+    },
+    {
+      "id": "s43_b281",
+      "text_es": "{{Swift_Affliction_III|Aflicción veloz III}}: Ahora se llama Aflicción aguda."
+    },
+    {
+      "id": "s43_b282",
+      "text_es": "{{Syzygy|Sizigia}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b283",
+      "text_es": "{{Tasalios_Rhythm|Ritmo de Tasalio}}: Las habilidades asistidas ahora infligen un 15% más de daño por cada acumulación de {{Tasalios_Rhythm|Ritmo de Tasalio}} (antes 10%) y tienen una ventana de {{kw_Perfect_Timing|Momento perfecto}} un 50% más corta por cada acumulación de {{Tasalios_Rhythm|Ritmo de Tasalio}} (antes 30%). Ahora se acumula hasta 3 veces (antes 5)."
+    },
+    {
+      "id": "s43_b284",
+      "text_es": "{{Tectonic_Slams|Embates tectónicos}}: Ahora otorga un 35% menos de daño con {{kw_Aftershocks|Réplicas}} (antes 45%)."
+    },
+    {
+      "id": "s43_b285",
+      "text_es": "{{Thrill_of_the_Kill|Emoción asesina}}: Ahora se llama {{Thrill_of_the_Kill|Emoción asesina}} I y otorga un 25% del daño como {{kw_Lightning_Damage|Daño de rayo}} (antes solo para ataques)."
+    },
+    {
+      "id": "s43_b286",
+      "text_es": "{{Thrill_of_the_Kill_II|Emoción asesina II}}: Ahora otorga un 25% del daño como {{kw_Lightning_Damage|Daño de rayo}} (antes solo para ataques)."
+    },
+    {
+      "id": "s43_b287",
+      "text_es": "{{Tireless|Incansable}}: Ahora asiste a habilidades que potencian una cantidad específica de usos de otras habilidades (antes solo {{kw_Warcries|Gritos de guerra}})."
+    },
+    {
+      "id": "s43_b288",
+      "text_es": "{{Uhtreds_Constellation|Constelación de Uhtred}}: Ya no puede asistir a gemas activadas. Ahora tiene un Multiplicador de costo del 150% (antes 100%)."
+    },
+    {
+      "id": "s43_b289",
+      "text_es": "{{Uhtreds_Rite|Rito de Uhtred}}: Ahora otorga a las habilidades asistidas un 20% más de daño si has usado un frasco de vida en los últimos 8 segundos (antes durante el efecto del frasco) y una {{kw_Efficiency|Eficiencia}} del costo de maná aumentada un 20% si has usado un frasco de maná en los últimos 8 segundos (antes durante el efecto del frasco)."
+    },
+    {
+      "id": "s43_b290",
+      "text_es": "{{Upheaval_II|Agitación II}}: Ahora se llama Agitación sísmica."
+    },
+    {
+      "id": "s43_b291",
+      "text_es": "{{Upwelling_I|Afloramiento I}} y II: Ya no se pueden obtener."
+    },
+    {
+      "id": "s43_b292",
+      "text_es": "{{Urgent_Totems_III|Tótems urgentes III}}: Ya no se puede obtener."
+    },
+    {
+      "id": "s43_b293",
+      "text_es": "Abrazo de Uul-Netol: Ahora rompe una cantidad de {{kw_Armour|Armadura}} equivalente al 5% del {{kw_Chaos_Damage|Daño de caos}} infligido por las habilidades asistidas (antes 20%)."
+    },
+    {
+      "id": "s43_b294",
+      "text_es": "{{Vanguard_I|Vanguardia I}}: Ahora escala con el nivel de la gema de origen. Ahora otorga 10-66 de {{kw_Guard|Protección}} al aturdir a un enemigo (antes 2 por cada 10 de {{kw_Strength|Fuerza}}) y 10-200 de {{kw_Guard|Protección}} al aturdir fuertemente (antes 4 por cada 10 de {{kw_Strength|Fuerza}})."
+    },
+    {
+      "id": "s43_b295",
+      "text_es": "{{Vanguard_II|Vanguardia II}}: Ahora escala con el nivel de la gema de origen. Ahora otorga 10-66 de {{kw_Guard|Protección}} al aturdir a un enemigo (antes 2 por cada 10 de {{kw_Strength|Fuerza}}) y 15-300 de {{kw_Guard|Protección}} al aturdir fuertemente (antes 6 por cada 10 de {{kw_Strength|Fuerza}})."
+    },
+    {
+      "id": "s43_b296",
+      "text_es": "{{kw_Volatility|Volatilidad}}: Ya no se puede obtener y los objetos existentes se eliminarán al iniciar sesión."
+    },
+    {
+      "id": "s43_b297",
+      "text_es": "{{Volcanic_Eruption|Erupción volcánica}}: La habilidad activada ya no tiene un daño de ataque de esta habilidad equivalente al 20% del {{kw_Default_Attack_Damage|Daño del ataque básico}}. En su lugar, ahora escala con el nivel de la habilidad asistida e inflige un 20-62% de daño de arma en el nivel 20."
+    },
+    {
+      "id": "s43_b298",
+      "text_es": "Voltio: Ahora otorga 4 de carga voltaica por cada metro recorrido, hasta un {{kw_Maximum|Máximo}} de 40 (antes 2, hasta un {{kw_Maximum|Máximo}} de 30), y ahora otorga, además, 1 encadenamiento por cada 40 de carga voltaica."
+    },
+    {
+      "id": "s43_b299",
+      "text_es": "{{Voranas_Siege|Asedio de Vorana}}: Ahora otorga un 25% más de daño con golpes contra objetivos aislados (antes 20%)."
+    },
+    {
+      "id": "s43_b300",
+      "text_es": "{{Wardbound_Minions|Esbirros de barrera}}: Ya no tiene la etiqueta Repetible y ahora tiene la etiqueta Hielo."
+    },
+    {
+      "id": "s43_b301",
+      "text_es": "{{Window_of_Opportunity_II|Ventana de oportunidad II}}: Ahora otorga un 45% más de daño al soltar con {{kw_Perfect_Timing|Momento perfecto}} (antes 35%) y ya no otorga un índice de desvío equivalente al 15% del índice de evasión durante 8 segundos."
+    },
+    {
+      "id": "s43_b302",
+      "text_es": "{{Withering_Touch|Toque marchitante}}: Ya no hace que las habilidades asistidas inflijan un 25% menos de daño."
+    },
+    {
+      "id": "s43_b303",
+      "text_es": "{{Xibaquas_Rending|Desgarro de Xibaqua}}: La explosión inflige un {{kw_Fire_Damage|Daño de fuego}} base equivalente al 10% de la vida máxima del cadáver (antes 6%) y ahora tiene un radio de 2 metros (antes 1.5)."
+    }
+  ]
+}

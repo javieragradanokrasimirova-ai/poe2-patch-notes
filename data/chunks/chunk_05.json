@@ -1,0 +1,757 @@
+{
+  "chunkId": "chunk_05",
+  "sections": [
+    {
+      "id": "s09",
+      "title_en": "Player Changes"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Elemental Ailment Threshold",
+      "es": "Umbral de los estados alterados elementales",
+      "slug": "kw_Elemental_Ailment_Threshold",
+      "category": "keyword"
+    },
+    {
+      "en": "Energy Shield Recharge Rate",
+      "es": "Velocidad de recarga del escudo de energía",
+      "slug": "kw_Energy_Shield_Recharge_Rate",
+      "category": "keyword"
+    },
+    {
+      "en": "Cooldown Recovery Rate",
+      "es": "Velocidad de recuperación del enfriamiento",
+      "slug": "kw_Cooldown_Recovery_Rate",
+      "category": "keyword"
+    },
+    {
+      "en": "Extra Lightning Damage",
+      "es": "Daño de rayo extra",
+      "slug": "kw_Extra_Lightning_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit Of The Primate",
+      "es": "Espíritu del primate",
+      "slug": "kw_Spirit_Of_The_Primate",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit Of The Serpent",
+      "es": "Espíritu de la serpiente",
+      "slug": "kw_Spirit_Of_The_Serpent",
+      "category": "keyword"
+    },
+    {
+      "en": "Extra Chaos Damage",
+      "es": "Daño de caos extra",
+      "slug": "kw_Extra_Chaos_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit Of The Bear",
+      "es": "Espíritu del oso",
+      "slug": "kw_Spirit_Of_The_Bear",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit Of The Boar",
+      "es": "Espíritu del jabalí",
+      "slug": "kw_Spirit_Of_The_Boar",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit Of The Stag",
+      "es": "Espíritu del ciervo",
+      "slug": "kw_Spirit_Of_The_Stag",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit Of The Wolf",
+      "es": "Espíritu del lobo",
+      "slug": "kw_Spirit_Of_The_Wolf",
+      "category": "keyword"
+    },
+    {
+      "en": "Archon of Undeath",
+      "es": "Arconte de la no muerte",
+      "slug": "kw_Archon_of_Undeath",
+      "category": "keyword"
+    },
+    {
+      "en": "Critical Weakness",
+      "es": "Debilidad crítica",
+      "slug": "kw_Critical_Weakness",
+      "category": "keyword"
+    },
+    {
+      "en": "Decimating Strike",
+      "es": "Golpe aniquilador",
+      "slug": "kw_Decimating_Strike",
+      "category": "keyword"
+    },
+    {
+      "en": "Extra Cold Damage",
+      "es": "Daño de hielo extra",
+      "slug": "kw_Extra_Cold_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit Of The Cat",
+      "es": "Espíritu del gato",
+      "slug": "kw_Spirit_Of_The_Cat",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit Of The Owl",
+      "es": "Espíritu del búho",
+      "slug": "kw_Spirit_Of_The_Owl",
+      "category": "keyword"
+    },
+    {
+      "en": "Totemic Greatclub",
+      "es": "Garrote totémico",
+      "slug": "Totemic_Greatclub",
+      "category": "base"
+    },
+    {
+      "en": "Spirit Of The Ox",
+      "es": "Espíritu del buey",
+      "slug": "kw_Spirit_Of_The_Ox",
+      "category": "keyword"
+    },
+    {
+      "en": "Temporary Minion",
+      "es": "Esbirro temporal",
+      "slug": "kw_Temporary_Minion",
+      "category": "keyword"
+    },
+    {
+      "en": "Corrupted Blood",
+      "es": "Sangre corrupta",
+      "slug": "kw_Corrupted_Blood",
+      "category": "keyword"
+    },
+    {
+      "en": "Physical Damage",
+      "es": "Daño físico",
+      "slug": "kw_Physical_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Soul Extraction",
+      "es": "Soul Extraction",
+      "slug": "Soul_Extraction",
+      "category": "skill"
+    },
+    {
+      "en": "Sundered Armour",
+      "es": "Armadura fisurada",
+      "slug": "kw_Sundered_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Increased Life",
+      "es": "Vida aumentada",
+      "slug": "kw_Increased_Life",
+      "category": "keyword"
+    },
+    {
+      "en": "Profane Ritual",
+      "es": "Ritual profano",
+      "slug": "Profane_Ritual",
+      "category": "skill"
+    },
+    {
+      "en": "Critical Hits",
+      "es": "Impactos críticos",
+      "slug": "kw_Critical_Hits",
+      "category": "keyword"
+    },
+    {
+      "en": "Essence Drain",
+      "es": "Drenar esencia",
+      "slug": "Essence_Drain",
+      "category": "skill"
+    },
+    {
+      "en": "Jagged Ground",
+      "es": "Suelo irregular",
+      "slug": "kw_Jagged_Ground",
+      "category": "keyword"
+    },
+    {
+      "en": "Arcane Surge",
+      "es": "Sobrecarga arcana",
+      "slug": "kw_Arcane_Surge",
+      "category": "keyword"
+    },
+    {
+      "en": "Armour Break",
+      "es": "Rotura de armadura",
+      "slug": "kw_Armour_Break",
+      "category": "keyword"
+    },
+    {
+      "en": "Chaos Damage",
+      "es": "Daño de caos",
+      "slug": "kw_Chaos_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Ice Crystals",
+      "es": "Cristales de hielo",
+      "slug": "kw_Ice_Crystals",
+      "category": "keyword"
+    },
+    {
+      "en": "Tempest Bell",
+      "es": "Campana de tempestad",
+      "slug": "Tempest_Bell",
+      "category": "skill"
+    },
+    {
+      "en": "Marohi Erqi",
+      "es": "Marohi Erqi",
+      "slug": "Marohi_Erqi",
+      "category": "unique"
+    },
+    {
+      "en": "Resistances",
+      "es": "Resistencias",
+      "slug": "kw_Resistances",
+      "category": "keyword"
+    },
+    {
+      "en": "Skill Speed",
+      "es": "Velocidad de habilidades",
+      "slug": "kw_Skill_Speed",
+      "category": "keyword"
+    },
+    {
+      "en": "Companions",
+      "es": "Compañeros",
+      "slug": "kw_Companions",
+      "category": "keyword"
+    },
+    {
+      "en": "Heavy Stun",
+      "es": "Aturdimiento total",
+      "slug": "kw_Heavy_Stun",
+      "category": "keyword"
+    },
+    {
+      "en": "Hit Damage",
+      "es": "Daño de impactos",
+      "slug": "kw_Hit_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Mana Leech",
+      "es": "Absorción de maná",
+      "slug": "kw_Mana_Leech",
+      "category": "keyword"
+    },
+    {
+      "en": "Volatility",
+      "es": "Volatilidad",
+      "slug": "kw_Volatility",
+      "category": "keyword"
+    },
+    {
+      "en": "Contagion",
+      "es": "Contagio",
+      "slug": "Contagion",
+      "category": "skill"
+    },
+    {
+      "en": "Dreadfist",
+      "es": "Puño del terror",
+      "slug": "Dreadfist",
+      "category": "unique"
+    },
+    {
+      "en": "Life Loss",
+      "es": "Pérdida de vida",
+      "slug": "kw_Life_Loss",
+      "category": "keyword"
+    },
+    {
+      "en": "Bleeding",
+      "es": "Sangrado",
+      "slug": "kw_Bleeding",
+      "category": "keyword"
+    },
+    {
+      "en": "Exposure",
+      "es": "Exposición",
+      "slug": "kw_Exposure",
+      "category": "keyword"
+    },
+    {
+      "en": "Wildfire",
+      "es": "Fuego desatado",
+      "slug": "Wildfire",
+      "category": "support"
+    },
+    {
+      "en": "Withered",
+      "es": "Marchitamiento",
+      "slug": "kw_Withered",
+      "category": "keyword"
+    },
+    {
+      "en": "Debuffs",
+      "es": "Efectos nocivos",
+      "slug": "kw_Debuffs",
+      "category": "keyword"
+    },
+    {
+      "en": "Evasion",
+      "es": "Evasion",
+      "slug": "kw_Evasion",
+      "category": "keyword"
+    },
+    {
+      "en": "Hazards",
+      "es": "Peligros",
+      "slug": "kw_Hazards",
+      "category": "keyword"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Minions",
+      "es": "Esbirros",
+      "slug": "kw_Minions",
+      "category": "keyword"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Freeze",
+      "es": "Congelamiento",
+      "slug": "kw_Freeze",
+      "category": "keyword"
+    },
+    {
+      "en": "Gloves",
+      "es": "Guantes",
+      "slug": "Gloves",
+      "category": "base"
+    },
+    {
+      "en": "Honour",
+      "es": "Honor",
+      "slug": "kw_Honour",
+      "category": "keyword"
+    },
+    {
+      "en": "Ignite",
+      "es": "Quemadura",
+      "slug": "kw_Ignite",
+      "category": "keyword"
+    },
+    {
+      "en": "Impale",
+      "es": "Empalamiento",
+      "slug": "kw_Impale",
+      "category": "keyword"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Combo",
+      "es": "Combo",
+      "slug": "kw_Combo",
+      "category": "keyword"
+    },
+    {
+      "en": "Decay",
+      "es": "Decaimiento",
+      "slug": "Decay",
+      "category": "skill"
+    },
+    {
+      "en": "Limit",
+      "es": "Límite",
+      "slug": "kw_Limit",
+      "category": "keyword"
+    },
+    {
+      "en": "Parry",
+      "es": "Parada",
+      "slug": "kw_Parry",
+      "category": "keyword"
+    },
+    {
+      "en": "Power",
+      "es": "Energía",
+      "slug": "kw_Power",
+      "category": "keyword"
+    },
+    {
+      "en": "Stuns",
+      "es": "Aturde",
+      "slug": "kw_Stuns",
+      "category": "keyword"
+    },
+    {
+      "en": "Stun",
+      "es": "Aturdimiento",
+      "slug": "kw_Stun",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s09_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Adjusted the experience gained throughout the campaign, in order to reduce cases of players becoming underlevelled relative to the monsters they are fighting."
+    },
+    {
+      "id": "s09_b002",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Corrupted Blood mechanic has been reworked. It now is a debuff that causes additional Life Loss when taking damage. By default, a player or monster can only have Corrupted Blood inflicted on them up to half their maximum Life. Losing Life due to taking damage removes an equal amount of Corrupted Blood to double the amount of Life lost. If the damage causes more Life Loss than the amount of Corrupted Blood that can be removed, the excess is not doubled. Excess Life Recovery will harmlessly remove Corrupted Blood. Hits that inflict Corrupted Blood cannot also remove Corrupted Blood."
+    },
+    {
+      "id": "s09_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Added a new mechanic to a number of Chaos skills: Decay. Decay is a Debuff applied by certain Chaos skills such as Contagion, Essence Drain and Profane Ritual which can then be removed by skills that interact with Decay such as Soul Extraction."
+    },
+    {
+      "id": "s09_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Certain effects that only trigger against enemies at full life didn't feel great when playing with friends (or friends in the shape of Companions or Minions), so we've added a new mechanic: Opening Blows. A Hit is considered an Opening Blow if the enemy hit is above a certain life threshold (before the damage of the Hit is applied). For Normal Enemies this threshold is at 65% or higher, Magic enemies at 80%, Rare at 90% and Unique at 95%. This new Keyword can be found on items like Marohi Erqi Unique Totemic Greatclub, which now has 'Opening Blows Heavy Stun enemies' (previously 'Heavy Stuns Enemies that are on Full Life'), or on Decimating Strike, which now reads 'Opening Blows remove between 5% and 30% of Life, before the Damage of the Hit is applied'."
+    },
+    {
+      "id": "s09_b005",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Poison now has a base duration of 4 seconds (previously 2)."
+    },
+    {
+      "id": "s09_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Introduced Necrotic Poison, a special kind of Poison that does not count towards the maximum number of Poisons that can simultaneously affect a target (and otherwise behaves the same as regular Poison)."
+    },
+    {
+      "id": "s09_b007",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Gas Clouds now always inflict a single Necrotic Poison that remains on the target for as long as they're in the cloud. They no longer repeatedly inflict new poisons while targets stay in the cloud. A target cannot be affected by multiple poisons from Gas Clouds at once."
+    },
+    {
+      "id": "s09_b008",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The base Magnitude of Bleeding is now Physical damage per second equal to 30% of the Pre-mitigation Physical damage of the Hit that inflicted it (previously 15%)."
+    },
+    {
+      "id": "s09_b009",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Bleeding now has a base duration of 8 seconds on Monsters (previously 5 seconds). Players and Minions are not affected by this change."
+    },
+    {
+      "id": "s09_b010",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The base duration of Ignite is now 5 seconds (previously 4 seconds)."
+    },
+    {
+      "id": "s09_b011",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Ignites inflicted by skills supported by Wildfire, and other similar effects, now spread every 0.5 seconds (from 1 second)."
+    },
+    {
+      "id": "s09_b012",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Arcane Surge Buff now lasts for 8 seconds (previously 4)."
+    },
+    {
+      "id": "s09_b013",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "The Volatility buff is no longer obtainable. All sources of it have been removed, and support gems relating to it will be deleted upon logging in."
+    },
+    {
+      "id": "s09_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Exposure now applies -30% to Elemental Resistances if not otherwise specified (previously -20%)."
+    },
+    {
+      "id": "s09_b015",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "In the Trial of the Sekhemas, damage dealt to Ward now causes Honour loss."
+    },
+    {
+      "id": "s09_b016",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "You can now have up to a maximum of 6 Charm Slots (previously 3)."
+    },
+    {
+      "id": "s09_b017",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Critical Weakness Debuff now grants +1% to Total Critical Hit Chance (previously Base Critical Hit Chance), meaning that it no longer scales with percentage modifiers to the Hit's Critical Hit Chance. It now lasts 8 seconds by default (previously 4), and now has a maximum of 10 stacks (previously 20)."
+    },
+    {
+      "id": "s09_b018",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Armour Break and Fully Broken Armour on Enemies now has a base Duration of 15 seconds (previously 12)."
+    },
+    {
+      "id": "s09_b019",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fully Broken Armour now grants 25% increased Physical Damage taken (previously 20%)."
+    },
+    {
+      "id": "s09_b020",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Sundered Armour now grants an additional 25% increased Physical Damage taken (previously 20%)."
+    },
+    {
+      "id": "s09_b021",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Impale is now easier to apply and has new options available on the Passive Skill Tree to further invest in it, but now has a default limit of 20 stacks (previously 60)."
+    },
+    {
+      "id": "s09_b022",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Extracting Impale from a Poisoned target now causes an explosion, dealing unscalable secondary Physical Damage equal to the Impale's stored damage to the target and all other targets within 1.5 metres."
+    },
+    {
+      "id": "s09_b023",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Hits that can inflict Impale are now always prevented from extracting Impale. The Dreadfist Unique Gloves no longer have the Critical Hits cannot Extract Impale modifier, as that is now an automatic consequence of their Critical Hits inflict Impale modifier."
+    },
+    {
+      "id": "s09_b024",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Freeze and Pin can now be Consumed on enemies multiple times before the immobilisation is removed. By default, Normal and Magic Enemies can have their Freeze or Pin Consumed a single time, Rare enemies can have their Freeze or Pin Consumed twice, and Unique monsters three times. Enemies with a Debuff consumed this way will not become immune until the effect has been Consumed enough times to fully remove it. There are also methods available for increasing the number of times you can consume these effects."
+    },
+    {
+      "id": "s09_b025",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "A number of changes have been made to address issues with Flasks. These are primarily motivated by noticing that characters invested into Flasks could get into situations where they were often running out of Life and Mana Flask charges during boss fights. This creates the situation where you cannot use your skills and have little choice but to respawn and try again (or die). This was particularly observed when not playing prominently powerful builds. The goal is to have investment into Flasks be more meaningful by significantly enhancing your Flasks potency and allowing for much better sustain. Investment into Flask Charge sustain should be just as good of an option as investing into Life or Mana Leech as a comparison. Specifics on these changes can be found throughout the Passive Skill Tree Changes, Skill Changes, Unique Item Changes, and Item Changes sections below."
+    },
+    {
+      "id": "s09_b026",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Withered debuff now inflicts 5% increased Damage over time Taken, and can be inflicted up to 10 times (Previously inflicted 5% increased Chaos Damage Taken)."
+    },
+    {
+      "id": "s09_b027",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Jagged Ground now has a base 4 second duration. Active skill descriptions have been updated to reflect this, while Support gems and other sources that have the baseline 4 second duration will now only say they create Jagged Ground with their condition."
+    },
+    {
+      "id": "s09_b028",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Jagged Ground now slows the movement speed of enemies in its area by 40% by default."
+    },
+    {
+      "id": "s09_b029",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Archon of Undeath buff now grants 25% more Undead Minion Damage (previously Minion Damage), 100% increased Cooldown recovery for Undead Minion Command Skills (previously 200% more Cooldown Recovery Rate for Command Skills), and Temporary Minion Skills have 100% more Limit of Minions summoned (unchanged)."
+    },
+    {
+      "id": "s09_b030",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Combo falloff now always occurs after 6 seconds, rather than being set individually by Skill and Support gems."
+    },
+    {
+      "id": "s09_b031",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "While dual wielding, attacks that hit with both weapons in a single use will always use the average attack speed of both weapons. This was previously inconsistent between skills. Skills that alternate weapons between uses still take the attack speed of the individual weapon being used."
+    },
+    {
+      "id": "s09_b032",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "When dual wielding, triggered attacks that are triggered by a weapon hit now consistently use that weapon's damage, and other triggered attacks now consistently alternate weapons."
+    },
+    {
+      "id": "s09_b033",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The Spirit buffs granted by Rite of the Passage or from any other sources on the player have changed. Below are what each Spirit buff now provides:"
+    },
+    {
+      "id": "s09_b033_c01",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Spirit Of The Owl: Players possessed by the Spirit Of The Owl have 25% increased Energy Shield Recharge Rate, 30% increased Damage, and Gain 20% of Damage as Extra Cold Damage. Players will also periodically summon a spiritual Owl that conjures a Freezing and Chilling Cold tornado."
+    },
+    {
+      "id": "s09_b033_c02",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Spirit Of The Serpent: Players possessed by the Spirit Of The Serpent have 20% of Damage as Extra Chaos Damage, 50% increased Magnitude of Poison you inflict, and 30% increased Damage. Players will also be accompanied by Spiritual Snakes that periodically strike enemies with Poisoning Chaos Damage."
+    },
+    {
+      "id": "s09_b033_c03",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Spirit Of The Primate: Players possessed by the Spirit Of The Primate have 30% increased Minion Damage, +23% to Chaos Resistance, and +3% to Maximum Chaos Resistance. Players will also periodically summon a group of spiritual Primates."
+    },
+    {
+      "id": "s09_b033_c04",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Spirit Of The Bear: Players possessed by the Spirit Of The Bear have 30% Increased Life Regeneration Rate, 60% increased Stun Threshold, 60% increased Stun Buildup, and 8% reduced damage taken. Players will also periodically summon a spiritual Bear that uses slam attacks dealing extra Stun Damage."
+    },
+    {
+      "id": "s09_b033_c05",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Spirit Of The Boar: Players possessed by the Spirit Of The Boar Gain 20% of Damage as Extra Physical Damage, 50% increased Magnitude of Bleeding you inflict, and have 8% reduced damage taken. Players will also periodically summon spiritual Boars that explode, dealing Physical Damage and Aggravates Bleeding."
+    },
+    {
+      "id": "s09_b033_c06",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Spirit Of The Ox: Players possessed by the Spirit Of The Ox have 50% reduced Slowing Potency of Debuffs on them, 60% increased Elemental Ailment Threshold and Armour, and 8% reduced damage taken. Players will also periodically summon a spiritual stampede of Oxen that tramples over enemies, and crushing them."
+    },
+    {
+      "id": "s09_b033_c07",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Spirit Of The Wolf: Players possessed by the Spirit Of The Wolf have 10% increased Skill Speed, 5% increased Movement Speed and Break Armour equal to 10% of Hit Damage dealt. Players will also periodically summon a spiritual Wolf which uses a Maiming dash attack."
+    },
+    {
+      "id": "s09_b033_c08",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Spirit Of The Stag: Players possessed by the Spirit Of The Stag have +3% to all Maximum Elemental Resistances, 10% increased Skill Speed, 5% increased Movement Speed and Gain 20% of Damage as Extra Lightning Damage. Players will also periodically summon a spiritual Stag that calls down Shocking Lightning bolts."
+    },
+    {
+      "id": "s09_b033_c09",
+      "kind": "subbullet",
+      "tag": "change",
+      "text_en": "Spirit Of The Cat: Players possessed by the Spirit Of The Cat have 60% increased Evasion Rating, 30% increased Critical Hit chance, 10% increased Skill Speed and 5% increased Movement Speed. Players will also periodically summon a ravaging flurry of spiritual Cats that deal heavy damage to low life enemies."
+    },
+    {
+      "id": "s09_b034",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "If a channelled skill ends or is interrupted without you releasing the input for the skill, it will now only be used again if you release and re-press the input, rather than being used again as soon as possible. Parry is an exception to this behaviour."
+    },
+    {
+      "id": "s09_b035",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "When your character turns immediately after using a skill, they will now smoothly turn during the end of the skill's animation in most cases, rather than snapping to the new direction after the animation finishes."
+    },
+    {
+      "id": "s09_b036",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Most uses of the word Enemy in Skill, Support gem and stat descriptions have been replaced with Target, to clarify that they also work against player-created objects such as Ice Crystals or Tempest Bell. Effects that genuinely only work on enemies have not been changed."
+    },
+    {
+      "id": "s09_b037",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "In the rare cases where a player's Power is relevant, they now have 1 Power (previously 5)."
+    },
+    {
+      "id": "s09_b038",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Companions now have a separate Revival Timer, reviving after 15 seconds. Non-Companion Minions will continue to revive after 7.5 seconds."
+    },
+    {
+      "id": "s09_b039",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Adjustments have been made to existing Hazard skills:"
+    },
+    {
+      "id": "s09_b039_c01",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Hazards can now only be triggered while they are armed."
+    },
+    {
+      "id": "s09_b039_c02",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Hazard duration now only ticks down while they are armed."
+    },
+    {
+      "id": "s09_b039_c03",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Hazards that trigger at the end of their duration no longer ignore arming time."
+    },
+    {
+      "id": "s09_b039_c04",
+      "kind": "subbullet",
+      "tag": null,
+      "text_en": "Hazards that trigger at the end of their duration now no longer reset that duration when rearming, meaning that they will trigger as soon as they are armed again."
+    },
+    {
+      "id": "s09_b040",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Clarified dual wielding behaviour wording in various places to explicitly state that the default behaviour for skills while dual wielding is to alternate weapons on each attack, and that skills which instead hit with both weapons while dual wielding perform two separate hits, not a single combined hit."
+    },
+    {
+      "id": "s09_b041",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Player Minions no longer occasionally move around while idle."
+    },
+    {
+      "id": "s09_b042",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "As a result of the Interludes being removed, existing characters that had a bonus from the Seven Pillar landmark in Qimah no longer have this as it would have been impossible to change, which could have left some characters with downsides that they would never be able to remove (from Alima's Disgrace)."
+    }
+  ]
+}

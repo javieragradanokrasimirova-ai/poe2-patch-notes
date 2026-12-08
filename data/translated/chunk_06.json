@@ -1,0 +1,423 @@
+{
+  "chunkId": "chunk_06",
+  "sections": [
+    {
+      "id": "s10",
+      "title_es": "Cambios en las ascendencias"
+    },
+    {
+      "id": "s11",
+      "title_es": "{{Warbringer|Adalid de guerra}}"
+    },
+    {
+      "id": "s12",
+      "title_es": "{{Smith_of_Kitava|Herrero de Kitava}}"
+    },
+    {
+      "id": "s13",
+      "title_es": "{{Titan|Titan}}"
+    },
+    {
+      "id": "s14",
+      "title_es": "{{Oracle|Oráculo}}"
+    },
+    {
+      "id": "s15",
+      "title_es": "{{Tactician|Estratega}}"
+    },
+    {
+      "id": "s16",
+      "title_es": "Cazador de brujas"
+    },
+    {
+      "id": "s17",
+      "title_es": "{{Gemling_Legionnaire|Legionario gemita}}"
+    }
+  ],
+  "items": [
+    {
+      "id": "s10_b001",
+      "text_es": "Los nodos con varias opciones de las clases de ascendencia se han actualizado para mostrarse como una lista en lugar de las anteriores opciones radiales. Los personajes existentes que tengan estos nodos deberán volver a seleccionar sus opciones."
+    },
+    {
+      "id": "s11_b001",
+      "text_es": "La habilidad pasiva de ascendencia {{Turtle_Charm|Amuleto de tortuga}} ahora hace que recibas el 15% del daño de los impactos bloqueados (antes 20%)."
+    },
+    {
+      "id": "s11_b002",
+      "text_es": "La habilidad pasiva de ascendencia {{Wooden_Wall|Muro de madera}} ahora hace que el 30% del daño de los impactos se descuente de la vida de tu tótem más cercano antes que de la tuya (antes 20%)."
+    },
+    {
+      "id": "s11_b003",
+      "text_es": "La habilidad {{Ancestral_Spirits|Espíritus ancestrales}} que otorga la habilidad pasiva de ascendencia {{Answered_Call|Acudir a la llamada}} ahora tiene efectos adicionales."
+    },
+    {
+      "id": "s11_b004",
+      "text_es": "El lanzador de {{kw_Jade|Jade}} ancestral ahora hace que los enemigos que inmoviliza reciban daño físico aumentado un 20%."
+    },
+    {
+      "id": "s11_b005",
+      "text_es": "El coloso de {{kw_Jade|Jade}} ancestral ahora también otorga a los aliados potenciados por su grito de guerra un 25% de probabilidad excedente de que sus embates causen {{kw_Aftershocks|Réplicas}}."
+    },
+    {
+      "id": "s11_b006",
+      "text_es": "El cuerno de guerra ancestral ahora hace que los aliados a los que potencia inflijan daño de salpicadura con sus golpes."
+    },
+    {
+      "id": "s11_b007",
+      "text_es": "La tortuga de espíritu ancestral ahora hace que obtengas una carga de aguante cada 6 segundos mientras estás dentro de su aura."
+    },
+    {
+      "id": "s11_b008",
+      "text_es": "Las habilidades pasivas pequeñas que proporcionan probabilidad de bloqueo aumentada ahora tienen valores del 8% (antes 6%)."
+    },
+    {
+      "id": "s12_b001",
+      "text_es": "La habilidad {{Fire_Spell_on_Hit|Hechizo de fuego al impactar}} que otorga la habilidad pasiva de ascendencia {{Heat_of_the_Forge|Calor de la forja}} ahora otorga a las habilidades engarzadas daño aumentado un 20–400% en los niveles 1-20. La calidad ahora otorga energía obtenida aumentada un 0-30% (antes 0-15%)."
+    },
+    {
+      "id": "s12_b002",
+      "text_es": "Las armas manifestadas por {{Manifest_Weapon|Manifestar arma}} de la habilidad pasiva de ascendencia {{Living_Weapon|Arma viviente}} se han forjado de nuevo y ahora infligen un 50% más de daño."
+    },
+    {
+      "id": "s13_b001",
+      "text_es": "La habilidad pasiva de ascendencia {{Earthbreaker|Rompesuelos}} ahora otorga un 35% de probabilidad excedente de que las habilidades de embate que usas tú mismo causen una réplica adicional (antes 25%)."
+    },
+    {
+      "id": "s14_b001",
+      "text_es": "La habilidad pasiva de ascendencia {{Harmony_Within|Armonía interior}} ahora también otorga {{kw_Efficiency|Eficiencia}} de costes aumentada un 50% para las habilidades que usan los {{kw_Totems|Totems}}."
+    },
+    {
+      "id": "s14_b002",
+      "text_es": "Los {{kw_Inevitable_Critical_Hits|Impactos críticos inevitables}} que otorga la notable {{Forced_Outcome|Resultado forzado}} ahora tienen un 50% menos de {{kw_Critical_Damage_Bonus|Bonificación de daño crítico}} por cada impacto crítico fallido (antes 30%)."
+    },
+    {
+      "id": "s14_b003",
+      "text_es": "La habilidad pasiva notable {{First_Sting|Primera picadura}} revelada por {{The_Unseen_Path|El camino oculto}} ahora otorga un 50% de probabilidad de aplicar {{kw_Poison|Veneno}} contra enemigos que no están envenenados (antes 30%), y ahora otorga magnitud del {{kw_Poison|Veneno}} que infliges a objetivos que no están envenenados aumentada un 30% (antes 80%)."
+    },
+    {
+      "id": "s15_b001",
+      "text_es": "La habilidad pasiva de ascendencia {{Whoever_Pays_Best|Quien pague mejor}} ahora permite que las habilidades almacenen hasta el doble de su {{kw_Glory|Gloria}} máxima. Ya no otorga que no haya {{kw_Limit|Límite}} en la cantidad de estandartes que puedes colocar, pues ahora este es el comportamiento estándar."
+    },
+    {
+      "id": "s16_b001",
+      "text_es": "La habilidad {{Sorcery_Ward|Barrera mágica}} que otorga la habilidad pasiva de ascendencia {{Obsessive_Rituals|Rituales obsesivos}} ahora permite que la barrera absorba daño elemental equivalente al 30% de tu {{kw_Armour|Armadura}} y tu índice de {{kw_Evasion|Evasion}}, hasta un máximo de 5,000 (antes 32,000)."
+    },
+    {
+      "id": "s17_b001",
+      "text_es": "Se han actualizado los efectos adicionales de calidad que otorga la habilidad pasiva de ascendencia {{Advanced_Thaumaturgy|Taumaturgia avanzada}} para las siguientes habilidades (valores indicados con 20 de calidad):"
+    },
+    {
+      "id": "s17_b001_c01",
+      "text_es": "{{Ancestral_Warrior_Totem|Tótem de guerrero ancestral}}: Ahora tiene velocidad de ataque aumentada un 6% por tótem activo (antes vida de los tótems aumentada un 50%)."
+    },
+    {
+      "id": "s17_b001_c02",
+      "text_es": "{{Arc|Arco eléctrico}}: Los proyectiles infligen un 2% más de daño con impactos por cada {{kw_Chain|Encadenar}} restante (antes 3%)."
+    },
+    {
+      "id": "s17_b001_c03",
+      "text_es": "{{Arctic_Armour|Armadura ártica}}: Ahora tiene {{kw_Armour|Armadura}} aumentada un 5% por fase (antes 20%)."
+    },
+    {
+      "id": "s17_b001_c04",
+      "text_es": "{{Ball_Lightning|Bola de rayos}}: Ahora tiene +10% de probabilidad de disparar 8 proyectiles adicionales en círculo (antes un 30% menos de velocidad de los proyectiles)."
+    },
+    {
+      "id": "s17_b001_c05",
+      "text_es": "{{Barrage|Aluvión}}: Ahora tiene un 10% de probabilidad de no eliminar {{kw_Charges|Cargas}} al usarse (antes 20%)."
+    },
+    {
+      "id": "s17_b001_c06",
+      "text_es": "{{Berserk|Barbarie}}: Ahora tiene +5 de {{kw_Rage|Furia}} máxima (antes +8)."
+    },
+    {
+      "id": "s17_b001_c07",
+      "text_es": "{{Bone_Cage|Jaula de huesos}}: Ahora tiene un 20% más de área de efecto (antes un 40% más de magnitud del {{kw_Bleeding|Sangrado}} infligido)."
+    },
+    {
+      "id": "s17_b001_c08",
+      "text_es": "{{Boneshatter|Destrozahuesos}}: Ahora tiene un 20% más de área de efecto (antes +2m al radio)."
+    },
+    {
+      "id": "s17_b001_c09",
+      "text_es": "{{Bonestorm|Tormenta de huesos}}: Ahora tiene un 60% más de magnitud del {{kw_Impale|Empalamiento}} (antes un 20% de probabilidad de no eliminar {{kw_Charges|Cargas}} al usarse)."
+    },
+    {
+      "id": "s17_b001_c10",
+      "text_es": "{{Briarpatch|Remiendos de espino}}: Ahora tiene un 20% más de área de efecto (antes +0.6m al radio)."
+    },
+    {
+      "id": "s17_b001_c11",
+      "text_es": "{{Cast_on_Critical|Lanzar al infligir impactos críticos}}: Ahora su efecto beneficioso otorga probabilidad de impacto crítico aumentada un 10% (antes 20%)."
+    },
+    {
+      "id": "s17_b001_c12",
+      "text_es": "{{Cast_on_Dodge|Lanzar al esquivar rodando}}: Ahora su efecto beneficioso otorga 0.5 metros a la distancia de la voltereta (antes 1 metro)."
+    },
+    {
+      "id": "s17_b001_c13",
+      "text_es": "{{Charged_Staff|Báculo cargado}}: Ahora tiene un 10% de probabilidad de no eliminar {{kw_Charges|Cargas}} al usarse (antes 20%)."
+    },
+    {
+      "id": "s17_b001_c14",
+      "text_es": "{{Cluster_Grenade|Granada de racimo}}: Ahora obtiene un 10% del daño como {{kw_Cold_Damage|Daño de hielo}} y un 10% del daño como {{kw_Lightning_Damage|Daño de rayo}} (antes {{kw_Detonation_Time|Tiempo de detonación}} reducido un 40%)."
+    },
+    {
+      "id": "s17_b001_c15",
+      "text_es": "{{Conductive_Runes|Runas conductoras}}: Ahora tiene un 20% más de área de efecto (antes +0.6m al radio)."
+    },
+    {
+      "id": "s17_b001_c16",
+      "text_es": "{{Contagion|Contagio}}: Ahora tiene un 20% más de área de efecto (antes 50%)."
+    },
+    {
+      "id": "s17_b001_c17",
+      "text_es": "{{kw_Despair|Desesperación}}: Ahora tiene un 20% más de área de efecto (antes coste de maná reducido un 50%)."
+    },
+    {
+      "id": "s17_b001_c18",
+      "text_es": "{{Detonate_Living|Detonar vivos}}: Ahora tiene un 20% más de área de efecto (antes +0.4m al radio)."
+    },
+    {
+      "id": "s17_b001_c19",
+      "text_es": "{{Ember_Fusillade|Ráfaga de brasas}}: Ahora tiene un 40% menos de duración y un 25% menos de daño (antes duración reducida un 40% y un 20% menos de velocidad de lanzamiento de hechizos)."
+    },
+    {
+      "id": "s17_b001_c20",
+      "text_es": "{{kw_Enfeeble|Debilitar}}: Ahora tiene un 20% más de área de efecto (antes coste de maná reducido un 50%)."
+    },
+    {
+      "id": "s17_b001_c21",
+      "text_es": "{{Explosive_Spear|Lanza explosiva}}: Ahora obtiene un 25% del daño como {{kw_Extra_Fire_Damage|Daño de fuego extra}} (antes un 20% de probabilidad de no eliminar {{kw_Charges|Cargas}} al usarse)."
+    },
+    {
+      "id": "s17_b001_c22",
+      "text_es": "{{Eye_of_Winter|Ojo del invierno}}: Ahora sus proyectiles tienen un 20% de probabilidad de volver a ti (antes 50%)."
+    },
+    {
+      "id": "s17_b001_c23",
+      "text_es": "{{Falling_Thunder|Rayo atronador}}: Ahora tiene magnitud de las electrocuciones infligidas aumentada un 20% (antes un 20% de probabilidad de no consumir una carga)."
+    },
+    {
+      "id": "s17_b001_c24",
+      "text_es": "{{Feral_Invocation|Conjuración salvaje}}: Ahora tiene {{kw_Efficiency|Eficiencia}} de {{kw_Reservation|Reserva}} aumentada un 20% (antes 40%)."
+    },
+    {
+      "id": "s17_b001_c25",
+      "text_es": "{{Flameblast|Explosión de llamas}}: Ahora tiene un 10% más de magnitud de los {{kw_Damaging_Ailments|Estados alterados dañinos}} por fase (antes 40%)."
+    },
+    {
+      "id": "s17_b001_c26",
+      "text_es": "{{Flicker_Strike|Golpe repentino}}: Ahora tiene un 30% más de daño contra enemigos con la vida llena (antes un 20% de probabilidad de no eliminar {{kw_Charges|Cargas}} al usarse)"
+    },
+    {
+      "id": "s17_b001_c27",
+      "text_es": "{{Freezing_Mark|Señal congelante}}: Ahora su efecto beneficioso otorga +10% del daño obtenido como {{kw_Cold_Damage|Daño de hielo}} (antes coste de maná reducido un 50%)."
+    },
+    {
+      "id": "s17_b001_c28",
+      "text_es": "{{Frostbolt|Descarga de escarcha}}: Ahora tiene +10% de probabilidad de disparar 8 proyectiles adicionales en círculo (antes un 40% más de velocidad de los proyectiles)."
+    },
+    {
+      "id": "s17_b001_c29",
+      "text_es": "{{Frost_Darts|Dardos de escarcha}}: Ahora se bifurca 1 vez adicional (antes se bifurcaba 2 veces adicionales)."
+    },
+    {
+      "id": "s17_b001_c30",
+      "text_es": "{{Frostflame_Nova|Nova de llamas heladas}}: Ahora tiene daño aumentado un 40% contra enemigos con el estado {{kw_Frozen|Congelado}} (antes 20%)."
+    },
+    {
+      "id": "s17_b001_c31",
+      "text_es": "{{Frost_Wall|Muro de hielo}}: Ahora tiene vida de los cristales de hielo aumentada un 100% (antes 400%)."
+    },
+    {
+      "id": "s17_b001_c32",
+      "text_es": "{{Fury_of_the_Mountain|Furia de la montaña}}: Ahora tiene +3 al {{kw_Limit|Límite}} de fisuras (antes un 20% más de velocidad de ataque)."
+    },
+    {
+      "id": "s17_b001_c33",
+      "text_es": "{{Glacial_Bolt|Saeta glacial}}: Ahora tiene un 20% más de área de efecto (antes +1m al radio)."
+    },
+    {
+      "id": "s17_b001_c34",
+      "text_es": "{{Glacial_Cascade|Cascada glacial}}: Ahora tiene un 20% más de área de efecto (antes un 20% más de velocidad de ataque)."
+    },
+    {
+      "id": "s17_b001_c35",
+      "text_es": "{{Glacial_Lance|Lanzada glacial}}: Ahora obtiene un 25% del daño como {{kw_Cold_Damage|Daño de hielo}} extra (antes un 20% de probabilidad de no eliminar {{kw_Charges|Cargas}} al usarse)."
+    },
+    {
+      "id": "s17_b001_c36",
+      "text_es": "{{Hailstorm_Rounds|Saetas de granizo}}: Ahora tiene un 40% más de duración del {{kw_Freeze|Congelamiento}} (antes penetraba un 60% de resistencia al hielo)."
+    },
+    {
+      "id": "s17_b001_c37",
+      "text_es": "{{Hammer_of_the_Gods|Martillo de los dioses}}: Ahora las habilidades tienen un 20% de probabilidad de no consumir {{kw_Glory|Gloria}} (antes 50%)."
+    },
+    {
+      "id": "s17_b001_c38",
+      "text_es": "{{Hand_of_Chayula|Mano de Chayula}}: Ahora obtiene un 20% del daño como daño de caos (antes coste de maná reducido un 50%)."
+    },
+    {
+      "id": "s17_b001_c39",
+      "text_es": "{{Herald_of_Blood|Heraldo de sangre}}: Ahora su efecto beneficioso otorga daño físico aumentado un 20% (antes 15%)."
+    },
+    {
+      "id": "s17_b001_c40",
+      "text_es": "{{Ice_Nova|Nova de hielo}}: Ahora tiene un 20% de probabilidad de no consumir infusiones (antes 40%)."
+    },
+    {
+      "id": "s17_b001_c41",
+      "text_es": "{{Ice_Shot|Disparo de hielo}}: Ahora tiene penalización a la velocidad de movimiento reducida un 20% (antes 40%)."
+    },
+    {
+      "id": "s17_b001_c42",
+      "text_es": "{{Infernal_Cry|Grito infernal}}: Ahora tiene un 20% más de área de efecto (antes +3m al radio)."
+    },
+    {
+      "id": "s17_b001_c43",
+      "text_es": "{{Leylines|Líneas ley}}: Ahora tiene un 20% más de área de efecto (antes +1m al radio)."
+    },
+    {
+      "id": "s17_b001_c44",
+      "text_es": "{{Lightning_Conduit|Conducto de rayo}}: Ahora tiene +2 rayos adicionales si hay un enemigo electrocutado en el área objetivo (antes +4)."
+    },
+    {
+      "id": "s17_b001_c45",
+      "text_es": "{{Lightning_Rod|Pararrayos}}: Ahora tiene +2 al máximo de pararrayos (antes un 20% más de velocidad de ataque)."
+    },
+    {
+      "id": "s17_b001_c46",
+      "text_es": "{{Lightning_Spear|Lanza de rayos}}: Ahora los beneficios de consumir {{kw_Charges|Cargas}} tienen un 10% de probabilidad de duplicarse (antes 20%)."
+    },
+    {
+      "id": "s17_b001_c47",
+      "text_es": "{{Lightning_Warp|Teletransporte de rayo}}: Ahora tiene un 20% más de velocidad de lanzamiento de hechizos (antes 40%)."
+    },
+    {
+      "id": "s17_b001_c48",
+      "text_es": "{{Lunar_Assault|Asalto lunar}}: Ahora tiene un 40% más de duración del {{kw_Freeze|Congelamiento}} (antes penetraba un 20% de resistencia al hielo)."
+    },
+    {
+      "id": "s17_b001_c49",
+      "text_es": "{{Mirage_Archer|Arquero ilusorio}}, ahora Espejismo proyectado: Ahora tiene {{kw_Efficiency|Eficiencia}} de {{kw_Reservation|Reserva}} aumentada un 20% (antes 40%)."
+    },
+    {
+      "id": "s17_b001_c50",
+      "text_es": "{{Oil_Barrage|Aluvión de aceite}}: Ahora obtiene un 25% del daño como {{kw_Lightning_Damage|Daño de rayo}} extra (antes un 20% de probabilidad de no eliminar {{kw_Charges|Cargas}} al usarse)"
+    },
+    {
+      "id": "s17_b001_c51",
+      "text_es": "{{Perfect_Strike|Golpe perfecto}}: Ahora tiene un 30% más de daño contra enemigos con aturdimiento intenso (antes un 40% más de velocidad de ataque)."
+    },
+    {
+      "id": "s17_b001_c52",
+      "text_es": "{{Rapid_Shot|Disparo rápido}}: Ahora tiene un 20% más de velocidad de ataque (antes +30 al {{kw_Heat|Calor}} máximo)."
+    },
+    {
+      "id": "s17_b001_c53",
+      "text_es": "{{Rolling_Slam|Embate rodante}}: Ahora tiene un 20% más de área de efecto (antes rompía {{kw_Armour|Armadura}} equivalente al 40% del {{kw_Physical_Damage|Daño físico}} infligido)."
+    },
+    {
+      "id": "s17_b001_c54",
+      "text_es": "{{Shockchain_Arrow|Flecha de cadena electrocutante}}: Ahora tiene un 5% más de daño de proyectiles por cada {{kw_Chain|Encadenar}} restante (antes un 20% más de velocidad de ataque)."
+    },
+    {
+      "id": "s17_b001_c55",
+      "text_es": "{{Skeletal_Cleric|Clérigo esqueleto}}: Ahora los {{kw_Minions|Esbirros}} reciben daño reducido un 20% (antes 40%)."
+    },
+    {
+      "id": "s17_b001_c56",
+      "text_es": "{{Skeletal_Reaver|Desgarrador esqueleto}}: Ahora rompe {{kw_Armour|Armadura}} equivalente al 15% del {{kw_Physical_Damage|Daño físico}} infligido (antes 30%)."
+    },
+    {
+      "id": "s17_b001_c57",
+      "text_es": "{{Skeletal_Storm_Mage|Mago de tormentas esqueleto}}: Ahora tiene velocidad de lanzamiento de hechizos de los esbirros aumentada un 20% (antes 30%)."
+    },
+    {
+      "id": "s17_b001_c58",
+      "text_es": "{{Skyfall|Caída del cielo}}: Ahora tiene daño aumentado un 40% contra enemigos con el estado {{kw_Frozen|Congelado}} (antes 20%)."
+    },
+    {
+      "id": "s17_b001_c59",
+      "text_es": "{{Snap|Ruptura}}: Ahora tiene un 20% más de área de efecto (antes {{kw_Cooldown_Recovery_Rate|Velocidad de recuperación del enfriamiento}} aumentada un 100%)."
+    },
+    {
+      "id": "s17_b001_c60",
+      "text_es": "{{Spark|Chispa}}: Ahora dispara +3 proyectiles (antes +4)."
+    },
+    {
+      "id": "s17_b001_c61",
+      "text_es": "{{Spearfield|Campo de lanzas}}: Ahora tiene +20 al máximo de lanzas activas (antes un 20% más de velocidad de ataque)."
+    },
+    {
+      "id": "s17_b001_c62",
+      "text_es": "{{Spiral_Volley|Salva espiralada}}: Ahora los beneficios de consumir {{kw_Charges|Cargas}} tienen un 10% de probabilidad de duplicarse (antes 20%)."
+    },
+    {
+      "id": "s17_b001_c63",
+      "text_es": "{{Storm_Wave|Ola de tormenta}}: Ahora tiene un 20% más de área de efecto (antes +4m al radio)."
+    },
+    {
+      "id": "s17_b001_c64",
+      "text_es": "{{Sunder|Fisurar}}: Ahora inflige {{kw_Sundered_Armour|Armadura fisurada}} al impactar a objetivos con la armadura totalmente rota, lo que causa que el daño físico recibido está aumentado un +10% adicional. (antes un 20% más de velocidad de ataque)."
+    },
+    {
+      "id": "s17_b001_c65",
+      "text_es": "{{Supercharged_Slam|Embate sobrecargado}}: Ahora tiene un 100% más de acumulación de {{kw_Stun|Aturdimiento}} (antes 300%)."
+    },
+    {
+      "id": "s17_b001_c66",
+      "text_es": "{{Tempest_Bell|Campana de tempestad}}: Ahora la campana se destruye tras +5 impactos (antes +10)."
+    },
+    {
+      "id": "s17_b001_c67",
+      "text_es": "{{Thunderous_Leap|Salto atronador}}: Ahora tiene un 20% de probabilidad de causar una réplica (antes 40%)."
+    },
+    {
+      "id": "s17_b001_c68",
+      "text_es": "{{Tornado|Tornado}}: Ahora tiene +1 al límite de tornados (antes +2)."
+    },
+    {
+      "id": "s17_b001_c69",
+      "text_es": "{{Twister|Torbellino}}: Ahora tiene un 20% más de duración (antes un 20% más de velocidad de los proyectiles)."
+    },
+    {
+      "id": "s17_b001_c70",
+      "text_es": "{{Unearth|Exhumar}}: Ahora tiene un 30% más de velocidad de ataque de los esbirros (antes 50%)."
+    },
+    {
+      "id": "s17_b001_c71",
+      "text_es": "{{Voltaic_Mark|Señal voltaica}}: Ahora su efecto beneficioso otorga +10% del daño obtenido como {{kw_Lightning_Damage|Daño de rayo}} (antes coste de maná reducido un 50%)."
+    },
+    {
+      "id": "s17_b001_c72",
+      "text_es": "{{kw_Vulnerability|Vulnerabilidad}}: Ahora tiene un 20% más de área de efecto (antes coste de maná reducido un 50%)."
+    },
+    {
+      "id": "s17_b001_c73",
+      "text_es": "{{Walking_Calamity|Calamidad andante}}: Ahora tiene un 20% de probabilidad de no consumir {{kw_Glory|Gloria}} (antes 25%)."
+    },
+    {
+      "id": "s17_b001_c74",
+      "text_es": "{{Wave_of_Frost|Ola de escarcha}}: Ahora los enemigos a los que esta habilidad aplica {{kw_Freeze|Congelamiento}} reciben daño aumentado un 20% (antes 40%)."
+    },
+    {
+      "id": "s17_b001_c75",
+      "text_es": "{{Whirling_Slash|Corte giratorio}}: Ahora los {{kw_Whirlwinds|Remolinos}} elementales obtienen +15% del daño como daño del tipo correspondiente (antes un 10% más de velocidad de ataque)."
+    },
+    {
+      "id": "s17_b001_c76",
+      "text_es": "{{Whirlwind_Lance|Lanzada de remolino}}: Ahora los {{kw_Whirlwinds|Remolinos}} elementales obtienen +15% del daño como daño del tipo correspondiente (antes 50%)."
+    },
+    {
+      "id": "s17_b001_c77",
+      "text_es": "{{Wind_Blast|Golpe de viento}}: Ahora rompe {{kw_Armour|Armadura}} equivalente al 20% del {{kw_Physical_Damage|Daño físico}} infligido (antes 40%)."
+    },
+    {
+      "id": "s17_b002",
+      "text_es": "{{Wind_Dancer|Bailarín del viento}}: Ahora tiene un 40% más de daño por fase (antes 50%)."
+    }
+  ]
+}

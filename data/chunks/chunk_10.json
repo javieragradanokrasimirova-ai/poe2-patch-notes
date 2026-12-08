@@ -1,0 +1,1113 @@
+{
+  "chunkId": "chunk_10",
+  "sections": [
+    {
+      "id": "s37",
+      "title_en": "Primal Skill Changes"
+    },
+    {
+      "id": "s38",
+      "title_en": "Spear Skill Changes"
+    },
+    {
+      "id": "s39",
+      "title_en": "Quarterstaff Skill Changes"
+    },
+    {
+      "id": "s40",
+      "title_en": "Kalguuran Skill Changes"
+    },
+    {
+      "id": "s41",
+      "title_en": "Spirit Skill Changes"
+    },
+    {
+      "id": "s42",
+      "title_en": "Item Skill Changes"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Elemental Ailment Threshold",
+      "es": "Umbral de los estados alterados elementales",
+      "slug": "kw_Elemental_Ailment_Threshold",
+      "category": "keyword"
+    },
+    {
+      "en": "Cast on Elemental Ailment",
+      "es": "Lanzar al infligir estado alterado elemental",
+      "slug": "Cast_on_Elemental_Ailment",
+      "category": "skill"
+    },
+    {
+      "en": "Cooldown Recovery Rate",
+      "es": "Velocidad de recuperación del enfriamiento",
+      "slug": "kw_Cooldown_Recovery_Rate",
+      "category": "keyword"
+    },
+    {
+      "en": "Mantra of Destruction",
+      "es": "Mantra de destrucción",
+      "slug": "Mantra_of_Destruction",
+      "category": "skill"
+    },
+    {
+      "en": "Overwhelming Presence",
+      "es": "Presencia abrumadora",
+      "slug": "Overwhelming_Presence",
+      "category": "skill"
+    },
+    {
+      "en": "Advanced Thaumaturgy",
+      "es": "Taumaturgia avanzada",
+      "slug": "Advanced_Thaumaturgy",
+      "category": "passive"
+    },
+    {
+      "en": "Fury of the Mountain",
+      "es": "Furia de la montaña",
+      "slug": "Fury_of_the_Mountain",
+      "category": "skill"
+    },
+    {
+      "en": "Elemental Sundering",
+      "es": "Pulso elemental",
+      "slug": "Elemental_Sundering",
+      "category": "skill"
+    },
+    {
+      "en": "Remnants of Kalguur",
+      "es": "Remanentes de Kalguur",
+      "slug": "Remnants_of_Kalguur",
+      "category": "skill"
+    },
+    {
+      "en": "Wind Serpent's Fury",
+      "es": "Furia de la serpiente del viento",
+      "slug": "Wind_Serpents_Fury",
+      "category": "skill"
+    },
+    {
+      "en": "Charge Regulation",
+      "es": "Regulación de cargas",
+      "slug": "Charge_Regulation",
+      "category": "skill"
+    },
+    {
+      "en": "Trail of Caltrops",
+      "es": "Rastro de abrojos",
+      "slug": "Trail_of_Caltrops",
+      "category": "skill"
+    },
+    {
+      "en": "Alchemist's Boon",
+      "es": "Bendición del alquimista",
+      "slug": "Alchemists_Boon",
+      "category": "skill"
+    },
+    {
+      "en": "Cast on Critical",
+      "es": "Lanzar al infligir impactos críticos",
+      "slug": "Cast_on_Critical",
+      "category": "skill"
+    },
+    {
+      "en": "Herald of Plague",
+      "es": "Heraldo de plaga",
+      "slug": "Herald_of_Plague",
+      "category": "skill"
+    },
+    {
+      "en": "Siphoning Strike",
+      "es": "Golpe de sustracción",
+      "slug": "Siphoning_Strike",
+      "category": "skill"
+    },
+    {
+      "en": "Spear of Solaris",
+      "es": "Lanza de Solaris",
+      "slug": "Spear_of_Solaris",
+      "category": "skill"
+    },
+    {
+      "en": "Whirling Assault",
+      "es": "Asalto giratorio",
+      "slug": "Whirling_Assault",
+      "category": "skill"
+    },
+    {
+      "en": "Explosive Spear",
+      "es": "Lanza explosiva",
+      "slug": "Explosive_Spear",
+      "category": "skill"
+    },
+    {
+      "en": "Falling Thunder",
+      "es": "Rayo atronador",
+      "slug": "Falling_Thunder",
+      "category": "skill"
+    },
+    {
+      "en": "Gathering Storm",
+      "es": "Tormenta inminente",
+      "slug": "Gathering_Storm",
+      "category": "skill"
+    },
+    {
+      "en": "Glacial Cascade",
+      "es": "Cascada glacial",
+      "slug": "Glacial_Cascade",
+      "category": "skill"
+    },
+    {
+      "en": "Hand of Chayula",
+      "es": "Mano de Chayula",
+      "slug": "Hand_of_Chayula",
+      "category": "skill"
+    },
+    {
+      "en": "Herald of Blood",
+      "es": "Heraldo de sangre",
+      "slug": "Herald_of_Blood",
+      "category": "skill"
+    },
+    {
+      "en": "Lightning Spear",
+      "es": "Lanza de rayos",
+      "slug": "Lightning_Spear",
+      "category": "skill"
+    },
+    {
+      "en": "Physical Damage",
+      "es": "Daño físico",
+      "slug": "kw_Physical_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Thrashing Vines",
+      "es": "Enredaderas destructoras",
+      "slug": "Thrashing_Vines",
+      "category": "skill"
+    },
+    {
+      "en": "Thunderous Leap",
+      "es": "Salto atronador",
+      "slug": "Thunderous_Leap",
+      "category": "skill"
+    },
+    {
+      "en": "Vaulting Impact",
+      "es": "Embate impetuoso",
+      "slug": "Vaulting_Impact",
+      "category": "skill"
+    },
+    {
+      "en": "Whirlwind Lance",
+      "es": "Lanzada de remolino",
+      "slug": "Whirlwind_Lance",
+      "category": "skill"
+    },
+    {
+      "en": "Ferocious Roar",
+      "es": "Rugido feroz",
+      "slug": "Ferocious_Roar",
+      "category": "skill"
+    },
+    {
+      "en": "Flicker Strike",
+      "es": "Golpe repentino",
+      "slug": "Flicker_Strike",
+      "category": "skill"
+    },
+    {
+      "en": "Galvanic Field",
+      "es": "Campo galvánico",
+      "slug": "Galvanic_Field",
+      "category": "skill"
+    },
+    {
+      "en": "Raging Spirits",
+      "es": "Espíritus encolerizados",
+      "slug": "Raging_Spirits",
+      "category": "skill"
+    },
+    {
+      "en": "Sigil of Power",
+      "es": "Runa de poder",
+      "slug": "Sigil_of_Power",
+      "category": "skill"
+    },
+    {
+      "en": "Tempest Flurry",
+      "es": "Arrebato de tempestad",
+      "slug": "Tempest_Flurry",
+      "category": "skill"
+    },
+    {
+      "en": "Arctic Armour",
+      "es": "Armadura ártica",
+      "slug": "Arctic_Armour",
+      "category": "skill"
+    },
+    {
+      "en": "Banner Skills",
+      "es": "Habilidades de estandarte",
+      "slug": "kw_Banner_Skills",
+      "category": "keyword"
+    },
+    {
+      "en": "Broken Stance",
+      "es": "Postura rota",
+      "slug": "kw_Broken_Stance",
+      "category": "keyword"
+    },
+    {
+      "en": "Convalescence",
+      "es": "Convalecencia",
+      "slug": "Convalescence",
+      "category": "skill"
+    },
+    {
+      "en": "Energy Shield",
+      "es": "Escudo de energía",
+      "slug": "kw_Energy_Shield",
+      "category": "keyword"
+    },
+    {
+      "en": "Glacial Lance",
+      "es": "Lanzada glacial",
+      "slug": "Glacial_Lance",
+      "category": "skill"
+    },
+    {
+      "en": "Herald of Ash",
+      "es": "Heraldo de ceniza",
+      "slug": "Herald_of_Ash",
+      "category": "skill"
+    },
+    {
+      "en": "Lunar Assault",
+      "es": "Asalto lunar",
+      "slug": "Lunar_Assault",
+      "category": "skill"
+    },
+    {
+      "en": "Magma Barrier",
+      "es": "Barrera de magma",
+      "slug": "kw_Magma_Barrier",
+      "category": "keyword"
+    },
+    {
+      "en": "Mirage Archer",
+      "es": "Arquero ilusorio",
+      "slug": "Mirage_Archer",
+      "category": "skill"
+    },
+    {
+      "en": "Plague Bearer",
+      "es": "Portador de plaga",
+      "slug": "Plague_Bearer",
+      "category": "skill"
+    },
+    {
+      "en": "Rolling Magma",
+      "es": "Bola de magma",
+      "slug": "Rolling_Magma",
+      "category": "skill"
+    },
+    {
+      "en": "Wave of Frost",
+      "es": "Ola de escarcha",
+      "slug": "Wave_of_Frost",
+      "category": "skill"
+    },
+    {
+      "en": "Armour Break",
+      "es": "Rotura de armadura",
+      "slug": "kw_Armour_Break",
+      "category": "keyword"
+    },
+    {
+      "en": "Flame Breath",
+      "es": "Aliento de llamas",
+      "slug": "Flame_Breath",
+      "category": "skill"
+    },
+    {
+      "en": "Frozen Locus",
+      "es": "Epicentro helado",
+      "slug": "Frozen_Locus",
+      "category": "skill"
+    },
+    {
+      "en": "Furious Slam",
+      "es": "Embate furioso",
+      "slug": "Furious_Slam",
+      "category": "skill"
+    },
+    {
+      "en": "Grim Pillars",
+      "es": "Pilares sombríos",
+      "slug": "Grim_Pillars",
+      "category": "skill"
+    },
+    {
+      "en": "Killing Palm",
+      "es": "Palma mortal",
+      "slug": "Killing_Palm",
+      "category": "skill"
+    },
+    {
+      "en": "Thunderstorm",
+      "es": "Tormenta atronadora",
+      "slug": "Thunderstorm",
+      "category": "skill"
+    },
+    {
+      "en": "Cold Damage",
+      "es": "Daño de hielo",
+      "slug": "kw_Cold_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Cross Slash",
+      "es": "Corte cruzado",
+      "slug": "Cross_Slash",
+      "category": "skill"
+    },
+    {
+      "en": "Fire Damage",
+      "es": "Daño de fuego",
+      "slug": "kw_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Oil Barrage",
+      "es": "Aluvión de aceite",
+      "slug": "Oil_Barrage",
+      "category": "skill"
+    },
+    {
+      "en": "Reservation",
+      "es": "Reserva",
+      "slug": "kw_Reservation",
+      "category": "keyword"
+    },
+    {
+      "en": "Skill Speed",
+      "es": "Velocidad de habilidades",
+      "slug": "kw_Skill_Speed",
+      "category": "keyword"
+    },
+    {
+      "en": "Spell Totem",
+      "es": "Tótem de hechizos",
+      "slug": "Spell_Totem",
+      "category": "skill"
+    },
+    {
+      "en": "Storm Lance",
+      "es": "Lanzada de tormentas",
+      "slug": "Storm_Lance",
+      "category": "skill"
+    },
+    {
+      "en": "Wind Dancer",
+      "es": "Bailarín del viento",
+      "slug": "Wind_Dancer",
+      "category": "skill"
+    },
+    {
+      "en": "Blood Hunt",
+      "es": "Cacería de sangre",
+      "slug": "Blood_Hunt",
+      "category": "skill"
+    },
+    {
+      "en": "Efficiency",
+      "es": "Eficiencia",
+      "slug": "kw_Efficiency",
+      "category": "keyword"
+    },
+    {
+      "en": "Refutation",
+      "es": "Refutación",
+      "slug": "Refutation",
+      "category": "skill"
+    },
+    {
+      "en": "Runic Ward",
+      "es": "Barrera rúnica",
+      "slug": "kw_Runic_Ward",
+      "category": "keyword"
+    },
+    {
+      "en": "Wind Blast",
+      "es": "Golpe de viento",
+      "slug": "Wind_Blast",
+      "category": "skill"
+    },
+    {
+      "en": "Wing Blast",
+      "es": "Explosión alada",
+      "slug": "Wing_Blast",
+      "category": "skill"
+    },
+    {
+      "en": "Disengage",
+      "es": "Retroceso",
+      "slug": "Disengage",
+      "category": "skill"
+    },
+    {
+      "en": "Empowered",
+      "es": "Potenciado",
+      "slug": "kw_Empowered",
+      "category": "keyword"
+    },
+    {
+      "en": "Repulsion",
+      "es": "Repulsion",
+      "slug": "Repulsion",
+      "category": "skill"
+    },
+    {
+      "en": "Sorceress",
+      "es": "Hechicera",
+      "slug": "Sorceress",
+      "category": "character"
+    },
+    {
+      "en": "Barkskin",
+      "es": "Piel de corteza",
+      "slug": "Barkskin",
+      "category": "skill"
+    },
+    {
+      "en": "Bleeding",
+      "es": "Sangrado",
+      "slug": "kw_Bleeding",
+      "category": "keyword"
+    },
+    {
+      "en": "Caltrops",
+      "es": "Abrojos",
+      "slug": "Caltrops",
+      "category": "support"
+    },
+    {
+      "en": "Drenched",
+      "es": "Empapado",
+      "slug": "kw_Drenched",
+      "category": "keyword"
+    },
+    {
+      "en": "Equipped",
+      "es": "Equipado",
+      "slug": "kw_Equipped",
+      "category": "keyword"
+    },
+    {
+      "en": "Leylines",
+      "es": "Líneas ley",
+      "slug": "Leylines",
+      "category": "skill"
+    },
+    {
+      "en": "Presence",
+      "es": "Presencia",
+      "slug": "kw_Presence",
+      "category": "keyword"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Evasion",
+      "es": "Evasion",
+      "slug": "kw_Evasion",
+      "category": "keyword"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Rampage",
+      "es": "Descontrol",
+      "slug": "Rampage",
+      "category": "skill"
+    },
+    {
+      "en": "Skyfall",
+      "es": "Caída del cielo",
+      "slug": "Skyfall",
+      "category": "skill"
+    },
+    {
+      "en": "Tornado",
+      "es": "Tornado",
+      "slug": "Tornado",
+      "category": "skill"
+    },
+    {
+      "en": "Twister",
+      "es": "Torbellino",
+      "slug": "Twister",
+      "category": "skill"
+    },
+    {
+      "en": "Volcano",
+      "es": "Volcán",
+      "slug": "Volcano",
+      "category": "skill"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Freeze",
+      "es": "Congelamiento",
+      "slug": "kw_Freeze",
+      "category": "keyword"
+    },
+    {
+      "en": "Ignite",
+      "es": "Quemadura",
+      "slug": "kw_Ignite",
+      "category": "keyword"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Pounce",
+      "es": "Acometida",
+      "slug": "Pounce",
+      "category": "skill"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Chill",
+      "es": "Escarchamiento",
+      "slug": "kw_Chill",
+      "category": "keyword"
+    },
+    {
+      "en": "Glory",
+      "es": "Gloria",
+      "slug": "kw_Glory",
+      "category": "keyword"
+    },
+    {
+      "en": "Limit",
+      "es": "Límite",
+      "slug": "kw_Limit",
+      "category": "keyword"
+    },
+    {
+      "en": "Parry",
+      "es": "Parada",
+      "slug": "kw_Parry",
+      "category": "keyword"
+    },
+    {
+      "en": "Power",
+      "es": "Energía",
+      "slug": "kw_Power",
+      "category": "keyword"
+    },
+    {
+      "en": "Shock",
+      "es": "Electrocución",
+      "slug": "kw_Shock",
+      "category": "keyword"
+    },
+    {
+      "en": "Witch",
+      "es": "Bruja",
+      "slug": "Witch",
+      "category": "character"
+    },
+    {
+      "en": "Daze",
+      "es": "Desorientación",
+      "slug": "kw_Daze",
+      "category": "keyword"
+    },
+    {
+      "en": "Rake",
+      "es": "Tajo",
+      "slug": "Rake",
+      "category": "skill"
+    },
+    {
+      "en": "Stun",
+      "es": "Aturdimiento",
+      "slug": "kw_Stun",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s37_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Cross Slash: now gains more damage from gem levels than previously."
+    },
+    {
+      "id": "s37_b002",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Ferocious Roar: The Armour Break per Empowered Hit has been lowered by roughly 30%."
+    },
+    {
+      "id": "s37_b003",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Flame Breath: Now has a 6 second cooldown (previously 10 seconds). Now has 30% movement speed penalty during use (previously 40%)."
+    },
+    {
+      "id": "s37_b004",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Furious Slam: Now gains 20% of damage as extra physical damage at 20% quality (previously 40% increased stun threshold)."
+    },
+    {
+      "id": "s37_b005",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fury of the Mountain: Base Mana cost has been reduced by 25%. Now has the Fire Tag."
+    },
+    {
+      "id": "s37_b006",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Lunar Assault: Now gains 20% of damage as extra cold damage at 20% quality (previously 10%)."
+    },
+    {
+      "id": "s37_b007",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Oil Barrage: Empowered Oil Barrage now has You cannot gain Power Charges while using this Skill."
+    },
+    {
+      "id": "s37_b008",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Pounce: Now has 0.35 seconds Added Attack Time (previously 0.2 seconds Total Attack Time). Now has a minimum use time of 0.5 seconds."
+    },
+    {
+      "id": "s37_b009",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rampage: Now costs 4 rage per second (previously 5). Now deals approximately 6% more damage at all levels. This is a buff."
+    },
+    {
+      "id": "s37_b010",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rolling Magma: Now has 100% base attack speed (previously 80%). Now has 50% movement speed penalty during use (previously 70%)."
+    },
+    {
+      "id": "s37_b011",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Spell Totem: now causes socketed skills to deal 20% more damage per Power Charge consumed (previously 10%)."
+    },
+    {
+      "id": "s37_b012",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Thrashing Vines: the interval at which vines lock onto nearby targets now scales with cast speed modifiers."
+    },
+    {
+      "id": "s37_b013",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Thunderstorm: Quality now grants 0-20% more Drenched magnitudes (previously granted 0-5% more Freeze Buildup and 0-10% more chance to be Shocked)."
+    },
+    {
+      "id": "s37_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Tornado: Now deals 50% more Physical Damage at all gem levels. Now has Fire, Cold and Lightning tags."
+    },
+    {
+      "id": "s37_b015",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Volcano: Eruption now deals 2-6 Fire Damage at level 1 up to 129-194 Fire Damage at level 20 (previously 121-181 at level 20). Projectiles now deal 3-5 Fire Damage at level 1 up to 99-149 Fire Damage at level 20 (previously 92-138 at level 20). Now gains +1 to limit at gem level 10 and +2 to limit at gem level 20. Can now be retargeted more quickly while channelling."
+    },
+    {
+      "id": "s37_b016",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Wing Blast: Now has 0.3 seconds Added Attack Time (previously 0.3 seconds Total Attack Time). Now deals roughly 10% more damage at all levels."
+    },
+    {
+      "id": "s38_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Many Spear Skills now have a smaller movement speed penalty during skill use, with the goal of making the weapon feel like a more agile ranged option. Specifically, the following skills now have a 50% movement speed penalty during skill use (previously 70%): Lightning Spear, Twister, Glacial Lance, Explosive Spear, Whirlwind Lance, and Storm Lance."
+    },
+    {
+      "id": "s38_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Blood Hunt: Now has 0.15 seconds Added Attack Time (previously 0.15 seconds Total Attack Time)."
+    },
+    {
+      "id": "s38_b003",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Cull the Weak: Now strikes additional targets on successfully culling an enemy."
+    },
+    {
+      "id": "s38_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Disengage: Now has 0.2 seconds Added Attack Time (previously 0.2 seconds Total Attack Time)."
+    },
+    {
+      "id": "s38_b005",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Elemental Sundering: Now has Attack Speed is 80% of base (previously 55%). Cold Pulse no longer has 50% More damage for pulses originating from a Unique Enemy."
+    },
+    {
+      "id": "s38_b006",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Explosive Spear: Frenzy Charged variant now deals 200-817% damage at Gem levels 1-20 (previously 200-724%), and has 100% more Ignite Magnitude (previously 100% increased Ignite Magnitude)."
+    },
+    {
+      "id": "s38_b007",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Glacial Lance: Explosion now deals 314-755% of Attack damage at Gem levels 7-20 (previously 307—670%)."
+    },
+    {
+      "id": "s38_b008",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Rake: No longer has 100% more Magnitude of Bleeding Inflicted. Now has 0.4 seconds Added Attack Time (previously 0.4 seconds Total Attack Time)."
+    },
+    {
+      "id": "s38_b009",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rake: Quality now grants Deals up to an additional 40% more damage, based on the distance travelled (previously 30%)."
+    },
+    {
+      "id": "s38_b010",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Spear of Solaris Skill: Now has 1.4 seconds Added Attack Time (previously 1.4 seconds Total Attack Time), and the Pulse now deals 75-122% Attack Damage at Gem levels 13-20 (previously 67-110%)."
+    },
+    {
+      "id": "s38_b011",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Storm Lance: Frenzy Charged variant now deals 36-102% Attack Damage at Gem levels 5-20 (previously 36-91%), and the Detonation now deals 189-531% Attack Damage (previously 185-405%)."
+    },
+    {
+      "id": "s38_b012",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Thunderous Leap: Now has 1.1 seconds Added Attack Time (previously 1.1 seconds Total Attack Time). Maximum travel distance reduced by 15%. Now has a minimum use time of 0.7 seconds."
+    },
+    {
+      "id": "s38_b013",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Twister: Now deals 65-171% Attack Damage at gem levels 1-20 (previously 80-232%)."
+    },
+    {
+      "id": "s38_b014",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Twister: Twister's fired at the same time can Hit the same target no more than once every 1 second (previously no more than once every 0.66 seconds)."
+    },
+    {
+      "id": "s38_b015",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Whirlwind Lance: Whirlwind now deals projectile damage instead of melee damage."
+    },
+    {
+      "id": "s38_b016",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Wind Serpent's Fury: Serpent now deals 258-398% damage at Gem levels 13-20 (previously 129-199%)."
+    },
+    {
+      "id": "s39_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Falling Thunder: now gains 30% more damage per power charge at 20% quality (previously 20%)."
+    },
+    {
+      "id": "s39_b002",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Flicker Strike: Flickers beyond the first now find targets with 35% reduced distance."
+    },
+    {
+      "id": "s39_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Frozen Locus: Now gains 20% more cold damage at 20% gem quality (previously 20% more Chill magnitude)."
+    },
+    {
+      "id": "s39_b004",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Glacial Cascade: Final Burst now has Consumes Freeze on enemies to deal 250% more Damage at Level 1 up to 345% at level 20 (previously 250% more Damage against Non-Unique Enemies and 425% more Damage against Unique Enemies at all levels). Now has 80% base attack speed (previously 75%). Now gains 20% of damage as extra cold damage at 20% quality (previously 15%)."
+    },
+    {
+      "id": "s39_b005",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Hand of Chayula: Now has an Attack Speed of 100% of Base (previously 89%), and an Added Attack Time of 0.5 seconds (previously 0.35 seconds Total Attack Time)."
+    },
+    {
+      "id": "s39_b006",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Gathering Storm: Now has 0.8 seconds Added Attack Time (previously 0.8 seconds Total Attack Time)."
+    },
+    {
+      "id": "s39_b007",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Killing Palm: Now has Dashes and Strikes 2-4 additional valid targets at gem levels 1-20. Previously this unintentionally had no limit resulting in scenarios where additional dashes would uncontrollably hit a large number of enemies."
+    },
+    {
+      "id": "s39_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Mantra of Destruction: Is now considered a Spell."
+    },
+    {
+      "id": "s39_b009",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Siphoning Strike: Shock consumption damage now scales more with gem levels. Quality now grants 30% more stun buildup at 20% quality (previously 50% chance to Daze)."
+    },
+    {
+      "id": "s39_b010",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Tempest Flurry: the third and fourth strikes now deal 15% more damage at all levels."
+    },
+    {
+      "id": "s39_b011",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Vaulting Impact: Now has 1 second Added Attack Time (previously 1 second Total Attack Time). Broken Stance now stores 20% of the hit's physical damage (previously 10%)."
+    },
+    {
+      "id": "s39_b012",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Wave of Frost: Damage increased by 12% at all gem levels."
+    },
+    {
+      "id": "s39_b013",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Whirling Assault: Now has 1.5 seconds added attack time (previously 1 second total attack time). Quality now grants 30% more Stun Buildup (previously 20% increased Attack Speed). No longer gains more Area of Effect per Level."
+    },
+    {
+      "id": "s39_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Wind Blast: Now deals 10% more damage at all gem levels."
+    },
+    {
+      "id": "s40_b001",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Grim Pillars: Eruption now deals 74 to 111 Cold damage at level 20 (previously 99 to 149 at level 20), and the Explosion now deals 128 to 191 Cold damage at level 20 (previously 159 to 239 at level 20). Now has a Cast Time of 1.00 second (previously 0.70 seconds), and now creates 5 Grim Pillars at all levels (previously 8)."
+    },
+    {
+      "id": "s40_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Leylines: Now grants Deal 10-29% more Damage while on a Leyline at gem levels 1-20 (previously just Spell Damage)."
+    },
+    {
+      "id": "s40_b003",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Refutation: Can no longer be obtained."
+    },
+    {
+      "id": "s40_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Remnants of Kalguur: Now has 50% chance to spawn a Remnant on Immobilising an Enemy (previously only when you Stunned an Enemy). The Quality benefit from Gemling Legionnaire's Advanced Thaumaturgy also now applies correctly."
+    },
+    {
+      "id": "s40_b005",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Repulsion: Runic Ward Cost has been reduced by approximately 66%, and now has a Runic Ward cost per Explosion. Now has a Duration of 8-9 seconds at Gem levels 3-20 (previously 6.2-7.4)."
+    },
+    {
+      "id": "s40_b006",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Skyfall: No longer has +1 second to Total Cast Time. It now has 2.4 seconds Base Cast Time (previously 1 second)."
+    },
+    {
+      "id": "s41_b001",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Banner Skills no longer have a shared global limit and are now limited to 1 per type of Banner. They now require 100 Glory to use (previously 200), and Banners now generate half as much Glory per Hit. Banners Skills now have a 10 second duration at all gem levels (previously 6-9.8 seconds at levels 4-20), and the Banner Aura radius is now 4.5-6.1 metres at gem levels 4-20 (previously 6 metres at all gem levels). Banner Skills now generate 50% less Glory from attacking Unique Monsters."
+    },
+    {
+      "id": "s41_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Alchemist's Boon: Is now a Tier 4 Persistent Buff Gem (previously Tier 14). It now Grants 0.40-0.67 Flask Charges Gained Per Second at levels 4-20 (previously 0.22–0.23). Quality now provides +0.10 Flask Charges Gained per second at 20% (previously +0.03)."
+    },
+    {
+      "id": "s41_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Arctic Armour: No longer deals Cold Damage per Stage. Now deals 164 to 246 Cold Damage at gem level 20 (previously 101 to 152 per Stage), has 300% more Magnitude of Chill Inflicted (previously 100%), and 200% more Freeze Buildup (previously 100%)."
+    },
+    {
+      "id": "s41_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Barkskin: Quality now grants additional Armour equal to 15% of Energy Shield lost at 20% quality (previously 5%)."
+    },
+    {
+      "id": "s41_b005",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Cast on Critical: Removed a hidden multiplier resulting in more energy generated than intended."
+    },
+    {
+      "id": "s41_b006",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Cast on Elemental Ailment: Gaining Energy from Igniting is now correctly modified by the percentage of the enemy's Ailment Threshold the Ignite will deal. The result of this change is that modifying your ignite duration and magnitude will now generate more energy."
+    },
+    {
+      "id": "s41_b007",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Charge Regulation: Now grants 27-30% increased Critical Hit Chance while you have a Power Charge at gem levels 14-20 (previously 24-26% more Critical Hit Chance while you have a Power Charge). It now also grants 18-19% increased Skill Speed while you have a Frenzy Charge at gem levels 14-20 (previously 24-25%)."
+    },
+    {
+      "id": "s41_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Convalescence: No longer available on the Witch page of the Spirit gemcutting menu."
+    },
+    {
+      "id": "s41_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Herald of Ash: Now ignites as though dealing 30-49% of overkill Damage as Fire Damage at gem levels 4-20, rather than igniting for 17.67-23% of overkill damage as fire damage per second. This does not affect the basic functionality of the skill, but fixes a number of bugs that caused its ignites to not function properly."
+    },
+    {
+      "id": "s41_b010",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Magma Barrier: Now states that Modifiers to Cooldown Recovery Rate also apply to Imbuement Time, this is a descriptional change only. The charge time is now a cooldown modifiable repeat interval. Now becomes fully Imbued after 4 seconds (previously 8)."
+    },
+    {
+      "id": "s41_b011",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Herald of Blood: No longer destroys the corpses of enemies it causes to explode. Now grants 10-29% increased Magnitude of Bleeding you Inflict at gem levels 4-20, and no longer grants 43-59% Chance to Aggravate Bleeding."
+    },
+    {
+      "id": "s41_b012",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Herald of Plague: now spreads all regular poison on the target killed instead of only the strongest poison, but spreads each poison to a single enemy, prioritising different enemies if possible."
+    },
+    {
+      "id": "s41_b013",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Mirage Archer: Has been renamed to Projected Mirage. Now has 20% Increased Reservation Efficiency (previously 40%)."
+    },
+    {
+      "id": "s41_b014",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Plague Bearer: Now stores Poison over time based on the magnitudes of the Poisons you have inflicted which are affecting their targets. Damage dealt by Plague Bearer is now unscalable, since it is calculated from the Damage of Poisons, which has already been scaled once. Now stores 6% of Expected Poison Damage (previously 4%), up to 296-22886 at gem levels 4-20 (previously 197-15257). Now inflicts Necrotic Poison."
+    },
+    {
+      "id": "s41_b015",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Overwhelming Presence: Now causes Enemies in your Presence to have 18-24% less Elemental Ailment Threshold at gem levels 8-20 (previously reduced Elemental Ailment Threshold), and 19-25% less Stun Threshold (previously reduced Stun Threshold)."
+    },
+    {
+      "id": "s41_b016",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Raging Spirits: Now available on the Witch page of the Spirit gemcutting menu instead of the Sorceress page."
+    },
+    {
+      "id": "s41_b017",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Trail of Caltrops: Now creates 3 Caltrops when you Dodge or Use a Travel Skill (previously only when you Dodged)"
+    },
+    {
+      "id": "s41_b018",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Wind Dancer: the Gale Force triggered attack no longer deals melee damage, regardless of the type of weapon you have equipped."
+    },
+    {
+      "id": "s42_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Galvanic Field: The Orb duration is now 8 seconds (previously 6)."
+    },
+    {
+      "id": "s42_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Parry: Now scales with levels, and deals 65-171% damage at Gem levels 1-20 (previously 65% at all levels)."
+    },
+    {
+      "id": "s42_b003",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Parry: Now gains Added Physical Damage based on Equipped Shield's Armour and Evasion Rating (previously was based only on Evasion Rating)."
+    },
+    {
+      "id": "s42_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Sigil of Power: Now lists its Limit, which could previously be increased but was not described."
+    }
+  ]
+}

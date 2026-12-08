@@ -1,0 +1,1277 @@
+{
+  "chunkId": "chunk_09",
+  "sections": [
+    {
+      "id": "s32",
+      "title_en": "Bow Skill Changes"
+    },
+    {
+      "id": "s33",
+      "title_en": "Crossbow Skill Changes"
+    },
+    {
+      "id": "s34",
+      "title_en": "Elemental Skill Changes"
+    },
+    {
+      "id": "s35",
+      "title_en": "Mace Skill Changes"
+    },
+    {
+      "id": "s36",
+      "title_en": "Occult Skill Changes"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Ancestral Warrior Totem",
+      "es": "Tótem de guerrero ancestral",
+      "slug": "Ancestral_Warrior_Totem",
+      "category": "skill"
+    },
+    {
+      "en": "Extra Lightning Damage",
+      "es": "Daño de rayo extra",
+      "slug": "kw_Extra_Lightning_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Fragmentation Rounds",
+      "es": "Saetas de fragmentación",
+      "slug": "Fragmentation_Rounds",
+      "category": "skill"
+    },
+    {
+      "en": "High Velocity Rounds",
+      "es": "Saetas de alta velocidad",
+      "slug": "High_Velocity_Rounds",
+      "category": "skill"
+    },
+    {
+      "en": "Electrocuting Arrow",
+      "es": "Flecha paralizante",
+      "slug": "Electrocuting_Arrow",
+      "category": "skill"
+    },
+    {
+      "en": "Skeletal Frost Mage",
+      "es": "Mago de escarcha esqueleto",
+      "slug": "Skeletal_Frost_Mage",
+      "category": "skill"
+    },
+    {
+      "en": "Artillery Ballista",
+      "es": "Balista de artillería",
+      "slug": "Artillery_Ballista",
+      "category": "skill"
+    },
+    {
+      "en": "Elemental Weakness",
+      "es": "Debilidad elemental",
+      "slug": "kw_Elemental_Weakness",
+      "category": "keyword"
+    },
+    {
+      "en": "Hammer of the Gods",
+      "es": "Martillo de los dioses",
+      "slug": "Hammer_of_the_Gods",
+      "category": "skill"
+    },
+    {
+      "en": "Explosive Grenade",
+      "es": "Explosive Grenade",
+      "slug": "Explosive_Grenade",
+      "category": "skill"
+    },
+    {
+      "en": "Lightning Conduit",
+      "es": "Conducto de rayo",
+      "slug": "Lightning_Conduit",
+      "category": "skill"
+    },
+    {
+      "en": "Poisonburst Arrow",
+      "es": "Flecha de estallido venenoso",
+      "slug": "Poisonburst_Arrow",
+      "category": "skill"
+    },
+    {
+      "en": "Shockburst Rounds",
+      "es": "Saetas de estallido eléctrico",
+      "slug": "Shockburst_Rounds",
+      "category": "skill"
+    },
+    {
+      "en": "Skeletal Arsonist",
+      "es": "Pirómano esqueleto",
+      "slug": "Skeletal_Arsonist",
+      "category": "skill"
+    },
+    {
+      "en": "Stormcaller Arrow",
+      "es": "Flecha invocadora de tormentas",
+      "slug": "Stormcaller_Arrow",
+      "category": "skill"
+    },
+    {
+      "en": "Supercharged Slam",
+      "es": "Embate sobrecargado",
+      "slug": "Supercharged_Slam",
+      "category": "skill"
+    },
+    {
+      "en": "Detonating Arrow",
+      "es": "Flecha detonadora",
+      "slug": "Detonating_Arrow",
+      "category": "skill"
+    },
+    {
+      "en": "Lightning Damage",
+      "es": "Daño de rayo",
+      "slug": "kw_Lightning_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Stormblast Bolts",
+      "es": "Saetas de tormenta explosiva",
+      "slug": "Stormblast_Bolts",
+      "category": "skill"
+    },
+    {
+      "en": "Volcanic Fissure",
+      "es": "Fisura volcánica",
+      "slug": "Volcanic_Fissure",
+      "category": "skill"
+    },
+    {
+      "en": "Cluster Grenade",
+      "es": "Granada de racimo",
+      "slug": "Cluster_Grenade",
+      "category": "skill"
+    },
+    {
+      "en": "Galvanic Shards",
+      "es": "Esquirlas galvánicas",
+      "slug": "Galvanic_Shards",
+      "category": "skill"
+    },
+    {
+      "en": "Incendiary Shot",
+      "es": "Disparo incendiario",
+      "slug": "Incendiary_Shot",
+      "category": "skill"
+    },
+    {
+      "en": "Lightning Arrow",
+      "es": "Flecha de rayo",
+      "slug": "Lightning_Arrow",
+      "category": "skill"
+    },
+    {
+      "en": "Physical Damage",
+      "es": "Daño físico",
+      "slug": "kw_Physical_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Shockwave Totem",
+      "es": "Tótem de onda sísmica",
+      "slug": "Shockwave_Totem",
+      "category": "skill"
+    },
+    {
+      "en": "Soul Extraction",
+      "es": "Soul Extraction",
+      "slug": "Soul_Extraction",
+      "category": "skill"
+    },
+    {
+      "en": "Temporal Chains",
+      "es": "Cadenas temporales",
+      "slug": "kw_Temporal_Chains",
+      "category": "keyword"
+    },
+    {
+      "en": "Armour Breaker",
+      "es": "Rompearmaduras",
+      "slug": "Armour_Breaker",
+      "category": "skill"
+    },
+    {
+      "en": "Ball Lightning",
+      "es": "Bola de rayos",
+      "slug": "Ball_Lightning",
+      "category": "skill"
+    },
+    {
+      "en": "Explosive Shot",
+      "es": "Disparo explosivo",
+      "slug": "Explosive_Shot",
+      "category": "skill"
+    },
+    {
+      "en": "Grenade Skills",
+      "es": "Habilidades de granadas",
+      "slug": "kw_Grenade_Skills",
+      "category": "keyword"
+    },
+    {
+      "en": "Lightning Warp",
+      "es": "Teletransporte de rayo",
+      "slug": "Lightning_Warp",
+      "category": "skill"
+    },
+    {
+      "en": "Perfect Strike",
+      "es": "Golpe perfecto",
+      "slug": "Perfect_Strike",
+      "category": "skill"
+    },
+    {
+      "en": "Profane Ritual",
+      "es": "Ritual profano",
+      "slug": "Profane_Ritual",
+      "category": "skill"
+    },
+    {
+      "en": "Rain of Arrows",
+      "es": "Lluvia de flechas",
+      "slug": "Rain_of_Arrows",
+      "category": "skill"
+    },
+    {
+      "en": "Ravenous Swarm",
+      "es": "Enjambre voraz",
+      "slug": "Ravenous_Swarm",
+      "category": "skill"
+    },
+    {
+      "en": "Siege Ballista",
+      "es": "Balista de asedio",
+      "slug": "Siege_Ballista",
+      "category": "skill"
+    },
+    {
+      "en": "Skeletal Brute",
+      "es": "Bruto esqueleto",
+      "slug": "Skeletal_Brute",
+      "category": "skill"
+    },
+    {
+      "en": "Bone Offering",
+      "es": "Ofrenda de hueso",
+      "slug": "Bone_Offering",
+      "category": "skill"
+    },
+    {
+      "en": "Breaks Armour",
+      "es": "Rompe la armadura",
+      "slug": "kw_Breaks_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Dual Wielding",
+      "es": "Doble empuñadura",
+      "slug": "kw_Dual_Wielding",
+      "category": "keyword"
+    },
+    {
+      "en": "Electrocution",
+      "es": "Parálisis",
+      "slug": "kw_Electrocution",
+      "category": "keyword"
+    },
+    {
+      "en": "Essence Drain",
+      "es": "Drenar esencia",
+      "slug": "Essence_Drain",
+      "category": "skill"
+    },
+    {
+      "en": "Eye of Winter",
+      "es": "Ojo del invierno",
+      "slug": "Eye_of_Winter",
+      "category": "skill"
+    },
+    {
+      "en": "Ice Fragments",
+      "es": "Fragmentos de hielo",
+      "slug": "kw_Ice_Fragments",
+      "category": "keyword"
+    },
+    {
+      "en": "Jagged Ground",
+      "es": "Suelo irregular",
+      "slug": "kw_Jagged_Ground",
+      "category": "keyword"
+    },
+    {
+      "en": "Mortar Cannon",
+      "es": "Cañón de mortero",
+      "slug": "Mortar_Cannon",
+      "category": "skill"
+    },
+    {
+      "en": "Orb of Storms",
+      "es": "Orbe de tormentas",
+      "slug": "Orb_of_Storms",
+      "category": "skill"
+    },
+    {
+      "en": "Poison Spores",
+      "es": "Esporas venenosas",
+      "slug": "Poison_Spores",
+      "category": "support"
+    },
+    {
+      "en": "Sniper's Mark",
+      "es": "Señal del tirador",
+      "slug": "Snipers_Mark",
+      "category": "skill"
+    },
+    {
+      "en": "Spiral Volley",
+      "es": "Salva espiralada",
+      "slug": "Spiral_Volley",
+      "category": "skill"
+    },
+    {
+      "en": "Vulnerability",
+      "es": "Vulnerabilidad",
+      "slug": "kw_Vulnerability",
+      "category": "keyword"
+    },
+    {
+      "en": "Bind Spectre",
+      "es": "Vincular espectro",
+      "slug": "Bind_Spectre",
+      "category": "skill"
+    },
+    {
+      "en": "Chaos Damage",
+      "es": "Daño de caos",
+      "slug": "kw_Chaos_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Decaying Hex",
+      "es": "Maleficio de decaimiento",
+      "slug": "Decaying_Hex",
+      "category": "support"
+    },
+    {
+      "en": "Earthshatter",
+      "es": "Foco sísmico",
+      "slug": "Earthshatter",
+      "category": "skill"
+    },
+    {
+      "en": "Forge Hammer",
+      "es": "Martillo de la forja",
+      "slug": "Forge_Hammer",
+      "category": "skill"
+    },
+    {
+      "en": "Infernal Cry",
+      "es": "Grito infernal",
+      "slug": "Infernal_Cry",
+      "category": "skill"
+    },
+    {
+      "en": "Molten Blast",
+      "es": "Explosión fundida",
+      "slug": "Molten_Blast",
+      "category": "skill"
+    },
+    {
+      "en": "Plasma Blast",
+      "es": "Explosión de plasma",
+      "slug": "Plasma_Blast",
+      "category": "skill"
+    },
+    {
+      "en": "Riven Armour",
+      "es": "Armadura rajada",
+      "slug": "kw_Riven_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Toxic Domain",
+      "es": "Dominio tóxico",
+      "slug": "Toxic_Domain",
+      "category": "skill"
+    },
+    {
+      "en": "Toxic Growth",
+      "es": "Crecimiento tóxico",
+      "slug": "Toxic_Growth",
+      "category": "skill"
+    },
+    {
+      "en": "Boneshatter",
+      "es": "Destrozahuesos",
+      "slug": "Boneshatter",
+      "category": "skill"
+    },
+    {
+      "en": "Cold Damage",
+      "es": "Daño de hielo",
+      "slug": "kw_Cold_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Dark Effigy",
+      "es": "Efigie oscura",
+      "slug": "Dark_Effigy",
+      "category": "skill"
+    },
+    {
+      "en": "Escape Shot",
+      "es": "Disparo de huida",
+      "slug": "Escape_Shot",
+      "category": "skill"
+    },
+    {
+      "en": "Fire Damage",
+      "es": "Daño de fuego",
+      "slug": "kw_Fire_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Gas Grenade",
+      "es": "Granada de gas",
+      "slug": "Gas_Grenade",
+      "category": "skill"
+    },
+    {
+      "en": "Living Bomb",
+      "es": "Bomba viviente",
+      "slug": "Living_Bomb",
+      "category": "skill"
+    },
+    {
+      "en": "Shield Wall",
+      "es": "Muro protector",
+      "slug": "Shield_Wall",
+      "category": "skill"
+    },
+    {
+      "en": "Earthquake",
+      "es": "Terremoto",
+      "slug": "Earthquake",
+      "category": "skill"
+    },
+    {
+      "en": "Flameblast",
+      "es": "Explosión de llamas",
+      "slug": "Flameblast",
+      "category": "skill"
+    },
+    {
+      "en": "Frost Bomb",
+      "es": "Bomba de escarcha",
+      "slug": "Frost_Bomb",
+      "category": "skill"
+    },
+    {
+      "en": "Frost Wall",
+      "es": "Muro de hielo",
+      "slug": "Frost_Wall",
+      "category": "skill"
+    },
+    {
+      "en": "Ice Shards",
+      "es": "Esquirlas de hielo",
+      "slug": "Ice_Shards",
+      "category": "skill"
+    },
+    {
+      "en": "Incinerate",
+      "es": "Incinerar",
+      "slug": "Incinerate",
+      "category": "skill"
+    },
+    {
+      "en": "Projectile",
+      "es": "Proyectil",
+      "slug": "kw_Projectile",
+      "category": "keyword"
+    },
+    {
+      "en": "Rapid Shot",
+      "es": "Disparo rápido",
+      "slug": "Rapid_Shot",
+      "category": "skill"
+    },
+    {
+      "en": "Vine Arrow",
+      "es": "Flecha de enredaderas",
+      "slug": "Vine_Arrow",
+      "category": "skill"
+    },
+    {
+      "en": "Contagion",
+      "es": "Contagio",
+      "slug": "Contagion",
+      "category": "skill"
+    },
+    {
+      "en": "Firestorm",
+      "es": "Tormenta de fuego",
+      "slug": "Firestorm",
+      "category": "skill"
+    },
+    {
+      "en": "Gas Arrow",
+      "es": "Flecha de gas",
+      "slug": "Gas_Arrow",
+      "category": "skill"
+    },
+    {
+      "en": "Leap Slam",
+      "es": "Salto con impacto",
+      "slug": "Leap_Slam",
+      "category": "skill"
+    },
+    {
+      "en": "Soul Rend",
+      "es": "Soul Rend",
+      "slug": "Soul_Rend",
+      "category": "skill"
+    },
+    {
+      "en": "Detonate",
+      "es": "Detonate",
+      "slug": "Detonate",
+      "category": "skill"
+    },
+    {
+      "en": "Enfeeble",
+      "es": "Debilitar",
+      "slug": "kw_Enfeeble",
+      "category": "keyword"
+    },
+    {
+      "en": "Fireball",
+      "es": "Bola de fuego",
+      "slug": "Fireball",
+      "category": "skill"
+    },
+    {
+      "en": "Hexblast",
+      "es": "Explosión maléfica",
+      "slug": "Hexblast",
+      "category": "skill"
+    },
+    {
+      "en": "Ice Shot",
+      "es": "Disparo de hielo",
+      "slug": "Ice_Shot",
+      "category": "skill"
+    },
+    {
+      "en": "Infusion",
+      "es": "Infusion",
+      "slug": "Infusion",
+      "category": "support"
+    },
+    {
+      "en": "Stampede",
+      "es": "Estampida",
+      "slug": "Stampede",
+      "category": "skill"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Minions",
+      "es": "Esbirros",
+      "slug": "kw_Minions",
+      "category": "keyword"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Freeze",
+      "es": "Congelamiento",
+      "slug": "kw_Freeze",
+      "category": "keyword"
+    },
+    {
+      "en": "Ignite",
+      "es": "Quemadura",
+      "slug": "kw_Ignite",
+      "category": "keyword"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Strike",
+      "es": "Golpe",
+      "slug": "kw_Strike",
+      "category": "keyword"
+    },
+    {
+      "en": "Sunder",
+      "es": "Fisurar",
+      "slug": "Sunder",
+      "category": "skill"
+    },
+    {
+      "en": "Comet",
+      "es": "Cometa",
+      "slug": "Comet",
+      "category": "skill"
+    },
+    {
+      "en": "Decay",
+      "es": "Decaimiento",
+      "slug": "Decay",
+      "category": "skill"
+    },
+    {
+      "en": "Limit",
+      "es": "Límite",
+      "slug": "kw_Limit",
+      "category": "keyword"
+    },
+    {
+      "en": "Maces",
+      "es": "Mazas",
+      "slug": "kw_Maces",
+      "category": "keyword"
+    },
+    {
+      "en": "Melee",
+      "es": "Cuerpo a cuerpo",
+      "slug": "kw_Melee",
+      "category": "keyword"
+    },
+    {
+      "en": "Shock",
+      "es": "Electrocución",
+      "slug": "kw_Shock",
+      "category": "keyword"
+    },
+    {
+      "en": "Snipe",
+      "es": "Disparo certero",
+      "slug": "Snipe",
+      "category": "skill"
+    },
+    {
+      "en": "Spark",
+      "es": "Chispa",
+      "slug": "Spark",
+      "category": "skill"
+    },
+    {
+      "en": "Stuns",
+      "es": "Aturde",
+      "slug": "kw_Stuns",
+      "category": "keyword"
+    },
+    {
+      "en": "Mark",
+      "es": "Señal",
+      "slug": "kw_Mark",
+      "category": "keyword"
+    },
+    {
+      "en": "Snap",
+      "es": "Ruptura",
+      "slug": "Snap",
+      "category": "skill"
+    },
+    {
+      "en": "Arc",
+      "es": "Arco eléctrico",
+      "slug": "Arc",
+      "category": "skill"
+    }
+  ],
+  "items": [
+    {
+      "id": "s32_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Detonating Arrow: Base Mana cost has been reduced by 20%."
+    },
+    {
+      "id": "s32_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Electrocuting Arrow: Now has \"Hits against Targets with Attached Rods gain 20% of Damage as Extra Lightning Damage\" by default."
+    },
+    {
+      "id": "s32_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Escape Shot: Now has 0.4 seconds Added Attack Time (previously 0.4 seconds Total Attack Time). Travel distance reduced by 15%. Now has a minimum use time of 0.5 seconds. Ice Fragments now deal 60-245% damage (previously 60-187%)."
+    },
+    {
+      "id": "s32_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Gas Arrow: Gas Cloud now applies a Necrotic Poison. The Explosion now deals 307-876% Attack Damage at gem levels 7-20 (previously 147-281%), and the Gas Cloud now deals 273–779% Attack Damage (previously 115-218%)."
+    },
+    {
+      "id": "s32_b005",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Ice Shot: Now offered as a Tier 5 Skill Gem. The Shards Projectile count is no longer able to be modified. Shards now fire 7 Projectiles at all levels (previously 8-11 at gem levels 9-20)."
+    },
+    {
+      "id": "s32_b006",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Ice Tipped Arrows: Now offered as a Tier 9 Skill Gem. Ice Fragments can now only trigger once per enemy per skill use."
+    },
+    {
+      "id": "s32_b007",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Lightning Arrow: Attack speed is now 100% of base (previously 90%)."
+    },
+    {
+      "id": "s32_b008",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Poisonburst Arrow: Poison duration is 4 seconds (previously 3)."
+    },
+    {
+      "id": "s32_b009",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Pustules, created by Toxic Domain and Poison Spores Support: no longer predict how much Poison damage the target would take from a Poison at the moment it's applied, and instead gain bonuses over time as the target takes damage from that Poison normally. The amount of Poison damage the target takes is restricted as normal by the maximum number of Poisons that can be affecting the target, which these Pustules previously effectively bypassed. Modifiers on the target that increase the damage taken from Poison, such as being Shocked or lowering Chaos Resistance, will therefore affect how quickly the Pustules grow. This also means Poisons already on the target before a Pustule is applied can affect its growth."
+    },
+    {
+      "id": "s32_b010",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rain of Arrows: Now fires Arrows more frequently when consuming a Frenzy Charge. The targeting behaviour has also been improved for where Arrows land."
+    },
+    {
+      "id": "s32_b011",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Snipe: Now has Does not break Stealth until released. Base Mana cost has been reduced by 50%. Icy Blast Explosions now deal 484-2337% Attack Damage at gem levels 3-20 (previously 764-3067%), and no longer has 33-50% More damage with Hits for Explosions originating from a Unique Enemy. Snipe, like other Freeze Consumption skills, can now consume Freezes multiple times on Rare and Unique Enemies."
+    },
+    {
+      "id": "s32_b012",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Sniper's Mark: Now grants 1 Frenzy Charge when the Mark is consumed on a Normal or Magic monster, 2 when Consumed on a Rare monster, and 3 when Consumed on a Unique monster."
+    },
+    {
+      "id": "s32_b013",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Spiral Volley: Now has +0.4 seconds Added Attack Time instead of +0.4 seconds Total Attack Time. Now has 60% more Damage per Frenzy Charge Consumed (previously 30%). Now Chains 2 times per Frenzy Charge Consumed (previously 1)."
+    },
+    {
+      "id": "s32_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Stormcaller Arrow: Now has an Attack Speed of 90% of Base (previously 80%). Bolt now deals 110-367% damage at Gem level 3-20 (previously 109-281%)."
+    },
+    {
+      "id": "s32_b015",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Toxic Domain: Plant skills are now overgrown when performed from within Toxic Bloom."
+    },
+    {
+      "id": "s32_b016",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Toxic Domain: Toxic Pustule explosion now deals 89-138% damage at Gem levels 13-20 (previously 84-119%). Life Regeneration while in the domain is now 52.87-81.67 life per second (previously 27.27—41.67).The Pustule Explosion has also been changed to allow for smoother progression when gaining gem levels. Previously the per level poison damage required for the pustules to detonate faster could result in players forgoing levelling up their Toxic Domain as pustules would take too long to Detonate. While this can still occur this has been significantly improved."
+    },
+    {
+      "id": "s32_b017",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Toxic Growth: Now fires 4 Pustules (previously 5) with a limit of 12 (previously 5). Also now has a mana cost of 16-64 (previously 24-98). The Pustule Explosion now Deals 45-93% Attack Damage at gem levels 5-20 (previously 46-100%). Quality now grants 0-20% more magnitude of Poisons inflicted (Fires +0-1 Pustule and Limit +0-1 Pustule). The Pustule Explosion has been changed to allow for smoother progression when gaining gem levels. Previously the per level poison damage required for the pustules to detonate faster could result in players forgoing levelling up their Toxic Growth as pustules would take too long to Detonate. While this can still occur this has been significantly improved."
+    },
+    {
+      "id": "s32_b018",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Vine Arrow: Vines duration is 12 seconds (previously 8 seconds). Poisoning the Plant causing it to deal additional Chaos Damage per second equal to 50% of Poison Damage per Second now scales up to 67% of Poison Damage per second at Level 20."
+    },
+    {
+      "id": "s33_b001",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Crossbow skills have been reworked in order to make the combinations between the skills more satisfying, improving the relationship between grenades and bolts, and in general making the bolts feel more worthwhile."
+    },
+    {
+      "id": "s33_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Crossbow Ammo Skills now continue to reload in the background while using another ammo skills. This makes them easier to use as a combo."
+    },
+    {
+      "id": "s33_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Crossbow Ammo Skills now pay their costs on skill use (previously on reload)."
+    },
+    {
+      "id": "s33_b004",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Grenades now consume 1 cooldown per grenade that is fired from the crossbow, and additional grenades are now fired as a quick barrage of grenades instead alongside each other. This change should be taken in combination with the fact that there are new ways to invest in cooldowns and a new reservation skill to recover grenade cooldowns as well."
+    },
+    {
+      "id": "s33_b005",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Artillery Ballista: Bolts now deal 29-52% of base Attack Damage at gem levels 7-20 (previously 24-40%). Now has 35% less Life."
+    },
+    {
+      "id": "s33_b006",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Cluster Grenade: Now consumes 5 heat (previously 15)."
+    },
+    {
+      "id": "s33_b007",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fragmentation Rounds: No longer has 50% More Damage with Hits for Explosions originating from a Unique enemy"
+    },
+    {
+      "id": "s33_b008",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Explosive Grenade: Now consumes 5 heat (previously 15)."
+    },
+    {
+      "id": "s33_b009",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Explosive Shot: Now causes an explosion when hitting Ignited Enemies, dealing a portion of that Ignites Damage per second in an area around the enemy. Explosive Shot can no longer Ignite."
+    },
+    {
+      "id": "s33_b010",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Galvanic Shards: Has been renamed to Shockburst Shards. Now causes a pulse of damage when hitting shocked enemies, dealing more Damage and having higher Area of Effect based on the number of fragments that hit. It can no longer Shock or build up Electrocution, and no longer Chains. Is now a Tier 9 Skill (previously Tier 5)."
+    },
+    {
+      "id": "s33_b011",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Gas Grenade: Now has a base Radius of 1.8 metres at all gem levels (previously 1.4-2 metres). Now gains additional Cooldown charges as it levels, scaling up to 6 Cooldown charges at gem level 20 (previously 3 at all gem levels). Poison Clouds now expand quicker, and to a larger Area of Effect based on gem level. The Explosion now deals 261-735% Attack Damage at gem levels 5-20 (previously 218-612%), and the Gas Cloud now deals 232-779% Attack Damage (previously 218-612%)."
+    },
+    {
+      "id": "s33_b012",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "High Velocity Rounds: Riven Armour now has a duration equal to Broken Armour (15 seconds), and refreshes the duration when applied."
+    },
+    {
+      "id": "s33_b013",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Ice Shards: now has a base duration of 10 seconds (previously unlimited duration)."
+    },
+    {
+      "id": "s33_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Incendiary Shot: Now has Ignites you inflict with this skill deal Damage 200% more rapidly (previously 200% faster), 30% more Ignite duration for each Fragment in a single Hit (previously increased), and has an Attack Damage of 13-40% at levels 3-20 (previously 11-36%). Now consumes 5 heat (previously 15)."
+    },
+    {
+      "id": "s33_b015",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Mortar Cannon: Now has a Cooldown equal to the Cooldown of the socketed Grenade Skill. Now has a duration of 12 seconds (previously 8), and now has 35% less Life. Now costs 50% less to place, and has 50% less Mana Cost of Supported Grenade Skills. Fixed an issue where Mortar Cannon has a limit of 2 by default, despite stating it was limited to 1."
+    },
+    {
+      "id": "s33_b016",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Plasma Blast: To prevent accidental cancelling, Plasma Blast cannot be cancelled if you were already 90% charged up. It will continue charging until 100% charged and then release the bolt. Now has +2 seconds to Added Attack Time (previously +2 seconds to Total Attack Time). Players using click to move controls can now turn more quickly while channelling."
+    },
+    {
+      "id": "s33_b017",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Siege Ballista: Artillery now deals 54-87% Attack Damage at gem levels 9-20 (previously 44-66%). The Explosion now deals 108-174% Attack Damage at gem levels 9-20 (previously 88-132%). Now has a duration of 12 seconds (previously 8), and now has 35% less Life."
+    },
+    {
+      "id": "s33_b018",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Rapid Shot: No longer overheats, meaning you can keep shooting after you reach maximum heat."
+    },
+    {
+      "id": "s33_b019",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Shockburst Rounds: Has been renamed to Galvanic Rounds. No longer has Cannot Shock. It now emits Chaining Lightning beams when they hit enemies. Now deals 30-190% Attack Damage at gem levels 1-20 (previously 10-36%), and has 400% more chance to Shock. The beams deal the same amount of damage as the projectile, and chain twice. Is now a Tier 5 Skill (previously Tier 11)."
+    },
+    {
+      "id": "s33_b020",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Stormblast Bolts: Can now be detonated if they are hit by an arcing shot, such as when chained to from Galvanic Rounds. Explosions now deal 267-632% Attack Damage at gem levels 9-20 (previously 222-470%), and now deal 30% more Damage when detonated by a Detonator. Is now a Tier 11 Skill (previously Tier 9)."
+    },
+    {
+      "id": "s34_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Infusions generated with Living Bomb, Frost Bomb and Orb of Storms are now automatically collected by the caster, no matter how far away they are."
+    },
+    {
+      "id": "s34_b002",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "The following skills have had their Cooldown removed: Flameblast, Eye of Winter, Snap, and Lightning Conduit."
+    },
+    {
+      "id": "s34_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Arc: Now deals 3-59 Lightning Damage at Gem level 5 (previously 2-39), scaling up to 31-585 Lightning damage at Gem level 20 (previously 20-386), and now deals 100% more Damage when Lightning Infused (previously 200%)."
+    },
+    {
+      "id": "s34_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Ball Lightning: Now deals 2-35 Lightning Damage at Gem level 11 (previously 2-33), scaling up to 6-119 Lightning Damage at Gem level 20 (previously 6-105). Now has 500% more chance to Shock (previously 375%)."
+    },
+    {
+      "id": "s34_b005",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Comet: No longer has +1 second to Total Cast Time. It now has 2.4 seconds Base Cast Time (previously 1 second)."
+    },
+    {
+      "id": "s34_b006",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Elemental Weakness: Now has a Duration of 8.4-9 seconds at Gem levels 7-20 (previously 6.4-7.4)."
+    },
+    {
+      "id": "s34_b007",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Eye of Winter: Now deals 9-13 Cold Damage at Gem level 13 (previously 16-24), scaling up to 22-32 Cold damage at Gem level 20 (previously 40-59). Now fires 20 Shard Projectiles per second (previously 30), Gains 50% of damage as extra Damage of the corresponding type when passing over an Elemental Ground Effect or Orb (previously 100%), and has a Cast Time of 2 seconds (previously 1.4 seconds). Each use of this Skill deals 400% more damage with its first Hit against each enemy (previously 900%)."
+    },
+    {
+      "id": "s34_b008",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fireball: Now deals 16-24 Fire Damage at Gem level 3 (previously 15-22), scaling up to 266-399 Fire damage at Gem level 20 (previously 224-336)."
+    },
+    {
+      "id": "s34_b009",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Firestorm: Now deals 37-56 Fire Damage at Gem level 11 (previously 31-47), scaling up to 133-200 Fire damage at Gem level 20 (previously 111-167). Ice Bolts now deal 32-48 Cold Damage at Gem level 11 (previously 27-40), scaling up to 114-171 Cold damage at Gem level 20 (previously 95-143), and Lightning Bolts now deal 5-101 Lightning Damage at Gem level 11 (previously 4-85), scaling up to 19-361 Lightning damage at Gem level 20 (previously 16-302). Fire Infusion grants 100% more Damage (previously increased Damage)."
+    },
+    {
+      "id": "s34_b010",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Frost Wall: Now only has one Cooldown Use (previously 3). Cooldown is now 3 seconds (previously 5 seconds)."
+    },
+    {
+      "id": "s34_b011",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Incinerate: Now Deals 39-201.4 Fire Damage per second from Gem levels 9-20 (previously 11.2-57.6) Now has a 50% movement speed penalty during skill use (previously 70%)."
+    },
+    {
+      "id": "s34_b012",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Lightning Conduit: No longer has +1 second to Total Cast Time. Now has 2.4 seconds Cast Time (previously 1 second), and deals 49-146 Lightning Damage at Gem level 13 (previously 69-208), scaling up to 133-398 Lightning damage at Gem level 20 (previously 189-568). Added the Payoff tag, although this does not affect functionality as this skill already could not shock."
+    },
+    {
+      "id": "s34_b013",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Lightning Warp: Debuff Duration is 6 seconds (from 4 seconds)."
+    },
+    {
+      "id": "s34_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Living Bomb: The Limit of 1 Active Seed is now per Enemy (previously global)."
+    },
+    {
+      "id": "s34_b015",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Orb of Storms: Now offered as a Tier 5 Skill Gem (previously Tier 3)."
+    },
+    {
+      "id": "s34_b016",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Snap: Now has a Cast Time of 0.75 seconds (previously 0.5 seconds), and can now Consume Freeze multiple times on Rare and Unique Enemies. Now offered as a Tier 3 Skill Gem (previously Tier 5). No longer has 50% More damage with Hits for Explosions originating from a Unique Enemy."
+    },
+    {
+      "id": "s34_b017",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Spark: Projectiles fired at the same time can Hit the same target no more than once every 1 second (previously 0.66 seconds)."
+    },
+    {
+      "id": "s34_b018",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Temporal Chains: Now has a Duration of 8.4-9 seconds at Gem levels 7-20 (previously 6.4-7.4)."
+    },
+    {
+      "id": "s35_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "The Attack Speed Penalty has been removed from many Mace Skills, and replaced with Added Attack Time, which scales with Attack Speed. Generally these Skills will be faster with Two-handed Maces, and similar or slightly improved with One-hand Maces."
+    },
+    {
+      "id": "s35_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Many Mace Skills have had their visual effects updated."
+    },
+    {
+      "id": "s35_b003",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Armour Breaker: Now has an Attack Speed of 100% of Base (previously 80%), and now has 0.15 seconds Added Attack Time. Now has 30% more Attack Speed while Dual Wielding (previously 40%), and no longer has +0.2 metres to Melee Strike Range. Quality now grants Breaks 0-20% more Armour (previously 0-20% increased)."
+    },
+    {
+      "id": "s35_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Ancestral Warrior Totem: No longer has a Mana cost to place."
+    },
+    {
+      "id": "s35_b005",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Boneshatter: Now grants Endurance Charges when it Stuns Enemies. Stunning Normal and Magic Monsters grants 1 Endurance Charge, Rare Monsters grant 2 Endurance Charges, and Unique Monsters grant 3 Endurance Charges. Quality now provides 20% more Physical Damage at 20% Quality (previously 20% increased Attack Speed). Now has an Attack Speed of 100% of Base (previously 60%), and now has 0.45 seconds Added Attack Time. No longer has +0.2 metres to Melee Strike Range."
+    },
+    {
+      "id": "s35_b006",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Earthquake: No longer has 100% increased magnitude of Jagged Ground it creates. The delay before Earthquake's Jagged Ground erupts is now a detonation time rather than a skill effect duration. Earthquake is no longer restricted from creating Jagged Ground on top of an existing patch. Now has an Attack Speed of 100% of Base (previously 75%), and now has 0.2 seconds Added Attack Time."
+    },
+    {
+      "id": "s35_b007",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Earthshatter: Earthshatter's Spikes have been renamed to Earthen Pillars. Now has a maximum of 6-9 Earthen Pillars at levels 7-20 (previously 6 at all levels), and has a base Duration of 8 seconds (previously 6).Now has an Attack Speed of 100% of Base (previously 80%), and now has 0.1 seconds Added Attack Time. Now has a step forward when attacking, similar to Volcanic Fissure."
+    },
+    {
+      "id": "s35_b008",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Forge Hammer: Now has an Attack Speed of 100% of Base (previously 70%), and now has 0.3 seconds Added Attack Time."
+    },
+    {
+      "id": "s35_b009",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Hammer of the Gods: Hammerfall duration is now unscalable."
+    },
+    {
+      "id": "s35_b010",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Infernal Cry: Combust now deals Attack Damage based on your Weapon Damage, dealing 61-181% Attack Damage at gem levels 3-20 (previously base Fire Attack Damage)."
+    },
+    {
+      "id": "s35_b011",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Leap Slam: Now has + 0.65 seconds to Added Attack Time, plus up to 0.5 seconds based on distance travelled (previously Total Attack Time). Now has a minimum use time of 0.65 seconds."
+    },
+    {
+      "id": "s35_b012",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Molten Blast: Now has an Attack Speed of 100% of Base (previously 75%), and now has 0.2 seconds Added Attack Time. Now has Ignite inflicted also Breaks Armour equal to 50% of Ignite Damage"
+    },
+    {
+      "id": "s35_b013",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Perfect Strike: Can now be charged while moving."
+    },
+    {
+      "id": "s35_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Shield Wall: Now has a base attack time of 1 second (previously 1.25 seconds)."
+    },
+    {
+      "id": "s35_b015",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Shockwave Totem: Mana cost has been reduced by 70%."
+    },
+    {
+      "id": "s35_b016",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Stampede: The windup time before beginning to run has been reduced by approximately 70%. The windup time no longer scales with attack speed, matching the rest of the skill."
+    },
+    {
+      "id": "s35_b017",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Sunder: The animation has been changed to make it much more fluid to use. Now continues its momentum if you were using it while moving. Now has an Attack Speed of 100% of Base (previously 40%), and an Added Attack Time of 0.7 seconds, which scales with Attack Speed."
+    },
+    {
+      "id": "s35_b018",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Supercharged Slam: Can now be charged while moving."
+    },
+    {
+      "id": "s35_b019",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Volcanic Fissure: Now has an Attack Speed of 100% of Base (previously 80%), and now has 0.15 seconds Added Attack Time."
+    },
+    {
+      "id": "s36_b001",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "We were unhappy with Chaos Damage over Time skills such as Essence Drain being outscaled by other options in the late game, despite feeling incredibly powerful early on. We're adjusting the scaling here with the goal of keeping this archetype viable as it moves into higher level content: making it deal slightly less damage in the early campaign but allowing it to scale farther into the endgame. We're also adding new skills and reworked supports, such as Soul Extraction and the udpated Decaying Hex, which can provide even more options for improving endgame damage."
+    },
+    {
+      "id": "s36_b002",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Essence Drain: Damage over time deals 16.5-454.8 Chaos Damage per second from levels 3-20 (previously 19.3-443.5). This continues to scale stronger with higher levels, for example at level 30 it now deals 2368.1 Chaos Damage per second (previously 1955.8)."
+    },
+    {
+      "id": "s36_b003",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Skill: Soul Extraction. Tear the souls of enemies in front of you, dealing Chaos Damage. Removes Decay on the enemy to do massively increased Damage."
+    },
+    {
+      "id": "s36_b004",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "New Skill: Soul Rend, available on a new base item Rending Staff. This skill removes Decay on targets to deal massively increased damage similarly to Soul Extraction."
+    },
+    {
+      "id": "s36_b005",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Bind Spectre: The Spirit required to summon spectres has been reduced by up to 35% for monsters with lower life and damage, scaling to no change for monsters with very high life and damage."
+    },
+    {
+      "id": "s36_b006",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Bone Offering: The Explosion now correctly scales with Area modifiers."
+    },
+    {
+      "id": "s36_b007",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Bone Offering: Shielded Minions absorb the first Hit dealing over 5% of their Maximum Life (previously 25%), with the goal of making it much easier to trigger the effect. Shielded Minions also now take 30% less Damage for 1 second after the shield is lost."
+    },
+    {
+      "id": "s36_b008",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Contagion: Now spreads each Poison affecting the killed target to one enemy in range, rather than spreading each of them to all enemies. The poisons will each be spread to a different enemy if possible. Spreading behaviour for other Chaos damage over time debuffs is unchanged. Now has Inflicts 1-47 Decay per second at Gem levels 1 to 20."
+    },
+    {
+      "id": "s36_b009",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Enfeeble: Now has a Duration of 8-9 seconds at Gem levels 3-20 (previously 6.2-7.4)."
+    },
+    {
+      "id": "s36_b010",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Dark Effigy: Mana cost has been reduced by 70%."
+    },
+    {
+      "id": "s36_b011",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Hexblast: No longer requires half of the curse's duration to have expired to target an enemy, but deals 65% less damage and has 50% less Area of Effect in this case."
+    },
+    {
+      "id": "s36_b012",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Profane Ritual now has inflicts 39-326.1 Decay per second at gem levels 7-20."
+    },
+    {
+      "id": "s36_b013",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Ravenous Swarm: Swarms now attack 40% faster, and no longer expire after a Duration."
+    },
+    {
+      "id": "s36_b014",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Skeletal Arsonist: Minions which explode due to Explosive Demise Command skill's effect are now considered detonators."
+    },
+    {
+      "id": "s36_b015",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Skeletal Brute: Now deals 20% more damage in general, and Command: Shattering Roar now deals 125-187 Cold Damage at Gem level 13 (previously 79-118), scaling up to 326-489 damage at Gem level 20 (previously 188-282). Additionally, its Cooldown is now 3 seconds (previously 8 seconds)."
+    },
+    {
+      "id": "s36_b016",
+      "kind": "bullet",
+      "tag": "change",
+      "text_en": "Skeletal Frost Mage: Cooldown on Command: Ice Armour is now 6 seconds (previously 12 seconds), and Ice Armour Duration is now 4 seconds (previously 6 seconds)."
+    },
+    {
+      "id": "s36_b017",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Skeletal Snipers: Cooldown on Command: Gas Arrow is now 4 seconds (previously 6 seconds)."
+    },
+    {
+      "id": "s36_b018",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Vulnerability: Now has a Duration of 8.4-9 seconds at Gem levels 7-20 (previously 6.4-7.4)."
+    }
+  ]
+}

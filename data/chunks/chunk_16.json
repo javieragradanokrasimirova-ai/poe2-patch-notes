@@ -1,0 +1,1247 @@
+{
+  "chunkId": "chunk_16",
+  "sections": [
+    {
+      "id": "s52",
+      "title_en": "Bug Fixes"
+    },
+    {
+      "id": "s53",
+      "title_en": "Bug Fixes — Character"
+    },
+    {
+      "id": "s54",
+      "title_en": "Bug Fixes — Skill Gems"
+    },
+    {
+      "id": "s55",
+      "title_en": "Bug Fixes — Monsters"
+    },
+    {
+      "id": "s56",
+      "title_en": "Bug Fixes — Support Gems"
+    },
+    {
+      "id": "s57",
+      "title_en": "Bug Fixes — Ascendancy Classes"
+    },
+    {
+      "id": "s58",
+      "title_en": "Bug Fixes — Passive Skill Tree"
+    },
+    {
+      "id": "s59",
+      "title_en": "Bug Fixes — Items"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "Critical Damage Bonus",
+      "es": "Bonificación de daño crítico",
+      "slug": "kw_Critical_Damage_Bonus",
+      "category": "keyword"
+    },
+    {
+      "en": "Hollow Palm Technique",
+      "es": "Técnica de la palma hueca",
+      "slug": "kw_Hollow_Palm_Technique",
+      "category": "keyword"
+    },
+    {
+      "en": "Mantra of Destruction",
+      "es": "Mantra de destrucción",
+      "slug": "Mantra_of_Destruction",
+      "category": "skill"
+    },
+    {
+      "en": "Advanced Thaumaturgy",
+      "es": "Taumaturgia avanzada",
+      "slug": "Advanced_Thaumaturgy",
+      "category": "passive"
+    },
+    {
+      "en": "Hayoxi's Fulmination",
+      "es": "Fulminación de Hayoxi",
+      "slug": "Hayoxis_Fulmination",
+      "category": "support"
+    },
+    {
+      "en": "Instruments of Power",
+      "es": "Instrumentos de poder",
+      "slug": "Instruments_of_Power",
+      "category": "passive"
+    },
+    {
+      "en": "Gemling Legionnaire",
+      "es": "Legionario gemita",
+      "slug": "Gemling_Legionnaire",
+      "category": "ascendancy"
+    },
+    {
+      "en": "Maximum Resistances",
+      "es": "Resistencias máximas",
+      "slug": "kw_Maximum_Resistances",
+      "category": "keyword"
+    },
+    {
+      "en": "Agonising Calamity",
+      "es": "Calamidad agonizante",
+      "slug": "Agonising_Calamity",
+      "category": "passive"
+    },
+    {
+      "en": "Ancestral Spirits",
+      "es": "Espíritus ancestrales",
+      "slug": "Ancestral_Spirits",
+      "category": "skill"
+    },
+    {
+      "en": "Elemental Conflux",
+      "es": "Confluencia elemental",
+      "slug": "Elemental_Conflux",
+      "category": "skill"
+    },
+    {
+      "en": "Resonating Shield",
+      "es": "Escudo resonante",
+      "slug": "Resonating_Shield",
+      "category": "skill"
+    },
+    {
+      "en": "Supercharged Slam",
+      "es": "Embate sobrecargado",
+      "slug": "Supercharged_Slam",
+      "category": "skill"
+    },
+    {
+      "en": "Alchemist's Boon",
+      "es": "Bendición del alquimista",
+      "slug": "Alchemists_Boon",
+      "category": "skill"
+    },
+    {
+      "en": "Animus Splinters",
+      "es": "Astillas de ánima",
+      "slug": "Animus_Splinters",
+      "category": "skill"
+    },
+    {
+      "en": "Conductive Runes",
+      "es": "Runas conductoras",
+      "slug": "Conductive_Runes",
+      "category": "skill"
+    },
+    {
+      "en": "Delayed Reaction",
+      "es": "Reacción tardía",
+      "slug": "Delayed_Reaction",
+      "category": "support"
+    },
+    {
+      "en": "Feral Invocation",
+      "es": "Conjuración salvaje",
+      "slug": "Feral_Invocation",
+      "category": "skill"
+    },
+    {
+      "en": "Herald of Plague",
+      "es": "Heraldo de plaga",
+      "slug": "Herald_of_Plague",
+      "category": "skill"
+    },
+    {
+      "en": "Lightning Damage",
+      "es": "Daño de rayo",
+      "slug": "kw_Lightning_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Serpent's Lesson",
+      "es": "Lección de la serpiente",
+      "slug": "Serpents_Lesson",
+      "category": "unique"
+    },
+    {
+      "en": "Twisted Empyrean",
+      "es": "Empíreo retorcido",
+      "slug": "Twisted_Empyrean",
+      "category": "unique"
+    },
+    {
+      "en": "Walking Calamity",
+      "es": "Calamidad andante",
+      "slug": "Walking_Calamity",
+      "category": "skill"
+    },
+    {
+      "en": "Casting Cascade",
+      "es": "Cascada de hechizos",
+      "slug": "Casting_Cascade",
+      "category": "passive"
+    },
+    {
+      "en": "Falling Thunder",
+      "es": "Rayo atronador",
+      "slug": "Falling_Thunder",
+      "category": "skill"
+    },
+    {
+      "en": "Freezing Shards",
+      "es": "Esquirlas heladas",
+      "slug": "Freezing_Shards",
+      "category": "skill"
+    },
+    {
+      "en": "Galvanic Shards",
+      "es": "Esquirlas galvánicas",
+      "slug": "Galvanic_Shards",
+      "category": "skill"
+    },
+    {
+      "en": "Gathering Storm",
+      "es": "Tormenta inminente",
+      "slug": "Gathering_Storm",
+      "category": "skill"
+    },
+    {
+      "en": "Herald of Blood",
+      "es": "Heraldo de sangre",
+      "slug": "Herald_of_Blood",
+      "category": "skill"
+    },
+    {
+      "en": "Staggering Palm",
+      "es": "Palma desestabilizadora",
+      "slug": "Staggering_Palm",
+      "category": "passive"
+    },
+    {
+      "en": "Temporal Bubble",
+      "es": "Burbuja temporal",
+      "slug": "kw_Temporal_Bubble",
+      "category": "keyword"
+    },
+    {
+      "en": "Ball Lightning",
+      "es": "Bola de rayos",
+      "slug": "Ball_Lightning",
+      "category": "skill"
+    },
+    {
+      "en": "Ferocious Roar",
+      "es": "Rugido feroz",
+      "slug": "Ferocious_Roar",
+      "category": "skill"
+    },
+    {
+      "en": "Flicker Strike",
+      "es": "Golpe repentino",
+      "slug": "Flicker_Strike",
+      "category": "skill"
+    },
+    {
+      "en": "Fortifying Cry",
+      "es": "Grito fortificador",
+      "slug": "Fortifying_Cry",
+      "category": "skill"
+    },
+    {
+      "en": "Hrimnor's Hymn",
+      "es": "Himno de Hrimnor",
+      "slug": "Hrimnors_Hymn",
+      "category": "unique"
+    },
+    {
+      "en": "Mirage Deadeye",
+      "es": "Tirador ilusorio",
+      "slug": "Mirage_Deadeye",
+      "category": "skill"
+    },
+    {
+      "en": "Perfect Strike",
+      "es": "Golpe perfecto",
+      "slug": "Perfect_Strike",
+      "category": "skill"
+    },
+    {
+      "en": "Raging Spirits",
+      "es": "Espíritus encolerizados",
+      "slug": "Raging_Spirits",
+      "category": "skill"
+    },
+    {
+      "en": "Rain of Arrows",
+      "es": "Lluvia de flechas",
+      "slug": "Rain_of_Arrows",
+      "category": "skill"
+    },
+    {
+      "en": "Sigil of Power",
+      "es": "Runa de poder",
+      "slug": "Sigil_of_Power",
+      "category": "skill"
+    },
+    {
+      "en": "Whirling Slash",
+      "es": "Corte giratorio",
+      "slug": "Whirling_Slash",
+      "category": "skill"
+    },
+    {
+      "en": "Charged Staff",
+      "es": "Báculo cargado",
+      "slug": "Charged_Staff",
+      "category": "skill"
+    },
+    {
+      "en": "Idol of Yeena",
+      "es": "Ídolo de Yeena",
+      "slug": "Idol_of_Yeena",
+      "category": "currency"
+    },
+    {
+      "en": "Magma Barrier",
+      "es": "Barrera de magma",
+      "slug": "kw_Magma_Barrier",
+      "category": "keyword"
+    },
+    {
+      "en": "Mirage Archer",
+      "es": "Arquero ilusorio",
+      "slug": "Mirage_Archer",
+      "category": "skill"
+    },
+    {
+      "en": "Rapid Assault",
+      "es": "Asalto rápido",
+      "slug": "Rapid_Assault",
+      "category": "skill"
+    },
+    {
+      "en": "Shield Charge",
+      "es": "Carga con escudo",
+      "slug": "Shield_Charge",
+      "category": "skill"
+    },
+    {
+      "en": "Temporal Rift",
+      "es": "Grieta temporal",
+      "slug": "Temporal_Rift",
+      "category": "skill"
+    },
+    {
+      "en": "Thorny Ground",
+      "es": "Suelo espinoso",
+      "slug": "kw_Thorny_Ground",
+      "category": "keyword"
+    },
+    {
+      "en": "Void Illusion",
+      "es": "Ilusión de vacío",
+      "slug": "Void_Illusion",
+      "category": "skill"
+    },
+    {
+      "en": "Chaos Damage",
+      "es": "Daño de caos",
+      "slug": "kw_Chaos_Damage",
+      "category": "keyword"
+    },
+    {
+      "en": "Effervescent",
+      "es": "Efervescente",
+      "slug": "Effervescent",
+      "category": "passive"
+    },
+    {
+      "en": "Flame Breath",
+      "es": "Aliento de llamas",
+      "slug": "Flame_Breath",
+      "category": "skill"
+    },
+    {
+      "en": "Forge Hammer",
+      "es": "Martillo de la forja",
+      "slug": "Forge_Hammer",
+      "category": "skill"
+    },
+    {
+      "en": "Grim Pillars",
+      "es": "Pilares sombríos",
+      "slug": "Grim_Pillars",
+      "category": "skill"
+    },
+    {
+      "en": "Infernal Cry",
+      "es": "Grito infernal",
+      "slug": "Infernal_Cry",
+      "category": "skill"
+    },
+    {
+      "en": "Slow Potency",
+      "es": "Potencia lenta",
+      "slug": "Slow_Potency",
+      "category": "support"
+    },
+    {
+      "en": "Sorcery Ward",
+      "es": "Barrera mágica",
+      "slug": "Sorcery_Ward",
+      "category": "skill"
+    },
+    {
+      "en": "Support Gems",
+      "es": "Gemas de asistencia",
+      "slug": "kw_Support_Gems",
+      "category": "keyword"
+    },
+    {
+      "en": "Tempest Bell",
+      "es": "Campana de tempestad",
+      "slug": "Tempest_Bell",
+      "category": "skill"
+    },
+    {
+      "en": "Aftershocks",
+      "es": "Réplicas",
+      "slug": "kw_Aftershocks",
+      "category": "keyword"
+    },
+    {
+      "en": "Channelling",
+      "es": "Canalización",
+      "slug": "kw_Channelling",
+      "category": "keyword"
+    },
+    {
+      "en": "Dark Effigy",
+      "es": "Efigie oscura",
+      "slug": "Dark_Effigy",
+      "category": "skill"
+    },
+    {
+      "en": "Immobilised",
+      "es": "Inmovilizado",
+      "slug": "kw_Immobilised",
+      "category": "keyword"
+    },
+    {
+      "en": "Oil Barrage",
+      "es": "Aluvión de aceite",
+      "slug": "Oil_Barrage",
+      "category": "skill"
+    },
+    {
+      "en": "Rogue Exile",
+      "es": "Exiliado renegado",
+      "slug": "kw_Rogue_Exile",
+      "category": "keyword"
+    },
+    {
+      "en": "Seismic Cry",
+      "es": "Grito sísmico",
+      "slug": "Seismic_Cry",
+      "category": "skill"
+    },
+    {
+      "en": "Skill Speed",
+      "es": "Velocidad de habilidades",
+      "slug": "kw_Skill_Speed",
+      "category": "keyword"
+    },
+    {
+      "en": "Spell Totem",
+      "es": "Tótem de hechizos",
+      "slug": "Spell_Totem",
+      "category": "skill"
+    },
+    {
+      "en": "Align Fate",
+      "es": "Alinear el destino",
+      "slug": "Align_Fate",
+      "category": "skill"
+    },
+    {
+      "en": "Briarpatch",
+      "es": "Remiendos de espino",
+      "slug": "Briarpatch",
+      "category": "unique"
+    },
+    {
+      "en": "Companions",
+      "es": "Compañeros",
+      "slug": "kw_Companions",
+      "category": "keyword"
+    },
+    {
+      "en": "Grim Feast",
+      "es": "Festín sombrío",
+      "slug": "Grim_Feast",
+      "category": "skill"
+    },
+    {
+      "en": "Skill Gems",
+      "es": "Gemas de habilidad",
+      "slug": "Skill_Gems",
+      "category": "base"
+    },
+    {
+      "en": "Spearfield",
+      "es": "Campo de lanzas",
+      "slug": "Spearfield",
+      "category": "skill"
+    },
+    {
+      "en": "The Taming",
+      "es": "El domador",
+      "slug": "The_Taming",
+      "category": "unique"
+    },
+    {
+      "en": "Contagion",
+      "es": "Contagio",
+      "slug": "Contagion",
+      "category": "skill"
+    },
+    {
+      "en": "Empowered",
+      "es": "Potenciado",
+      "slug": "kw_Empowered",
+      "category": "keyword"
+    },
+    {
+      "en": "Leap Slam",
+      "es": "Salto con impacto",
+      "slug": "Leap_Slam",
+      "category": "skill"
+    },
+    {
+      "en": "Soul Core",
+      "es": "Núcleo de alma",
+      "slug": "kw_Soul_Core",
+      "category": "keyword"
+    },
+    {
+      "en": "Infusion",
+      "es": "Infusion",
+      "slug": "Infusion",
+      "category": "support"
+    },
+    {
+      "en": "Presence",
+      "es": "Presencia",
+      "slug": "kw_Presence",
+      "category": "keyword"
+    },
+    {
+      "en": "Remnants",
+      "es": "Remanentes",
+      "slug": "kw_Remnants",
+      "category": "keyword"
+    },
+    {
+      "en": "Barrage",
+      "es": "Aluvión",
+      "slug": "Barrage",
+      "category": "skill"
+    },
+    {
+      "en": "Charges",
+      "es": "Cargas",
+      "slug": "kw_Charges",
+      "category": "keyword"
+    },
+    {
+      "en": "Hazards",
+      "es": "Peligros",
+      "slug": "kw_Hazards",
+      "category": "keyword"
+    },
+    {
+      "en": "Maximum",
+      "es": "Máximo",
+      "slug": "kw_Maximum",
+      "category": "keyword"
+    },
+    {
+      "en": "Parried",
+      "es": "Parado",
+      "slug": "kw_Parried",
+      "category": "keyword"
+    },
+    {
+      "en": "Twister",
+      "es": "Torbellino",
+      "slug": "Twister",
+      "category": "skill"
+    },
+    {
+      "en": "Unleash",
+      "es": "Descarga",
+      "slug": "kw_Unleash",
+      "category": "keyword"
+    },
+    {
+      "en": "Armour",
+      "es": "Armadura",
+      "slug": "kw_Armour",
+      "category": "keyword"
+    },
+    {
+      "en": "Frozen",
+      "es": "Congelado",
+      "slug": "kw_Frozen",
+      "category": "keyword"
+    },
+    {
+      "en": "Poison",
+      "es": "Veneno",
+      "slug": "kw_Poison",
+      "category": "keyword"
+    },
+    {
+      "en": "Spirit",
+      "es": "Espíritu",
+      "slug": "kw_Spirit",
+      "category": "keyword"
+    },
+    {
+      "en": "Totems",
+      "es": "Totems",
+      "slug": "kw_Totems",
+      "category": "keyword"
+    },
+    {
+      "en": "Comet",
+      "es": "Cometa",
+      "slug": "Comet",
+      "category": "skill"
+    },
+    {
+      "en": "Slams",
+      "es": "Embates",
+      "slug": "kw_Slams",
+      "category": "keyword"
+    },
+    {
+      "en": "Mark",
+      "es": "Señal",
+      "slug": "kw_Mark",
+      "category": "keyword"
+    }
+  ],
+  "items": [
+    {
+      "id": "s53_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug that caused the slows from the Temporal Bubble, Quicksand, Paralysing Touch and Drowning debuffs to not be affected by Slow Potency modifiers."
+    },
+    {
+      "id": "s53_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where the visual for running out of ward would flash too frequently."
+    },
+    {
+      "id": "s53_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug that could cause incorrect rates of ward loss from damage over time."
+    },
+    {
+      "id": "s53_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue that prevented some Skills from taking a step forward as expected when they were used while Sprinting."
+    },
+    {
+      "id": "s53_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where some Ancestrally Boosted Slams were not considered Empowered."
+    },
+    {
+      "id": "s53_b006",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fixed a bug where Critical Damage Bonus scaled \"unscalable\" damage, which allowed double-dipping in some cases."
+    },
+    {
+      "id": "s53_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where some things that added unscalable damage to hits interacted poorly with Merged hits from some Crossbow skills, with the resulting merged hit only having enough unscalable damage for one hit."
+    },
+    {
+      "id": "s53_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the version of basic attack granted while dual wielding maces described that it hit with both weapons simultaneously when it actually alternates weapons. It now also has a base attack speed of 130%, this previously granted a stat which gave 30% more attack speed while dual wielding."
+    },
+    {
+      "id": "s54_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug that could cause reservation skills to become permanently disabled despite being in a valid state."
+    },
+    {
+      "id": "s54_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where having one reservation skill which couldn't be enabled for a reason other than \"not enough Spirit\" would prevent later reservations in the gem panel from being enabled."
+    },
+    {
+      "id": "s54_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where canceling a skill empowered by Barrage could prevent you from using skills for a few seconds."
+    },
+    {
+      "id": "s54_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where multiple instances of \"Damage from Hits is taken from Supported Companion's Life before you\" were additive with each other, rather than splitting the damage across eligible companions."
+    },
+    {
+      "id": "s54_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Grim Pillars cast by Spell Totem was creating pillars around enemies rather than the totem."
+    },
+    {
+      "id": "s54_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Whirling Slash moved further than intended when used while moving and targeting very close to the player's location."
+    },
+    {
+      "id": "s54_b007",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fixed a bug where Supercharged Slam was gaining stages three times as fast as intended."
+    },
+    {
+      "id": "s54_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug that caused some Skills which were neither Attacks nor Spells to not scale with Skill Speed Modifiers."
+    },
+    {
+      "id": "s54_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Shockburst Shards (formerly known as Galvanic Shards) fragments were not merging on enemies, despite describing that it did."
+    },
+    {
+      "id": "s54_b010",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the costs of the following channelled Attacks did not scale with Attack Speed Modifiers: Gathering Storm, Perfect Strike, Shield Charge, Oil Barrage."
+    },
+    {
+      "id": "s54_b011",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Base Attack speed of a Skill was applying to the Mana Cost per second for Channelling Skills"
+    },
+    {
+      "id": "s54_b012",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Mortar Cannon's increased cooldown recovery rate for socketed skills stat did not function."
+    },
+    {
+      "id": "s54_b013",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug preventing Voltaic Barrier's hits from being evaded."
+    },
+    {
+      "id": "s54_b014",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Magma Barrier and Fortifying Cry were not considered Shield Skills."
+    },
+    {
+      "id": "s54_b015",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Seismic Cry could use its cooldown twice for one skill use in specific circumstances."
+    },
+    {
+      "id": "s54_b016",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed several bugs that could cause skills that empower other skills and gain cooldown based on that skill's cooldown (such as Barrage or Unleash) to have incorrect cooldowns."
+    },
+    {
+      "id": "s54_b017",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Herald of Blood not working with source of increased damage whilst affected by a Herald."
+    },
+    {
+      "id": "s54_b018",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Totems could be placed in walls."
+    },
+    {
+      "id": "s54_b019",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Frost Bombs could visually persist after expiring in party play."
+    },
+    {
+      "id": "s54_b020",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Forge Hammer could not be empowered by some skills."
+    },
+    {
+      "id": "s54_b021",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where glory generation modifiers did not apply to Walking Calamity."
+    },
+    {
+      "id": "s54_b022",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Feral Invocation could cause desync if you also used a second copy of one of the skilled socketed into it."
+    },
+    {
+      "id": "s54_b023",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Consuming a Fire Infusion with Comet or Ball Lightning would cause Raging Spirits to spawn spirits, despite those spells not being Fire spells."
+    },
+    {
+      "id": "s54_b024",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where echoed warcries could not explode Earthshatter's spikes."
+    },
+    {
+      "id": "s54_b025",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Sigil of Power would gain stages from spending resources other than mana."
+    },
+    {
+      "id": "s54_b026",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Falling Thunder could not cause Aftershocks."
+    },
+    {
+      "id": "s54_b027",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where adding additional maximum stages to Supercharged Slam would break its visual effects."
+    },
+    {
+      "id": "s54_b028",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Staggering Palm was not treated as a Wind Skill in some cases."
+    },
+    {
+      "id": "s54_b029",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a visual bug where effects from Infernal Cry and Fortifying Cry could persist after using up their Empowerments."
+    },
+    {
+      "id": "s54_b030",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fixed a bug causing Companion base Maximum Resistances to be 90% instead of 75%, and their base Maximum Block chance being 100% instead of 50%."
+    },
+    {
+      "id": "s54_b031",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where dual mace default attack displayed twice its actual damage per second in the skill menu."
+    },
+    {
+      "id": "s54_b032",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where dashing skills could fail to dash or hit when targeting very large enemies."
+    },
+    {
+      "id": "s54_b033",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fixed a bug where Flame Breath and Charged Staff scaled with modifiers to melee damage, despite not being melee attacks."
+    },
+    {
+      "id": "s54_b034",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Predator's Mark was unaffected by limit modifiers."
+    },
+    {
+      "id": "s54_b035",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where multiplicative skill effect duration modifiers did not apply to the duration of the Parried debuff."
+    },
+    {
+      "id": "s54_b036",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Dark Effigy would not target faraway enemies unless it was also targeting closer enemies."
+    },
+    {
+      "id": "s54_b037",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Ice Armour buff applied by Skeletal Frost Mages was not causing effected targets to be treated as Frozen for other effects."
+    },
+    {
+      "id": "s54_b038",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Ferocious Roar would consume multiple Charges to skip its Cooldown when it was used with a socketed Warcry"
+    },
+    {
+      "id": "s54_b039",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed several ongoing skill effects not being properly categorised as buffs (i.e. having a green border)."
+    },
+    {
+      "id": "s54_b040",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where attacks empowered by Mantra of Destruction could not grant combo to other skills."
+    },
+    {
+      "id": "s54_b041",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Tempest Bell wouldn't explode from a Gathering Storm if you were using the Hollow Palm Technique Keystone Passive Skill."
+    },
+    {
+      "id": "s54_b042",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Animus Splinters' cost would sometimes not update when the cost of a socketed skill changed."
+    },
+    {
+      "id": "s54_b043",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where surpassing chance to fire additional projectiles was not applying to projectiles fired by Freezing Shards."
+    },
+    {
+      "id": "s54_b044",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where Hazards would not Trigger at the correct distance from larger enemies."
+    },
+    {
+      "id": "s54_b045",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Mirage Archer and Mirage Deadeye would only use Rain of Arrows once and then do nothing for their remaining duration. They will now reuse the skill once all arrows from the previous use have landed."
+    },
+    {
+      "id": "s54_b046",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where minions summoned by the Rogue Exile Vasa, of the Death Akhara could apply the player's own Contagion back to themselves."
+    },
+    {
+      "id": "s54_b047",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Shield Charge and Resonating Shield could cancel other skills in a similar manner to Shield Block."
+    },
+    {
+      "id": "s54_b048",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Spearfield could create texture-less spears if initiated from a Shapeshifted form."
+    },
+    {
+      "id": "s54_b049",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Conductive Runes was not affected by the hazard duration modifier on Delayed Reaction Support."
+    },
+    {
+      "id": "s54_b050",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where weapon swapping could cause Time of Need's timer to become extremely slow."
+    },
+    {
+      "id": "s54_b051",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Companions from skills bound to a specific weapon set could fail to spawn."
+    },
+    {
+      "id": "s54_b052",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where overlapping Gas Clouds exploding at the same time would sometimes hit the same target multiple times."
+    },
+    {
+      "id": "s54_b053",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where some persistent skills could be enabled despite having insufficient spirit."
+    },
+    {
+      "id": "s54_b054",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Twister could be cancelled near the start of the animation and still create projectiles with precise timing."
+    },
+    {
+      "id": "s54_b055",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug that prevented you from using other skills if you were holding down a skill which was on cooldown."
+    },
+    {
+      "id": "s54_b056",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Elemental Conflux would remove Support Gem buffs when changing elements."
+    },
+    {
+      "id": "s54_b057",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where increased effect of remnants would not scale the percent of minion maximum health stored in Remnants created by Grim Feast."
+    },
+    {
+      "id": "s54_b058",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Rapid Assault was unaffected by limit modifiers."
+    },
+    {
+      "id": "s54_b059",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Flicker Strike described its additional strikes as having 285% more attack speed, when they actually had 185% more attack speed. This is purely a description change."
+    },
+    {
+      "id": "s54_b060",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Leap Slam could not leap over objects created by other skills."
+    },
+    {
+      "id": "s54_b061",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where some channelled skills could be socketed into Animus Splinters despite it stating that it is incompatible with channelled skills."
+    },
+    {
+      "id": "s55_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Light Stunned enemies could be counted as Immobilised in some circumstances."
+    },
+    {
+      "id": "s55_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a visual bug where hits through red boss arena barriers would create hit effects despite dealing no damage."
+    },
+    {
+      "id": "s55_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Pale Seraphim would never use their melee combo attack."
+    },
+    {
+      "id": "s56_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Skittering Stone Supports were not copying parent gem level correctly."
+    },
+    {
+      "id": "s56_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where socketing many Supports that cause supported skills to generate Charges into Skill Gems did not then enable socketing further Support Gems that support skills which generate Charges."
+    },
+    {
+      "id": "s56_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed several bugs that could cause some skills inherently triggered by support gems to not count as triggered."
+    },
+    {
+      "id": "s56_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where a number of skills that had durations were not supportable by support gems that required the skill to have a duration."
+    },
+    {
+      "id": "s56_b005",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fixed a bug where Culmination could support the skills of minions despite stating that it could not."
+    },
+    {
+      "id": "s56_b006",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fixed a bug where support gems that applied additional spirit reservation to the skill they supported would have that additional reservation ignored when socketed into a Purity skill."
+    },
+    {
+      "id": "s56_b007",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fixed a bug where Arakaali's Lust's \"Supported skills deal 8% more damage with hits for each Poison on the enemy, up to 40%\" was capped at 40 poisons instead of 40% more damage."
+    },
+    {
+      "id": "s56_b008",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fixed a bug where triggered instances of Curses supported by Hayoxi's Fulmination were bypassing the intended delay."
+    },
+    {
+      "id": "s57_b001",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fixed a bug where the Acolyte of Chayula's Void Illusion Skill was not scaling with Area Damage modifiers."
+    },
+    {
+      "id": "s57_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Witchhunter's Sorcery Ward Skill could fail to update the maximum Barrier amount in rare circumstances."
+    },
+    {
+      "id": "s57_b003",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fixed a bug where modifiers to the bonuses gained from specific items (such as the Disciple of Varashta's Instruments of Power) did not apply to bonuses from augments socketed into those items."
+    },
+    {
+      "id": "s57_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Ruzhan's Brand couldn't be detonated by some Detonator skills"
+    },
+    {
+      "id": "s57_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Chronomancer's Temporal Rift skill would have no effect if used with extreme cast speed values."
+    },
+    {
+      "id": "s57_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the artillery squad from the Tactician's Unleash Hell Ascendancy Passive Skill could lose life."
+    },
+    {
+      "id": "s57_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the attack speed during life flask effect granted by Alchemist's Boon to a Gemling Legionnaire with Advanced Thaumaturgy would not function with flasks whose effects were not removed upon reaching full life."
+    },
+    {
+      "id": "s57_b008",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Oracle's Align Fate Skill could temporarily show misleading information inside of its advanced skill description."
+    },
+    {
+      "id": "s57_b009",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fixed a bug where the aura of the Ancestral Spirit Turtle summoned by the Warbringer's Ancestral Spirits skill did not scale with area of effect modifiers."
+    },
+    {
+      "id": "s57_b010",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fixed a bug where buffs granted by minions from the Warbringer's Ancestral Spirits skill did not scale their duration with skill effect duration modifiers."
+    },
+    {
+      "id": "s58_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Agonising Calamity Notable Passive Skill did not grant increased Chaos Damage while affected by Herald of Plague"
+    },
+    {
+      "id": "s58_b002",
+      "kind": "bullet",
+      "tag": "buff",
+      "text_en": "Fixed a bug causing the Casting Cascade and Effervescent Notable Passive Skills to not grant increased cast speed."
+    },
+    {
+      "id": "s58_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where many stats that are intended to benefit Empowered Attacks actually applied to Empowered Spells."
+    },
+    {
+      "id": "s59_b001",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where Sanctification was modifying item values to between 80% and 120% of the value of each modifier instead of the intended 78%–122%."
+    },
+    {
+      "id": "s59_b002",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Belt modifier that granted increased Lightning Damage if you've collected a Lightning Infusion in the past 8 seconds did not function."
+    },
+    {
+      "id": "s59_b003",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Twisted Empyrean unique Mace only partially converted mace skill fire damage to cold, instead of fully converting it."
+    },
+    {
+      "id": "s59_b004",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where corrupting an item could reroll the values of unscalable stats."
+    },
+    {
+      "id": "s59_b005",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where The Taming was unable to apply its extra elemental damage to triggered skills."
+    },
+    {
+      "id": "s59_b006",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed an issue where the additional Aftershock caused by the Hrimnor's Hymn unique mace did not stack with stats which granted a chance to cause an additional Aftershock."
+    },
+    {
+      "id": "s59_b007",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the \"Plants have a 25% chance to immediately Overgrow when they enter your Presence for the first time\" effect from the Idol of Yeena Soul Core would not overgrow Entangle's roots or the Thorny Ground created by Briarpatch."
+    },
+    {
+      "id": "s59_b008",
+      "kind": "bullet",
+      "tag": "nerf",
+      "text_en": "Fixed a bug where increased reload speed modifiers on crossbows were applying twice the intended benefit."
+    },
+    {
+      "id": "s59_b009",
+      "kind": "bullet",
+      "tag": null,
+      "text_en": "Fixed a bug where the Serpent's Lesson unique focus was missing its unique 3D model."
+    }
+  ]
+}
