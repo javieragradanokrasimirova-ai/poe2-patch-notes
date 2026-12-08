@@ -5,7 +5,7 @@ import urllib.request
 from pathlib import Path
 import pymupdf
 
-ROOT = Path(r"C:\Users\Javi\.t3\projects\personal\poe2-patch-notes")
+ROOT = Path(__file__).resolve().parent.parent
 PDF_PATH = ROOT / "source" / "poe2-1.0.pdf"
 OUT_PATH = ROOT / "data" / "raw" / "patch-notes-en.json"
 TREES_DIR = ROOT / "public" / "images" / "trees"
@@ -342,6 +342,7 @@ def parse_pdf() -> dict:
             cur_lines.append(txt)
 
     flush_block()
+    sections = [section for section in sections if section["blocks"]]
 
     # Attach tree images to the Knight, Assassin, Infiltrator bullets
     attach_map = {
@@ -403,7 +404,7 @@ if __name__ == "__main__":
     meta = parse_pdf()
     print(json.dumps(meta, indent=2, ensure_ascii=False))
     assert meta["pages"] == 132
-    assert meta["sectionsCount"] == 71, f"sections={meta['sectionsCount']}"
+    assert meta["sectionsCount"] == 70, f"sections={meta['sectionsCount']}"
     assert meta["totalListItems"] == 1738, f"items={meta['totalListItems']}"
     assert meta["tagCounts"] == {"buff": 523, "nerf": 307, "change": 400}, f"tags={meta['tagCounts']}"
     print("STEP 1 VERIFICATION PASSED!")

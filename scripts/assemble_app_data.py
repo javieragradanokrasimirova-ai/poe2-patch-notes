@@ -3,7 +3,12 @@ import re
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\Javi\.t3\projects\personal\poe2-patch-notes")
+from build_ai_reference import write_ai_reference
+from localize_tooltip_icons import localize_tooltip_icons
+from patch_text_fixes import fix_audited_patch_text
+from tooltip_audit_fixes import apply_audited_tooltip_fixes
+
+ROOT = Path(__file__).resolve().parent.parent
 RAW_PATH = ROOT / "data" / "raw" / "patch-notes-en.json"
 TRANS_DIR = ROOT / "data" / "translated"
 PROC_DIR = ROOT / "data" / "processed"
@@ -42,6 +47,16 @@ POST_LINK_EXCLUDED_SLUGS = {
     "Spearfield",
     "Blink",
     "kw_Phasing",
+    "Life_Flasks",
+    "Mana_Flasks",
+    "Arsonist",
+    "Slow_Potency",
+    "Rampage",
+    "Hollow_Form_Technique",
+    "Bandit_Mace",
+    "Brigand_Mace",
+    "Parry",
+    "Skeletal_Warrior",
 }
 
 # Core Spanish PoE2 keywords that ARE safe and helpful to auto-link when matched as whole words
@@ -85,9 +100,9 @@ GRANTS_SKILL_ES_NAMES = {
     "Thunderous Impact": "Impacto atronador",
 }
 
-MARKER_RE = re.compile(r"\{\{([^|}]+)\|([^}]+)\}\}")
+MARKER_RE = re.compile(r"\{\{([^{}|]+)\|([^{}]+)\}\}")
 INTERNAL_STAT_RE = re.compile(
-    r"\[(?:-?\d+)\]\s*$|\[DNT|\b[a-z]+_[a-z0-9_]{2,}\b|^triggered by ezomyte\b",
+    r"\[(?:-?[\d,]+)\]\s*$|\[DNT|\b[a-z]+_[a-z0-9_]{2,}\b|^triggered by ezomyte\b",
     re.I,
 )
 LEGACY_BRACKET_RE = re.compile(r"\[([^\[\]|]+)\|([^\[\]]+)\]")
@@ -143,6 +158,7 @@ def clean_tooltip_line(line: str, keywords: dict, is_req: bool = False) -> str:
     s = clean_legacy_brackets(line, keywords)
     s = s.replace("metres per Second", "metros por segundo")
     s = s.replace("Base Movement Speed:", "Velocidad de movimiento base:")
+    s = re.sub(r"\b[Cc]ostos?\b", lambda m: m[0][:4] + "e" + m[0][5:], s)
     if is_req:
         # Fix missing spaces between attribute abbr and numeric value (e.g. Fue14 -> Fue 14, {{kw:...|Fue}}{{v|14}} -> ... {{v|14}})
         s = re.sub(r"\b(Fue|Des|Int)(\d+)", r"\1 \2", s)
@@ -164,7 +180,7 @@ def apply_tooltip_and_keyword_fixes(tooltips: dict, keywords: dict) -> None:
     if "kw_Evasion" in keywords:
         keywords["kw_Evasion"]["nameEs"] = "Evasión"
     for kw_id, kw_obj in list(keywords.items()):
-        kw_obj["bodyEs"] = clean_rune_keyword_body(kw_id, kw_obj.get("bodyEs") or "")
+        kw_obj["bodyEs"] = clean_tooltip_line(clean_rune_keyword_body(kw_id, kw_obj["bodyEs"]), keywords)
 
     # 3. Promote kw_Elemental_Infusions and kw_Monster_Power into tooltips
     for kw_id in ("kw_Elemental_Infusions", "kw_Monster_Power"):
@@ -420,6 +436,8 @@ def normalize_and_validate_markers(text: str, tooltips: dict, keywords: dict, dr
     def repl(m):
         slug = m.group(1).strip()
         label = m.group(2).strip()
+        if slug in {"Life_Flasks", "Mana_Flasks"}:
+            slug = "kw_Flasks"
         if slug in tooltips:
             return f"{{{{{slug}|{label}}}}}"
         if f"kw_{slug}" in tooltips:
@@ -641,8 +659,11 @@ def build_post_linker(tooltips: dict):
 def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     raw = json.loads(RAW_PATH.read_text(encoding="utf-8"))
+    raw["sections"] = [section for section in raw["sections"] if section["blocks"]]
+    raw["meta"]["sectionsCount"] = len(raw["sections"])
     tooltips = json.loads((PROC_DIR / "tooltips.json").read_text(encoding="utf-8"))
     keywords = json.loads((PROC_DIR / "keywords.json").read_text(encoding="utf-8"))
+    tooltips.update(json.loads((PROC_DIR / "granted_skill_tooltips.json").read_text(encoding="utf-8")))
 
     # Merge translated preview 1.0 tooltips
     pv_es_path = PROC_DIR / "preview_tooltips_es.json"
@@ -661,6 +682,8 @@ def main():
 
     # Apply global tooltip & keyword fixes (internal stats, DNT, runes, 13 Grants Skill, 1.0 cards, empty keywords)
     apply_tooltip_and_keyword_fixes(tooltips, keywords)
+    apply_audited_tooltip_fixes(tooltips, keywords, GRANTS_SKILL_ES_NAMES)
+    localize_tooltip_icons(tooltips, OUT_DIR.parent)
 
     # Validate {{kw:id|label}} inside tooltips against keywords.json (clean emptied/DNT ones back to plain label)
     kw_ref_re = re.compile(r"\{\{kw:([^|}]+)\|([^}]+)\}\}")
@@ -683,6 +706,8 @@ def main():
 
         return kw_ref_re.sub(repl, s)
 
+    for keyword in keywords.values():
+        keyword["bodyEs"] = clean_tooltip_kw_refs(keyword["bodyEs"])
     for card in tooltips.values():
         card["properties"] = [clean_tooltip_kw_refs(x) for x in card.get("properties", [])]
         card["requirements"] = [clean_tooltip_kw_refs(x) for x in card.get("requirements", [])]
@@ -716,19 +741,20 @@ def main():
     linked_mentions = 0
     used_slugs = set()
 
-    def process_es_text(sec_id: str, item_id: str, txt: str) -> str:
+    def process_es_text(sec_id: str, item_id: str, txt: str, english: str) -> str:
         nonlocal linked_mentions
         s = normalize_and_validate_markers(txt, tooltips, keywords, dropped_slugs)
         s = post_link(s)
         s = normalize_and_validate_markers(s, tooltips, keywords, dropped_slugs)
         s = apply_surgical_patch_fixes(sec_id, item_id, s)
+        s = fix_audited_patch_text(item_id, s, english, tooltips)
         s = normalize_and_validate_markers(s, tooltips, keywords, dropped_slugs)
         for m in MARKER_RE.finditer(s):
             slug = m.group(1)
             assert slug in tooltips, f"Dangling slug after normalization: {slug}"
             used_slugs.add(slug)
             linked_mentions += 1
-        assert s.count("{{") == s.count("}}"), f"Unbalanced braces in {item_id}: {s[:120]}"
+        assert not re.search(r"\{\{|\}\}", MARKER_RE.sub("", s)), f"Invalid marker in {item_id}: {s[:120]}"
         return s
 
     missing_secs = []
@@ -748,14 +774,14 @@ def main():
             if bid not in trans_items or not trans_items[bid]:
                 missing_items.append(bid)
             else:
-                blk["textEs"] = process_es_text(sid, bid, trans_items[bid])
+                blk["textEs"] = process_es_text(sid, bid, trans_items[bid], blk["textEn"])
             for ch in blk.get("children", []):
                 total_items_checked += 1
                 cid = ch["id"]
                 if cid not in trans_items or not trans_items[cid]:
                     missing_items.append(cid)
                 else:
-                    ch["textEs"] = process_es_text(sid, cid, trans_items[cid])
+                    ch["textEs"] = process_es_text(sid, cid, trans_items[cid], ch["textEn"])
 
     assert not missing_secs, f"Missing translated sections: {missing_secs}"
     assert not missing_items, f"Missing translated items ({len(missing_items)}): {missing_items[:15]}"
@@ -789,10 +815,11 @@ def main():
     p_notes.write_text(s_notes, encoding="utf-8")
     p_tooltips.write_text(s_tooltips, encoding="utf-8")
     p_keywords.write_text(s_keywords, encoding="utf-8")
+    write_ai_reference(OUT_DIR.parent, raw, active_tooltips, keywords)
 
     total_mb = (p_notes.stat().st_size + p_tooltips.stat().st_size + p_keywords.stat().st_size) / (1024 * 1024)
     print("=== ASSEMBLY COMPLETE ===")
-    print(f"Sections: {len(raw['sections'])}/71, Items: {total_items_checked}/1745")
+    print(f"Sections: {len(raw['sections'])}/70, Items: {total_items_checked}/1745")
     print(f"Active tooltips: {len(active_tooltips)} (preview 1.0: {preview10_active}), Keywords: {len(keywords)}")
     print(f"Linked mentions in text: {linked_mentions} across {len(used_slugs)} unique entities")
     print(f"Cleaned dangling/empty kw refs: {dangling_kw}, stripped unbacked slugs: {sum(dropped_slugs.values())}")

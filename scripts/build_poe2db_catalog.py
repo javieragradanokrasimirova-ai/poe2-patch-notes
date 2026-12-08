@@ -11,7 +11,9 @@ import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\Javi\.t3\projects\personal\poe2-patch-notes")
+from tooltip_audit_fixes import fix_card_categories
+
+ROOT = Path(__file__).resolve().parent.parent
 RAW_PATH = ROOT / "data" / "raw" / "patch-notes-en.json"
 CACHE_DIR = ROOT / "data" / "cache" / "poe2db"
 PAGES_DIR = CACHE_DIR / "pages"
@@ -886,6 +888,8 @@ def main():
                 "isPreview10": False,
             }
 
+    fix_card_categories(tooltips)
+
     # Export preview_tooltips_en.json for cards still in English
     preview_en = {
         slug: {
@@ -974,7 +978,7 @@ def main():
         ("chunk_13", ["s44"], s44_slices[0]),                      # Item Changes 1/2
         ("chunk_14", ["s44"], s44_slices[1]),                      # Item Changes 2/2
         ("chunk_15", [f"s{i:02d}" for i in range(45, 52)], None), # Endgame..General
-        ("chunk_16", [f"s{i:02d}" for i in range(52, 60)], None), # Bug Fixes..Items
+        ("chunk_16", [f"s{i:02d}" for i in range(53, 60)], None), # Bug Fixes..Items
         ("chunk_17", [f"s{i:02d}" for i in range(60, 72)], None), # Bug Fixes Campaign..Updates 8 Dec
     ]
 

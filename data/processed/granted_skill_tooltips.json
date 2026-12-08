@@ -1,0 +1,892 @@
+{
+  "Consecrate": {
+    "slug": "Consecrate",
+    "nameEn": "Consecrate",
+    "nameEs": "Consagrar",
+    "typeLineEs": "Hechizo",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/bufficons/4k/consecrated.webp",
+    "bgUrl": null,
+    "properties": [
+      "AdE, Duración, Nova",
+      "Nivel: {{v|(1—20)}}",
+      "Costo: {{v|0 de maná}}",
+      "Tiempo de lanzamiento: {{v|1.25 seg}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (1—90)}}, {{v|(4—86) Fue}}, {{v|(4—86) Int}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Efecto del suelo consagrado aumentado un {{v|(0—38)}}%",
+      "El radio del suelo consagrado es de {{v|2.2}} metros",
+      "La duración del suelo consagrado es de {{v|8}} segundos",
+      "can perform skill while moving [1]",
+      "movement speed +% final while performing action [-70]",
+      "movement speed acceleration +% per second while performing action [160]",
+      "movement speed while performing action locked duration % [50]"
+    ],
+    "description": "Creas un área de suelo consagrado a tu alrededor.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Consecrate",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Enervating_Nova": {
+    "slug": "Enervating_Nova",
+    "nameEn": "Enervating Nova",
+    "nameEs": "Nova enervadora",
+    "typeLineEs": "Hechizo",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/enervatingnovaweaponskill.webp",
+    "bgUrl": null,
+    "properties": [
+      "AdE, Rayo, Duración, Nova, Repetible",
+      "Nivel: {{v|(1—20)}}",
+      "Costo: {{v|0 de maná}}",
+      "Tiempo de lanzamiento: {{v|1.00 seg}}",
+      "Probabilidad de impacto crítico: {{v|11.00%}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (1—90)}}, {{v|(4—157) Int}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Inflige de {{v|(1—14)}} a {{v|(7—265)}} de daño de rayo",
+      "{{v|(100—157)}}% más de acumulación de parálisis",
+      "El daño de rayo de esta habilidad contribuye \na la acumulación de la parálisis",
+      "El radio exterior del anillo es de {{v|2.6}} metros",
+      "El radio interior del anillo es de {{v|1}} metro",
+      "Los enemigos impactados reciben acumulación de parálisis\ndel daño de rayo durante una duración de {{v|4}} s",
+      "Inflige más daño a los enemigos en función de la distancia a la que están de ti,\nhasta un {{v|100}}% a los enemigos en el borde más lejano del anillo",
+      "can perform skill while moving [1]",
+      "is area damage [1]",
+      "movement speed +% final while performing action [-70]",
+      "movement speed acceleration +% per second while performing action [160]",
+      "movement speed while performing action locked duration % [50]"
+    ],
+    "description": "Liberas una nova de daño de rayo para paralizar a los enemigos. Los enemigos cercanos a ti no reciben daño, mientras que los enemigos en el borde del anillo reciben bastante más daño. Los enemigos impactados pueden quedarse paralizados por todo el daño de rayo durante una breve duración.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Enervating_Nova",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Fangs_of_Agnar": {
+    "slug": "Fangs_of_Agnar",
+    "nameEn": "Fangs of Agnar",
+    "nameEs": "Colmillos de Agnar",
+    "typeLineEs": "Ataque",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": null,
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|19}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "El primer golpe convierte el 50% del daño físico en hielo y tiene un radio de 2.5 metros.",
+      "La explosión convierte el 100% del daño físico en hielo y tiene un radio de 5 metros.",
+      "Los cristales duran 5 segundos y tienen 10118 de vida máxima. El muro mide 8 metros.",
+      "El embate convierte el 70% del daño físico en hielo y tiene un radio de 5 metros. Sus impactos destruyen los cristales."
+    ],
+    "description": "Blande la espada a ambos lados para crear dos muros de cristales de hielo. Después, recubre la hoja de hielo y embiste para infligir daño y destruir los cristales de la zona.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Fangs_of_Agnar",
+    "isEnglishOnly": false,
+    "isPreview10": true
+  },
+  "Feast_of_Flesh": {
+    "slug": "Feast_of_Flesh",
+    "nameEn": "Feast of Flesh",
+    "nameEs": "Festín de carne",
+    "typeLineEs": "Hechizo",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/weaponfeastofflesh.webp",
+    "bgUrl": null,
+    "properties": [
+      "Efecto beneficioso, AdE, Nova, Repetible",
+      "Nivel: {{v|(1—20)}}",
+      "Costo: {{v|0 de maná}}",
+      "Tiempo de lanzamiento: {{v|1.30 seg}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (1—90)}}, {{v|(4—157) Int}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "El radio de consumo de cadáveres es de {{v|4}} metros",
+      "Consume hasta {{v|5}} cadáveres",
+      "Regeneras {{v|(21—211)}} de vida y {{v|(21—211)}} de maná en un lapso de {{v|3}} segundos por cada cadáver consumido",
+      "base deal no spell damage [1]",
+      "can perform skill while moving [1]",
+      "movement speed +% final while performing action [-70]",
+      "movement speed acceleration +% per second while performing action [160]",
+      "movement speed while performing action locked duration % [50]"
+    ],
+    "description": "Consume varios cadáveres cerca de ti para regenerar vida y maná a lo largo de un breve período de tiempo por cada cadáver consumido.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Feast_of_Flesh",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Herald_of_the_Royal_Queen": {
+    "slug": "Herald_of_the_Royal_Queen",
+    "nameEn": "Herald of the Royal Queen",
+    "nameEs": "Heraldo de la Reina real",
+    "typeLineEs": "Efecto beneficioso",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/atziriheraldofblood.webp",
+    "bgUrl": null,
+    "properties": [
+      "Ataque, Persistente, AdE, Físico, Heraldo, Compensación",
+      "Nivel: {{v|(1—20)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (1—90)}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Los enemigos que matas y que tienen pérdida de sangre explotan",
+      "base deal no damage [1]",
+      "skill desired amount override [1]",
+      "No se puede evadir",
+      "El radio de la explosión es de {{v|1.5}} metros",
+      "Inflige un {{v|(6—25)}}% de la pérdida de sangre del enemigo que\nexplota como daño físico de ataques que no puede escalar",
+      "attack is not melee override [1]",
+      "base skill show average damage instead of dps [1]",
+      "display statset hide usage stats [1]",
+      "is area damage [1]",
+      "replace main hand unarmed attack stats with nothing type [1]",
+      "skill can add multiple charges per action [1]",
+      "skill desired amount override [1]",
+      "skill override pvp scaling time ms [300]"
+    ],
+    "description": "Si matas a un enemigo que tiene pérdida de sangre, se producirá una explosión sangrienta que inflige daño físico de ataques a los enemigos circundantes. Este daño no se basa en el daño de tus armas, sino en la pérdida de sangre acumulada del enemigo. La explosión destruirá su cadáver si el enemigo era normal o mágico.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Herald_of_the_Royal_Queen",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Impurity": {
+    "slug": "Impurity",
+    "nameEn": "Impurity",
+    "nameEs": "Impureza",
+    "typeLineEs": "Efecto beneficioso",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/purityofchaosweaponskill.webp",
+    "bgUrl": null,
+    "properties": [
+      "Persistente, Aura, Caos",
+      "Nivel: {{v|(1—20)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (1—90)}}, {{v|(4—48) Fue}}, {{v|(4—122) Int}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "El aura otorga {{v|+(10—29)}}% a la resistencia al caos",
+      "base deal no damage [1]",
+      "skill desired amount override [1]"
+    ],
+    "description": "Emites un aura que potencia tu resistencia al caos y la de los aliados que están en tu presencia.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Impurity",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Infernal_Step": {
+    "slug": "Infernal_Step",
+    "nameEn": "Infernal Step",
+    "nameEs": "Paso infernal",
+    "typeLineEs": "Ataque",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": null,
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|19}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Obtienes 1 llama de sacrificio al usar la habilidad y sufres 400 de daño de fuego por cada llama.",
+      "Infliges un 15% más de daño por cada llama de sacrificio.",
+      "Te teletransportas y golpeas 2 veces, más 3 veces por llama. Los golpes adicionales tienen un 113% más de velocidad de ataque."
+    ],
+    "description": "Atraviesas un reino infernal, sufres daño de fuego y te teletransportas para golpear a los enemigos. Cada llama de sacrificio aumenta el daño recibido, el daño infligido y el número de golpes.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Infernal_Step",
+    "isEnglishOnly": false,
+    "isPreview10": true
+  },
+  "Into_the_Breach": {
+    "slug": "Into_the_Breach",
+    "nameEn": "Into the Breach",
+    "nameEs": "Hacia la fisura",
+    "typeLineEs": "Efecto beneficioso",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkbreachwalk.webp",
+    "bgUrl": null,
+    "properties": [
+      "Persistente, Remanente",
+      "Nivel: {{v|(1—20)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (1—90)}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Aparece una llama de Chayula en un radio de 8.5 m de\nti cada {{v|(1.21—1.4)}} segundos",
+      "Las llamas de Chayula se desvanecen después de {{v|25}} segundos si no las recoges",
+      "Se revelan las llamas de Chayula que están en un radio de 5 m de ti",
+      "Las llamas de Chayula tienen su efecto aumentado un {{v|(0—50)}}%",
+      "breach flame chaos addition % [7]",
+      "breach flame life leech % [20]",
+      "breach flame mana leech % [20]",
+      "breach walk base visibility range [50]",
+      "skill desired amount override [1]"
+    ],
+    "description": "Creas una fisura a tu alrededor que te permite ver las llamas de Chayula cercanas. Mientras esta habilidad esté activa, se considera que estás en una fisura.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Into_the_Breach",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Lightless_Stalker": {
+    "slug": "Lightless_Stalker",
+    "nameEn": "Lightless Stalker",
+    "nameEs": "Acechador sin luz",
+    "typeLineEs": "Hechizo",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "/images/icons/items-ConvalescenceSkillGem.png",
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|19}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "La Mirada del vigilante dura 6 segundos.",
+      "Probabilidad sobrepasable del 75% por cada punto de poder del enemigo de invocar un Ojo vil si tú o tus esbirros lo matáis bajo la mirada.",
+      "Probabilidad del 20% de invocar un Ojo vil si tú o tus esbirros golpeáis a un enemigo raro o único bajo la mirada.",
+      "Límite de 12 Ojos viles. Duran 10 segundos."
+    ],
+    "description": "Invoca un Acechador sin luz inmortal que somete a los enemigos que golpea a la Mirada del vigilante. Al matar a esos enemigos o golpear a uno raro o único, puedes invocar esbirros temporales Ojo vil.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Lightless_Stalker",
+    "isEnglishOnly": false,
+    "isPreview10": true
+  },
+  "Lunar_Blessing": {
+    "slug": "Lunar_Blessing",
+    "nameEn": "Lunar Blessing",
+    "nameEs": "Bendición lunar",
+    "typeLineEs": "Grito de guerra",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/DruidLunarBlessingSkillGem.webp",
+    "bgUrl": null,
+    "properties": [
+      "Ataque, Transformación, Efecto beneficioso, Lobo, AdE, Activación, Hielo, Duración",
+      "Grado: {{v|13}}",
+      "Nivel: {{v|(13—20)}}",
+      "Costo: {{v|(93—166) de maná}}",
+      "Tiempo de recarga: {{v|22.00 seg}}",
+      "Tiempo de uso: {{v|1.00 seg}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (52—90)}}, {{v|(51—86) Fue}}, {{v|(51—86) Int}}",
+      "Requiere: {{kw:kw_Talismans|Talismanes}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Solo puede impactar a cada enemigo una vez cada segundos",
+      "Empuja a los enemigos en un radio de {{v|4}} m",
+      "La duración del efecto beneficioso es de {{v|5}} segundos, más {{v|0.2}} segundos por cada acumulación de furia gastada",
+      "El efecto beneficioso otorga un {{v|(52—59)}}% del daño ganado como daño de hielo",
+      "display statset no hit damage [1]",
+      "global knockback [1]",
+      "Convierte el {{v|100}}% del daño físico en daño de hielo",
+      "El radio del choque es de {{v|1.6}} metros",
+      "Invoca un haz de luna sobre el objetivo impactado y sobre {{v|(4—5)}} objetivos más que estén a menos de {{v|6}} metros",
+      "attack is not melee override [1]",
+      "base skill show average damage instead of dps [1]",
+      "is area damage [1]",
+      "secondary skill triggered by primary skill of gem [1]",
+      "triggerable in any set [1]",
+      "wolf lunar blessing beam attack delay between beams ms [200]",
+      "wolf lunar blessing beam attack delay ms [950]"
+    ],
+    "description": "Te transformas en hombre lobo y ofreces tu furia a la luna para recibir una bendición y ganar daño de hielo adicional para ti y para cualquier esbirro lobo que tengas de Manada de lobos o Señal del depredador. Gasta toda tu furia para extender la duración del efecto beneficioso. Mientras el efecto beneficioso esté activo, tus ataques cuerpo a cuerpo de hombre lobo invocarán haces de luna al impactar.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Lunar_Blessing",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Mana_Drain": {
+    "slug": "Mana_Drain",
+    "nameEn": "Mana Drain",
+    "nameEs": "Drenaje de maná",
+    "typeLineEs": "Hechizo",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/manadrainweaponskill.webp",
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|(1—20)}}",
+      "Costo: {{v|0 de maná}}",
+      "Tiempo de lanzamiento: {{v|0.85 seg}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (1—90)}}, {{v|(4—157) Int}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Absorbes maná un {{v|70}}% más despacio",
+      "Absorbe {{v|(30—408)}} de maná",
+      "can perform skill while moving [1]",
+      "movement speed +% final while performing action [-70]",
+      "movement speed acceleration +% per second while performing action [160]",
+      "movement speed while performing action locked duration % [50]"
+    ],
+    "description": "Absorbes maná de un enemigo a lo largo de un período prolongado y también lo entumeces brevemente.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Mana_Drain",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Mountains_Wake": {
+    "slug": "Mountains_Wake",
+    "nameEn": "Mountain's Wake",
+    "nameEs": "Estela de la montaña",
+    "typeLineEs": "Ataque",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": null,
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|19}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Inflige de 158 a 238 de daño físico base.",
+      "El radio de impacto es de 2 metros."
+    ],
+    "description": "Embate físico desencadenado por un objeto único.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Mountains_Wake",
+    "isEnglishOnly": false,
+    "isPreview10": true
+  },
+  "Parry": {
+    "slug": "Parry",
+    "nameEn": "Parry",
+    "nameEs": "Parada",
+    "typeLineEs": "Ataque",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/huntressbucklerparry.webp",
+    "bgUrl": null,
+    "properties": [
+      "Cuerpo a cuerpo, Físico, Duración, Canalización",
+      "Costo: {{v|0 de maná 0 de maná por segundo}}",
+      "Tiempo de ataque: {{v|0.75 seg}}",
+      "Probabilidad de impacto crítico: {{v|5.00%}}",
+      "Daño de ataque: {{v|65% de la base}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel 1}}",
+      "Requiere: {{kw:kw_Bucklers|Broqueles}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "No se puede evadir",
+      "{{v|400}}% más de acumulación de aturdimiento",
+      "Puedes bloquear el daño de los enemigos que están a menos de {{v|1}} metro",
+      "Puede bloquear el daño de los proyectiles de los enemigos que se encuentran en un radio de {{v|1.5}} metros",
+      "El efecto nocivo Parado hace que los objetivos reciban un {{v|50}}% más de daño de ataques",
+      "La duración del efecto nocivo Parado es de {{v|2}} segundos",
+      "Agrega de {{v|3}} a {{v|4}} de daño físico por cada 5 de evasión en el broquel",
+      "active skill does not decay heavy stun during action [1]",
+      "active skill heavy stun decay after action delay ms [2000]",
+      "active skill override turn duration ms [100]",
+      "always light stun [1]",
+      "base skill show average damage instead of dps [1]",
+      "can perform skill while moving [1]",
+      "is area damage [1]",
+      "melee strike bonus attack distance [14]",
+      "movement speed +% final while performing action [-50]",
+      "movement speed acceleration +% per second while performing action [160]",
+      "movement speed while performing action locked duration % [50]",
+      "precise cursor targeting uses contact point height offset [1]",
+      "quality display base skill effect duration is gem [1]",
+      "replace off hand unarmed attack stats with shield type [1]",
+      "stun threshold +% final while performing action [-40]"
+    ],
+    "description": "Prepara tu broquel para parar el siguiente impacto que recibirías, bloquear el impacto y tomar represalias con un barrido rápido que deja a los enemigos desequilibrados para que reciban el daño de los ataques enormemente aumentado durante una breve duración. Al parar, acumulas aturdimiento total. No puedes evadir un impacto que podrías parar, pero la evasión te otorga, en su lugar, una probabilidad equivalente de evitar esta acumulación de aturdimiento total.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Parry",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Perfect_Squall": {
+    "slug": "Perfect_Squall",
+    "nameEn": "Perfect Squall",
+    "nameEs": "Ráfaga perfecta",
+    "typeLineEs": "Ataque",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": null,
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|19}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Los modificadores de velocidad de ataque también afectan al coste. Ciega a los enemigos y perfora todos los objetivos.",
+      "La ráfaga principal tiene un 60% menos de velocidad de proyectiles y un radio de 1.5 metros. Su cantidad de proyectiles no se puede modificar.",
+      "Dispara 5 ráfagas pequeñas en círculo, con un 70% menos de velocidad de proyectiles y un radio de 0.5 metros.",
+      "Las ráfagas duran 3 segundos y pueden impactar a cada objetivo una vez cada 0.66 segundos. Las ráfagas elementales ganan un 58% del daño como daño de su elemento."
+    ],
+    "description": "Canalizas para cargar el arco. Si sueltas la flecha en el momento justo, se convierte en una ráfaga que estalla en ráfagas pequeñas al impactar o agotarse. Las ráfagas pequeñas consumen torbellinos de tus habilidades para crear ráfagas adicionales que infligen más daño. Los suelos elementales y los torbellinos elementales aportan daño extra de su elemento.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Perfect_Squall",
+    "isEnglishOnly": false,
+    "isPreview10": true
+  },
+  "Profane_Decay": {
+    "slug": "Profane_Decay",
+    "nameEn": "Profane Decay",
+    "nameEs": "Decaimiento profano",
+    "typeLineEs": null,
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": null,
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|(1—40)}}",
+      "{{v|Esta habilidad copiará el nivel de la gema en la que esté engarzada}}",
+      "Tiempo de lanzamiento: {{v|1.00 seg}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "El decaimiento inflige {{v|(5.9—6119.2)}} de daño de caos por segundo",
+      "La duración del decaimiento es de {{v|8}} segundos",
+      "skill triggered by support which grants it [1]"
+    ],
+    "description": "Aplica Decaimiento al objetivo, lo cual que inflige daño de caos degenerativo.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Profane_Decay",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Purity_of_Fire": {
+    "slug": "Purity_of_Fire",
+    "nameEn": "Purity of Fire",
+    "nameEs": "Pureza de fuego",
+    "typeLineEs": "Efecto beneficioso",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/purityoffireweaponskill.webp",
+    "bgUrl": null,
+    "properties": [
+      "Persistente, Aura, Fuego",
+      "Nivel: {{v|(1—20)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (1—90)}}, {{v|(4—48) Fue}}, {{v|(4—122) Int}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "El aura otorga {{v|+(22—41)}}% a la resistencia al fuego",
+      "base deal no damage [1]",
+      "skill desired amount override [1]"
+    ],
+    "description": "Emites un aura que potencia tu resistencia al fuego y la de los aliados que están en tu presencia.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Purity_of_Fire",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Purity_of_Ice": {
+    "slug": "Purity_of_Ice",
+    "nameEn": "Purity of Ice",
+    "nameEs": "Pureza de hielo",
+    "typeLineEs": "Efecto beneficioso",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/purityofcoldweaponskill.webp",
+    "bgUrl": null,
+    "properties": [
+      "Persistente, Aura, Hielo",
+      "Nivel: {{v|(1—20)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (1—90)}}, {{v|(4—48) Fue}}, {{v|(4—122) Int}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "El aura otorga {{v|+(22—41)}}% a la resistencia al hielo",
+      "base deal no damage [1]",
+      "skill desired amount override [1]"
+    ],
+    "description": "Emites un aura que potencia tu resistencia al hielo y la de los aliados que están en tu presencia.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Purity_of_Ice",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Purity_of_Lightning": {
+    "slug": "Purity_of_Lightning",
+    "nameEn": "Purity of Lightning",
+    "nameEs": "Pureza de rayo",
+    "typeLineEs": "Efecto beneficioso",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/purityoflightningweaponskill.webp",
+    "bgUrl": null,
+    "properties": [
+      "Persistente, Aura, Rayo",
+      "Nivel: {{v|(1—20)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (1—90)}}, {{v|(4—48) Fue}}, {{v|(4—122) Int}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "El aura otorga {{v|+(22—41)}}% a la resistencia al rayo",
+      "base deal no damage [1]",
+      "skill desired amount override [1]"
+    ],
+    "description": "Emites un aura que potencia tu resistencia al rayo y la de los aliados que están en tu presencia.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Purity_of_Lightning",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Siege_of_Sands": {
+    "slug": "Siege_of_Sands",
+    "nameEn": "Siege of Sands",
+    "nameEs": "Asedio de arenas",
+    "typeLineEs": "Ataque",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": null,
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|20}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Las hojas de viento activadas infligen un 25% más de daño.",
+      "Desmiembra a los enemigos con el golpe mortal.",
+      "El desplazamiento tiene 1.2 metros de ancho.",
+      "Ganas fases un 100% más deprisa por fase. Máximo de 9 fases."
+    ],
+    "description": "Canalizas para reunir arena antigua en tu espada. Atraviesas al enemigo o el lugar elegido e infliges daño al pasar. Los espejismos de arena que aparecen al llegar también se abalanzan sobre el objetivo. Los impactos activan inmediatamente las hojas de viento.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Siege_of_Sands",
+    "isEnglishOnly": false,
+    "isPreview10": true
+  },
+  "Skeletal_Warrior": {
+    "slug": "Skeletal_Warrior",
+    "nameEn": "Skeletal Warrior",
+    "nameEs": "Guerrero esquelético",
+    "typeLineEs": "Esbirro",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "/images/icons/items-WitchWarriorSkillGem.png",
+    "bgUrl": "/images/icons/items-GemBackground_GemHoverImageSkeletalWarrior.png",
+    "properties": [
+      "Nivel: {{v|20}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Los 2 primeros esbirros invocados no tienen reserva base de espíritu."
+    ],
+    "description": "Activa la habilidad para invocar guerreros esqueléticos que reviven.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Skeletal_Warrior",
+    "isEnglishOnly": false,
+    "isPreview10": true
+  },
+  "Spear_Throw": {
+    "slug": "Spear_Throw",
+    "nameEn": "Spear Throw",
+    "nameEs": "Lanzamiento de lanza",
+    "typeLineEs": "Ataque",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": null,
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|1}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Velocidad de ataque del 70% de la base.",
+      "Daño de ataque del 125% de la base.",
+      "El radio de explosión es de 2 metros."
+    ],
+    "description": "Lanzas tu lanza con fuerza. Consume una carga de frenesí, si tienes alguna, para que explote al final del trayecto.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Spear_Throw",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Spellslinger": {
+    "slug": "Spellslinger",
+    "nameEn": "Spellslinger",
+    "nameEs": "Lanzahechizos",
+    "typeLineEs": "Efecto beneficioso",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/ElementalInvocationMetaSkillGem.webp",
+    "bgUrl": null,
+    "properties": [
+      "Persistente, Activación, Conjuración, Metahabilidad",
+      "Nivel: {{v|(1—20)}}",
+      "Tiempo de recarga: {{v|0.20 seg}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (1—90)}}, {{v|(4—157) Int}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Energía ganada aumentada un {{v|(0—57)}}%",
+      "La energía máxima es {{v|500}}",
+      "Gana {{v|2}} de energía por cada 0.1 segundos de tiempo\nde lanzamiento base de los hechizos que lanzas",
+      "base deal no damage [1]",
+      "skill desired amount override [1]",
+      "Cuando se activan, los hechizos engarzados consumen 10 de energía por cada {{v|0.1}} segundos de tiempo de lanzamiento base",
+      "generic ongoing triggerer is invocation skill [1]",
+      "triggered by generic ongoing trigger [1]"
+    ],
+    "description": "Mientras está activa, gana energía cuando lanzas hechizos. Si usas la invocación cuando se ha acumulado la energía suficiente, se consumirá la energía para activar los hechizos engarzados, y puede activarlos varias veces si tiene suficiente energía.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Spellslinger",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Spiraling_Conspiracy": {
+    "slug": "Spiraling_Conspiracy",
+    "nameEn": "Spiraling Conspiracy",
+    "nameEs": "Cuervos amenazantes",
+    "typeLineEs": "Esbirro",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/roostoftheravenkingswarm.webp",
+    "bgUrl": null,
+    "properties": [
+      "Persistente, AdE, Físico, Caos, Duración",
+      "Nivel: {{v|(1—20)}}"
+    ],
+    "requirements": [
+      "Requiere: {{v|Nivel (1—90)}}, {{v|(4—157) Int}}"
+    ],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Un cuervo se une a la bandada cada {{v|(1.05—2)}} segundos mientras haya un enemigo raro o único en tu presencia",
+      "Un cuervo se une a la bandada por cada {{v|1}} de poder total de los enemigos que hayas derrotado tú o hayan derrotado tus esbirros",
+      "display minion monster type [2]",
+      "display statset hide usage stats [1]",
+      "display statset no hit damage [1]",
+      "is resummoning minion [1]",
+      "minion base resummon time ms [12000]",
+      "skill desired amount override [1]",
+      "base deal no damage [1]",
+      "can perform skill while moving [1]",
+      "command minion marker additional time ms [300]",
+      "command skill consumes x stacks of tangmazu raven to use [10]",
+      "command skill no command marker [1]",
+      "minions do not move to skill target [1]",
+      "movement speed +% final while performing action [-50]",
+      "movement speed acceleration +% per second while performing action [160]",
+      "movement speed while performing action locked duration % [50]",
+      "skill is command [1]"
+    ],
+    "description": "Una bandada de cuervos te rodea para infligir daño degenerativo en un área. Su número se incrementa en función de los enemigos derrotados o cuando están en la presencia de enemigos peligrosos, pero la bandada entera se considera un único esbirro. Puedes ordenar a algunos de ellos que alcen el vuelo para que agredan a tus enemigos.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Spiraling_Conspiracy",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Summon_Infernal_Hound": {
+    "slug": "Summon_Infernal_Hound",
+    "nameEn": "Summon Infernal Hound",
+    "nameEs": "Invocar sabueso infernal",
+    "typeLineEs": "Esbirro",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchsummoninfernalfamiliar.webp",
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|20}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Inflige de 1632 a 2447 de daño de fuego.",
+      "El radio de explosión es de 1.9 metros."
+    ],
+    "description": "Activa la habilidad para ordenar a uno de tus sabuesos infernales que cargue contra el objetivo, salte sobre él y explote.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Summon_Infernal_Hound",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  },
+  "Tasalios_Charge": {
+    "slug": "Tasalios_Charge",
+    "nameEn": "Tasalio's Charge",
+    "nameEs": "Carga de Tasalio",
+    "typeLineEs": "Ataque",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": null,
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|19}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "El golpe convierte el 40% del daño físico en hielo e inflige hasta un 100% más de daño según la distancia recorrida. No puede congelar.",
+      "La implosión tiene un radio de 3 metros.",
+      "La explosión convierte el 80% del daño físico en hielo, no puede congelar y tiene un radio de 2.3 metros.",
+      "Empapa durante 4 segundos al impactar. La explosión inflige un 3% más de daño por cada punto de poder del objetivo."
+    ],
+    "description": "Te abalanzas sobre un enemigo para ensartarlo. Si está congelado, provocas una implosión que atrae a los enemigos cercanos y una segunda explosión de hielo. La habilidad no puede recibir potenciación ancestral.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Tasalios_Charge",
+    "isEnglishOnly": false,
+    "isPreview10": true
+  },
+  "Tear_Through_Reality": {
+    "slug": "Tear_Through_Reality",
+    "nameEn": "Tear Through Reality",
+    "nameEs": "Desgarrar la realidad",
+    "typeLineEs": "Ataque",
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": null,
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|20}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "Convierte el 100% del daño físico en daño de caos y gana un 100% del daño como daño de fuego.",
+      "Desmiembra a los enemigos con el golpe mortal. El desplazamiento tiene 1.2 metros de ancho.",
+      "El desgarro no impacta, pero quema como si impactara. Tiene 2.4 metros de ancho y dura 7 segundos."
+    ],
+    "description": "Atraviesas a un enemigo o el punto seleccionado e infliges daño al pasar. En posición preparada, abres un desgarro en la realidad que derrama llamas caóticas sobre enemigos cercanos hasta que se cierra.",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Tear_Through_Reality",
+    "isEnglishOnly": false,
+    "isPreview10": true
+  },
+  "Voltaic_Fulmination": {
+    "slug": "Voltaic_Fulmination",
+    "nameEn": "Voltaic Fulmination",
+    "nameEs": "Fulminación voltaica",
+    "typeLineEs": null,
+    "category": "skill",
+    "categoryLabelEs": "Gema de habilidad",
+    "rarity": "gem",
+    "iconUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/iconbasicattack.webp",
+    "bgUrl": null,
+    "properties": [
+      "Nivel: {{v|(1—40)}}",
+      "{{v|Esta habilidad copiará el nivel de la gema en la que esté engarzada}}",
+      "Tiempo de recarga: {{v|(0.30—0.10) seg (5 Times)}}",
+      "Tiempo de lanzamiento: {{v|Instantáneo}}"
+    ],
+    "requirements": [],
+    "grantsSkill": null,
+    "implicits": [],
+    "explicits": [
+      "El radio de la explosión es de {{v|(1.5—2.5)}} metros",
+      "Inflige daño de rayo equivalente al {{v|(5—19)}}% de la vida máxima del cadáver",
+      "cannot electrocute [1]",
+      "display statset hide usage stats [1]",
+      "explosion delay ms [400]",
+      "is area damage [1]",
+      "triggerable in any set [1]",
+      "triggered by support electrocute lineage % [100]"
+    ],
+    "description": "triggered_lightning_detonate_dead",
+    "flavourEs": null,
+    "poe2dbUrl": "https://poe2db.tw/sp/Voltaic_Fulmination",
+    "isEnglishOnly": false,
+    "isPreview10": false
+  }
+}

@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\Javi\.t3\projects\personal\poe2-patch-notes")
+ROOT = Path(__file__).resolve().parent.parent
 CHUNKS_DIR = ROOT / "data" / "chunks"
 TRANS_DIR = ROOT / "data" / "translated"
 TOOLTIPS_PATH = ROOT / "data" / "processed" / "tooltips.json"

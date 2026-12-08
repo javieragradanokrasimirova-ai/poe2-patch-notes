@@ -1,0 +1,30 @@
+# Conquistadores de Wraeclast · Path of Exile 2 Parche 1.0
+
+> Notas del parche en español de España. La terminología del juego sigue las fichas en castellano de PoE2DB (/sp/).
+
+Los bloques usan [MEJORA], [NERF] o [CAMBIO]. [CAMBIO] también identifica novedades, correcciones y párrafos sin etiqueta en el original.
+En la terminología de Path of Exile, «aumentado» y «reducido» se combinan de forma aditiva. «Más» y «menos» son multiplicadores.
+Las fichas de PoE2DB sin la etiqueta «Vista previa 1.0» contienen datos pre-1.0. Si las cifras difieren, usa la nota del parche para interpretar la versión 1.0.
+
+## Capítulos
+
+- [Resumen y Nueva Liga](https://poe2-notas.pages.dev/ai/01-resumen-y-liga.md) — 4 secciones, aprox. 6 KiB.
+- [Nuevas Clases y Habilidades](https://poe2-notas.pages.dev/ai/02-nuevas-clases-y-habilidades.md) — 3 secciones, aprox. 49 KiB.
+- [Objetos Únicos](https://poe2-notas.pages.dev/ai/03-objetos-unicos.md) — 1 sección, aprox. 191 KiB.
+- [Cambios al Jugador](https://poe2-notas.pages.dev/ai/04-cambios-al-jugador.md) — 1 sección, aprox. 49 KiB.
+- [Cambios de Ascendencia](https://poe2-notas.pages.dev/ai/05-cambios-de-ascendencia.md) — 20 secciones, aprox. 159 KiB.
+- [Árbol de Habilidades Pasivas](https://poe2-notas.pages.dev/ai/06-arbol-de-habilidades-pasivas.md) — 1 sección, aprox. 30 KiB.
+- [Cambios de Habilidades](https://poe2-notas.pages.dev/ai/07-cambios-de-habilidades.md) — 12 secciones, aprox. 255 KiB.
+- [Gemas de Asistencia](https://poe2-notas.pages.dev/ai/08-gemas-de-asistencia.md) — 1 sección, aprox. 220 KiB.
+- [Cambios de Objetos](https://poe2-notas.pages.dev/ai/09-cambios-de-objetos.md) — 1 sección, aprox. 109 KiB.
+- [Endgame y Ligas](https://poe2-notas.pages.dev/ai/10-endgame-y-ligas.md) — 2 secciones, aprox. 23 KiB.
+- [Mundo, Interfaz y General](https://poe2-notas.pages.dev/ai/11-mundo-interfaz-y-general.md) — 5 secciones, aprox. 20 KiB.
+- [Corrección de Errores](https://poe2-notas.pages.dev/ai/12-correccion-de-errores.md) — 13 secciones, aprox. 114 KiB.
+- [Actualizaciones (8 de diciembre)](https://poe2-notas.pages.dev/ai/13-actualizaciones-8-dic.md) — 6 secciones, aprox. 11 KiB.
+
+## Lectura completa y datos
+
+- [Notas completas del parche](https://poe2-notas.pages.dev/ai/poe2-1.0-completo.md) — todas las secciones en un solo archivo.
+- [Notas del parche en JSON](https://poe2-notas.pages.dev/data/patch-notes.json) — secciones, etiquetas y textos en inglés y español.
+- [Fichas en JSON](https://poe2-notas.pages.dev/data/tooltips.json) — datos de entidades, habilidades concedidas e indicadores de versión.
+- [Palabras clave en JSON](https://poe2-notas.pages.dev/data/keywords.json) — glosario de mecánicas.

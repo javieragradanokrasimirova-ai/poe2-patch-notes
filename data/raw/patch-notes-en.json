@@ -2,7 +2,7 @@
   "meta": {
     "sourcePdf": "source/poe2-1.0.pdf",
     "pages": 132,
-    "sectionsCount": 71,
+    "sectionsCount": 70,
     "paragraphsCount": 7,
     "bulletsCount": 1378,
     "subbulletsCount": 360,
@@ -12832,16 +12832,6 @@
           "children": []
         }
       ]
-    },
-    {
-      "id": "s52",
-      "chapterId": "bugfixes",
-      "chapterTitleEn": "Bug Fixes",
-      "chapterTitleEs": "Corrección de Errores",
-      "titleEn": "Bug Fixes",
-      "pageStart": 119,
-      "pageEnd": 119,
-      "blocks": []
     },
     {
       "id": "s53",
