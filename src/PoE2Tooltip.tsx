@@ -23,7 +23,7 @@ export function PoE2Tooltip({entry,pinned,onNavigate}:{entry:TooltipEntry;pinned
  {group(entry.properties,'properties')}{group(entry.requirements,'requirements')}
  {entry.grantsSkill&&<div className="grants">{entry.grantsSkill.iconUrl&&<img src={assetUrl(entry.grantsSkill.iconUrl)} alt=""/>}<span>{entry.grantsSkill.rawText?<StatText text={entry.grantsSkill.rawText} pinned={pinned}/>:`Otorga la habilidad: ${entry.grantsSkill.nameEs}`}</span>{entry.grantsSkill.slug&&tooltips[entry.grantsSkill.slug]&&<button className="granted-skill" onClick={()=>onNavigate(entry.grantsSkill!.slug!)}>Ver {entry.grantsSkill.nameEs} →</button>}</div>}
  {group(entry.implicits)}{group(entry.explicits)}{entry.description&&group([entry.description],'tooltip-description')}{entry.flavourEs&&<p className="flavour">{entry.flavourEs}</p>}
- <footer><span>{entry.isPreview10?'Vista previa 1.0 (ES)':entry.isEnglishOnly?'PoE2DB (EN ? pre-1.0)':'PoE2DB (ES ? pre-1.0)'}</span><a href={entry.poe2dbUrl} target="_blank" rel="noreferrer">Ver en PoE2DB <ExternalLink size={11}/></a></footer><div className="pin-hint"><Pin size={11}/>{pinned?'Fijado · explora las palabras subrayadas':'Haz clic en el término para fijar'}</div></div></div>
+ <footer><span>{entry.isPreview10?'Vista previa 1.0 (ES)':entry.isEnglishOnly?'PoE2DB (EN · pre-1.0)':'PoE2DB (ES · pre-1.0)'}</span><a href={entry.poe2dbUrl} target="_blank" rel="noreferrer">Ver en PoE2DB <ExternalLink size={11}/></a></footer><div className="pin-hint"><Pin size={11}/>{pinned?'Fijado · explora las palabras subrayadas':'Haz clic en el término para fijar'}</div></div></div>
 }
 
 type Active={referenceEl:HTMLElement;slug:string;pinned:boolean;parents:string[]};
