@@ -2,7 +2,7 @@
 
 Aplicación web interactiva para explorar las **132 páginas** de las notas del parche 1.0 de *Path of Exile 2* (*Conquistadores de Wraeclast*) traducidas al castellano de España, con **tooltips oficiales estilo PoE2DB** (`/sp/`), buscador bilingüe instantáneo y visor de los nuevos árboles de Ascendencia.
 
-🌐 **Web en vivo:** https://javieragradanokrasimirova-ai.github.io/poe2-patch-notes/
+🌐 **Web en vivo:** https://poe2-notas.pages.dev/
 
 ## Características principales
 
@@ -24,8 +24,11 @@ En Windows también puedes hacer doble clic en `abrir-notas.bat`.
 ### Compilación
 
 ```bash
-# Compilación local (/)
+# Compilación local / Cloudflare Pages (/)
 npm run build
+
+# Despliegue directo en Cloudflare Pages
+npx wrangler pages deploy dist --project-name=poe2-notas --branch=main
 
 # Compilación para GitHub Pages (/poe2-patch-notes/)
 GITHUB_PAGES=true npm run build
