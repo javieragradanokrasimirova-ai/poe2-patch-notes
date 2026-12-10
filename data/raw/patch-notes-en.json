@@ -12,7 +12,7 @@
       "nerf": 307,
       "change": 400
     },
-    "treeImagesCount": 6,
+    "treeImagesCount": 11,
     "chapters": [
       {
         "id": "overview",
@@ -369,7 +369,44 @@
           "page": 6,
           "tag": null,
           "textEn": "New Ascendancy: The Master at Arms",
-          "children": []
+          "children": [],
+          "images": [
+            {
+              "src": "/images/trees/Master_at_Arms_Part1.webp",
+              "sourceUrl": "https://web.poecdn.com/public/news/2026-12-10/Master1.png",
+              "captionEn": "Master-at-Arms Ascendancy Tree — Part 1",
+              "captionEs": "Árbol de Ascendencia: Maestro de Armas (Parte 1)",
+              "bytes": 775652
+            },
+            {
+              "src": "/images/trees/Master_at_Arms_Part2.webp",
+              "sourceUrl": "https://web.poecdn.com/public/news/2026-12-10/Master2.png",
+              "captionEn": "Master-at-Arms Ascendancy Tree — Part 2",
+              "captionEs": "Árbol de Ascendencia: Maestro de Armas (Parte 2)",
+              "bytes": 807940
+            },
+            {
+              "src": "/images/trees/Master_at_Arms_Part3.webp",
+              "sourceUrl": "https://web.poecdn.com/public/news/2026-12-10/Master3.png",
+              "captionEn": "Master-at-Arms Ascendancy Tree — Part 3",
+              "captionEs": "Árbol de Ascendencia: Maestro de Armas (Parte 3)",
+              "bytes": 788058
+            },
+            {
+              "src": "/images/trees/Master_at_Arms_Part4.webp",
+              "sourceUrl": "https://web.poecdn.com/public/news/2026-12-10/Master4.png",
+              "captionEn": "Master-at-Arms Ascendancy Tree — Part 4",
+              "captionEs": "Árbol de Ascendencia: Maestro de Armas (Parte 4)",
+              "bytes": 954442
+            },
+            {
+              "src": "/images/trees/Master_at_Arms_Part5.webp",
+              "sourceUrl": "https://web.poecdn.com/public/news/2026-12-10/Master5.png",
+              "captionEn": "Master-at-Arms Ascendancy Tree — Part 5",
+              "captionEs": "Árbol de Ascendencia: Maestro de Armas (Parte 5)",
+              "bytes": 884724
+            }
+          ]
         },
         {
           "id": "s05_b004",

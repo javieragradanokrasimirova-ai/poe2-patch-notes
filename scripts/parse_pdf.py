@@ -2,13 +2,20 @@ import json
 import os
 import re
 import urllib.request
+from io import BytesIO
 from pathlib import Path
 import pymupdf
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF_PATH = ROOT / "source" / "poe2-1.0.pdf"
 OUT_PATH = ROOT / "data" / "raw" / "patch-notes-en.json"
 TREES_DIR = ROOT / "public" / "images" / "trees"
+WEBP_SIZE_LIMIT = 1_500_000
+BROWSER_USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
 
 CHAPTERS = [
     ("overview", "Overview & League", "Resumen y Nueva Liga"),
@@ -136,6 +143,35 @@ def download_tree_images(doc: pymupdf.Document) -> dict[int, dict]:
             "bytes": size,
         }
     return result
+
+
+def master_at_arms_tree_images() -> list[dict]:
+    # GGG published these five parts on 10 December, after the source PDF.
+    images = []
+    for part in range(1, 6):
+        url = f"https://web.poecdn.com/public/news/2026-12-10/Master{part}.png"
+        dest = TREES_DIR / f"Master_at_Arms_Part{part}.webp"
+        if not dest.exists():
+            request = urllib.request.Request(url, headers={"User-Agent": BROWSER_USER_AGENT})
+            with urllib.request.urlopen(request, timeout=30) as response:
+                png = BytesIO(response.read())
+            with Image.open(png, formats=["PNG"]) as source, BytesIO() as webp:
+                source.save(webp, format="WEBP", quality=90, method=6)
+                data = webp.getvalue()
+            if len(data) >= WEBP_SIZE_LIMIT:
+                raise RuntimeError(f"{dest.name} exceeds the 1.5 MB size limit")
+            dest.write_bytes(data)
+        size = dest.stat().st_size
+        if not 0 < size < WEBP_SIZE_LIMIT:
+            raise RuntimeError(f"{dest.name} has an unexpected size ({size} bytes)")
+        images.append({
+            "src": f"/images/trees/{dest.name}",
+            "sourceUrl": url,
+            "captionEn": f"Master-at-Arms Ascendancy Tree — Part {part}",
+            "captionEs": f"Árbol de Ascendencia: Maestro de Armas (Parte {part})",
+            "bytes": size,
+        })
+    return images
 
 
 def parse_pdf() -> dict:
@@ -344,9 +380,10 @@ def parse_pdf() -> dict:
     flush_block()
     sections = [section for section in sections if section["blocks"]]
 
-    # Attach tree images to the Knight, Assassin, Infiltrator bullets
+    # Attach the PDF trees and the later Master-at-Arms reveal to their bullets.
     attach_map = {
         "New Ascendancy: The Knight": [tree_images[4], tree_images[5]],
+        "New Ascendancy: The Master at Arms": master_at_arms_tree_images(),
         "New Ascendancy: The Assassin": [tree_images[8], tree_images[9]],
         "New Ascendancy: The Infiltrator": [tree_images[11], tree_images[12]],
     }
@@ -359,7 +396,7 @@ def parse_pdf() -> dict:
                 blk["images"] = attach_map[blk["textEn"]]
                 attached_count += len(blk["images"])
 
-    assert attached_count == 6, f"Expected 6 tree images attached, got {attached_count}"
+    assert attached_count == 11, f"Expected 11 tree images attached, got {attached_count}"
 
     # Compute stats and assertions
     total_paras = 0

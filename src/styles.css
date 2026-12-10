@@ -46,3 +46,11 @@
 .ai-export-feedback{display:flex;align-items:center;gap:8px;margin-top:14px;padding:10px;border:1px solid #66815a;border-radius:5px;background:#243023;color:#d1e5c4;font-size:12px}.ai-export-feedback svg{flex-shrink:0}
 @media(max-width:600px){.top-line{flex-wrap:wrap;height:auto;min-height:58px;padding-block:8px}.top-line>span{font-size:8px}.top-line>a{display:none}.ai-export-trigger{font-size:11px;padding:8px;gap:6px}.ai-export-menu{position:fixed;top:65px;right:12px;padding:14px}.poe-tooltip.with-art{grid-template-columns:42px minmax(0,1fr)}.tooltip-content header>div{font-size:17px}.filter-line{flex-wrap:wrap}}
 @media(max-width:380px){.top-line>span{display:none}}
+
+@media (width > 600px) {
+  .tree-gallery > button:nth-child(5):last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 12px) / 2);
+  }
+}

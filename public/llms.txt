@@ -9,7 +9,7 @@ Las fichas de PoE2DB sin la etiqueta «Vista previa 1.0» contienen datos pre-1.
 ## Capítulos
 
 - [Resumen y Nueva Liga](https://poe2-notas.pages.dev/ai/01-resumen-y-liga.md) — 4 secciones, aprox. 6 KiB.
-- [Nuevas Clases y Habilidades](https://poe2-notas.pages.dev/ai/02-nuevas-clases-y-habilidades.md) — 3 secciones, aprox. 49 KiB.
+- [Nuevas Clases y Habilidades](https://poe2-notas.pages.dev/ai/02-nuevas-clases-y-habilidades.md) — 3 secciones, aprox. 50 KiB.
 - [Objetos Únicos](https://poe2-notas.pages.dev/ai/03-objetos-unicos.md) — 1 sección, aprox. 191 KiB.
 - [Cambios al Jugador](https://poe2-notas.pages.dev/ai/04-cambios-al-jugador.md) — 1 sección, aprox. 49 KiB.
 - [Cambios de Ascendencia](https://poe2-notas.pages.dev/ai/05-cambios-de-ascendencia.md) — 20 secciones, aprox. 159 KiB.

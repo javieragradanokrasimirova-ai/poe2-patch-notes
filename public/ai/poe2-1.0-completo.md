@@ -51,6 +51,11 @@
   - [Árbol de Ascendencia: Caballero (Parte 1)](https://poe2-notas.pages.dev/images/trees/Knight1.webp)
   - [Árbol de Ascendencia: Caballero (Parte 2)](https://poe2-notas.pages.dev/images/trees/Knight2.webp)
 - [CAMBIO] Nueva ascendencia: El Maestro de Armas (The Master at Arms)
+  - [Árbol de Ascendencia: Maestro de Armas (Parte 1)](https://poe2-notas.pages.dev/images/trees/Master_at_Arms_Part1.webp)
+  - [Árbol de Ascendencia: Maestro de Armas (Parte 2)](https://poe2-notas.pages.dev/images/trees/Master_at_Arms_Part2.webp)
+  - [Árbol de Ascendencia: Maestro de Armas (Parte 3)](https://poe2-notas.pages.dev/images/trees/Master_at_Arms_Part3.webp)
+  - [Árbol de Ascendencia: Maestro de Armas (Parte 4)](https://poe2-notas.pages.dev/images/trees/Master_at_Arms_Part4.webp)
+  - [Árbol de Ascendencia: Maestro de Armas (Parte 5)](https://poe2-notas.pages.dev/images/trees/Master_at_Arms_Part5.webp)
 - [CAMBIO] Se han añadido más de 20 tipos de objetos base de espadas a una mano.
 - [CAMBIO] Se han añadido más de 20 tipos de objetos base de espadas a dos manos.
 - [CAMBIO] Nueva habilidad: Arcane Parry.

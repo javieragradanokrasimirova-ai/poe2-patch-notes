@@ -272,6 +272,13 @@ def apply_tooltip_and_keyword_fixes(tooltips: dict, keywords: dict) -> None:
 
     # 6. Specific 1.0 & translation overrides flagged by Tryhard Data Auditor
     overrides = {
+        "Master_at_Arms": {
+            "description": (
+                "El Maestro de Armas ha dedicado su vida a su oficio, convirtiéndose en un experto "
+                "en mil formas de combate. Consulta las cinco imágenes del árbol de Ascendencia "
+                "adjuntas en la sección del Duelista para ver todas sus pasivas notables."
+            ),
+        },
         "Projectile_Acceleration_I": {
             "explicits": ["Las habilidades asistidas tienen la velocidad de {{kw:kw_Projectile|proyectiles}} aumentada un {{v|40}}%"],
             "description": "Asiste habilidades de {{kw:kw_Projectile|proyectiles}} para que sus {{kw:kw_Projectile|proyectiles}} viajen más rápido.",
