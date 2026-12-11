@@ -4,6 +4,7 @@
 
 Los bloques usan [MEJORA], [NERF] o [CAMBIO]. [CAMBIO] también identifica novedades, correcciones y párrafos sin etiqueta en el original.
 En la terminología de Path of Exile, «aumentado» y «reducido» se combinan de forma aditiva. «Más» y «menos» son multiplicadores.
+Las revisiones del 10 y 11 de diciembre usan la fecha de Nueva Zelanda (NZT). «Revisado después» enlaza al texto vigente.
 Las fichas de PoE2DB sin la etiqueta «Vista previa 1.0» contienen datos pre-1.0. Si las cifras difieren, usa la nota del parche para interpretar la versión 1.0.
 
 ## Capítulos
@@ -20,7 +21,7 @@ Las fichas de PoE2DB sin la etiqueta «Vista previa 1.0» contienen datos pre-1.
 - [Endgame y Ligas](https://poe2-notas.pages.dev/ai/10-endgame-y-ligas.md) — 2 secciones, aprox. 23 KiB.
 - [Mundo, Interfaz y General](https://poe2-notas.pages.dev/ai/11-mundo-interfaz-y-general.md) — 5 secciones, aprox. 20 KiB.
 - [Corrección de Errores](https://poe2-notas.pages.dev/ai/12-correccion-de-errores.md) — 13 secciones, aprox. 114 KiB.
-- [Actualizaciones (8 de diciembre)](https://poe2-notas.pages.dev/ai/13-actualizaciones-8-dic.md) — 6 secciones, aprox. 11 KiB.
+- [Actualizaciones (8–11 de diciembre)](https://poe2-notas.pages.dev/ai/13-actualizaciones-8-dic.md) — 37 secciones, aprox. 71 KiB.
 
 ## Lectura completa y datos
 

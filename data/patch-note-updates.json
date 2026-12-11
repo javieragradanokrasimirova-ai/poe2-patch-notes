@@ -1,0 +1,1690 @@
+{
+  "chapter": {
+    "id": "updates",
+    "titleEn": "Updates (8–11 December)",
+    "titleEs": "Actualizaciones (8–11 de diciembre)"
+  },
+  "superseded": {
+    "s31_b016": "s78_b001",
+    "s08_b015": "s72_b003",
+    "s08_b030": "s72_b002",
+    "s09_b022": "s73_b001",
+    "s30_b024": "s85_b001",
+    "s36_b006": "s79_b001",
+    "s36_b007": "s79_b002",
+    "s36_b011": "s87_b001",
+    "s36_b013": "s87_b002",
+    "s43_b102": "s88_b001",
+    "s44_b001_c06": "s89_b002",
+    "s44_b001_c07": "s89_b004",
+    "s44_b074": "s89_b015",
+    "s44_b076": "s89_b018",
+    "s44_b077": "s89_b019",
+    "s44_b097": "s89_b020"
+  },
+  "sections": [
+    {
+      "id": "s93",
+      "chapterId": "updates",
+      "titleEn": "Shadow unique item preview",
+      "titleEs": "Vista previa de objetos únicos de la Sombra (Shadow)",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "9 de diciembre de 2026 (UTC)",
+      "sourceUrl": "https://www.youtube.com/watch?v=EbDVFY13mvw",
+      "blocks": [
+        {
+          "id": "s93_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "The Nightwalker preview showed level 5 boots with 38 Evasion, 32 Energy Shield, +23 Evasion Rating, +22 maximum Energy Shield, +2 Shade Limit and 10% increased Movement Speed, plus a further 10% increased Movement Speed in Stealth. Level 8 Shadowstep replaces dodge rolling with a 4.3 metre teleport that leaves a Shade. It has a 5.2 second cooldown and 53% increased cooldown recovery when used in Stealth.",
+          "textEs": "Las botas Caminante nocturno (Nightwalker) mostradas requieren nivel 5. Tienen 38 de evasión, 32 de escudo de energía, +23 a la evasión, +22 al escudo de energía máximo, +2 al límite de sombras (Shades) y velocidad de movimiento aumentada un 10%, con otro 10% aumentado en sigilo (Stealth). Otorgan Paso sombrío (Shadowstep) de nivel 8, que sustituye la voltereta por un teletransporte de 4,3 metros que deja una sombra. Su enfriamiento es de 5,2 segundos y su velocidad de recuperación del enfriamiento aumenta un 53% si se usa en sigilo.",
+          "children": []
+        },
+        {
+          "id": "s93_b002",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "The level 54 Fidelio preview showed 296 Evasion, 93 Energy Shield, 116% increased Evasion and Energy Shield and +17 Dexterity and Intelligence. Deflection chance is Lucky if Stealth broke Recently, and losing Stealth Surprises nearby enemies in your Presence. Marks trigger level 18 Curtain Call, which blinds enemies within 3 metres, restores Stealth and leaves a Shade.",
+          "textEs": "La máscara Fidelio mostrada requiere nivel 54. Tiene 296 de evasión, 93 de escudo de energía, evasión y escudo de energía aumentados un 116% y +17 a la destreza y la inteligencia. La probabilidad de desviar golpes es afortunada (Lucky) si has perdido el sigilo (Stealth) recientemente. Al perder el sigilo, sorprendes (Surprise) a los enemigos en tu presencia (Presence). Cuando se activan tus señales (Marks), se activa Saludo final (Curtain Call) de nivel 18, que ciega a los enemigos en 3 metros, te devuelve al sigilo y deja una sombra (Shade).",
+          "children": []
+        },
+        {
+          "id": "s93_b003",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "The level 61 Belmund's Bane preview showed 83–248 Physical Damage, 21.51% Critical Hit Chance, 1.40 attacks per second, 260% increased Physical Damage, +6.51% Critical Hit Chance and one additional chain for projectile attacks. Hits Impale five times. Extracting an Impale recovers 1% of its damage as Life over 4 seconds and prevents that target from recovering Life. Level 18 Batwing Brume teleports and leaves a 12 second bat storm that hits every 0.33 seconds, grants 37% more Evasion Rating to you and your allies inside, lasts 50% longer from Stealth, cannot Impale, has a 4 second cooldown and can have two storms active.",
+          "textEs": "La daga Perdición de Belmund (Belmund's Bane) mostrada requiere nivel 61. Tiene 83–248 de daño físico, un 21,51% de probabilidad de impacto crítico, 1,40 ataques por segundo, daño físico aumentado un 260%, +6,51% a la probabilidad de impacto crítico y un encadenamiento adicional para los ataques de proyectiles. Los golpes aplican cinco {{kw_Impale|empalamientos}}. Al extraerlos recuperas como vida el 1% del daño extraído durante 4 segundos e impides que el objetivo recupere vida. Bruma de alas de murciélago (Batwing Brume) de nivel 18 te teletransporta y deja una tormenta de murciélagos durante 12 segundos. Golpea cada 0,33 segundos, otorga a tus aliados y a ti un 37% más de evasión dentro de ella y dura un 50% más si la usas desde el sigilo (Stealth). La tormenta no aplica empalamiento. La habilidad tiene 4 segundos de enfriamiento y permite hasta dos tormentas.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s94",
+      "chapterId": "updates",
+      "titleEn": "The Game Awards 2026 Twitch Drops",
+      "titleEs": "Recompensa de Twitch de The Game Awards 2026",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "9 de diciembre de 2026 (UTC)",
+      "sourceUrl": "https://pathofexile2.com/community/post/1222",
+      "blocks": [
+        {
+          "id": "s94_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "Watch 30 minutes of The Game Awards during the drops period on 10 December, 4:00–8:30 pm PST, to earn the Stained Glass Portal Effect, available in Path of Exile 2 at launch.",
+          "textEs": "La recompensa por ver 30 minutos de The Game Awards el 10 de diciembre de 16:00 a 20:30 PST es el efecto de portal de vidriera (Stained Glass Portal Effect), que se podrá usar en Path of Exile 2 desde el lanzamiento.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s72",
+      "chapterId": "updates",
+      "titleEn": "Unique Items",
+      "titleEs": "Objetos únicos",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s72_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) New Unique item: Ako's Answer.",
+          "textEs": "(NUEVO) Nuevo objeto único: Respuesta de Ako (Ako's Answer).",
+          "children": []
+        },
+        {
+          "id": "s72_b002",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "New Unique item: Echo of Kalandra. (previously Iter Exilium)",
+          "textEs": "Nuevo objeto único: Eco de Kalandra (Echo of Kalandra). Antes se llamaba Iter Exilium.",
+          "children": []
+        },
+        {
+          "id": "s72_b003",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "New Unique item: Silver Wolves Heirloom. (previously Domhan's Despair)",
+          "textEs": "Nuevo objeto único: Reliquia de los Lobos de Plata (Silver Wolves Heirloom). Antes se llamaba Desesperación de Domhan (Domhan's Despair).",
+          "children": []
+        },
+        {
+          "id": "s72_b004",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Reworked Unique Item: Redblade Banner",
+          "textEs": "(NUEVO) Objeto único rediseñado: Estandarte de los Cuchilla roja (Redblade Banner).",
+          "children": [
+            {
+              "id": "s72_b004_c01",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Now grants Redblade Ferocity when your Warcry counts at least 20 power. Redblade Ferocity is a buff that causes your Shield attacks to always Critically Hit, lasts 8 seconds, and cannot be refreshed while active.",
+              "textEs": "Ahora otorga Ferocidad de los Cuchilla roja (Redblade Ferocity) cuando tu grito de guerra (Warcry) cuenta al menos 20 de poder. Esta bonificación hace que tus ataques con escudo siempre inflijan impactos críticos, dura 8 segundos y no puede renovar su duración mientras está activa."
+            },
+            {
+              "id": "s72_b004_c02",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "buff",
+              "textEn": "Now has 20-30% increased block chance (previously 10-15%).",
+              "textEs": "Ahora tiene la probabilidad de bloqueo aumentada un 20–30% (antes 10–15%)."
+            }
+          ]
+        },
+        {
+          "id": "s72_b005",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Reworked Unique Item: The Fallen Formation.",
+          "textEs": "(NUEVO) Objeto único rediseñado: La Formación Caída (The Fallen Formation).",
+          "children": [
+            {
+              "id": "s72_b005_c01",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Has been completely reworked and re-enabled. Existing items are unaffected.",
+              "textEs": "Se ha rediseñado por completo y vuelve a estar disponible. Los objetos existentes no se ven afectados."
+            }
+          ]
+        },
+        {
+          "id": "s72_b006",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Rebalanced Unique item: Fairgraves' Curse",
+          "textEs": "(NUEVO) Objeto único reajustado: Maldición de Fairgraves (Fairgraves' Curse).",
+          "children": [
+            {
+              "id": "s72_b006_c01",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "buff",
+              "textEn": "Now has 200-300% increased Flammability Magnitude (previously 30-50%).",
+              "textEs": "Ahora tiene la magnitud de la {{kw_Flammability|inflamabilidad}} aumentada un 200–300% (antes 30–50%)."
+            },
+            {
+              "id": "s72_b006_c02",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "buff",
+              "textEn": "Now has 75-100% increased Ignite Magnitude (previously 10-20%).",
+              "textEs": "Ahora tiene la magnitud de la {{kw_Ignite|quemadura}} aumentada un 75–100% (antes 10–20%)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s73",
+      "chapterId": "updates",
+      "titleEn": "Player Changes",
+      "titleEs": "Cambios en el jugador",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s73_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "Extracting Impale from a Poisoned target now causes an explosion, dealing unscalable secondary Physical Damage equal to 20% of the Impale's stored damage to the target and all other targets within 1.5 metres and inflicting Festering Wounds on all targets hit. Festering Wounds increases the effect of Poison on the target by 2% for 4 seconds, and can stack up to 20 times.",
+          "textEs": "Extraer el {{kw_Impale|empalamiento}} de un objetivo envenenado provoca una explosión que inflige {{kw_Physical_Damage|daño físico}} secundario que no se puede escalar, igual al 20% del daño almacenado por el empalamiento, al objetivo y a todos los demás objetivos en un radio de 1,5 metros. También inflige Heridas supurantes (Festering Wounds) a todos los objetivos alcanzados. Las heridas aumentan el efecto del {{kw_Poison|veneno}} sobre el objetivo un 2% durante 4 segundos y pueden acumularse hasta 20 veces.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s74",
+      "chapterId": "updates",
+      "titleEn": "Pathfinder",
+      "titleEs": "Rastreadora (Pathfinder)",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s74_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Acidic Concoction: No longer Consumes poison to create an acidic burst. Instead, hitting a poisoned enemy transforms all poison on it into necrotic poison and refreshes its duration.",
+          "textEs": "(NUEVO) Sustancia ácida (Acidic Concoction): Ya no consume el {{kw_Poison|veneno}} para crear una explosión ácida. Al golpear a un enemigo envenenado, convierte todos los venenos que lo afectan en veneno necrótico y renueva su duración.",
+          "children": []
+        },
+        {
+          "id": "s74_b002",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) Acidic Concoction: Now creates a Gas Cloud if at least one poisoned enemy is hit. The gas cloud deals 20% more damage and has 30% more area of effect per poison removed from the target with the most poisons.",
+          "textEs": "(NUEVO) Sustancia ácida (Acidic Concoction): Ahora crea una nube de gas (Gas Cloud) si alcanza al menos a un enemigo envenenado. La nube inflige un 20% más de daño y tiene un 30% más de área de efecto por cada veneno eliminado del objetivo que tenía más venenos.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s75",
+      "chapterId": "updates",
+      "titleEn": "Ritualist",
+      "titleEs": "Ritualista (Ritualist)",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s75_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Wildwood Persistence Ascendancy Passive Skill now additionally grants immunity to Corrupted Blood and Elemental Damage also contributes to Bleeding Magnitude.",
+          "textEs": "(NUEVO) La habilidad pasiva de ascendencia Persistencia del bosque (Wildwood Persistence) ahora también otorga inmunidad a la {{kw_Corrupted_Blood|sangre corrupta}} y hace que el daño elemental contribuya a la magnitud del {{kw_Bleeding|sangrado}}.",
+          "children": []
+        },
+        {
+          "id": "s75_b002",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(New) The Mind Phylacteries Ascendancy Passive Skill now consumes 20% of maximum Mana to trigger Charms with insufficient charges (previously 25%).",
+          "textEs": "(NUEVO) La habilidad pasiva de ascendencia Filacterias mentales (Mind Phylacteries) ahora consume un 20% del maná máximo para activar {{kw_Charms|viales}} con cargas insuficientes (antes 25%).",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s76",
+      "chapterId": "updates",
+      "titleEn": "Stormweaver",
+      "titleEs": "Tejetormentas (Stormweaver)",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s76_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Elemental Storm skill granted by the Tempest Caller Ascendancy Passive Skill now deals 20% more damage at all levels.",
+          "textEs": "(NUEVO) La habilidad Tormenta elemental (Elemental Storm), que otorga la habilidad pasiva de ascendencia Invocadora de tormentas (Tempest Caller), ahora inflige un 20% más de daño en todos los niveles.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s77",
+      "chapterId": "updates",
+      "titleEn": "Martial Artist",
+      "titleEs": "Artista marcial (Martial Artist)",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s77_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "nerf",
+          "textEn": "(NEW) The Fists of Stone version of Maligaro's Virtuosity now grants Critical Hit Chance for Attacks is 25-30% (previously 25-40%).",
+          "textEs": "(NUEVO) La versión de Puños de roca (Fists of Stone) de El virtuosismo de Maligaro (Maligaro's Virtuosity) ahora fija la probabilidad de impacto crítico de los ataques en un 25–30% (antes 25–40%).",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s78",
+      "chapterId": "updates",
+      "titleEn": "Skill Changes",
+      "titleEs": "Cambios en las habilidades",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s78_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "Added a new Undead type to Minion Skills that are in the Undead monster category. They are currently as follows: Raise Zombie, Raging Spirits, Soul Crystal, Summon Skeleton Arsonist, Summon Skeleton Brute, Summon Skeleton Cleric, Summon Skeleton Frost Mage, Summon Skeleton Reaver, Summon Skeleton Sniper, Summon Spectre, Summon Skeleton Storm Mage, Summon Skeleton Warrior, and Unearth.",
+          "textEs": "Se ha añadido el tipo No muerto (Undead) a las habilidades de esbirros que pertenecen a la categoría de monstruos no muertos: {{Raise_Zombie|Levantar zombi}}, {{Raging_Spirits|Espíritus encolerizados}}, Cristal de alma (Soul Crystal), Invocar pirómano esqueleto (Summon Skeleton Arsonist), Invocar bruto esqueleto (Summon Skeleton Brute), Invocar clérigo esqueleto (Summon Skeleton Cleric), Invocar mago de escarcha esqueleto (Summon Skeleton Frost Mage), Invocar desgarrador esqueleto (Summon Skeleton Reaver), Invocar francotirador esqueleto (Summon Skeleton Sniper), Invocar espectro (Summon Spectre), Invocar mago de tormentas esqueleto (Summon Skeleton Storm Mage), Invocar guerrero esquelético (Summon Skeleton Warrior) y {{Unearth|Exhumar}}.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s79",
+      "chapterId": "updates",
+      "titleEn": "Occult Skill Changes",
+      "titleEs": "Cambios en las habilidades ocultistas",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s79_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "Bone Offering: The Explosion now inflicts 3 Impales and correctly scales with Area modifiers.",
+          "textEs": "{{Bone_Offering|Ofrenda de hueso}}: La explosión ahora inflige 3 {{kw_Impale|empalamientos}} y escala correctamente con los modificadores de área.",
+          "children": []
+        },
+        {
+          "id": "s79_b002",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "Bone Offering: Shielded Minions absorb the first Hit dealing over 5% of their Maximum Life (previously 25%), with the goal of making it much easier to trigger the effect. The damage reduction now also lingers for 3 seconds after the shield is lost. Quality now grants +2 seconds to lingering damage reduction at 20% quality (previously 30% less damage taken for 1 second after shield lost).",
+          "textEs": "{{Bone_Offering|Ofrenda de hueso}}: Los esbirros protegidos absorben el primer golpe que inflija más del 5% de su vida máxima (antes 25%), para facilitar mucho la activación del efecto. La reducción del daño ahora dura 3 segundos tras perder el escudo. Con un 20% de calidad, otorga +2 segundos a la duración de esa reducción (antes un 30% menos de daño recibido durante 1 segundo tras perder el escudo).",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s80",
+      "chapterId": "updates",
+      "titleEn": "Spirit Skill Changes",
+      "titleEs": "Cambios en las habilidades de espíritu",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s80_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Ravenous Swarm: Swarms no longer have a duration. Now simply summons up to (3-5) Swarms at gem levels 4–20.",
+          "textEs": "(NUEVO) {{Ravenous_Swarm|Enjambre voraz}}: Los enjambres ya no tienen duración. Ahora invoca hasta 3–5 enjambres con la gema de nivel 4–20.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s81",
+      "chapterId": "updates",
+      "titleEn": "Support Gem Changes",
+      "titleEs": "Cambios en las gemas de asistencia",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s81_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) New Lineage Support: Sin's Lament.",
+          "textEs": "(NUEVO) Nueva asistencia de linaje: Lamento de Pecado (Sin's Lament).",
+          "children": []
+        },
+        {
+          "id": "s81_b002",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) New Support: Sand and Death.",
+          "textEs": "(NUEVO) Nueva asistencia: Arena y muerte (Sand and Death).",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s82",
+      "chapterId": "updates",
+      "titleEn": "Item Changes",
+      "titleEs": "Cambios en los objetos",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s82_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) The Legacy of Lifesprig Rune now grants After spending 200 Mana your next plant skill will be Overgrown (previously +2 to Level of all Spell Skills).",
+          "textEs": "(NUEVO) La runa Legado de Ramito de vida (Legacy of Lifesprig) ahora hace que tu siguiente habilidad de planta tenga crecimiento exuberante (Overgrown) tras gastar 200 de maná (antes +2 al nivel de todas las habilidades de hechizo).",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s83",
+      "chapterId": "updates",
+      "titleEn": "Bug Fixes — User Interface",
+      "titleEs": "Correcciones de errores — Interfaz de usuario",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s83_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Fixed a bug where Revealed Weaknesses from effects such as the Amazon's Predatory Instinct Ascendancy Passive Skill could sometimes fail to properly display on monsters with many appendages.",
+          "textEs": "(NUEVO) Se ha corregido un error por el que las Debilidades reveladas (Revealed Weaknesses) de efectos como la habilidad pasiva de ascendencia Instinto depredador (Predatory Instinct) de la Amazona (Amazon) a veces no se mostraban correctamente en monstruos con muchos apéndices.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s84",
+      "chapterId": "updates",
+      "titleEn": "Unique Items",
+      "titleEs": "Objetos únicos",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s84_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Rebalanced Unique item: Original Sin.",
+          "textEs": "(NUEVO) Objeto único reajustado: Pecado original (Original Sin).",
+          "children": [
+            {
+              "id": "s84_b001_c01",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Now has Chaos Resistance of Enemies in your Presence is 0. Existing items are unaffected by this change.",
+              "textEs": "Ahora fija en 0 la resistencia al caos de los enemigos en tu {{kw_Presence|presencia}}. Los objetos existentes no se ven afectados."
+            }
+          ]
+        },
+        {
+          "id": "s84_b002",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Rebalanced Unique item: Sunsplinter.",
+          "textEs": "(NUEVO) Objeto único reajustado: Esquirla del sol (Sunsplinter).",
+          "children": [
+            {
+              "id": "s84_b002_c01",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "nerf",
+              "textEn": "Now grants +2/+1/+1 to Fire/Cold/Lightning skills at random (previously +3/+2/+1).",
+              "textEs": "Ahora otorga al azar +2/+1/+1 a los niveles de las habilidades de fuego, hielo y rayo (antes +3/+2/+1)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s85",
+      "chapterId": "updates",
+      "titleEn": "Passive Skill Tree Changes",
+      "titleEs": "Cambios en el árbol de habilidades pasivas",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s85_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "nerf",
+          "textEn": "(NEW) The Dance with Death Keystone Passive Skill has been removed. Existing items with this Keystone stat will have Withering Disintegration instead.",
+          "textEs": "(NUEVO) Se ha eliminado la habilidad pasiva clave {{kw_Dance_with_Death|Baile con la muerte}}. Los objetos que la otorgaban ahora otorgan Desintegración marchitante (Withering Disintegration).",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s86",
+      "chapterId": "updates",
+      "titleEn": "Crossbow Skill Changes",
+      "titleEs": "Cambios en las habilidades de ballesta",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s86_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Their Mana costs are now as follows:",
+          "textEs": "(NUEVO) Los costes de maná de estas habilidades son los siguientes:",
+          "children": [
+            {
+              "id": "s86_b001_c01",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "High Velocity Rounds: 7 Mana at gem level 1, 53 at gem level 20.",
+              "textEs": "{{High_Velocity_Rounds|Saetas de alta velocidad}}: 7 de maná con la gema de nivel 1 y 53 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c02",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Fragmentation Rounds: 6 Mana at gem level 1, 47 at gem level 20.",
+              "textEs": "{{Fragmentation_Rounds|Saetas de fragmentación}}: 6 de maná con la gema de nivel 1 y 47 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c03",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Siege Cascade: 12 Mana at gem level 1, 81 at gem level 20.",
+              "textEs": "Cascada de asedio (Siege Cascade): 12 de maná con la gema de nivel 1 y 81 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c04",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Armour Piercing Rounds: 2 Mana at gem level 1, 17 at gem level 20.",
+              "textEs": "Saetas perforadoras de armadura (Armour Piercing Rounds): 2 de maná con la gema de nivel 1 y 17 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c05",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Explosive Shot: 9 Mana at gem level 1, 64 at gem level 20.",
+              "textEs": "{{Explosive_Shot|Disparo explosivo}}: 9 de maná con la gema de nivel 1 y 64 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c06",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Incendiary Shot: 5 Mana at gem level 1, 38 at gem level 20.",
+              "textEs": "{{Incendiary_Shot|Disparo incendiario}}: 5 de maná con la gema de nivel 1 y 38 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c07",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Rapid Shot: 1 Mana at gem level 1, 10 at gem level 20.",
+              "textEs": "{{Rapid_Shot|Disparo rápido}}: 1 de maná con la gema de nivel 1 y 10 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c08",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Glacial Bolt: 7 Mana at gem level 1, 49 at gem level 20.",
+              "textEs": "{{Glacial_Bolt|Saeta glacial}}: 7 de maná con la gema de nivel 1 y 49 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c09",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Permafrost Bolts: 6 Mana at gem level 1, 44 at gem level 20.",
+              "textEs": "Saetas de escarcha permanente (Permafrost Bolts): 6 de maná con la gema de nivel 1 y 44 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c10",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Hailstorm Rounds: 24 Mana at gem level 1, 163 at gem level 20.",
+              "textEs": "{{Hailstorm_Rounds|Saetas de granizo}}: 24 de maná con la gema de nivel 1 y 163 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c11",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Ice Shards: 1 Mana at gem level 1, 9 at gem level 20.",
+              "textEs": "{{Ice_Shards|Esquirlas de hielo}}: 1 de maná con la gema de nivel 1 y 9 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c12",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Plasma Blast: 18 Mana at gem level 1, 122 at gem level 20.",
+              "textEs": "{{Plasma_Blast|Explosión de plasma}}: 18 de maná con la gema de nivel 1 y 122 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c13",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Shockburst Shards: 6 Mana at gem level 1, 44 at gem level 20.",
+              "textEs": "Esquirlas de estallido eléctrico (Shockburst Shards): 6 de maná con la gema de nivel 1 y 44 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c14",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Stormblast Bolts: 7 Mana at gem level 1, 53 at gem level 20.",
+              "textEs": "{{Stormblast_Bolts|Saetas de tormenta explosiva}}: 7 de maná con la gema de nivel 1 y 53 con la gema de nivel 20."
+            },
+            {
+              "id": "s86_b001_c15",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Galvanic Rounds: 2 Mana at gem level 1, 18 at gem level 20.",
+              "textEs": "Saetas galvánicas (Galvanic Rounds): 2 de maná con la gema de nivel 1 y 18 con la gema de nivel 20."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s87",
+      "chapterId": "updates",
+      "titleEn": "Occult Skill Changes",
+      "titleEs": "Cambios en las habilidades ocultistas",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s87_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "Hexblast: No longer requires half of the curse's duration to have expired to target an enemy, but deals 65% less damage and has 50% less Area of Effect in this case. Quality now grants 50% more damage if more than half of the curse's duration has expired at 20% quality (previously 10% more damage per 1 second of remaining duration on removed Curse).",
+          "textEs": "{{Hexblast|Explosión maléfica}}: Ya no requiere que haya transcurrido la mitad de la duración de la maldición para seleccionar a un enemigo como objetivo, pero en ese caso inflige un 65% menos de daño y tiene un 50% menos de área de efecto. Con un 20% de calidad, inflige un 50% más de daño si ha transcurrido más de la mitad de la duración de la maldición (antes un 10% más de daño por cada segundo de duración restante de la maldición eliminada).",
+          "children": []
+        },
+        {
+          "id": "s87_b002",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "Ravenous Swarm: Swarms now attack 40% faster, and no longer expire after a Duration. Swarm attacks now break 3-127 armour at gem levels 4-20, in addition to inflicting poison.",
+          "textEs": "{{Ravenous_Swarm|Enjambre voraz}}: Los enjambres ahora atacan un 40% más rápido y ya no expiran. Sus ataques ahora también rompen 3–127 de armadura con la gema de nivel 4–20, además de infligir {{kw_Poison|veneno}}.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s88",
+      "chapterId": "updates",
+      "titleEn": "Support Gem Changes",
+      "titleEs": "Cambios en las gemas de asistencia",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s88_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "nerf",
+          "textEn": "Armour Explosion: Now deals 40-145% Attack Damage at levels 1-20, copying its parent Gem level (previously 30% of default Attack Damage), and now has an Explosion radius of 1.6 metres (previously 1.4).",
+          "textEs": "{{Armour_Explosion|Explosión de armadura}}: Ahora inflige un 40–145% de daño de ataque en los niveles 1–20, copiando el nivel de la gema principal (antes, un 30% del {{kw_Default_Attack_Damage|daño del ataque básico}}). El radio de la explosión ahora es de 1,6 metros (antes 1,4).",
+          "children": []
+        },
+        {
+          "id": "s88_b002",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Rupture: Has been renamed to Compound Fracture.",
+          "textEs": "(NUEVO) La asistencia Rotura (Rupture) pasa a llamarse Fractura abierta (Compound Fracture).",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s89",
+      "chapterId": "updates",
+      "titleEn": "Item Changes",
+      "titleEs": "Cambios en los objetos",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s89_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "nerf",
+          "textEn": "(NEW) The \"Of Amanamu\" desecrated suffix modifier on Foci (which granted +1-2 to Level of all Minion Skills) has been replaced with an Amanamu's prefix that grants +1 to Level of all Minion Skills.",
+          "textEs": "(NUEVO) El sufijo profanado «de Amanamu» (Of Amanamu) de los focos (Foci), que otorgaba +1–2 al nivel de todas las habilidades de esbirros, se ha sustituido por el prefijo «de Amanamu» (Amanamu's), que otorga +1 al nivel de todas las habilidades de esbirros.",
+          "children": []
+        },
+        {
+          "id": "s89_b002",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Prefixes on Staves, Wands and Foci that grant increased Spell damage or increased Damage of a specific type have been changed to grant more damage of the appropriate type instead.",
+          "textEs": "(NUEVO) Los prefijos de bastones (Staves), varitas (Wands) y focos (Foci) que otorgaban daño de hechizos aumentado o daño aumentado de un tipo específico pasan a otorgar más daño del tipo correspondiente.",
+          "children": []
+        },
+        {
+          "id": "s89_b003",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Updated the following Prefix Modifiers to caster Weapons:",
+          "textEs": "(NUEVO) Se han actualizado los siguientes prefijos de las armas de hechizos:",
+          "children": [
+            {
+              "id": "s89_b003_c01",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Wands:",
+              "textEs": "Varitas (Wands):",
+              "children": [
+                {
+                  "id": "s89_b003_c01_c01",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Apprentice's' modifier grants (20 to 23)% more Spell Damage.",
+                  "textEs": "El modificador «del aprendiz» (Apprentice's) otorga un 20–23% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c01_c02",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Adept's' modifier grants (24 to 26)% more Spell Damage.",
+                  "textEs": "El modificador «del adepto» (Adept's) otorga un 24–26% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c01_c03",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Scholar's' modifier grants (27 to 31)% more Spell Damage.",
+                  "textEs": "El modificador «del erudito» (Scholar's) otorga un 27–31% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c01_c04",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Professor's' modifier grants (32 to 36)% more Spell Damage.",
+                  "textEs": "El modificador «del profesor» (Professor's) otorga un 32–36% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c01_c05",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Occultist's' modifier grants (37 to 41)% more Spell Damage.",
+                  "textEs": "El modificador «del ocultista» (Occultist's) otorga un 37–41% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c01_c06",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Incanter's' modifier grants (42 to 46)% more Spell Damage.",
+                  "textEs": "El modificador «del encantador» (Incanter's) otorga un 42–46% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c01_c07",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Glyphic' modifier grants (47 to 51)% more Spell Damage.",
+                  "textEs": "El modificador «glífico» (Glyphic) otorga un 47–51% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c01_c08",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Runic' modifier grants (52 to 57)% more Spell Damage.",
+                  "textEs": "El modificador «rúnico» (Runic) otorga un 52–57% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c01_c09",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Caster's' modifier grants (9 to 10)% more Spell Damage. & (17-20) to maximum Mana.",
+                  "textEs": "El modificador «del lanzador» (Caster's) otorga un 9–10% más de daño de hechizos y +17–20 al maná máximo."
+                },
+                {
+                  "id": "s89_b003_c01_c10",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Conjuror's' modifier grants (11 to 12)% more Spell Damage. & (21-24) to maximum Mana.",
+                  "textEs": "El modificador «del conjurador» (Conjuror's) otorga un 11–12% más de daño de hechizos y +21–24 al maná máximo."
+                },
+                {
+                  "id": "s89_b003_c01_c11",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Wizard's' modifier grants (13 to 15)% more Spell Damage. & (25-28) to maximum Mana.",
+                  "textEs": "El modificador «del hechicero» (Wizard's) otorga un 13–15% más de daño de hechizos y +25–28 al maná máximo."
+                },
+                {
+                  "id": "s89_b003_c01_c12",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Warlock's' modifier grants (16 to 18)% more Spell Damage. & (29-33) to maximum Mana.",
+                  "textEs": "El modificador «del brujo» (Warlock's) otorga un 16–18% más de daño de hechizos y +29–33 al maná máximo."
+                },
+                {
+                  "id": "s89_b003_c01_c13",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Mage's' modifier grants (19 to 21)% more Spell Damage. & (34-37) to maximum Mana.",
+                  "textEs": "El modificador «del mago» (Mage's) otorga un 19–21% más de daño de hechizos y +34–37 al maná máximo."
+                },
+                {
+                  "id": "s89_b003_c01_c14",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Archmage's' modifier grants (22 to 24)% more Spell Damage. & (38-41) to maximum Mana.",
+                  "textEs": "El modificador «del archimago» (Archmage's) otorga un 22–24% más de daño de hechizos y +38–41 al maná máximo."
+                },
+                {
+                  "id": "s89_b003_c01_c15",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Lich's' modifier grants (25 to 28)% more Spell Damage. & (42-45) to maximum Mana.",
+                  "textEs": "El modificador «del liche» (Lich's) otorga un 25–28% más de daño de hechizos y +42–45 al maná máximo."
+                }
+              ]
+            },
+            {
+              "id": "s89_b003_c02",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Staves:",
+              "textEs": "Bastones (Staves):",
+              "children": [
+                {
+                  "id": "s89_b003_c02_c01",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Apprentice's' modifier grants (32 to 37)% more Spell Damage.",
+                  "textEs": "El modificador «del aprendiz» (Apprentice's) otorga un 32–37% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c02_c02",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Adept's' modifier grants (38 to 43)% more Spell Damage.",
+                  "textEs": "El modificador «del adepto» (Adept's) otorga un 38–43% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c02_c03",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Scholar's' modifier grants (44 to 50)% more Spell Damage.",
+                  "textEs": "El modificador «del erudito» (Scholar's) otorga un 44–50% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c02_c04",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Professor's' modifier grants (51 to 57)% more Spell Damage.",
+                  "textEs": "El modificador «del profesor» (Professor's) otorga un 51–57% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c02_c05",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Occultist's' modifier grants (58 to 66)% more Spell Damage.",
+                  "textEs": "El modificador «del ocultista» (Occultist's) otorga un 58–66% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c02_c06",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Incanter's' modifier grants (67 to 76)% more Spell Damage.",
+                  "textEs": "El modificador «del encantador» (Incanter's) otorga un 67–76% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c02_c07",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Glyphic' modifier grants (77 to 87)% more Spell Damage.",
+                  "textEs": "El modificador «glífico» (Glyphic) otorga un 77–87% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c02_c08",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Runic' modifier grants (88 to 99)% more Spell Damage.",
+                  "textEs": "El modificador «rúnico» (Runic) otorga un 88–99% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c02_c09",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Caster's' modifier grants (11 to 14)% more Spell Damage & (34-40) to maximum Mana.",
+                  "textEs": "El modificador «del lanzador» (Caster's) otorga un 11–14% más de daño de hechizos y +34–40 al maná máximo."
+                },
+                {
+                  "id": "s89_b003_c02_c10",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Conjuror's' modifier grants (15 to 18)% more Spell Damage & (41-48) to maximum Mana.",
+                  "textEs": "El modificador «del conjurador» (Conjuror's) otorga un 15–18% más de daño de hechizos y +41–48 al maná máximo."
+                },
+                {
+                  "id": "s89_b003_c02_c11",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Wizard's' modifier grants (19 to 21)% more Spell Damage & (49-56) to maximum Mana.",
+                  "textEs": "El modificador «del hechicero» (Wizard's) otorga un 19–21% más de daño de hechizos y +49–56 al maná máximo."
+                },
+                {
+                  "id": "s89_b003_c02_c12",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Warlock's' modifier grants (22 to 25)% more Spell Damage & (57-66) to maximum Mana.",
+                  "textEs": "El modificador «del brujo» (Warlock's) otorga un 22–25% más de daño de hechizos y +57–66 al maná máximo."
+                },
+                {
+                  "id": "s89_b003_c02_c13",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Mage's' modifier grants (26 to 30)% more Spell Damage & (67-74) to maximum Mana.",
+                  "textEs": "El modificador «del mago» (Mage's) otorga un 26–30% más de daño de hechizos y +67–74 al maná máximo."
+                },
+                {
+                  "id": "s89_b003_c02_c14",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Archmage's' modifier grants (31 to 34)% more Spell Damage & (75-82) to maximum Mana.",
+                  "textEs": "El modificador «del archimago» (Archmage's) otorga un 31–34% más de daño de hechizos y +75–82 al maná máximo."
+                },
+                {
+                  "id": "s89_b003_c02_c15",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Lich's' modifier grants (35 to 40)% more Spell Damage & (83-90) to maximum Mana.",
+                  "textEs": "El modificador «del liche» (Lich's) otorga un 35–40% más de daño de hechizos y +83–90 al maná máximo."
+                }
+              ]
+            },
+            {
+              "id": "s89_b003_c03",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Foci:",
+              "textEs": "Focos (Foci):",
+              "children": [
+                {
+                  "id": "s89_b003_c03_c01",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Apprentice's' modifier grants (10 to 12)% more Spell Damage.",
+                  "textEs": "El modificador «del aprendiz» (Apprentice's) otorga un 10–12% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c03_c02",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Adept's' modifier grants (13 to 15)% more Spell Damage.",
+                  "textEs": "El modificador «del adepto» (Adept's) otorga un 13–15% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c03_c03",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Scholar's' modifier grants (16 to 17)% more Spell Damage.",
+                  "textEs": "El modificador «del erudito» (Scholar's) otorga un 16–17% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c03_c04",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Professor's' modifier grants (18 to 19)% more Spell Damage.",
+                  "textEs": "El modificador «del profesor» (Professor's) otorga un 18–19% más de daño de hechizos."
+                },
+                {
+                  "id": "s89_b003_c03_c05",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "change",
+                  "textEn": "The 'Occultist's' modifier grants (20 to 21)% more Spell Damage.",
+                  "textEs": "El modificador «del ocultista» (Occultist's) otorga un 20–21% más de daño de hechizos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s89_b004",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "Added the following Suffix modifiers available on Caster Weapons:",
+          "textEs": "Se han añadido los siguientes sufijos a las armas de hechizos:",
+          "children": [
+            {
+              "id": "s89_b004_c01",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Wands and Staves:",
+              "textEs": "Varitas (Wands) y bastones (Staves):",
+              "children": [
+                {
+                  "id": "s89_b004_c01_c01",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Affliction' modifier granting (13 to 18)% increased Effect of Curses.",
+                  "textEs": "El modificador «de aflicción» (of Affliction) otorga efecto de las maldiciones aumentado un 13–18%."
+                },
+                {
+                  "id": "s89_b004_c01_c02",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Torment' modifier granting (19 to 25)% increased Effect of Curses.",
+                  "textEs": "El modificador «de tormento» (of Torment) otorga efecto de las maldiciones aumentado un 19–25%."
+                },
+                {
+                  "id": "s89_b004_c01_c03",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Rot' modifier granting (31 to 37)% increased amount of Decay Inflicted.",
+                  "textEs": "El modificador «de podredumbre» (of Rot) otorga cantidad de {{Decay|Decaimiento}} infligida aumentada un 31–37%."
+                },
+                {
+                  "id": "s89_b004_c01_c04",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Putrification' modifier granting (41 to 57)% increased amount of Decay Inflicted.",
+                  "textEs": "El modificador «de putrefacción» (of Putrification) otorga cantidad de {{Decay|Decaimiento}} infligida aumentada un 41–57%."
+                },
+                {
+                  "id": "s89_b004_c01_c05",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Splintering' modifier granting (10 to 15)% chance for Spell Skills to fire 2 additional Projectiles.",
+                  "textEs": "El modificador «de astillamiento» (of Splintering) otorga un 10–15% de probabilidad de que las habilidades de hechizo disparen 2 proyectiles adicionales."
+                },
+                {
+                  "id": "s89_b004_c01_c06",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Abundance' modifier granting (16 to 20)% chance for Spell Skills to fire 2 additional Projectiles.",
+                  "textEs": "El modificador «de abundancia» (of Abundance) otorga un 16–20% de probabilidad de que las habilidades de hechizo disparen 2 proyectiles adicionales."
+                },
+                {
+                  "id": "s89_b004_c01_c07",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Collecting' modifier granting +1 to maximum number of Elemental Infusions.",
+                  "textEs": "El modificador «de acumulación» (of Collecting) otorga +1 al número máximo de infusiones elementales (Elemental Infusions)."
+                },
+                {
+                  "id": "s89_b004_c01_c08",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Hoarding' modifier granting +2 to maximum number of Elemental Infusions.",
+                  "textEs": "El modificador «de acaparamiento» (of Hoarding) otorga +2 al número máximo de infusiones elementales (Elemental Infusions)."
+                },
+                {
+                  "id": "s89_b004_c01_c09",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Decline' modifier granting (25 to 40)% increased Exposure Effect.",
+                  "textEs": "El modificador «de declive» (of Decline) otorga efecto de la {{kw_Exposure|exposición}} aumentado un 25–40%."
+                },
+                {
+                  "id": "s89_b004_c01_c10",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of the Storms' modifier granting (41 to 55)% increased Exposure Effect.",
+                  "textEs": "El modificador «de las tormentas» (of the Storms) otorga efecto de la {{kw_Exposure|exposición}} aumentado un 41–55%."
+                },
+                {
+                  "id": "s89_b004_c01_c11",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Turmoil' modifier granting (19 to 29)% increased Withered Magnitude.",
+                  "textEs": "El modificador «de agitación» (of Turmoil) otorga magnitud del {{kw_Withered|marchitamiento}} aumentada un 19–29%."
+                },
+                {
+                  "id": "s89_b004_c01_c12",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Entropy' modifier granting (31 to 37)% increased Withered Magnitude.",
+                  "textEs": "El modificador «de entropía» (of Entropy) otorga magnitud del {{kw_Withered|marchitamiento}} aumentada un 31–37%."
+                },
+                {
+                  "id": "s89_b004_c01_c13",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Power' modifier granting (30 to 50)% chance when you gain a Power Charge to gain an additional Power Charge.",
+                  "textEs": "El modificador «de poder» (of Power) otorga un 30–50% de probabilidad de ganar una carga de poder (Power Charge) adicional cuando ganas una."
+                }
+              ]
+            },
+            {
+              "id": "s89_b004_c02",
+              "kind": "subbullet",
+              "page": null,
+              "tag": "change",
+              "textEn": "Sceptres:",
+              "textEs": "Cetros (Sceptres):",
+              "children": [
+                {
+                  "id": "s89_b004_c02_c01",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of Manipulation' modifier granting (20 to 35)% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill.",
+                  "textEs": "El modificador «de manipulación» (of Manipulation) otorga un 20–35% de probabilidad excedente (Surpassing Chance) de ganar una acumulación de Titiritero (Puppet Master) al usar una habilidad de orden (Command Skill)."
+                },
+                {
+                  "id": "s89_b004_c02_c02",
+                  "kind": "subbullet",
+                  "page": null,
+                  "tag": "buff",
+                  "textEn": "The 'of the Master' modifier granting (36 to 50)% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill.",
+                  "textEs": "El modificador «del maestro» (of the Master) otorga un 36–50% de probabilidad excedente (Surpassing Chance) de ganar una acumulación de Titiritero (Puppet Master) al usar una habilidad de orden (Command Skill)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s89_b005",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Crescent Quarterstaff and Lunar Quarterstaff is now Freeze you inflict can be Consumed +1 times before being removed. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito de {{Crescent_Quarterstaff|Bastón de medialuna}} y {{Lunar_Quarterstaff|Bastón lunar}} permite consumir una vez adicional el congelamiento (Freeze) que infliges antes de eliminarlo. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b006",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Slicing Quarterstaff and Razor Quarterstaff is now Fissures Branch an additional time. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito de {{Slicing_Quarterstaff|Bastón cortante}} y {{Razor_Quarterstaff|Bastón de navajas}} hace que las fisuras (Fissures) se bifurquen una vez más. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b007",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Smooth Quarterstaff and Dreaming Quarterstaff is now 50% increased Broken Stance Magnitude. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito de {{Smooth_Quarterstaff|Bastón suave}} y {{Dreaming_Quarterstaff|Bastón soñador}} ahora aumenta un 50% la magnitud de la {{kw_Broken_Stance|postura rota}}. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b008",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Artillery Bow and Obliterator Bow is now Bow Rain Skills fire 50% increased number of Projectiles. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito del Arco de artillería (Artillery Bow) y el Arco obliterador (Obliterator Bow) aumenta un 50% el número de proyectiles que disparan las habilidades de lluvia con arco (Bow Rain Skills). Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b009",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Tribal Bow is now Targets can be affected by +1 of your poisons at the same time. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito del Arco tribal (Tribal Bow) ahora permite que los objetivos se vean afectados por +1 de tus {{kw_Poison|venenos}} a la vez. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b010",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Double Limb Bow is now 20-25% chance for Repeatable Attacks to Repeat. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito del Arco de doble cuerpo (Double Limb Bow) otorga un 20–25% de probabilidad de que se repitan los ataques repetibles (Repeatable Attacks). Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b011",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Heavy Bow is now Mark Skills have +1 to Limit. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito del {{Heavy_Bow|arco pesado}} ahora otorga +1 al límite de las habilidades de {{kw_Mark|señal}}. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b012",
+          "kind": "bullet",
+          "page": null,
+          "tag": "nerf",
+          "textEn": "(NEW) Tribal Bow now has 1.15 Attacks per second (previously 1.2).",
+          "textEs": "(NUEVO) El Arco tribal (Tribal Bow) ahora tiene 1,15 ataques por segundo (antes 1,2).",
+          "children": []
+        },
+        {
+          "id": "s89_b013",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) Obliterator Bow and Artillery Bow now have 1.15 Attacks per second (previously 1.1).",
+          "textEs": "(NUEVO) El Arco obliterador (Obliterator Bow) y el Arco de artillería (Artillery Bow) ahora tienen 1,15 ataques por segundo (antes 1,1).",
+          "children": []
+        },
+        {
+          "id": "s89_b014",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) Cultist Bow now has 6.5% base Critical Hit Chance (previously 5%).",
+          "textEs": "(NUEVO) El Arco de sectario (Cultist Bow) ahora tiene una probabilidad base de impacto crítico del 6,5% (antes 5%).",
+          "children": []
+        },
+        {
+          "id": "s89_b015",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "The Implicit Modifier on Construct Crossbow, Bleak Crossbow and Desolate Crossbow is now 15-25% increased Cooldown Recovery Rate. This does not affect existing items.",
+          "textEs": "El modificador implícito de {{Construct_Crossbow|Ballesta de construcción}}, {{Bleak_Crossbow|Ballesta lóbrega}} y {{Desolate_Crossbow|Ballesta desolada}} ahora aumenta un 15–25% la {{kw_Cooldown_Recovery_Rate|velocidad de recuperación del enfriamiento}}. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b016",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Varnished Crossbow and Engraved Crossbow is now Loads an additional bolt. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito de {{Varnished_Crossbow|Ballesta barnizada}} y {{Engraved_Crossbow|Ballesta grabada}} ahora carga un virote adicional. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b017",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Alloy Crossbow is now 10-15% reduced Movement Speed Penalty from using Skills while moving. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito de {{Alloy_Crossbow|Ballesta de aleación}} ahora reduce un 10–15% la penalización a la velocidad de movimiento por usar habilidades en movimiento. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b018",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "The Implicit Modifier on Blackfire Crossbow is now 20% more Ignite Duration, and the weapon now deals 6-36 Fire Damage. This does not affect existing items.",
+          "textEs": "El modificador implícito de {{Blackfire_Crossbow|Ballesta de fuego negro}} ahora otorga un 20% más de duración de la {{kw_Ignite|quemadura}} y el arma ahora inflige 6–36 de {{kw_Fire_Damage|daño de fuego}}. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b019",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "The Trarthan Cannon Crossbow now additionally has the 25-35% increased Cooldown Recovery Rate for Grenade Skills Implicit Modifier. This does not affect existing items.",
+          "textEs": "La ballesta {{Trarthan_Cannon|Cañón trarthano}} ahora también tiene un modificador implícito que otorga un 25–35% de {{kw_Cooldown_Recovery_Rate|velocidad de recuperación del enfriamiento}} aumentada para las {{kw_Grenade_Skills|habilidades de granadas}}. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b020",
+          "kind": "bullet",
+          "page": null,
+          "tag": "nerf",
+          "textEn": "(NEW) Stout Crossbow can no longer be obtained.",
+          "textEs": "(NUEVO) La {{Stout_Crossbow|ballesta gruesa}} ya no se puede conseguir.",
+          "children": []
+        },
+        {
+          "id": "s89_b021",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Forked Spear and Pronged Spear is now Final Strikes can be performed twice in succession. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito de la Lanza bifurcada (Forked Spear) y la Lanza con puntas (Pronged Spear) ahora permite ejecutar dos golpes finales (Final Strikes) seguidos. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b022",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Seaglass Spear and Akoyan Spear is now Strikes are Ancestrally Boosted, no more than once every 6 seconds. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito de {{Seaglass_Spear|Lanza de cristal marino}} y {{Akoyan_Spear|Lanza akoyana}} ahora aplica {{kw_Ancestral_Boost|fortalecimiento ancestral}} a los golpes como máximo una vez cada 6 segundos. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b023",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Bladed Spear (Previously Sword Spear) is now 15-20% of Blood Loss on enemies Leeched as Life on Killing Blow. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito de la Lanza con hoja (Bladed Spear, antes Sword Spear) ahora drena como vida un 15–20% de la pérdida de sangre (Blood Loss) de los enemigos al asestar el golpe mortal. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b024",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on Striking Spear is now +20 Spirit. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito de la Lanza impactante (Striking Spear) ahora otorga +20 de espíritu. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b025",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Implicit Modifier on helix Spear is now Physical Damage with Hits is Lucky. This does not affect existing items.",
+          "textEs": "(NUEVO) El modificador implícito de {{Helix_Spear|Lanza en hélice}} hace que el {{kw_Physical_Damage|daño físico}} con golpes sea {{kw_Lucky|afortunado}}. Los objetos existentes no se ven afectados.",
+          "children": []
+        },
+        {
+          "id": "s89_b026",
+          "kind": "bullet",
+          "page": null,
+          "tag": "nerf",
+          "textEn": "(NEW) Striking Spear now has 1.55 Attacks per second (previously 1.6).",
+          "textEs": "(NUEVO) La lanza impactante (Striking Spear) ahora tiene 1,55 ataques por segundo (antes 1,6).",
+          "children": []
+        },
+        {
+          "id": "s89_b027",
+          "kind": "bullet",
+          "page": null,
+          "tag": "nerf",
+          "textEn": "(NEW) Helix Spear now has 1.45 Attacks per second (previously 1.6).",
+          "textEs": "(NUEVO) La {{Helix_Spear|lanza en hélice}} ahora tiene 1,45 ataques por segundo (antes 1,6).",
+          "children": []
+        },
+        {
+          "id": "s89_b028",
+          "kind": "bullet",
+          "page": null,
+          "tag": "nerf",
+          "textEn": "(NEW) Bladed Spear now has 1.5 Attacks per second (previously 1.6).",
+          "textEs": "(NUEVO) La Lanza con hoja (Bladed Spear) ahora tiene 1,5 ataques por segundo (antes 1,6).",
+          "children": []
+        },
+        {
+          "id": "s89_b029",
+          "kind": "bullet",
+          "page": null,
+          "tag": "buff",
+          "textEn": "(NEW) The Flexed Crossbow base type now has a level requirement of 67 (previously 77).",
+          "textEs": "(NUEVO) El tipo de objeto base Ballesta flexible (Flexed Crossbow) ahora requiere nivel 67 (antes 77).",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s90",
+      "chapterId": "updates",
+      "titleEn": "Bug Fixes — Character",
+      "titleEs": "Correcciones de errores — Personaje",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s90_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Fixed a bug where gaining immunity to some ailments via weapon swapping would not remove existing instances of that ailment from you.",
+          "textEs": "(NUEVO) Se ha corregido un error por el que obtener inmunidad a ciertos {{kw_Ailments|estados alterados}} al cambiar de conjunto de armas dejaba activos los efectos que ya sufrías.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s91",
+      "chapterId": "updates",
+      "titleEn": "Bug Fixes — Items",
+      "titleEs": "Correcciones de errores — Objetos",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s91_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Fixed a bug where modifications to item-granted skills (such as adding additional sockets) were lost if the item was Runeforged.",
+          "textEs": "(NUEVO) Se ha corregido un error por el que se perdían las modificaciones de las habilidades otorgadas por objetos, como las ranuras adicionales, al forjar el objeto con runas (Runeforged).",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s92",
+      "chapterId": "updates",
+      "titleEn": "Bug Fixes — User Interface",
+      "titleEs": "Correcciones de errores — Interfaz de usuario",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (NZT)",
+      "sourceUrl": "https://pathofexile2.com/community/post/683",
+      "blocks": [
+        {
+          "id": "s92_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "(NEW) Fixed a bug where the displayed damage estimates for skills did not take into account non-numerical modifiers to effective critical hit chance (such as lucky, bifurcate, or cannot critically hit).",
+          "textEs": "(NUEVO) Se ha corregido un error por el que las estimaciones del daño de las habilidades ignoraban los modificadores no numéricos de la probabilidad efectiva de impacto crítico, como {{kw_Lucky|afortunado}}, bifurcar (bifurcate) o la imposibilidad de infligir impactos críticos.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s95",
+      "chapterId": "updates",
+      "titleEn": "The Assassin Ascendancy preview",
+      "titleEs": "Presentación del Asesino (The Assassin)",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (UTC)",
+      "sourceUrl": "https://www.youtube.com/watch?v=Tx7VaE47_Rc",
+      "blocks": [
+        {
+          "id": "s95_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "The Assassin preview showed Soul Collector scaling its bonuses with the power of collected souls, Dark Fortune protecting against Physical Damage through Darkness, and Prospero's Blade making bosses drop Prospero's Coins. Two coins can be equipped on the Ascendancy screen.",
+          "textEs": "La presentación del Asesino (The Assassin) muestra que Recolector de almas (Soul Collector) escala sus bonificaciones con el poder de las almas recogidas y que Fortuna oscura (Dark Fortune) protege frente al daño físico mediante Oscuridad (Darkness). Hoja de Prospero (Prospero's Blade) hace que los jefes suelten Monedas de Prospero (Prospero's Coins). Se pueden equipar dos en la pantalla de ascendencia.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s96",
+      "chapterId": "updates",
+      "titleEn": "Item names in English for international clients",
+      "titleEs": "Terminología inglesa en los clientes localizados",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (UTC)",
+      "sourceUrl": "https://www.youtube.com/watch?v=QMb8xzK6GP0",
+      "blocks": [
+        {
+          "id": "s96_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "The option shown preserves the selected client language for the rest of the interface while displaying item names and other in-game terminology in English.",
+          "textEs": "La opción que muestra GGG aplica los nombres de objetos y otros términos del juego en inglés y conserva el idioma elegido para el resto de la interfaz.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s97",
+      "chapterId": "updates",
+      "titleEn": "Conquerors of Wraeclast challenge rewards",
+      "titleEs": "Vídeo de las recompensas de Conquistadores de Wraeclast (Conquerors of Wraeclast)",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (UTC)",
+      "sourceUrl": "https://www.youtube.com/watch?v=G8qaLROgcC8",
+      "blocks": [
+        {
+          "id": "s97_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "GGG released a video showing the Lordsworn Armour Set earned through the league's challenges.",
+          "textEs": "GGG publicó un vídeo que muestra el conjunto de Armadura de los Juramentados (Lordsworn Armour Set) que se consigue con los desafíos de la liga.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s98",
+      "chapterId": "updates",
+      "titleEn": "The Fall of Innocence release cinematic",
+      "titleEs": "Cinemática de lanzamiento La caída de Inocencia (The Fall of Innocence)",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "10 de diciembre de 2026 (UTC)",
+      "sourceUrl": "https://www.youtube.com/watch?v=OMZWxGkBE2w",
+      "blocks": [
+        {
+          "id": "s98_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "GGG published the 1.0 release cinematic, The Fall of Innocence.",
+          "textEs": "GGG publicó La caída de Inocencia (The Fall of Innocence), la cinemática de lanzamiento de la versión 1.0.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s99",
+      "chapterId": "updates",
+      "titleEn": "1.0.0 Passive Skill Tree export",
+      "titleEs": "Exportación del árbol de habilidades pasivas (Passive Skill Tree) 1.0.0",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (UTC)",
+      "sourceUrl": "https://github.com/grindinggear/poe2-skilltree-export/releases/tag/1.0.0",
+      "blocks": [
+        {
+          "id": "s99_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "GGG published the official 1.0.0 Passive Skill Tree data export, including Ascendancy data.",
+          "textEs": "GGG publicó los datos oficiales del árbol de habilidades pasivas (Passive Skill Tree) 1.0.0, incluidas las ascendencias (Ascendancies).",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s100",
+      "chapterId": "updates",
+      "titleEn": "Full release launch and standalone preload",
+      "titleEs": "Horario y descarga anticipada del lanzamiento",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (UTC)",
+      "sourceUrl": "https://pathofexile2.com/community/post/1425",
+      "blocks": [
+        {
+          "id": "s100_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "Full release is at 11:00 am PST on 11 December (19:00 UTC). GGG published a standalone PC preload torrent with the GGPK file, which is not compatible with Steam or Epic.",
+          "textEs": "El lanzamiento es el 11 de diciembre a las 19:00 UTC, las 20:00 en la España peninsular. GGG publicó un torrent con el archivo GGPK para la descarga anticipada del cliente independiente de PC. Steam y Epic usan sus propias descargas.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s101",
+      "chapterId": "updates",
+      "titleEn": "Item filter information",
+      "titleEs": "Cambios en los filtros de objetos (Item Filters)",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (UTC)",
+      "sourceUrl": "https://pathofexile2.com/news/1420",
+      "blocks": [
+        {
+          "id": "s101_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "The Shield filter class splits into Tower Shields (17 base types), Crest Shields (15) and Targes (15). The item filter list includes 18 new stackable currencies, 56 skill gems, 90 support gems and 3 pinnacle keys. GGG also lists 54 renames and 92 item removals.",
+          "textEs": "La clase Escudos (Shields) del filtro se divide en escudos de torre (Tower Shields, 17 tipos base), escudos con blasón (Crest Shields, 15) y tarjas (Targes, 15). El listado incluye 18 monedas acumulables nuevas, 56 gemas de habilidad, 90 gemas de asistencia y 3 llaves de jefes supremos (pinnacle keys). GGG también enumera 54 cambios de nombre y 92 objetos retirados.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "s102",
+      "chapterId": "updates",
+      "titleEn": "Campaign character bonus respec",
+      "titleEs": "Reasignación de bonificaciones de campaña",
+      "pageStart": null,
+      "pageEnd": null,
+      "sourceDate": "11 de diciembre de 2026 (UTC)",
+      "sourceUrl": "https://www.reddit.com/r/PathOfExile2/comments/1yi20mu/campaign_character_bonus_respec/",
+      "blocks": [
+        {
+          "id": "s102_b001",
+          "kind": "bullet",
+          "page": null,
+          "tag": "change",
+          "textEn": "In the Full Release of Path of Exile 2, you can now see all the character bonuses available throughout the campaign on your Passive Skill screen! If they have multiple choices, you can now respec them from here too.",
+          "textEs": "La pantalla de habilidades pasivas muestra todas las bonificaciones de personaje disponibles en la campaña. Si una bonificación ofrece varias opciones, puedes cambiar tu elección desde esa misma pantalla.",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

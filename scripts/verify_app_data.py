@@ -2,7 +2,8 @@ import json
 import re
 from pathlib import Path
 
-from build_ai_reference import CHAPTER_SLUGS, COMPLETE, SITE
+from build_ai_reference import CHAPTER_SLUGS, COMPLETE, SITE, TAGS
+from patch_note_updates import apply_patch_updates, flatten
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -14,12 +15,6 @@ FORBIDDEN = (
     "[DNT", "[12,969]", "[Weapon|", "[passive_", "[Targe|", "web.poecdn.com/protected",
     "BlankGem.png", "IconUnknownCharacter.webp", "Gender: M", "Gender: F", "Gender: {{v|",
 )
-
-
-def flatten(blocks: list):
-    for block in blocks:
-        yield block
-        yield from flatten(block.get("children", []))
 
 
 def strings(node, path=""):
@@ -47,16 +42,33 @@ def main() -> None:
     patch, cards, keywords = (read_json(PUBLIC / "data" / f"{stem}.json")
                               for stem in ("patch-notes", "tooltips", "keywords"))
     raw = read_json(ROOT / "data" / "raw" / "patch-notes-en.json")
+    raw["sections"] = [section for section in raw["sections"] if section["blocks"]]
+    pdf_sections_count = len(raw["sections"])
+    pdf_blocks_count = sum(len(list(flatten(section["blocks"]))) for section in raw["sections"])
+    check("Secciones del PDF original", pdf_sections_count, 70)
+    check("Bloques del PDF original", pdf_blocks_count, 1745)
+    web_blocks = apply_patch_updates(raw)
     sections = patch["sections"]
     blocks = [block for section in sections for block in flatten(section["blocks"])]
     blocks_by_id = {block["id"]: block for block in blocks}
-    check("Secciones", len(sections), 70)
-    check("Secciones en metadatos", patch["meta"]["sectionsCount"], 70)
+    section_count = len(raw["sections"])
+    block_count = pdf_blocks_count + len(web_blocks)
+    check("Secciones", len(sections), section_count)
+    check("Secciones en metadatos", patch["meta"]["sectionsCount"], section_count)
+    check("Identificadores únicos de sección", len({s["id"] for s in sections}), section_count)
     check("Secciones vacías", sum(not s["blocks"] for s in sections), 0)
-    check("Bloques e hijos", len(blocks), 1745)
-    check("Identificadores únicos de bloque", len(blocks_by_id), 1745)
+    check("Bloques e hijos", len(blocks), block_count)
+    check("Identificadores únicos de bloque", len(blocks_by_id), block_count)
     check("Bloques sin texto español", sum(not b.get("textEs", "").strip() for b in blocks), 0)
-    source = [section for section in raw["sections"] if section["blocks"]]
+    check("Metadatos según el PDF y las revisiones",
+          all(patch["meta"].get(key) == value for key, value in raw["meta"].items()), True)
+    check("Revisiones sin destino válido", sum(
+        "supersededBy" in block and block["supersededBy"] not in blocks_by_id for block in blocks
+    ), 0)
+    check("Bloques web sin traducción o etiqueta válida", sum(
+        blocks_by_id[block["id"]].get("textEs") != block["textEs"] or block["tag"] is None or block["tag"] not in TAGS
+        for block in web_blocks if block["id"] in blocks_by_id
+    ), 0)
 
     def without_translation(node):
         if isinstance(node, dict):
@@ -66,8 +78,8 @@ def main() -> None:
             return [without_translation(item) for item in node]
         return node
 
-    check("Secciones, bloques, imágenes, etiquetas y texto EN iguales a la extracción",
-          without_translation(sections) == without_translation(source), True)
+    check("Secciones, bloques, imágenes, etiquetas y texto EN según el PDF y las revisiones",
+          without_translation(sections) == without_translation(raw["sections"]), True)
 
     broken = []
     dangling = []
@@ -145,8 +157,8 @@ def main() -> None:
     errors.extend(ai_broken)
 
     complete = (directory / COMPLETE).read_text(encoding="utf-8")
-    check("Secciones en la edición completa", len(re.findall(r"^### ", complete, re.M)), 70)
-    check("Bloques en la edición completa", len(BLOCK_LINE.findall(complete)), 1745)
+    check("Secciones en la edición completa", len(re.findall(r"^### ", complete, re.M)), section_count)
+    check("Bloques en la edición completa", len(BLOCK_LINE.findall(complete)), block_count)
     check("Apéndices en la edición completa", complete.count("Apéndice de fichas PoE2DB"), 0)
     for chapter, name in zip(patch["meta"]["chapters"], expected_names[:-1]):
         chapter_sections = [section for section in sections if section["chapterId"] == chapter["id"]]
@@ -161,7 +173,7 @@ def main() -> None:
 
     if errors:
         raise SystemExit("\n".join(errors))
-    print("VERIFICACIÓN COMPLETA: 70 secciones, 1745 bloques, 14 archivos Markdown y llms.txt.")
+    print(f"VERIFICACIÓN COMPLETA: {section_count} secciones, {block_count} bloques, {len(actual_names)} archivos Markdown y llms.txt.")
 
 
 if __name__ == "__main__":

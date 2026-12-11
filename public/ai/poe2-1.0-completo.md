@@ -1,6 +1,6 @@
 # Conquistadores de Wraeclast · Path of Exile 2 Parche 1.0
 
-> Edición completa en español de España, con 70 secciones.
+> Edición completa en español de España, con 101 secciones.
 > [Índice de capítulos, fichas y guía de lectura](https://poe2-notas.pages.dev/llms.txt).
 
 ## Resumen y Nueva Liga
@@ -150,7 +150,7 @@
 - [CAMBIO] Nuevo objeto único: Cradle of Blood.
 - [CAMBIO] Nuevo objeto único: Daresso's Defiance.
 - [CAMBIO] Nuevo objeto único: Death's Hand.
-- [CAMBIO] Nuevo objeto único: Domhan's Despair.
+- [CAMBIO] [Revisado después](https://poe2-notas.pages.dev/#s72_b003) · Nuevo objeto único: Domhan's Despair.
 - [CAMBIO] Nuevo objeto único: Dreadroar.
 - [CAMBIO] Nuevo objeto único: Duskblight.
 - [CAMBIO] Nuevo objeto único: Edge of Confluence.
@@ -165,7 +165,7 @@
 - [CAMBIO] Nuevo objeto único: Hand of Weeping Black.
 - [CAMBIO] Nuevo objeto único: Hiltless.
 - [CAMBIO] Nuevo objeto único: Hinekora's Will.
-- [CAMBIO] Nuevo objeto único: Iter Exilium.
+- [CAMBIO] [Revisado después](https://poe2-notas.pages.dev/#s72_b002) · Nuevo objeto único: Iter Exilium.
 - [CAMBIO] Nuevo objeto único: Kaom's Roots.
 - [CAMBIO] Nuevo objeto único: Makoto.
 - [CAMBIO] Nuevo objeto único: Aullido nocturno (Nighthowl).
@@ -579,7 +579,7 @@
 - [MEJORA] Con la Armadura (Armour) totalmente rota, el Daño físico (Physical Damage) recibido ahora está aumentado un 25% (antes 20%).
 - [MEJORA] La Armadura fisurada (Sundered Armour) ahora hace que el Daño físico (Physical Damage) recibido esté aumentado un 25% adicional (antes 20%).
 - [CAMBIO] Ahora es más fácil aplicar el Empalamiento (Impale) y hay nuevas opciones en el árbol de habilidades pasivas para potenciarlo. Su Límite (Limit) por defecto ahora es de 20 acumulaciones (antes 60).
-- [MEJORA] Extraer el Empalamiento (Impale) de un objetivo envenenado ahora provoca una explosión que inflige Daño físico (Physical Damage) secundario al objetivo y a todos los demás objetivos en un radio de 1.5 metros. El daño equivale al que tenía almacenado el Empalamiento (Impale) y no puede escalarse.
+- [MEJORA] [Revisado después](https://poe2-notas.pages.dev/#s73_b001) · Extraer el Empalamiento (Impale) de un objetivo envenenado ahora provoca una explosión que inflige Daño físico (Physical Damage) secundario al objetivo y a todos los demás objetivos en un radio de 1.5 metros. El daño equivale al que tenía almacenado el Empalamiento (Impale) y no puede escalarse.
 - [CAMBIO] Los impactos que pueden infligir Empalamiento (Impale) ya no pueden extraerlo en ningún caso. Los Guantes únicos Puño del terror (Dreadfist) pierden el modificador «Los Impactos críticos (Critical Hits) no pueden extraer Empalamiento (Impale)», ya que ahora es una consecuencia automática de su modificador «Los Impactos críticos (Critical Hits) infligen Empalamiento (Impale)».
 - [MEJORA] Ahora se puede consumir el Congelamiento (Freeze) y la retención de un enemigo varias veces antes de eliminar la inmovilización. Por defecto, se puede consumir el Congelamiento (Freeze) o la retención de los enemigos normales y mágicos una vez, la de los raros dos veces y la de los monstruos únicos tres veces. Los enemigos a los que se les consuma un efecto nocivo de este modo solo se volverán inmunes cuando se haya consumido suficientes veces para eliminarlo por completo. También hay formas de aumentar el número de veces que se pueden consumir estos efectos.
 - [MEJORA] Se han introducido varios cambios para resolver problemas con los frascos. El motivo principal es que observamos que incluso los personajes que invertían en los frascos se quedaban a menudo sin cargas en sus frascos de vida y de maná durante los combates contra jefes. En esa situación, no puedes usar tus habilidades y apenas te queda otra opción que reaparecer y volver a intentarlo (o morir). Esto se observaba sobre todo al jugar con configuraciones menos potentes. El objetivo es que invertir en los frascos merezca más la pena al potenciar considerablemente su efecto y facilitar mucho el mantenimiento de sus cargas. Invertir en mantener las cargas de los frascos debería ser una opción tan buena como invertir en absorción de vida o en Absorción de maná (Mana Leech). Los detalles de estos cambios se encuentran más abajo, en los apartados de cambios en el árbol de habilidades pasivas, las habilidades, los objetos únicos y los objetos.
@@ -875,7 +875,7 @@
 - [MEJORA] Se ha añadido una habilidad pasiva clave al noreste del punto de inicio de la Sombra (Shadow)/Monje (Monk): Abraza la noche. No tienes Espíritu (Spirit). El Máximo (Maximum) de guardia nocturna base es 100. Obtienes +10 al Máximo (Maximum) de guardia nocturna por nivel. El daño recibido se reserva de la guardia nocturna antes de descontarse de la vida o del Escudo de energía (Energy Shield). La Reserva (Reservation) de guardia nocturna dura 5 segundos.
 - [CAMBIO] Se ha rediseñado la habilidad pasiva clave Ajuste al dolor (Pain Attunement). Ahora otorga «Infliges un 20% más de daño durante 8 segundos cuando te golpea un enemigo mientras tienes Vida baja (Low Life)» y «Los golpes contra ti tienen un 50% más de Bonificación de daño crítico (Critical Damage Bonus)».
 - [CAMBIO] Se ha rediseñado la habilidad pasiva clave Postura inquebrantable (Unwavering Stance). Ahora otorga «No puedes sufrir aturdimientos leves», «Los golpes que recibes mientras esprintas acumulan un 35% de Aturdimiento total (Heavy Stun) en vez de aturdirte totalmente» y «La bonificación de esprintar se reduce a la mitad».
-- [CAMBIO] Se ha rediseñado la habilidad pasiva clave Baile con la muerte (Dance with Death) y se ha trasladado a la zona del Duelista (Duelist) del árbol de pasivas. Ahora otorga «Los golpes con Parada (Parry) aturden totalmente a los enemigos a menos que tengas “Has bailado con la muerte”», «Obtienes “Has bailado con la muerte” cuando aturdes totalmente con Parada (Parry), durante 2 segundos por cada punto de Poder de los monstruos (Monster Power)», «Los golpes recibidos mientras usas Parada (Parry) te aturden totalmente, salvo si empezaste a usar Parada (Parry) en los últimos 0.5 segundos» y «Usar Parada (Parry) te provoca un 20% de acumulación de Aturdimiento total (Heavy Stun)».
+- [CAMBIO] [Revisado después](https://poe2-notas.pages.dev/#s85_b001) · Se ha rediseñado la habilidad pasiva clave Baile con la muerte (Dance with Death) y se ha trasladado a la zona del Duelista (Duelist) del árbol de pasivas. Ahora otorga «Los golpes con Parada (Parry) aturden totalmente a los enemigos a menos que tengas “Has bailado con la muerte”», «Obtienes “Has bailado con la muerte” cuando aturdes totalmente con Parada (Parry), durante 2 segundos por cada punto de Poder de los monstruos (Monster Power)», «Los golpes recibidos mientras usas Parada (Parry) te aturden totalmente, salvo si empezaste a usar Parada (Parry) en los últimos 0.5 segundos» y «Usar Parada (Parry) te provoca un 20% de acumulación de Aturdimiento total (Heavy Stun)».
 - [NERF] Se han eliminado del árbol de habilidades pasivas las fuentes de Máximo (Maximum) de Cargas (Charges) de aguante, frenesí y poder, salvo las habilidades pasivas notables que otorgaban +2, que ahora otorgan +1 al Máximo (Maximum) de un tipo de carga.
 - [MEJORA] Las habilidades pasivas notables que antes otorgaban +1 al Máximo (Maximum) de un tipo de carga ahora tienen valores más altos en las demás estadísticas con las que estaba combinado.
 - [MEJORA] Todas las fuentes de probabilidad de Réplicas (Aftershocks) de embates ahora son sobrepasantes, y se ha aumentado la cantidad disponible de estas estadísticas.
@@ -916,7 +916,7 @@
 - [CAMBIO] Las habilidades y asistencias que se activan de forma inherente y tenían un coste de maná de 0 ahora no tienen coste. Antes, esto hacía que las fuentes de costes agregados (maná, coste de vida o Furia (Rage)) se aplicasen a estas Habilidades de activación (Triggered Skills). Este cambio afecta a las siguientes habilidades y asistencias: Crecimiento acelerado (Accelerated Growth), Explosión de armadura (Armour Explosion), Grito vapuleador (Battershout), Explosión de sangre, Explosión de Metralla de hueso (Bone Shrapnel), Embate de matorral (Brambleslam), Inscripción ardiente (Burning Inscription), Sapos de ciénaga explosivos, Abrojos (Caltrops), Descarga catalizadora, Asistencia de Señal cargada (Charged Mark), Grito corrupto, Flujo de corriente (Coursing Current), Impacto de rayo, Crater, Escalofrío (Creeping Chill), Consecuencias oscuras, Resolución letal (Deadly Resolve), Descomposición (Decompose), Electromagnetismo (Electromagnetism), Descarga elemental (Elemental Discharge), Sobrecarga elemental (Elemental Surge), Abraza la caída, Chispas con estado Potenciado (Empowered), Avivar las llamas (Fan the Flames), Muerte ardiente (Fiery Death), Recuperación ardiente, Pilar de fuego (Flame Pillar), Grito fortificador (Fortifying Cry), Fragmentación propia, Fuerza del vendaval, Resurrección sombría, Pira macabra, Hemocristales (Haemocrystals), Tormenta de granizo, Fragmentos de hielo (Ice Fragments), Barrera de hierro (Iron Ward), Living Lightning, Destello de maná (Mana Flare), Meteoro, Lluvia fundida (Molten Shower), Portador de plaga (Plague Bearer), Estallido de plaga, Esporas venenosas (Poison Spores), Decaimiento (Decay) profano, Estallido de espinas (Quill Burst), Descenso justiciero (Righteous Descent), Rencor fragmentador (Shattering Spite), Piedra correteante, Vuelo de medianoche (Soaring Midnight), Fervor estelar (Starborn Onslaught), Lluvia de estrellas, Choques electrostáticos (Static Shocks), Invocar lobo, Venganza de Tawhoa, Pacto retorcido, Carga de Valako (Valako's Charge), Erupción volcánica (Volcanic Eruption) y Pasos volcánicos.
 - [MEJORA] Las Réplicas (Aftershocks) de las Fisuras fundidas (Molten Fissures) (de habilidades como Fisura volcánica (Volcanic Fissure) o Martillo de la forja (Forge Hammer)) ahora pueden golpear al mismo objetivo varias veces si varias fisuras producen Réplicas (Aftershocks) a la vez bajo él. A estos efectos, las ramificaciones de una fisura forman parte de la misma fisura.
 - [NERF] El tiempo mínimo entre las Réplicas (Aftershocks) de una fisura fundida ahora es de 0.5 segundos (antes 0.2 segundos) y todas las habilidades que crean Fisuras fundidas (Molten Fissures) ahora infligen un 70% menos de daño con las Réplicas (Aftershocks).
-- [CAMBIO] Se ha añadido el tipo no muerto a las habilidades de Esbirros (Minions) que pertenecen a la categoría de monstruos no muertos. Actualmente son las siguientes: Levantar zombi (Raise Zombie), Cristal de alma, Invocar esqueleto pirómano (Skeletal Arsonist), Invocar esqueleto bruto (Skeletal Brute), Invocar esqueleto clérigo (Skeletal Cleric), Invocar esqueleto mago de escarcha (Skeletal Frost Mage), Invocar esqueleto saqueador (Skeletal Reaver), Invocar esqueleto francotirador, Invocar espectro, Invocar esqueleto mago de tormentas (Skeletal Storm Mage), Invocar esqueleto guerrero (Skeletal Warrior) y Exhumar (Unearth).
+- [CAMBIO] [Revisado después](https://poe2-notas.pages.dev/#s78_b001) · Se ha añadido el tipo no muerto a las habilidades de Esbirros (Minions) que pertenecen a la categoría de monstruos no muertos. Actualmente son las siguientes: Levantar zombi (Raise Zombie), Cristal de alma, Invocar esqueleto pirómano (Skeletal Arsonist), Invocar esqueleto bruto (Skeletal Brute), Invocar esqueleto clérigo (Skeletal Cleric), Invocar esqueleto mago de escarcha (Skeletal Frost Mage), Invocar esqueleto saqueador (Skeletal Reaver), Invocar esqueleto francotirador, Invocar espectro, Invocar esqueleto mago de tormentas (Skeletal Storm Mage), Invocar esqueleto guerrero (Skeletal Warrior) y Exhumar (Unearth).
 - [CAMBIO] Se han estandarizado y unificado los cálculos de daño de los Esbirros (Minions), lo que corrige varios problemas con los espectros y las bestias domesticadas. Dos de los errores corregidos tienen un impacto considerable en el equilibrio:
   - [NERF] Los cálculos que debían establecer el daño físico de ataque base de un espectro o una bestia domesticada se aplicaban a todo su daño. Con la corrección, los espectros y las bestias domesticadas ahora infligen mucho menos daño con hechizos y se benefician mucho menos del daño fijo agregado a los ataques: aproximadamente un 25% menos al nivel 10 de la gema, un 55% menos al nivel 20 y un 70% menos al nivel 30.
   - [MEJORA] Los Esbirros (Minions) de mayor poder deberían beneficiarse más del daño de ataque fijo agregado que los más débiles. Por un error independiente, esto no se aplicaba a los espectros ni a las bestias domesticadas. Ya se ha corregido, lo que tiene un efecto menor en la mayoría de los casos, pero compensa en gran medida la corrección anterior para los espectros y las bestias domesticadas de ataque de mayor poder. Por ejemplo, ¡las cuadrilas obtienen un 100% más de daño agregado y el Puñoplateado poderoso (Mighty Silverfist) obtiene un 363% más!
@@ -1023,14 +1023,14 @@
 - [MEJORA] Nueva habilidad: Soul Extraction. Arranca las almas de los enemigos que tienes delante e inflige Daño de caos (Chaos Damage). Elimina el Decaimiento (Decay) del enemigo para infligir daño enormemente aumentado.
 - [MEJORA] Nueva habilidad: Soul Rend, disponible en un nuevo objeto base: bastón desgarrador. Esta habilidad elimina el Decaimiento (Decay) de los objetivos para infligir daño enormemente aumentado, de forma similar a Soul Extraction.
 - [MEJORA] Vincular espectro (Bind Spectre): El Espíritu (Spirit) necesario para invocar espectros se ha reducido hasta un 35% para los monstruos con menos vida y daño; esta reducción disminuye progresivamente hasta no suponer ningún cambio para los monstruos con vida y daño muy elevados.
-- [MEJORA] Ofrenda de hueso (Bone Offering): La explosión ahora se ajusta correctamente con los modificadores de área.
-- [MEJORA] Ofrenda de hueso (Bone Offering): Los Esbirros (Minions) protegidos por un escudo absorben el primer impacto que inflija más del 5% de su vida máxima (antes 25%), con el objetivo de facilitar considerablemente la activación del efecto. Los Esbirros (Minions) protegidos por un escudo ahora también reciben un 30% menos de daño durante 1 segundo después de perder el escudo.
+- [MEJORA] [Revisado después](https://poe2-notas.pages.dev/#s79_b001) · Ofrenda de hueso (Bone Offering): La explosión ahora se ajusta correctamente con los modificadores de área.
+- [MEJORA] [Revisado después](https://poe2-notas.pages.dev/#s79_b002) · Ofrenda de hueso (Bone Offering): Los Esbirros (Minions) protegidos por un escudo absorben el primer impacto que inflija más del 5% de su vida máxima (antes 25%), con el objetivo de facilitar considerablemente la activación del efecto. Los Esbirros (Minions) protegidos por un escudo ahora también reciben un 30% menos de daño durante 1 segundo después de perder el escudo.
 - [CAMBIO] Contagio (Contagion): Ahora propaga cada Veneno (Poison) que afectaba al objetivo muerto a un enemigo dentro del alcance, en lugar de propagarlos todos a todos los enemigos. Cada Veneno (Poison) se propagará a un enemigo distinto si es posible. El comportamiento de propagación de los demás efectos negativos de daño de caos degenerativo no cambia. Ahora tiene "Aplica 1-47 de Decaimiento (Decay) por segundo a niveles de gema 1 a 20".
 - [MEJORA] Debilitar (Enfeeble): Ahora tiene una duración de 8-9 segundos a niveles de gema 3-20 (antes 6.2-7.4).
 - [MEJORA] Efigie oscura (Dark Effigy): El coste de maná se ha reducido un 70%.
-- [MEJORA] Explosión maléfica (Hexblast): Ya no requiere que haya transcurrido la mitad de la duración de la maldición para seleccionar a un enemigo como objetivo, pero inflige un 65% menos de daño y tiene un 50% menos de área de efecto en este caso.
+- [MEJORA] [Revisado después](https://poe2-notas.pages.dev/#s87_b001) · Explosión maléfica (Hexblast): Ya no requiere que haya transcurrido la mitad de la duración de la maldición para seleccionar a un enemigo como objetivo, pero inflige un 65% menos de daño y tiene un 50% menos de área de efecto en este caso.
 - [MEJORA] Ritual profano (Profane Ritual) ahora tiene "Aplica 39-326.1 de Decaimiento (Decay) por segundo a niveles de gema 7-20".
-- [MEJORA] Enjambre voraz (Ravenous Swarm): Los enjambres ahora atacan un 40% más rápido y ya no desaparecen tras una duración.
+- [MEJORA] [Revisado después](https://poe2-notas.pages.dev/#s87_b002) · Enjambre voraz (Ravenous Swarm): Los enjambres ahora atacan un 40% más rápido y ya no desaparecen tras una duración.
 - [MEJORA] Pirómano esqueleto (Skeletal Arsonist): Los Esbirros (Minions) que explotan debido al efecto de la habilidad de orden Muerte explosiva ahora se consideran detonadores.
 - [MEJORA] Bruto esqueleto (Skeletal Brute): Ahora inflige un 20% más de daño en general, y Orden: Rugido quebrantador ahora inflige 125-187 de Daño de hielo (Cold Damage) a nivel de gema 13 (antes 79-118), que aumenta hasta 326-489 de daño a nivel de gema 20 (antes 188-282). Además, su tiempo de recarga ahora es de 3 segundos (antes 8 segundos).
 - [CAMBIO] Mago de escarcha esqueleto (Skeletal Frost Mage): El tiempo de recarga de Orden: Armadura (Armour) de hielo ahora es de 6 segundos (antes 12 segundos), y la duración de la Armadura (Armour) de hielo ahora es de 4 segundos (antes 6 segundos).
@@ -1234,7 +1234,7 @@
 - [NERF] Rotura de armadura I (Armour Break I), II, III: Ya no se pueden obtener. Las gemas existentes ahora otorgan el mismo beneficio que Quebrar aguante (Break Endurance) y pertenecen a la misma familia que Quebrar aguante (Break Endurance).
 - [MEJORA] Armadura (Armour) Demolish I y II: Ahora asisten a habilidades que golpean.
 - [MEJORA] Sobrecarga arcana (Arcane Surge): Ahora te otorga Sobrecarga arcana (Arcane Surge) tras gastar el 40% de tu maná máximo en las habilidades asistidas (antes el 100% de tu maná máximo). Además, ahora te otorga Sobrecarga arcana (Arcane Surge) durante la duración predeterminada de 8 segundos (antes 10).
-- [MEJORA] Explosión de armadura (Armour Explosion): Ahora inflige un 75-365% de daño de ataques en los niveles 1-20, copiando el nivel de su gema principal (antes el 30% del Daño del ataque básico (Default Attack Damage)), y ahora tiene un radio de explosión de 1.6 metros (antes 1.4).
+- [MEJORA] [Revisado después](https://poe2-notas.pages.dev/#s88_b001) · Explosión de armadura (Armour Explosion): Ahora inflige un 75-365% de daño de ataques en los niveles 1-20, copiando el nivel de su gema principal (antes el 30% del Daño del ataque básico (Default Attack Damage)), y ahora tiene un radio de explosión de 1.6 metros (antes 1.4).
 - [MEJORA] Proyección astral (Astral Projection): Las habilidades asistidas ya no tienen un 25% menos de área de efecto.
 - [MEJORA] Atracción de Atziri (Atziri's Allure): Las habilidades asistidas ya no tienen un 20% menos de efecto de las maldiciones.
 - [MEJORA] Grito vapuleador (Battershout): Ahora también tiene un componente de Daño físico (Physical Damage) fijo que aumenta con el nivel de la gema de habilidad engarzada e inflige de 215 a 322 de Daño físico (Physical Damage) en el nivel 20. Ahora tiene una probabilidad de impacto crítico del 5% (antes ninguna).
@@ -1447,8 +1447,8 @@
   - [NERF] Los modificadores de varita ahora pueden otorgar hasta +3 niveles a todas las gemas de hechizo (antes +4) y han pasado de sufijos a prefijos.
   - [NERF] Los modificadores de varita ahora pueden otorgar hasta +4 niveles a las gemas de hechizo con etiquetas específicas (antes +5) y han pasado de sufijos a prefijos.
   - [NERF] Los modificadores de foco ahora pueden otorgar +1 nivel a todas las gemas de hechizo (antes hasta +2). Este modificador ha pasado de sufijo a prefijo.
-  - [CAMBIO] Los prefijos de Báculos (Staves), Varitas (Wands) y Focos (Foci) que otorgaban daño de hechizos aumentado o daño aumentado de un tipo específico ahora otorgan más daño del tipo correspondiente. Los valores de estos modificadores aún no son definitivos, aunque por lo general serán inferiores a los de los modificadores a los que sustituyen, especialmente en los grados superiores.
-  - [MEJORA] Se añadirán modificadores de sufijo a los Báculos (Staves), las Varitas (Wands) y los Focos (Foci). Los detalles de estos modificadores aún no son definitivos. Vuelve a consultar las notas pronto.
+  - [CAMBIO] [Revisado después](https://poe2-notas.pages.dev/#s89_b002) · Los prefijos de Báculos (Staves), Varitas (Wands) y Focos (Foci) que otorgaban daño de hechizos aumentado o daño aumentado de un tipo específico ahora otorgan más daño del tipo correspondiente. Los valores de estos modificadores aún no son definitivos, aunque por lo general serán inferiores a los de los modificadores a los que sustituyen, especialmente en los grados superiores.
+  - [MEJORA] [Revisado después](https://poe2-notas.pages.dev/#s89_b004) · Se añadirán modificadores de sufijo a los Báculos (Staves), las Varitas (Wands) y los Focos (Foci). Los detalles de estos modificadores aún no son definitivos. Vuelve a consultar las notas pronto.
 - [MEJORA] Se ha añadido un nuevo engarzable, el Núcleo de alma de Vizoma (Soul Core of Vizoma).
 - [CAMBIO] La Aleación celestial (Celestial Alloy) ahora otorga un 5-8% de probabilidad de impacto crítico aumentada al usarse en Armas marciales (Martial Weapons) (antes un 5-8% de velocidad de ataque aumentada).
 - [NERF] La aleación veloz ya no hace que los frascos obtengan 0.75-1 Cargas (Charges) por segundo al usarse en un cinturón.
@@ -1521,10 +1521,10 @@
 - [MEJORA] Bastón gótico forjado con runas (Runeforged Gothic Quarterstaff) ahora tiene una probabilidad base de impacto crítico del 13% (antes 12%).
 - [MEJORA] Bastón tormentoso perfeccionado con runas (Runemastered Gothic Quarterstaff) ahora tiene 1.5 ataques por segundo (antes 1.4) y una probabilidad base de impacto crítico del 13% (antes 12%).
 - [CAMBIO] El modificador implícito de Ballesta de díada (Dyad Crossbow), Ballesta melliza (Twin Crossbow) y Ballesta geminiana (Gemini Crossbow) ahora hace que las habilidades de lluvia disparen un Proyectil (Projectile) adicional (antes cargaba un virote adicional). Esto no afecta a los objetos existentes.
-- [CAMBIO] El modificador implícito de Ballesta de construcción (Construct Crossbow), Ballesta lóbrega (Bleak Crossbow) y Ballesta desolada (Desolate Crossbow) ahora carga un virote adicional. Esto no afecta a los objetos existentes.
+- [CAMBIO] [Revisado después](https://poe2-notas.pages.dev/#s89_b015) · El modificador implícito de Ballesta de construcción (Construct Crossbow), Ballesta lóbrega (Bleak Crossbow) y Ballesta desolada (Desolate Crossbow) ahora carga un virote adicional. Esto no afecta a los objetos existentes.
 - [MEJORA] El modificador implícito de Ballesta perforante (Piercing Crossbow) y Ballesta elegante (Elegant Crossbow) ahora permite a los virotes Perforar (Pierce) a un objetivo adicional (antes un 20-30% de probabilidad de Perforar (Pierce) a un enemigo). Esto no afecta a los objetos existentes.
-- [CAMBIO] El modificador implícito de Ballesta de fuego negro (Blackfire Crossbow) ahora otorga un 30-40% de magnitud de Quemadura (Ignite) aumentada y el arma ahora inflige 6-36 de Daño de fuego (Fire Damage). Estos cambios no afectan a las Ballestas (Crossbows) existentes de esta base.
-- [MEJORA] La ballesta Cañón trarthano (Trarthan Cannon) ahora tiene además un modificador implícito que otorga un 15-25% de Velocidad de recuperación del enfriamiento (Cooldown Recovery Rate) aumentada para las Habilidades de granadas (Grenade Skills). Esto no afecta a los objetos existentes.
+- [CAMBIO] [Revisado después](https://poe2-notas.pages.dev/#s89_b018) · El modificador implícito de Ballesta de fuego negro (Blackfire Crossbow) ahora otorga un 30-40% de magnitud de Quemadura (Ignite) aumentada y el arma ahora inflige 6-36 de Daño de fuego (Fire Damage). Estos cambios no afectan a las Ballestas (Crossbows) existentes de esta base.
+- [MEJORA] [Revisado después](https://poe2-notas.pages.dev/#s89_b019) · La ballesta Cañón trarthano (Trarthan Cannon) ahora tiene además un modificador implícito que otorga un 15-25% de Velocidad de recuperación del enfriamiento (Cooldown Recovery Rate) aumentada para las Habilidades de granadas (Grenade Skills). Esto no afecta a los objetos existentes.
 - [NERF] La Ballesta de aleación (Alloy Crossbow) ahora tiene 1.65 ataques por segundo (antes 1.7).
 - [NERF] La Ballesta de fuego negro (Blackfire Crossbow) ahora tiene 1.5 ataques por segundo (antes 1.6).
 - [NERF] La Ballesta lóbrega (Bleak Crossbow) ahora tiene 1.55 ataques por segundo (antes 1.6) y un tiempo de recarga de 1.00 segundos (antes 0.8).
@@ -1544,7 +1544,7 @@
 - [NERF] La Ballesta maciza (Sturdy Crossbow) forjada con runas ahora tiene un 5% de probabilidad de impacto crítico (antes 7%).
 - [CAMBIO] La Ballesta de díada perfeccionada con runas (Runemastered Dyad Crossbow) ahora tiene 1.55 ataques por segundo (antes 1.6), un tiempo de recarga de 0.5 segundos (antes 0.75) y un 10% de probabilidad de impacto crítico (antes 7%).
 - [NERF] La Ballesta de asedio (Siege Crossbow) ahora tiene 1.55 ataques por segundo (antes 1.65).
-- [NERF] La Ballesta gruesa (Stout Crossbow) ahora tiene 1.45 ataques por segundo (antes 1.55).
+- [NERF] [Revisado después](https://poe2-notas.pages.dev/#s89_b020) · La Ballesta gruesa (Stout Crossbow) ahora tiene 1.45 ataques por segundo (antes 1.55).
 - [NERF] La Ballesta maciza (Sturdy Crossbow) ahora tiene 1.45 ataques por segundo (antes 1.55).
 - [CAMBIO] La Ballesta melliza (Twin Crossbow) ahora tiene 1.55 ataques por segundo (antes 1.6) y un tiempo de recarga de 0.8 segundos (antes 1.1).
 - [MEJORA] La Ballesta barnizada (Varnished Crossbow) ahora tiene un tiempo de recarga de 0.6 segundos (antes 0.8).
@@ -1962,7 +1962,7 @@
 - [CAMBIO] Se ha corregido un error que podía hacer que los objetos caídos volvieran a reproducir sus sonidos de caída si te alejabas y regresabas.
 - [CAMBIO] Esperamos que disfrutéis mucho del lanzamiento completo de Path of Exile 2. ¡Gracias por vuestro apoyo constante!
 
-## Actualizaciones (8 de diciembre)
+## Actualizaciones (8–11 de diciembre)
 
 ### Notas del parche actualizadas:
 
@@ -1994,3 +1994,308 @@
 ### Correcciones de errores — Gemas de habilidad
 
 - [NERF] (NUEVO) Se ha corregido un error que hacía que Embate sobrecargado (Supercharged Slam) ganara fases tres veces más rápido de lo previsto.
+
+### Vista previa de objetos únicos de la Sombra (Shadow)
+
+9 de diciembre de 2026 (UTC) · [Publicación de GGG](https://www.youtube.com/watch?v=EbDVFY13mvw)
+
+- [CAMBIO] Las botas Caminante nocturno (Nightwalker) mostradas requieren nivel 5. Tienen 38 de evasión, 32 de escudo de energía, +23 a la evasión, +22 al escudo de energía máximo, +2 al límite de sombras (Shades) y velocidad de movimiento aumentada un 10%, con otro 10% aumentado en sigilo (Stealth). Otorgan Paso sombrío (Shadowstep) de nivel 8, que sustituye la voltereta por un teletransporte de 4,3 metros que deja una sombra. Su enfriamiento es de 5,2 segundos y su velocidad de recuperación del enfriamiento aumenta un 53% si se usa en sigilo.
+- [CAMBIO] La máscara Fidelio mostrada requiere nivel 54. Tiene 296 de evasión, 93 de escudo de energía, evasión y escudo de energía aumentados un 116% y +17 a la destreza y la inteligencia. La probabilidad de desviar golpes es afortunada (Lucky) si has perdido el sigilo (Stealth) recientemente. Al perder el sigilo, sorprendes (Surprise) a los enemigos en tu presencia (Presence). Cuando se activan tus señales (Marks), se activa Saludo final (Curtain Call) de nivel 18, que ciega a los enemigos en 3 metros, te devuelve al sigilo y deja una sombra (Shade).
+- [CAMBIO] La daga Perdición de Belmund (Belmund's Bane) mostrada requiere nivel 61. Tiene 83–248 de daño físico, un 21,51% de probabilidad de impacto crítico, 1,40 ataques por segundo, daño físico aumentado un 260%, +6,51% a la probabilidad de impacto crítico y un encadenamiento adicional para los ataques de proyectiles. Los golpes aplican cinco empalamientos (Impale). Al extraerlos recuperas como vida el 1% del daño extraído durante 4 segundos e impides que el objetivo recupere vida. Bruma de alas de murciélago (Batwing Brume) de nivel 18 te teletransporta y deja una tormenta de murciélagos durante 12 segundos. Golpea cada 0,33 segundos, otorga a tus aliados y a ti un 37% más de evasión dentro de ella y dura un 50% más si la usas desde el sigilo (Stealth). La tormenta no aplica empalamiento. La habilidad tiene 4 segundos de enfriamiento y permite hasta dos tormentas.
+
+### Recompensa de Twitch de The Game Awards 2026
+
+9 de diciembre de 2026 (UTC) · [Publicación de GGG](https://pathofexile2.com/community/post/1222)
+
+- [CAMBIO] La recompensa por ver 30 minutos de The Game Awards el 10 de diciembre de 16:00 a 20:30 PST es el efecto de portal de vidriera (Stained Glass Portal Effect), que se podrá usar en Path of Exile 2 desde el lanzamiento.
+
+### Objetos únicos
+
+10 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [MEJORA] (NUEVO) Nuevo objeto único: Respuesta de Ako (Ako's Answer).
+- [MEJORA] Nuevo objeto único: Eco de Kalandra (Echo of Kalandra). Antes se llamaba Iter Exilium.
+- [MEJORA] Nuevo objeto único: Reliquia de los Lobos de Plata (Silver Wolves Heirloom). Antes se llamaba Desesperación de Domhan (Domhan's Despair).
+- [CAMBIO] (NUEVO) Objeto único rediseñado: Estandarte de los Cuchilla roja (Redblade Banner).
+  - [CAMBIO] Ahora otorga Ferocidad de los Cuchilla roja (Redblade Ferocity) cuando tu grito de guerra (Warcry) cuenta al menos 20 de poder. Esta bonificación hace que tus ataques con escudo siempre inflijan impactos críticos, dura 8 segundos y no puede renovar su duración mientras está activa.
+  - [MEJORA] Ahora tiene la probabilidad de bloqueo aumentada un 20–30% (antes 10–15%).
+- [CAMBIO] (NUEVO) Objeto único rediseñado: La Formación Caída (The Fallen Formation).
+  - [CAMBIO] Se ha rediseñado por completo y vuelve a estar disponible. Los objetos existentes no se ven afectados.
+- [CAMBIO] (NUEVO) Objeto único reajustado: Maldición de Fairgraves (Fairgraves' Curse).
+  - [MEJORA] Ahora tiene la magnitud de la inflamabilidad (Flammability) aumentada un 200–300% (antes 30–50%).
+  - [MEJORA] Ahora tiene la magnitud de la quemadura (Ignite) aumentada un 75–100% (antes 10–20%).
+
+### Cambios en el jugador
+
+10 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [CAMBIO] Extraer el empalamiento (Impale) de un objetivo envenenado provoca una explosión que inflige daño físico (Physical Damage) secundario que no se puede escalar, igual al 20% del daño almacenado por el empalamiento, al objetivo y a todos los demás objetivos en un radio de 1,5 metros. También inflige Heridas supurantes (Festering Wounds) a todos los objetivos alcanzados. Las heridas aumentan el efecto del veneno (Poison) sobre el objetivo un 2% durante 4 segundos y pueden acumularse hasta 20 veces.
+
+### Rastreadora (Pathfinder)
+
+10 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [CAMBIO] (NUEVO) Sustancia ácida (Acidic Concoction): Ya no consume el veneno (Poison) para crear una explosión ácida. Al golpear a un enemigo envenenado, convierte todos los venenos que lo afectan en veneno necrótico y renueva su duración.
+- [MEJORA] (NUEVO) Sustancia ácida (Acidic Concoction): Ahora crea una nube de gas (Gas Cloud) si alcanza al menos a un enemigo envenenado. La nube inflige un 20% más de daño y tiene un 30% más de área de efecto por cada veneno eliminado del objetivo que tenía más venenos.
+
+### Ritualista (Ritualist)
+
+10 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [MEJORA] (NUEVO) La habilidad pasiva de ascendencia Persistencia del bosque (Wildwood Persistence) ahora también otorga inmunidad a la sangre corrupta (Corrupted Blood) y hace que el daño elemental contribuya a la magnitud del sangrado (Bleeding).
+- [MEJORA] (NUEVO) La habilidad pasiva de ascendencia Filacterias mentales (Mind Phylacteries) ahora consume un 20% del maná máximo para activar viales (Charms) con cargas insuficientes (antes 25%).
+
+### Tejetormentas (Stormweaver)
+
+10 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [MEJORA] (NUEVO) La habilidad Tormenta elemental (Elemental Storm), que otorga la habilidad pasiva de ascendencia Invocadora de tormentas (Tempest Caller), ahora inflige un 20% más de daño en todos los niveles.
+
+### Artista marcial (Martial Artist)
+
+10 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [NERF] (NUEVO) La versión de Puños de roca (Fists of Stone) de El virtuosismo de Maligaro (Maligaro's Virtuosity) ahora fija la probabilidad de impacto crítico de los ataques en un 25–30% (antes 25–40%).
+
+### Cambios en las habilidades
+
+10 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [CAMBIO] Se ha añadido el tipo No muerto (Undead) a las habilidades de esbirros que pertenecen a la categoría de monstruos no muertos: Levantar zombi (Raise Zombie), Espíritus encolerizados (Raging Spirits), Cristal de alma (Soul Crystal), Invocar pirómano esqueleto (Summon Skeleton Arsonist), Invocar bruto esqueleto (Summon Skeleton Brute), Invocar clérigo esqueleto (Summon Skeleton Cleric), Invocar mago de escarcha esqueleto (Summon Skeleton Frost Mage), Invocar desgarrador esqueleto (Summon Skeleton Reaver), Invocar francotirador esqueleto (Summon Skeleton Sniper), Invocar espectro (Summon Spectre), Invocar mago de tormentas esqueleto (Summon Skeleton Storm Mage), Invocar guerrero esquelético (Summon Skeleton Warrior) y Exhumar (Unearth).
+
+### Cambios en las habilidades ocultistas
+
+10 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [MEJORA] Ofrenda de hueso (Bone Offering): La explosión ahora inflige 3 empalamientos (Impale) y escala correctamente con los modificadores de área.
+- [MEJORA] Ofrenda de hueso (Bone Offering): Los esbirros protegidos absorben el primer golpe que inflija más del 5% de su vida máxima (antes 25%), para facilitar mucho la activación del efecto. La reducción del daño ahora dura 3 segundos tras perder el escudo. Con un 20% de calidad, otorga +2 segundos a la duración de esa reducción (antes un 30% menos de daño recibido durante 1 segundo tras perder el escudo).
+
+### Cambios en las habilidades de espíritu
+
+10 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [CAMBIO] (NUEVO) Enjambre voraz (Ravenous Swarm): Los enjambres ya no tienen duración. Ahora invoca hasta 3–5 enjambres con la gema de nivel 4–20.
+
+### Cambios en las gemas de asistencia
+
+10 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [MEJORA] (NUEVO) Nueva asistencia de linaje: Lamento de Pecado (Sin's Lament).
+- [MEJORA] (NUEVO) Nueva asistencia: Arena y muerte (Sand and Death).
+
+### Cambios en los objetos
+
+10 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [CAMBIO] (NUEVO) La runa Legado de Ramito de vida (Legacy of Lifesprig) ahora hace que tu siguiente habilidad de planta tenga crecimiento exuberante (Overgrown) tras gastar 200 de maná (antes +2 al nivel de todas las habilidades de hechizo).
+
+### Correcciones de errores — Interfaz de usuario
+
+10 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [CAMBIO] (NUEVO) Se ha corregido un error por el que las Debilidades reveladas (Revealed Weaknesses) de efectos como la habilidad pasiva de ascendencia Instinto depredador (Predatory Instinct) de la Amazona (Amazon) a veces no se mostraban correctamente en monstruos con muchos apéndices.
+
+### Objetos únicos
+
+11 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [CAMBIO] (NUEVO) Objeto único reajustado: Pecado original (Original Sin).
+  - [CAMBIO] Ahora fija en 0 la resistencia al caos de los enemigos en tu presencia (Presence). Los objetos existentes no se ven afectados.
+- [CAMBIO] (NUEVO) Objeto único reajustado: Esquirla del sol (Sunsplinter).
+  - [NERF] Ahora otorga al azar +2/+1/+1 a los niveles de las habilidades de fuego, hielo y rayo (antes +3/+2/+1).
+
+### Cambios en el árbol de habilidades pasivas
+
+11 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [NERF] (NUEVO) Se ha eliminado la habilidad pasiva clave Baile con la muerte (Dance with Death). Los objetos que la otorgaban ahora otorgan Desintegración marchitante (Withering Disintegration).
+
+### Cambios en las habilidades de ballesta
+
+11 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [CAMBIO] (NUEVO) Los costes de maná de estas habilidades son los siguientes:
+  - [CAMBIO] Saetas de alta velocidad (High Velocity Rounds): 7 de maná con la gema de nivel 1 y 53 con la gema de nivel 20.
+  - [CAMBIO] Saetas de fragmentación (Fragmentation Rounds): 6 de maná con la gema de nivel 1 y 47 con la gema de nivel 20.
+  - [CAMBIO] Cascada de asedio (Siege Cascade): 12 de maná con la gema de nivel 1 y 81 con la gema de nivel 20.
+  - [CAMBIO] Saetas perforadoras de armadura (Armour Piercing Rounds): 2 de maná con la gema de nivel 1 y 17 con la gema de nivel 20.
+  - [CAMBIO] Disparo explosivo (Explosive Shot): 9 de maná con la gema de nivel 1 y 64 con la gema de nivel 20.
+  - [CAMBIO] Disparo incendiario (Incendiary Shot): 5 de maná con la gema de nivel 1 y 38 con la gema de nivel 20.
+  - [CAMBIO] Disparo rápido (Rapid Shot): 1 de maná con la gema de nivel 1 y 10 con la gema de nivel 20.
+  - [CAMBIO] Saeta glacial (Glacial Bolt): 7 de maná con la gema de nivel 1 y 49 con la gema de nivel 20.
+  - [CAMBIO] Saetas de escarcha permanente (Permafrost Bolts): 6 de maná con la gema de nivel 1 y 44 con la gema de nivel 20.
+  - [CAMBIO] Saetas de granizo (Hailstorm Rounds): 24 de maná con la gema de nivel 1 y 163 con la gema de nivel 20.
+  - [CAMBIO] Esquirlas de hielo (Ice Shards): 1 de maná con la gema de nivel 1 y 9 con la gema de nivel 20.
+  - [CAMBIO] Explosión de plasma (Plasma Blast): 18 de maná con la gema de nivel 1 y 122 con la gema de nivel 20.
+  - [CAMBIO] Esquirlas de estallido eléctrico (Shockburst Shards): 6 de maná con la gema de nivel 1 y 44 con la gema de nivel 20.
+  - [CAMBIO] Saetas de tormenta explosiva (Stormblast Bolts): 7 de maná con la gema de nivel 1 y 53 con la gema de nivel 20.
+  - [CAMBIO] Saetas galvánicas (Galvanic Rounds): 2 de maná con la gema de nivel 1 y 18 con la gema de nivel 20.
+
+### Cambios en las habilidades ocultistas
+
+11 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [CAMBIO] Explosión maléfica (Hexblast): Ya no requiere que haya transcurrido la mitad de la duración de la maldición para seleccionar a un enemigo como objetivo, pero en ese caso inflige un 65% menos de daño y tiene un 50% menos de área de efecto. Con un 20% de calidad, inflige un 50% más de daño si ha transcurrido más de la mitad de la duración de la maldición (antes un 10% más de daño por cada segundo de duración restante de la maldición eliminada).
+- [MEJORA] Enjambre voraz (Ravenous Swarm): Los enjambres ahora atacan un 40% más rápido y ya no expiran. Sus ataques ahora también rompen 3–127 de armadura con la gema de nivel 4–20, además de infligir veneno (Poison).
+
+### Cambios en las gemas de asistencia
+
+11 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [NERF] Explosión de armadura (Armour Explosion): Ahora inflige un 40–145% de daño de ataque en los niveles 1–20, copiando el nivel de la gema principal (antes, un 30% del daño del ataque básico (Default Attack Damage)). El radio de la explosión ahora es de 1,6 metros (antes 1,4).
+- [CAMBIO] (NUEVO) La asistencia Rotura (Rupture) pasa a llamarse Fractura abierta (Compound Fracture).
+
+### Cambios en los objetos
+
+11 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [NERF] (NUEVO) El sufijo profanado «de Amanamu» (Of Amanamu) de los focos (Foci), que otorgaba +1–2 al nivel de todas las habilidades de esbirros, se ha sustituido por el prefijo «de Amanamu» (Amanamu's), que otorga +1 al nivel de todas las habilidades de esbirros.
+- [CAMBIO] (NUEVO) Los prefijos de bastones (Staves), varitas (Wands) y focos (Foci) que otorgaban daño de hechizos aumentado o daño aumentado de un tipo específico pasan a otorgar más daño del tipo correspondiente.
+- [CAMBIO] (NUEVO) Se han actualizado los siguientes prefijos de las armas de hechizos:
+  - [CAMBIO] Varitas (Wands):
+    - [CAMBIO] El modificador «del aprendiz» (Apprentice's) otorga un 20–23% más de daño de hechizos.
+    - [CAMBIO] El modificador «del adepto» (Adept's) otorga un 24–26% más de daño de hechizos.
+    - [CAMBIO] El modificador «del erudito» (Scholar's) otorga un 27–31% más de daño de hechizos.
+    - [CAMBIO] El modificador «del profesor» (Professor's) otorga un 32–36% más de daño de hechizos.
+    - [CAMBIO] El modificador «del ocultista» (Occultist's) otorga un 37–41% más de daño de hechizos.
+    - [CAMBIO] El modificador «del encantador» (Incanter's) otorga un 42–46% más de daño de hechizos.
+    - [CAMBIO] El modificador «glífico» (Glyphic) otorga un 47–51% más de daño de hechizos.
+    - [CAMBIO] El modificador «rúnico» (Runic) otorga un 52–57% más de daño de hechizos.
+    - [CAMBIO] El modificador «del lanzador» (Caster's) otorga un 9–10% más de daño de hechizos y +17–20 al maná máximo.
+    - [CAMBIO] El modificador «del conjurador» (Conjuror's) otorga un 11–12% más de daño de hechizos y +21–24 al maná máximo.
+    - [CAMBIO] El modificador «del hechicero» (Wizard's) otorga un 13–15% más de daño de hechizos y +25–28 al maná máximo.
+    - [CAMBIO] El modificador «del brujo» (Warlock's) otorga un 16–18% más de daño de hechizos y +29–33 al maná máximo.
+    - [CAMBIO] El modificador «del mago» (Mage's) otorga un 19–21% más de daño de hechizos y +34–37 al maná máximo.
+    - [CAMBIO] El modificador «del archimago» (Archmage's) otorga un 22–24% más de daño de hechizos y +38–41 al maná máximo.
+    - [CAMBIO] El modificador «del liche» (Lich's) otorga un 25–28% más de daño de hechizos y +42–45 al maná máximo.
+  - [CAMBIO] Bastones (Staves):
+    - [CAMBIO] El modificador «del aprendiz» (Apprentice's) otorga un 32–37% más de daño de hechizos.
+    - [CAMBIO] El modificador «del adepto» (Adept's) otorga un 38–43% más de daño de hechizos.
+    - [CAMBIO] El modificador «del erudito» (Scholar's) otorga un 44–50% más de daño de hechizos.
+    - [CAMBIO] El modificador «del profesor» (Professor's) otorga un 51–57% más de daño de hechizos.
+    - [CAMBIO] El modificador «del ocultista» (Occultist's) otorga un 58–66% más de daño de hechizos.
+    - [CAMBIO] El modificador «del encantador» (Incanter's) otorga un 67–76% más de daño de hechizos.
+    - [CAMBIO] El modificador «glífico» (Glyphic) otorga un 77–87% más de daño de hechizos.
+    - [CAMBIO] El modificador «rúnico» (Runic) otorga un 88–99% más de daño de hechizos.
+    - [CAMBIO] El modificador «del lanzador» (Caster's) otorga un 11–14% más de daño de hechizos y +34–40 al maná máximo.
+    - [CAMBIO] El modificador «del conjurador» (Conjuror's) otorga un 15–18% más de daño de hechizos y +41–48 al maná máximo.
+    - [CAMBIO] El modificador «del hechicero» (Wizard's) otorga un 19–21% más de daño de hechizos y +49–56 al maná máximo.
+    - [CAMBIO] El modificador «del brujo» (Warlock's) otorga un 22–25% más de daño de hechizos y +57–66 al maná máximo.
+    - [CAMBIO] El modificador «del mago» (Mage's) otorga un 26–30% más de daño de hechizos y +67–74 al maná máximo.
+    - [CAMBIO] El modificador «del archimago» (Archmage's) otorga un 31–34% más de daño de hechizos y +75–82 al maná máximo.
+    - [CAMBIO] El modificador «del liche» (Lich's) otorga un 35–40% más de daño de hechizos y +83–90 al maná máximo.
+  - [CAMBIO] Focos (Foci):
+    - [CAMBIO] El modificador «del aprendiz» (Apprentice's) otorga un 10–12% más de daño de hechizos.
+    - [CAMBIO] El modificador «del adepto» (Adept's) otorga un 13–15% más de daño de hechizos.
+    - [CAMBIO] El modificador «del erudito» (Scholar's) otorga un 16–17% más de daño de hechizos.
+    - [CAMBIO] El modificador «del profesor» (Professor's) otorga un 18–19% más de daño de hechizos.
+    - [CAMBIO] El modificador «del ocultista» (Occultist's) otorga un 20–21% más de daño de hechizos.
+- [CAMBIO] Se han añadido los siguientes sufijos a las armas de hechizos:
+  - [CAMBIO] Varitas (Wands) y bastones (Staves):
+    - [MEJORA] El modificador «de aflicción» (of Affliction) otorga efecto de las maldiciones aumentado un 13–18%.
+    - [MEJORA] El modificador «de tormento» (of Torment) otorga efecto de las maldiciones aumentado un 19–25%.
+    - [MEJORA] El modificador «de podredumbre» (of Rot) otorga cantidad de Decaimiento (Decay) infligida aumentada un 31–37%.
+    - [MEJORA] El modificador «de putrefacción» (of Putrification) otorga cantidad de Decaimiento (Decay) infligida aumentada un 41–57%.
+    - [MEJORA] El modificador «de astillamiento» (of Splintering) otorga un 10–15% de probabilidad de que las habilidades de hechizo disparen 2 proyectiles adicionales.
+    - [MEJORA] El modificador «de abundancia» (of Abundance) otorga un 16–20% de probabilidad de que las habilidades de hechizo disparen 2 proyectiles adicionales.
+    - [MEJORA] El modificador «de acumulación» (of Collecting) otorga +1 al número máximo de infusiones elementales (Elemental Infusions).
+    - [MEJORA] El modificador «de acaparamiento» (of Hoarding) otorga +2 al número máximo de infusiones elementales (Elemental Infusions).
+    - [MEJORA] El modificador «de declive» (of Decline) otorga efecto de la exposición (Exposure) aumentado un 25–40%.
+    - [MEJORA] El modificador «de las tormentas» (of the Storms) otorga efecto de la exposición (Exposure) aumentado un 41–55%.
+    - [MEJORA] El modificador «de agitación» (of Turmoil) otorga magnitud del marchitamiento (Withered) aumentada un 19–29%.
+    - [MEJORA] El modificador «de entropía» (of Entropy) otorga magnitud del marchitamiento (Withered) aumentada un 31–37%.
+    - [MEJORA] El modificador «de poder» (of Power) otorga un 30–50% de probabilidad de ganar una carga de poder (Power Charge) adicional cuando ganas una.
+  - [CAMBIO] Cetros (Sceptres):
+    - [MEJORA] El modificador «de manipulación» (of Manipulation) otorga un 20–35% de probabilidad excedente (Surpassing Chance) de ganar una acumulación de Titiritero (Puppet Master) al usar una habilidad de orden (Command Skill).
+    - [MEJORA] El modificador «del maestro» (of the Master) otorga un 36–50% de probabilidad excedente (Surpassing Chance) de ganar una acumulación de Titiritero (Puppet Master) al usar una habilidad de orden (Command Skill).
+- [MEJORA] (NUEVO) El modificador implícito de Bastón de medialuna (Crescent Quarterstaff) y Bastón lunar (Lunar Quarterstaff) permite consumir una vez adicional el congelamiento (Freeze) que infliges antes de eliminarlo. Los objetos existentes no se ven afectados.
+- [MEJORA] (NUEVO) El modificador implícito de Bastón cortante (Slicing Quarterstaff) y Bastón de navajas (Razor Quarterstaff) hace que las fisuras (Fissures) se bifurquen una vez más. Los objetos existentes no se ven afectados.
+- [MEJORA] (NUEVO) El modificador implícito de Bastón suave (Smooth Quarterstaff) y Bastón soñador (Dreaming Quarterstaff) ahora aumenta un 50% la magnitud de la postura rota (Broken Stance). Los objetos existentes no se ven afectados.
+- [MEJORA] (NUEVO) El modificador implícito del Arco de artillería (Artillery Bow) y el Arco obliterador (Obliterator Bow) aumenta un 50% el número de proyectiles que disparan las habilidades de lluvia con arco (Bow Rain Skills). Los objetos existentes no se ven afectados.
+- [MEJORA] (NUEVO) El modificador implícito del Arco tribal (Tribal Bow) ahora permite que los objetivos se vean afectados por +1 de tus venenos (Poison) a la vez. Los objetos existentes no se ven afectados.
+- [MEJORA] (NUEVO) El modificador implícito del Arco de doble cuerpo (Double Limb Bow) otorga un 20–25% de probabilidad de que se repitan los ataques repetibles (Repeatable Attacks). Los objetos existentes no se ven afectados.
+- [MEJORA] (NUEVO) El modificador implícito del arco pesado (Heavy Bow) ahora otorga +1 al límite de las habilidades de señal (Mark). Los objetos existentes no se ven afectados.
+- [NERF] (NUEVO) El Arco tribal (Tribal Bow) ahora tiene 1,15 ataques por segundo (antes 1,2).
+- [MEJORA] (NUEVO) El Arco obliterador (Obliterator Bow) y el Arco de artillería (Artillery Bow) ahora tienen 1,15 ataques por segundo (antes 1,1).
+- [MEJORA] (NUEVO) El Arco de sectario (Cultist Bow) ahora tiene una probabilidad base de impacto crítico del 6,5% (antes 5%).
+- [CAMBIO] El modificador implícito de Ballesta de construcción (Construct Crossbow), Ballesta lóbrega (Bleak Crossbow) y Ballesta desolada (Desolate Crossbow) ahora aumenta un 15–25% la velocidad de recuperación del enfriamiento (Cooldown Recovery Rate). Los objetos existentes no se ven afectados.
+- [MEJORA] (NUEVO) El modificador implícito de Ballesta barnizada (Varnished Crossbow) y Ballesta grabada (Engraved Crossbow) ahora carga un virote adicional. Los objetos existentes no se ven afectados.
+- [MEJORA] (NUEVO) El modificador implícito de Ballesta de aleación (Alloy Crossbow) ahora reduce un 10–15% la penalización a la velocidad de movimiento por usar habilidades en movimiento. Los objetos existentes no se ven afectados.
+- [CAMBIO] El modificador implícito de Ballesta de fuego negro (Blackfire Crossbow) ahora otorga un 20% más de duración de la quemadura (Ignite) y el arma ahora inflige 6–36 de daño de fuego (Fire Damage). Los objetos existentes no se ven afectados.
+- [MEJORA] La ballesta Cañón trarthano (Trarthan Cannon) ahora también tiene un modificador implícito que otorga un 25–35% de velocidad de recuperación del enfriamiento (Cooldown Recovery Rate) aumentada para las habilidades de granadas (Grenade Skills). Los objetos existentes no se ven afectados.
+- [NERF] (NUEVO) La ballesta gruesa (Stout Crossbow) ya no se puede conseguir.
+- [MEJORA] (NUEVO) El modificador implícito de la Lanza bifurcada (Forked Spear) y la Lanza con puntas (Pronged Spear) ahora permite ejecutar dos golpes finales (Final Strikes) seguidos. Los objetos existentes no se ven afectados.
+- [MEJORA] (NUEVO) El modificador implícito de Lanza de cristal marino (Seaglass Spear) y Lanza akoyana (Akoyan Spear) ahora aplica fortalecimiento ancestral (Ancestral Boost) a los golpes como máximo una vez cada 6 segundos. Los objetos existentes no se ven afectados.
+- [MEJORA] (NUEVO) El modificador implícito de la Lanza con hoja (Bladed Spear, antes Sword Spear) ahora drena como vida un 15–20% de la pérdida de sangre (Blood Loss) de los enemigos al asestar el golpe mortal. Los objetos existentes no se ven afectados.
+- [MEJORA] (NUEVO) El modificador implícito de la Lanza impactante (Striking Spear) ahora otorga +20 de espíritu. Los objetos existentes no se ven afectados.
+- [MEJORA] (NUEVO) El modificador implícito de Lanza en hélice (Helix Spear) hace que el daño físico (Physical Damage) con golpes sea afortunado (Lucky). Los objetos existentes no se ven afectados.
+- [NERF] (NUEVO) La lanza impactante (Striking Spear) ahora tiene 1,55 ataques por segundo (antes 1,6).
+- [NERF] (NUEVO) La lanza en hélice (Helix Spear) ahora tiene 1,45 ataques por segundo (antes 1,6).
+- [NERF] (NUEVO) La Lanza con hoja (Bladed Spear) ahora tiene 1,5 ataques por segundo (antes 1,6).
+- [MEJORA] (NUEVO) El tipo de objeto base Ballesta flexible (Flexed Crossbow) ahora requiere nivel 67 (antes 77).
+
+### Correcciones de errores — Personaje
+
+11 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [CAMBIO] (NUEVO) Se ha corregido un error por el que obtener inmunidad a ciertos estados alterados (Ailments) al cambiar de conjunto de armas dejaba activos los efectos que ya sufrías.
+
+### Correcciones de errores — Objetos
+
+11 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [CAMBIO] (NUEVO) Se ha corregido un error por el que se perdían las modificaciones de las habilidades otorgadas por objetos, como las ranuras adicionales, al forjar el objeto con runas (Runeforged).
+
+### Correcciones de errores — Interfaz de usuario
+
+11 de diciembre de 2026 (NZT) · [Publicación de GGG](https://pathofexile2.com/community/post/683)
+
+- [CAMBIO] (NUEVO) Se ha corregido un error por el que las estimaciones del daño de las habilidades ignoraban los modificadores no numéricos de la probabilidad efectiva de impacto crítico, como afortunado (Lucky), bifurcar (bifurcate) o la imposibilidad de infligir impactos críticos.
+
+### Presentación del Asesino (The Assassin)
+
+10 de diciembre de 2026 (UTC) · [Publicación de GGG](https://www.youtube.com/watch?v=Tx7VaE47_Rc)
+
+- [CAMBIO] La presentación del Asesino (The Assassin) muestra que Recolector de almas (Soul Collector) escala sus bonificaciones con el poder de las almas recogidas y que Fortuna oscura (Dark Fortune) protege frente al daño físico mediante Oscuridad (Darkness). Hoja de Prospero (Prospero's Blade) hace que los jefes suelten Monedas de Prospero (Prospero's Coins). Se pueden equipar dos en la pantalla de ascendencia.
+
+### Terminología inglesa en los clientes localizados
+
+10 de diciembre de 2026 (UTC) · [Publicación de GGG](https://www.youtube.com/watch?v=QMb8xzK6GP0)
+
+- [CAMBIO] La opción que muestra GGG aplica los nombres de objetos y otros términos del juego en inglés y conserva el idioma elegido para el resto de la interfaz.
+
+### Vídeo de las recompensas de Conquistadores de Wraeclast (Conquerors of Wraeclast)
+
+10 de diciembre de 2026 (UTC) · [Publicación de GGG](https://www.youtube.com/watch?v=G8qaLROgcC8)
+
+- [CAMBIO] GGG publicó un vídeo que muestra el conjunto de Armadura de los Juramentados (Lordsworn Armour Set) que se consigue con los desafíos de la liga.
+
+### Cinemática de lanzamiento La caída de Inocencia (The Fall of Innocence)
+
+10 de diciembre de 2026 (UTC) · [Publicación de GGG](https://www.youtube.com/watch?v=OMZWxGkBE2w)
+
+- [CAMBIO] GGG publicó La caída de Inocencia (The Fall of Innocence), la cinemática de lanzamiento de la versión 1.0.
+
+### Exportación del árbol de habilidades pasivas (Passive Skill Tree) 1.0.0
+
+11 de diciembre de 2026 (UTC) · [Publicación de GGG](https://github.com/grindinggear/poe2-skilltree-export/releases/tag/1.0.0)
+
+- [CAMBIO] GGG publicó los datos oficiales del árbol de habilidades pasivas (Passive Skill Tree) 1.0.0, incluidas las ascendencias (Ascendancies).
+
+### Horario y descarga anticipada del lanzamiento
+
+11 de diciembre de 2026 (UTC) · [Publicación de GGG](https://pathofexile2.com/community/post/1425)
+
+- [CAMBIO] El lanzamiento es el 11 de diciembre a las 19:00 UTC, las 20:00 en la España peninsular. GGG publicó un torrent con el archivo GGPK para la descarga anticipada del cliente independiente de PC. Steam y Epic usan sus propias descargas.
+
+### Cambios en los filtros de objetos (Item Filters)
+
+11 de diciembre de 2026 (UTC) · [Publicación de GGG](https://pathofexile2.com/news/1420)
+
+- [CAMBIO] La clase Escudos (Shields) del filtro se divide en escudos de torre (Tower Shields, 17 tipos base), escudos con blasón (Crest Shields, 15) y tarjas (Targes, 15). El listado incluye 18 monedas acumulables nuevas, 56 gemas de habilidad, 90 gemas de asistencia y 3 llaves de jefes supremos (pinnacle keys). GGG también enumera 54 cambios de nombre y 92 objetos retirados.
+
+### Reasignación de bonificaciones de campaña
+
+11 de diciembre de 2026 (UTC) · [Publicación de GGG](https://www.reddit.com/r/PathOfExile2/comments/1yi20mu/campaign_character_bonus_respec/)
+
+- [CAMBIO] La pantalla de habilidades pasivas muestra todas las bonificaciones de personaje disponibles en la campaña. Si una bonificación ofrece varias opciones, puedes cambiar tu elección desde esa misma pantalla.

@@ -1,7 +1,7 @@
 export type Tag = 'buff'|'nerf'|'change';
 export interface TreeImage {src:string;captionEn:string;captionEs:string}
-export interface Block {id:string;kind:'paragraph'|'bullet'|'subbullet';page:number;textEn:string;textEs?:string;tag?:Tag|null;images?:TreeImage[];children?:Block[]}
-export interface Section {id:string;chapterId:string;chapterTitleEn:string;chapterTitleEs:string;titleEn:string;titleEs?:string;pageStart:number;pageEnd:number;blocks:Block[]}
+export interface Block {id:string;kind:'paragraph'|'bullet'|'subbullet';page:number|null;textEn:string;supersededBy?:string;textEs?:string;tag?:Tag|null;images?:TreeImage[];children?:Block[]}
+export interface Section {id:string;chapterId:string;chapterTitleEn:string;chapterTitleEs:string;titleEn:string;titleEs?:string;pageStart:number|null;pageEnd:number|null;sourceDate?:string;sourceUrl?:string;blocks:Block[]}
 export interface Patch {meta:{sourcePdf:string;pages:number;sectionsCount:number;paragraphsCount:number;bulletsCount:number;subbulletsCount:number;totalListItems:number;tagCounts:Record<Tag,number>;treeImagesCount:number;chapters:{id:string;titleEn:string;titleEs:string}[];stats?:Record<string,unknown>};sections:Section[]}
 export interface TooltipEntry {slug:string;nameEn:string;nameEs:string;typeLineEs:string|null;category:'unique'|'skill'|'support'|'ascendancy'|'passive'|'currency'|'base'|'keyword'|'character'|'quest'|'area'|'monster';categoryLabelEs:string;rarity:string;iconUrl:string|null;bgUrl:string|null;properties:string[];requirements:string[];grantsSkill:{nameEs:string;slug:string|null;iconUrl:string|null;rawText:string}|null;implicits:string[];explicits:string[];description:string|null;flavourEs:string|null;poe2dbUrl:string;isEnglishOnly:boolean;isPreview10:boolean}
 export interface Keyword {id:string;slug:string;nameEs:string;nameEn:string;bodyEs:string;poe2dbUrl:string}

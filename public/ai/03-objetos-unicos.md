@@ -21,7 +21,7 @@
 - [CAMBIO] Nuevo objeto único: Cradle of Blood.
 - [CAMBIO] Nuevo objeto único: Daresso's Defiance.
 - [CAMBIO] Nuevo objeto único: Death's Hand.
-- [CAMBIO] Nuevo objeto único: Domhan's Despair.
+- [CAMBIO] [Revisado después](https://poe2-notas.pages.dev/#s72_b003) · Nuevo objeto único: Domhan's Despair.
 - [CAMBIO] Nuevo objeto único: Dreadroar.
 - [CAMBIO] Nuevo objeto único: Duskblight.
 - [CAMBIO] Nuevo objeto único: Edge of Confluence.
@@ -36,7 +36,7 @@
 - [CAMBIO] Nuevo objeto único: Hand of Weeping Black.
 - [CAMBIO] Nuevo objeto único: Hiltless.
 - [CAMBIO] Nuevo objeto único: Hinekora's Will.
-- [CAMBIO] Nuevo objeto único: Iter Exilium.
+- [CAMBIO] [Revisado después](https://poe2-notas.pages.dev/#s72_b002) · Nuevo objeto único: Iter Exilium.
 - [CAMBIO] Nuevo objeto único: Kaom's Roots.
 - [CAMBIO] Nuevo objeto único: Makoto.
 - [CAMBIO] Nuevo objeto único: Aullido nocturno (Nighthowl).

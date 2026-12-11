@@ -54,3 +54,6 @@
     width: calc((100% - 12px) / 2);
   }
 }
+
+.patch-source{display:inline-flex;align-items:center;gap:4px;color:#c8a25e;font-size:12px;margin:4px 0}
+.patch-source:hover{text-decoration:underline}

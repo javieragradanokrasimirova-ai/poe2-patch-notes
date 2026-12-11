@@ -12,8 +12,8 @@
   - [NERF] Los modificadores de varita ahora pueden otorgar hasta +3 niveles a todas las gemas de hechizo (antes +4) y han pasado de sufijos a prefijos.
   - [NERF] Los modificadores de varita ahora pueden otorgar hasta +4 niveles a las gemas de hechizo con etiquetas específicas (antes +5) y han pasado de sufijos a prefijos.
   - [NERF] Los modificadores de foco ahora pueden otorgar +1 nivel a todas las gemas de hechizo (antes hasta +2). Este modificador ha pasado de sufijo a prefijo.
-  - [CAMBIO] Los prefijos de Báculos (Staves), Varitas (Wands) y Focos (Foci) que otorgaban daño de hechizos aumentado o daño aumentado de un tipo específico ahora otorgan más daño del tipo correspondiente. Los valores de estos modificadores aún no son definitivos, aunque por lo general serán inferiores a los de los modificadores a los que sustituyen, especialmente en los grados superiores.
-  - [MEJORA] Se añadirán modificadores de sufijo a los Báculos (Staves), las Varitas (Wands) y los Focos (Foci). Los detalles de estos modificadores aún no son definitivos. Vuelve a consultar las notas pronto.
+  - [CAMBIO] [Revisado después](https://poe2-notas.pages.dev/#s89_b002) · Los prefijos de Báculos (Staves), Varitas (Wands) y Focos (Foci) que otorgaban daño de hechizos aumentado o daño aumentado de un tipo específico ahora otorgan más daño del tipo correspondiente. Los valores de estos modificadores aún no son definitivos, aunque por lo general serán inferiores a los de los modificadores a los que sustituyen, especialmente en los grados superiores.
+  - [MEJORA] [Revisado después](https://poe2-notas.pages.dev/#s89_b004) · Se añadirán modificadores de sufijo a los Báculos (Staves), las Varitas (Wands) y los Focos (Foci). Los detalles de estos modificadores aún no son definitivos. Vuelve a consultar las notas pronto.
 - [MEJORA] Se ha añadido un nuevo engarzable, el Núcleo de alma de Vizoma (Soul Core of Vizoma).
 - [CAMBIO] La Aleación celestial (Celestial Alloy) ahora otorga un 5-8% de probabilidad de impacto crítico aumentada al usarse en Armas marciales (Martial Weapons) (antes un 5-8% de velocidad de ataque aumentada).
 - [NERF] La aleación veloz ya no hace que los frascos obtengan 0.75-1 Cargas (Charges) por segundo al usarse en un cinturón.
@@ -86,10 +86,10 @@
 - [MEJORA] Bastón gótico forjado con runas (Runeforged Gothic Quarterstaff) ahora tiene una probabilidad base de impacto crítico del 13% (antes 12%).
 - [MEJORA] Bastón tormentoso perfeccionado con runas (Runemastered Gothic Quarterstaff) ahora tiene 1.5 ataques por segundo (antes 1.4) y una probabilidad base de impacto crítico del 13% (antes 12%).
 - [CAMBIO] El modificador implícito de Ballesta de díada (Dyad Crossbow), Ballesta melliza (Twin Crossbow) y Ballesta geminiana (Gemini Crossbow) ahora hace que las habilidades de lluvia disparen un Proyectil (Projectile) adicional (antes cargaba un virote adicional). Esto no afecta a los objetos existentes.
-- [CAMBIO] El modificador implícito de Ballesta de construcción (Construct Crossbow), Ballesta lóbrega (Bleak Crossbow) y Ballesta desolada (Desolate Crossbow) ahora carga un virote adicional. Esto no afecta a los objetos existentes.
+- [CAMBIO] [Revisado después](https://poe2-notas.pages.dev/#s89_b015) · El modificador implícito de Ballesta de construcción (Construct Crossbow), Ballesta lóbrega (Bleak Crossbow) y Ballesta desolada (Desolate Crossbow) ahora carga un virote adicional. Esto no afecta a los objetos existentes.
 - [MEJORA] El modificador implícito de Ballesta perforante (Piercing Crossbow) y Ballesta elegante (Elegant Crossbow) ahora permite a los virotes Perforar (Pierce) a un objetivo adicional (antes un 20-30% de probabilidad de Perforar (Pierce) a un enemigo). Esto no afecta a los objetos existentes.
-- [CAMBIO] El modificador implícito de Ballesta de fuego negro (Blackfire Crossbow) ahora otorga un 30-40% de magnitud de Quemadura (Ignite) aumentada y el arma ahora inflige 6-36 de Daño de fuego (Fire Damage). Estos cambios no afectan a las Ballestas (Crossbows) existentes de esta base.
-- [MEJORA] La ballesta Cañón trarthano (Trarthan Cannon) ahora tiene además un modificador implícito que otorga un 15-25% de Velocidad de recuperación del enfriamiento (Cooldown Recovery Rate) aumentada para las Habilidades de granadas (Grenade Skills). Esto no afecta a los objetos existentes.
+- [CAMBIO] [Revisado después](https://poe2-notas.pages.dev/#s89_b018) · El modificador implícito de Ballesta de fuego negro (Blackfire Crossbow) ahora otorga un 30-40% de magnitud de Quemadura (Ignite) aumentada y el arma ahora inflige 6-36 de Daño de fuego (Fire Damage). Estos cambios no afectan a las Ballestas (Crossbows) existentes de esta base.
+- [MEJORA] [Revisado después](https://poe2-notas.pages.dev/#s89_b019) · La ballesta Cañón trarthano (Trarthan Cannon) ahora tiene además un modificador implícito que otorga un 15-25% de Velocidad de recuperación del enfriamiento (Cooldown Recovery Rate) aumentada para las Habilidades de granadas (Grenade Skills). Esto no afecta a los objetos existentes.
 - [NERF] La Ballesta de aleación (Alloy Crossbow) ahora tiene 1.65 ataques por segundo (antes 1.7).
 - [NERF] La Ballesta de fuego negro (Blackfire Crossbow) ahora tiene 1.5 ataques por segundo (antes 1.6).
 - [NERF] La Ballesta lóbrega (Bleak Crossbow) ahora tiene 1.55 ataques por segundo (antes 1.6) y un tiempo de recarga de 1.00 segundos (antes 0.8).
@@ -109,7 +109,7 @@
 - [NERF] La Ballesta maciza (Sturdy Crossbow) forjada con runas ahora tiene un 5% de probabilidad de impacto crítico (antes 7%).
 - [CAMBIO] La Ballesta de díada perfeccionada con runas (Runemastered Dyad Crossbow) ahora tiene 1.55 ataques por segundo (antes 1.6), un tiempo de recarga de 0.5 segundos (antes 0.75) y un 10% de probabilidad de impacto crítico (antes 7%).
 - [NERF] La Ballesta de asedio (Siege Crossbow) ahora tiene 1.55 ataques por segundo (antes 1.65).
-- [NERF] La Ballesta gruesa (Stout Crossbow) ahora tiene 1.45 ataques por segundo (antes 1.55).
+- [NERF] [Revisado después](https://poe2-notas.pages.dev/#s89_b020) · La Ballesta gruesa (Stout Crossbow) ahora tiene 1.45 ataques por segundo (antes 1.55).
 - [NERF] La Ballesta maciza (Sturdy Crossbow) ahora tiene 1.45 ataques por segundo (antes 1.55).
 - [CAMBIO] La Ballesta melliza (Twin Crossbow) ahora tiene 1.55 ataques por segundo (antes 1.6) y un tiempo de recarga de 0.8 segundos (antes 1.1).
 - [MEJORA] La Ballesta barnizada (Varnished Crossbow) ahora tiene un tiempo de recarga de 0.6 segundos (antes 0.8).

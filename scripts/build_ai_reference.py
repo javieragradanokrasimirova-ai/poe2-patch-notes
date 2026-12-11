@@ -1,3 +1,4 @@
+import json
 import re
 from pathlib import Path
 
@@ -41,6 +42,8 @@ def render_patch_sections(sections: list, cards: dict, heading: str) -> tuple[st
         label = TAGS[block.get("tag")]
         body = MARKER.sub(render_marker, block["textEs"])
         indent = "  " * level
+        if target := block.get("supersededBy"):
+            body = f"[Revisado después]({SITE}/#{target}) · {body}"
         lines = [f"{indent}- [{label}] {body}"]
         for image in block.get("images", []):
             caption = image.get("captionEs") or image["captionEn"]
@@ -52,6 +55,8 @@ def render_patch_sections(sections: list, cards: dict, heading: str) -> tuple[st
     lines = []
     for section in sections:
         lines.extend([f"{heading} {section['titleEs']}", ""])
+        if source := section.get("sourceUrl"):
+            lines.extend([f"{section['sourceDate']} · [Publicación de GGG]({source})", ""])
         for block in section["blocks"]:
             lines.extend(render_block(block))
         lines.append("")
@@ -123,6 +128,7 @@ def write_ai_reference(public: Path, patch: dict, cards: dict, keywords: dict) -
         "",
         "Los bloques usan [MEJORA], [NERF] o [CAMBIO]. [CAMBIO] también identifica novedades, correcciones y párrafos sin etiqueta en el original.",
         "En la terminología de Path of Exile, «aumentado» y «reducido» se combinan de forma aditiva. «Más» y «menos» son multiplicadores.",
+        "Las revisiones del 10 y 11 de diciembre usan la fecha de Nueva Zelanda (NZT). «Revisado después» enlaza al texto vigente.",
         "Las fichas de PoE2DB sin la etiqueta «Vista previa 1.0» contienen datos pre-1.0. Si las cifras difieren, usa la nota del parche para interpretar la versión 1.0.",
         "",
         "## Capítulos",
@@ -137,3 +143,12 @@ def write_ai_reference(public: Path, patch: dict, cards: dict, keywords: dict) -
         f"- [Palabras clave en JSON]({SITE}/data/keywords.json) — glosario de mecánicas.",
     ]
     (public / "llms.txt").write_text("\n".join(guide) + "\n", encoding="utf-8", newline="\n")
+
+
+if __name__ == "__main__":
+    public = Path(__file__).resolve().parent.parent / "public"
+    patch, cards, keywords = (
+        json.loads((public / "data" / f"{name}.json").read_text(encoding="utf-8"))
+        for name in ("patch-notes", "tooltips", "keywords")
+    )
+    write_ai_reference(public, patch, cards, keywords)

@@ -5,6 +5,7 @@ from pathlib import Path
 
 from build_ai_reference import write_ai_reference
 from localize_tooltip_icons import localize_tooltip_icons
+from patch_note_updates import apply_patch_updates
 from patch_text_fixes import fix_audited_patch_text
 from tooltip_audit_fixes import apply_audited_tooltip_fixes
 
@@ -793,6 +794,15 @@ def main():
     assert not missing_secs, f"Missing translated sections: {missing_secs}"
     assert not missing_items, f"Missing translated items ({len(missing_items)}): {missing_items[:15]}"
 
+    web_blocks = apply_patch_updates(raw)
+    for block in web_blocks:
+        for marker in MARKER_RE.finditer(block["textEs"]):
+            slug = marker[1]
+            assert slug in tooltips, f"Dangling slug in {block['id']}: {slug}"
+            used_slugs.add(slug)
+            linked_mentions += 1
+    total_items_checked += len(web_blocks)
+
     active_tooltips = tooltips
     preview10_active = sum(1 for v in active_tooltips.values() if v.get("isPreview10"))
     raw["meta"]["stats"] = {
@@ -826,7 +836,7 @@ def main():
 
     total_mb = (p_notes.stat().st_size + p_tooltips.stat().st_size + p_keywords.stat().st_size) / (1024 * 1024)
     print("=== ASSEMBLY COMPLETE ===")
-    print(f"Sections: {len(raw['sections'])}/70, Items: {total_items_checked}/1745")
+    print(f"Sections: {len(raw['sections'])}, Items: {total_items_checked}")
     print(f"Active tooltips: {len(active_tooltips)} (preview 1.0: {preview10_active}), Keywords: {len(keywords)}")
     print(f"Linked mentions in text: {linked_mentions} across {len(used_slugs)} unique entities")
     print(f"Cleaned dangling/empty kw refs: {dangling_kw}, stripped unbacked slugs: {sum(dropped_slugs.values())}")
